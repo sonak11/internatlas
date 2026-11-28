@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-28",
-  "count": 11817,
+  "count": 11818,
   "internships": [
     {
       "schema_version": "1.0",
@@ -36444,7 +36444,7 @@
         "discovered": "2026-11-14",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -107466,7 +107466,7 @@
         "discovered": "2026-11-14",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -224714,7 +224714,7 @@
         "discovered": "2026-10-22",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -254604,7 +254604,7 @@
         "discovered": "2026-10-29",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -302562,6 +302562,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "l-l-bean-marketing-analytics-intern-2027",
+      "company": {
+        "name": "L.L.Bean",
+        "slug": "l-l-bean"
+      },
+      "role": "Marketing Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Freeport",
+          "state": "ME",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-16",
+        "discovered": "2026-11-28",
+        "last_verified": "2026-11-28"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "l-l-bean-quality-assurance-analyst-intern-2027",
       "company": {
         "name": "L.L.Bean",
@@ -302875,7 +302927,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -317595,7 +317647,7 @@
         "discovered": "2026-10-14",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -358762,9 +358814,9 @@
       "dates": {
         "posted": "2026-07-29",
         "discovered": "2026-07-29",
-        "last_verified": "2026-10-23"
+        "last_verified": "2026-11-28"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -388087,7 +388139,7 @@
         "discovered": "2026-11-22",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -516573,7 +516625,7 @@
         "discovered": "2026-11-12",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -516626,7 +516678,7 @@
         "discovered": "2026-11-12",
         "last_verified": "2026-11-28"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590724,9 +590776,9 @@
       "dates": {
         "posted": "2026-09-21",
         "discovered": "2026-09-22",
-        "last_verified": "2026-11-27"
+        "last_verified": "2026-11-28"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"

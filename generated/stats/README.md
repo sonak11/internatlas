@@ -33,7 +33,7 @@ _Generated 2026-11-28_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 6801 | `██████████████` |
+| software-engineering | 6802 | `██████████████` |
 | ai | 1102 | `██` |
 | machine-learning | 551 | `█` |
 | data-science | 467 | `█` |
@@ -117,6 +117,7 @@ _Generated 2026-11-28_
 - American Express — Undergraduate Program AI Engineer Intern, Enterprise Technology Services
 - American Family Insurance Group — Business Intelligence Enablement Intern
 - American University — Imagery Analysis Research Assistant Intern
+- Amgen — AI-Enabled Knowledge Graphs for Patient Journey Analytics Intern
 - Analog Devices — AI/ML Engineer Intern
 - Analog Devices — Algorithm Development Engineer Intern
 - Analog Devices — Embedded Hardware & Firmware Intern, Health Solutions
@@ -243,6 +244,7 @@ _Generated 2026-11-28_
 - Camping World — AI Security Intern
 - Camping World — Junior AI Engineering Intern
 - Camping World — Software Engineer Intern
+- Canadian Tire — Programmer Analyst Intern
 - Canadian Tire Corporation, Limited — Programmer Analyst Intern
 - Capital Group — Global Technology Associate Intern
 - Capital Group — Global Technology Summer Associate Intern
@@ -469,6 +471,7 @@ _Generated 2026-11-28_
 - GlobalFoundries — AI Processor Hardware/Software Integration Engineer Intern
 - GlobalFoundries — Circuit Design Intern
 - GlobalFoundries — CPU IP Design & Verification Intern - RISC-V Processor Development
+- GlobalFoundries — Failure Analysis Engineering Intern
 - GlobalFoundries — Reliability Test Engineer Intern
 - GlobalFoundries — SiGe HBT Device Modelling Intern - Summer 2027
 - GlobalFoundries — Silicon Photonics Reliability Engineering Intern
@@ -525,6 +528,7 @@ _Generated 2026-11-28_
 - Howmet Aerospace — Cybersecurity Intern
 - HP Inc. — Software Engineer Intern
 - HP Inc. — Software Engineer Intern
+- HP Inc. — Software Quality Assurance Intern
 - HP Inc. — Software Systems Intern - IQ
 - HP Inc. — Software Systems Intern - IQ
 - HPR — Software Engineering Intern
@@ -647,6 +651,7 @@ _Generated 2026-11-28_
 - Kyndryl — Marketing Intern - Marketing Analysis
 - L.L.Bean — Business Analyst/Data Analyst Intern
 - L.L.Bean — Software Developer Intern
+- L3Harris Technologies — Data Architect Intern
 - Lazard — Quantitative Research Intern
 - Leidos — Data Engineer Intern
 - Leidos — Software Developer Intern, AI Project
@@ -669,6 +674,7 @@ _Generated 2026-11-28_
 - Lucid Motors — Embedded Software Intern - BSP/Platform - ADAS/Autonomous Driving
 - Lucid Motors — Embedded Software Intern, BSP/Platform, ADAS/Autonomous Driving
 - Lumentum — AI Engineer Co-op Intern
+- Lumentum — Electrical Engineer Intern Co-op
 - Lunar Energy — Hardware Test Engineer Intern
 - Lunar Outpost — Robotics Engineer Intern
 - Lyte AI — Software Engineering Intern
@@ -772,6 +778,7 @@ _Generated 2026-11-28_
 - NVIDIA — Developer and Performance Technology Intern
 - NVIDIA — Hardware ASIC Design Intern - Hardware
 - NVIDIA — PhD Research Intern - Quantum Simulation and AI
+- NVIDIA — Technical Marketing Engineer Intern - Digital Biology and Scientific Computing
 - NXP Semiconductors — Digital Physical Design Intern - P&R
 - NXP Semiconductors — Hardware/Software System and Application Engineer Intern
 - OCC — Model Risk Management Intern
@@ -1036,6 +1043,8 @@ _Generated 2026-11-28_
 - State of Wisconsin Investment Board — Systematic Multi-Strategy Intern
 - State Street — Cyber Security Operations Center Analyst Intern
 - Steel Dynamics — Information Security Intern
+- StepStone Group — AI Quant Analyst Intern
+- StepStone Group — AI Quant Summer Analyst Intern
 - Strava — Machine Learning Engineer Intern - AI/ML Data Products
 - Strava — Software Engineer Intern - Android - Subscriptions
 - Strava — Software Engineer Intern - Server - Comms
@@ -1161,7 +1170,6 @@ _Generated 2026-11-28_
 - Trinity Life Sciences — Data Science Intern
 - TruStage — Information Technology Development and Infrastructure Intern
 - TTP — Electronic Engineer Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - UiPath — Software Engineer Intern
 - UiPath — Software Engineer Intern
 - UL Solutions — SAR Laboratory Intern
