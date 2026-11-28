@@ -33,7 +33,7 @@ _Generated 2026-11-28_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 6802 | `██████████████` |
+| software-engineering | 6803 | `██████████████` |
 | ai | 1102 | `██` |
 | machine-learning | 551 | `█` |
 | data-science | 467 | `█` |
@@ -54,6 +54,7 @@ _Generated 2026-11-28_
 - 2026-11-28 — **Applied Materials**: [Data Analyst Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652)
 - 2026-11-28 — **Citi**: [Markets Analyst Intern, Quantitative Analysis](https://go.vansh.nyc/1LL)
 - 2026-11-28 — **Citi**: [Markets Analyst Intern - Quantitative Analysis](https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/Markets---Quantitative-Analysis--Summer-Analyst---New-York-City---US--2027_25928747)
+- 2026-11-28 — **Pinterest**: [Software Engineer Intern](https://go.vansh.nyc/1M4)
 - 2026-11-27 — **Baker Hughes**: [Modelling and Data Analytics Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-HA-FARNBOROUGH-107-RANGE-ROAD/Intern---Modelling-and-Data-Analytics---2027_R173444)
 - 2026-11-27 — **Baker Hughes**: [Software Developer Intern](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-NU-CRAMLINGTON-ATLEY-WAY-NORTH-NELSON-INDUSTRIAL-ESTATE/Intern---Software-Developer---2027_R173441)
 - 2026-11-27 — **Bank of Montreal**: [Agile Center of Excellence Co-op Intern - 4 Months](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Agile-Center-of-Excellence--Summer-2027--Co-op-Internship----4-Months_R260031148-3)
@@ -68,7 +69,6 @@ _Generated 2026-11-28_
 - 2026-11-26 — **AMD**: [Hardware Engineering Intern](https://careers.amd.com/jobs/102333?icims=1&lang=en-us)
 - 2026-11-26 — **ASML**: [Software Engineer Intern](https://go.vansh.nyc/1KQ)
 - 2026-11-26 — **ASML**: [Timing and Energy Software Intern](https://go.vansh.nyc/1KY)
-- 2026-11-26 — **Atoms**: [Software Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002)
 
 ## Recently closed
 
@@ -155,6 +155,7 @@ _Generated 2026-11-28_
 - ASML — EUV Data Science and Analytics Intern
 - ASML — Frontend Developer Intern
 - ASML — Machine Learning and Image-Based EUV System Setup Intern
+- ASML — Software Development Engineer in Test Intern
 - ASML — Software Engineer In Test Intern, MOD
 - Astera Labs — Firmware Engineer Intern
 - Astera Labs — Firmware Engineer Intern
@@ -933,6 +934,7 @@ _Generated 2026-11-28_
 - RTX — Electrical Engineer Intern - Firmware
 - RTX — Electrical Engineering Intern, Firmware
 - RTX — Electronic Warfare Electrical Engineer Intern
+- RTX — FPGA Electrical Engineer Intern - Summer 2027
 - RTX — Methods Engineering Intern, Aftermarket & Sustainment Engineering
 - RTX — Software Engineer Intern
 - RTX — Software Engineer Intern
@@ -1105,6 +1107,7 @@ _Generated 2026-11-28_
 - Texas Instruments — Digital Design Verification Engineering Intern
 - Texas Instruments — Software Engineer Intern, Compiler
 - Textron — Software Engineer Intern - Crewed Land
+- Textron — Software Engineer Intern - Sea Systems
 - Thales — Tools and Process Development Intern
 - The Aerospace Corporation — Sensor Modeling and Simulation Intern
 - The Federal Reserve System — Community and Economic Development Intern

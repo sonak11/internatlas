@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-11-28
 
-## 🆕 New this week (412)
+## 🆕 New this week (413)
 
 - **ABB** — [Software Engineer Intern](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791) · software-engineering · —
 - **ABB** — [Software Intern](https://go.vansh.nyc/1Kd) · software-engineering · —
@@ -286,6 +286,7 @@
 - **Philips** — [AI-Agentic Embedded Software Development Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Intern---AI-Agentic-Embedded-Software-Development---Bothell--WA---Summer-2027_594989) · ai · —
 - **Philips** — [Embedded Software Development Intern, AI-Agentic](https://go.vansh.nyc/1Ij) · ai · —
 - **Philips** — [Marketing Operations Analyst Intern](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Intern---Marketing-Operations---Cambridge--MA---Summer-2027_593642) · software-engineering · —
+- **Pinterest** — [Software Engineer Intern](https://go.vansh.nyc/1M4) · software-engineering · —
 - **Playfly Sports** — [Research & Insights Intern](https://www.playfly.com/careers?gh_jid=4486378009) · research · —
 - **PricewaterhouseCoopers (PwC)** — [Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)](https://go.vansh.nyc/1L7) · software-engineering · —
 - **QinetiQ** — [Software Engineer Intern](https://go.vansh.nyc/1Ip) · software-engineering · —
