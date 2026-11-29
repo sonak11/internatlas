@@ -33,7 +33,7 @@ _Generated 2026-11-29_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 6808 | `██████████████` |
+| software-engineering | 6809 | `██████████████` |
 | ai | 1102 | `██` |
 | machine-learning | 553 | `█` |
 | data-science | 468 | `█` |
@@ -172,6 +172,7 @@ _Generated 2026-11-29_
 - Ballotpedia — GIS Analyst Intern
 - Bank of Montreal — AI Developer Co-op Intern
 - Bank of Montreal — Data Analyst Co-op Intern
+- Bank of Montreal — Software Engineer Co-op Intern
 - Bank of Montreal — UX/UI Designer Co-op Intern
 - Bank of Montreal — UX/UI Designer Co-op Intern
 - Bank of Montreal — Workforce Analyst Co-op Intern
@@ -425,6 +426,7 @@ _Generated 2026-11-29_
 - General Dynamics Mission Systems, Inc. — FPGA Engineer Intern
 - General Matter — Embedded Software Engineer Intern
 - General Matter — Software Engineering Intern
+- General Motors — Research and Development Intern - Vehicle Health Management
 - Genesys — Web Software Developer Intern, WFM
 - Genesys — Web Software Developer Intern - WFM
 - GeoComply — Browser Security Engineer Intern
@@ -437,6 +439,8 @@ _Generated 2026-11-29_
 - GlobalFoundries — SiGe HBT Device Modelling Intern - Summer 2027
 - GlobalFoundries — Silicon Photonics Reliability Engineering Intern
 - GlobalFoundries — Technology Architecture Engineer Intern
+- GM Financial — Data Engineer Intern
+- GM financial — Data Engineer Intern
 - GM Financial — Software Development Engineer Intern
 - GM Financial — Software Development Engineer Intern
 - Goldman Sachs — Quantitative Strategist Associate Intern - Asset and Wealth Management
@@ -697,6 +701,8 @@ _Generated 2026-11-29_
 - NJM Insurance Group — IT Data Administration Intern
 - Nordson — Software Intern
 - North Atlantic Industries — Full Stack Software Engineer Intern - Summer 2027
+- Northrop Grumman — Artificial Intelligence/Machine Learning Engineer Intern
+- Northrop Grumman — Cybersecurity Intern
 - Northrop Grumman — Software Engineering Intern
 - Northwood Space — Electrical Engineer Intern - Summer Internship
 - Northwood Space — Supply Chain Data & Analytics Intern
@@ -751,6 +757,7 @@ _Generated 2026-11-29_
 - PETRONAS Canada — Student Intern - Operation Advancement
 - PETRONAS Canada — Student Intern - Technical Assurance and Pipeline Engineering
 - Philips — AI & Analytics Analyst Intern
+- Philips — Marketing Operations Analyst Intern
 - Plusgrade — Applied AI Engineer Intern
 - Plusgrade — Applied AI Test Engineer Intern
 - Plusgrade — Data Science Intern
@@ -846,6 +853,7 @@ _Generated 2026-11-29_
 - RTX — Electrical Engineer Intern - Firmware
 - RTX — Electrical Engineering Intern, Firmware
 - RTX — Electronic Warfare Electrical Engineer Intern
+- RTX — FPGA Electrical Engineer Intern
 - RTX — FPGA Electrical Engineer Intern - Summer 2027
 - RTX — Software Engineer Intern
 - RTX — Software Engineer Intern
@@ -972,6 +980,8 @@ _Generated 2026-11-29_
 - T-Mobile — Data Product Intern
 - T-Mobile — Data Product Intern
 - T-Mobile — Site Reliability Engineering Intern
+- T-Mobile — Software Engineer Intern
+- T-Mobile — Software Engineer Intern
 - T-Mobile — Software Engineer Intern
 - T-Mobile — Software Engineer Intern - T-Ads
 - T-Mobile — Software Engineer Intern, T-Ads
@@ -1153,6 +1163,7 @@ _Generated 2026-11-29_
 - Workday — Software Engineer Intern
 - Workstream — Full Stack Engineer Intern
 - WTW — Data Analyst Intern
+- Zebra Technologies — Product Management Intern
 - Zipline — Aircraft Software Integration Intern
 - Zipline — Hardware Test Intern - Spring 2027
 - Zipline — Hardware Test Intern - Summer 2027

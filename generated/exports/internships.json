@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 11827,
+  "count": 11828,
   "internships": [
     {
       "schema_version": "1.0",
@@ -70944,7 +70944,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -218817,7 +218817,7 @@
         "discovered": "2026-10-31",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -226212,7 +226212,7 @@
         "discovered": "2026-10-30",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -226264,7 +226264,7 @@
         "discovered": "2026-10-29",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -376384,7 +376384,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -376754,7 +376754,7 @@
         "discovered": "2026-11-27",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -411737,7 +411737,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -466012,7 +466012,7 @@
         "discovered": "2026-11-27",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -526484,7 +526484,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -526698,7 +526698,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589463,7 +589463,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "ttm-technologies-software-engineer-intern-2027",
+      "id": "ttm-technologies-software-engineer-intern-2027-2a54e3",
       "company": {
         "name": "TTM Technologies",
         "slug": "ttm-technologies"
@@ -589511,6 +589511,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ttm-technologies-software-engineer-intern-2027",
+      "company": {
+        "name": "TTM Technologies",
+        "slug": "ttm-technologies"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1M5",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Syracuse",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-06",
+        "discovered": "2026-11-29",
+        "last_verified": "2026-11-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -631840,7 +631892,7 @@
         "discovered": "2026-10-27",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
