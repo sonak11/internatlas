@@ -644,7 +644,7 @@
 | [ENFOS](../companies/enfos.md) | 1/2 | software-engineering |
 | [EP Wealth Advisors](../companies/ep-wealth-advisors.md) | 3/3 | ai, security |
 | [EQ Bank](../companies/eq-bank.md) | 1/3 | ai, software-engineering |
-| [EQT Corporation](../companies/eqt-corporation.md) | 2/2 | ai, software-engineering |
+| [EQT Corporation](../companies/eqt-corporation.md) | 1/2 | ai, software-engineering |
 | [ETC](../companies/etc.md) | 1/1 | software-engineering |
 | [ETHGlobal](../companies/ethglobal.md) | 0/1 | software-engineering |
 | [East Penn Manufacturing](../companies/east-penn-manufacturing.md) | 0/2 | research |
@@ -1208,7 +1208,7 @@
 | [MANN+HUMMEL](../companies/mann-hummel.md) | 1/1 | product |
 | [MBDA](../companies/mbda.md) | 1/2 | software-engineering |
 | [MDA](../companies/mda.md) | 8/8 | cloud, hardware, machine-learning, security, software-engineering |
-| [MDA Space](../companies/mda-space.md) | 6/7 | design, hardware, software-engineering |
+| [MDA Space](../companies/mda-space.md) | 3/7 | design, hardware, software-engineering |
 | [MEMX](../companies/memx.md) | 0/3 | data-engineering, security |
 | [METECS](../companies/metecs.md) | 1/1 | software-engineering |
 | [MFS](../companies/mfs.md) | 0/4 | software-engineering |
@@ -1561,7 +1561,7 @@
 | [Powertown](../companies/powertown.md) | 2/2 | machine-learning, software-engineering |
 | [Praytell](../companies/praytell.md) | 0/1 | software-engineering |
 | [Pretium](../companies/pretium.md) | 0/2 | ai, quant |
-| [PricewaterhouseCoopers (PwC)](../companies/pricewaterhousecoopers-pwc.md) | 1/19 | ai, product, software-engineering |
+| [PricewaterhouseCoopers (PwC)](../companies/pricewaterhousecoopers-pwc.md) | 0/19 | ai, product, software-engineering |
 | [Primer](../companies/primer.md) | 0/1 | software-engineering |
 | [Primetals Technologies](../companies/primetals-technologies.md) | 0/1 | software-engineering |
 | [Primient](../companies/primient.md) | 0/2 | ai, software-engineering |
@@ -1760,6 +1760,7 @@
 | [Samsung Research America Internship](../companies/samsung-research-america-internship.md) | 0/1 | ai |
 | [Samsung Semiconductor](../companies/samsung-semiconductor.md) | 9/9 | ai, design, embedded, research, software-engineering |
 | [Sandhills Global](../companies/sandhills-global.md) | 1/1 | software-engineering |
+| [Sandia National Laboratories](../companies/sandia-national-laboratories.md) | 1/1 | security |
 | [Sanofi](../companies/sanofi.md) | 2/4 | ai, software-engineering |
 | [Saputo](../companies/saputo.md) | 1/2 | data-engineering, software-engineering |
 | [Sardine](../companies/sardine.md) | 0/1 | software-engineering |
@@ -2065,7 +2066,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 8/11 | software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |
 | [UHY](../companies/uhy.md) | 0/1 | software-engineering |
@@ -2243,6 +2244,7 @@
 | [WorldEngine AI](../companies/worldengine-ai.md) | 1/1 | research |
 | [Worthington Enterprises](../companies/worthington-enterprises.md) | 1/1 | ai |
 | [Wurl](../companies/wurl.md) | 1/2 | data-engineering, data-science |
+| [Wyvern](../companies/wyvern.md) | 1/1 | data-science |
 | [X Development](../companies/x-development.md) | 1/2 | machine-learning, research |
 | [XPENG Motors](../companies/xpeng-motors.md) | 0/1 | software-engineering |
 | [XTX Markets](../companies/xtx-markets.md) | 0/1 | software-engineering |
@@ -2260,7 +2262,7 @@
 | [Zebra Technologies](../companies/zebra-technologies.md) | 2/21 | ai, data-science, product, security, software-engineering |
 | [Zekelman Industries](../companies/zekelman-industries.md) | 1/1 | software-engineering |
 | [Zello](../companies/zello.md) | 0/1 | software-engineering |
-| [Zillow](../companies/zillow.md) | 4/4 | data-science, software-engineering |
+| [Zillow](../companies/zillow.md) | 3/4 | data-science, software-engineering |
 | [Zimmer Biomet Holdings](../companies/zimmer-biomet-holdings.md) | 0/3 | ai, software-engineering |
 | [Zions Bank](../companies/zions-bank.md) | 1/2 | quant, software-engineering |
 | [Zip](../companies/zip.md) | 0/2 | software-engineering |

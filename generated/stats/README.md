@@ -36,19 +36,20 @@ _Generated 2026-11-29_
 | software-engineering | 6809 | `██████████████` |
 | ai | 1102 | `██` |
 | machine-learning | 553 | `█` |
-| data-science | 468 | `█` |
+| data-science | 469 | `█` |
 | quant | 409 | `█` |
 | hardware | 389 | `█` |
 | embedded | 363 | `█` |
 | product | 338 | `█` |
 | research | 333 | `█` |
-| security | 307 | `█` |
+| security | 308 | `█` |
 | design | 290 | `█` |
 | data-engineering | 258 | `█` |
 | cloud | 209 | `█` |
 
 ## Newest listings
 
+- 2026-11-29 — **Sandia National Laboratories**: [Undergraduate Cyber Security Initiatives Intern](https://go.vansh.nyc/1M9)
 - 2026-11-28 — **Amazon**: [Associate Delivery Consultant Intern, AIML, AWS Professional Services](https://go.vansh.nyc/1M1)
 - 2026-11-28 — **Amazon**: [Associate Delivery Consultant Intern, AIML, AWS Professional Services](https://go.vansh.nyc/1M0)
 - 2026-11-28 — **Applied Materials**: [Data Analyst Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652)
@@ -68,7 +69,6 @@ _Generated 2026-11-29_
 - 2026-11-27 — **The Home Depot**: [Full Stack Software Developer Intern](https://go.vansh.nyc/1Lv)
 - 2026-11-26 — **AMD**: [Hardware Engineering Intern](https://careers.amd.com/jobs/102333?icims=1&lang=en-us)
 - 2026-11-26 — **ASML**: [Software Engineer Intern](https://go.vansh.nyc/1KQ)
-- 2026-11-26 — **ASML**: [Timing and Energy Software Intern](https://go.vansh.nyc/1KY)
 
 ## Recently closed
 
@@ -372,6 +372,7 @@ _Generated 2026-11-29_
 - Epic Games — Technical Art Intern - Rocket League
 - Epic Games — Tools Programmer Intern
 - Epic Games — Web Engineer Intern - Tools & Portals
+- EQT Corporation — AI Intern
 - Ergotron — Software Engineer Intern
 - Eridu AI — Lab Intern
 - exacare ai — Data and Analytics Intern
@@ -646,6 +647,9 @@ _Generated 2026-11-29_
 - Mawer Investment Management — AI Orchestrator Student Intern
 - MBDA — Electronic Engineer Intern
 - MDA Space — Engineering Intern - Test Procedures Engineering
+- MDA Space — Engineering Student Intern - FPGA Verification
+- MDA Space — Engineering Student Intern - PCB Design and Electronic Integration
+- MDA Space — Engineering Student Intern - Python Test Data Processing
 - Medline — MBA Intern - Product Management
 - Medpace — Python Developer Intern
 - Medpace — Python Developer Intern
@@ -763,6 +767,7 @@ _Generated 2026-11-29_
 - Plusgrade — Data Science Intern
 - Pony.ai — Research Intern - Deep Learning
 - pony.ai — Research Intern - Deep Learning
+- PricewaterhouseCoopers (PwC) — Software Engineering Intern, Tax Innovation Delivery Experience (TIDE)
 - PrizePicks — Business Intelligence Intern - Game Operations
 - Procter & Gamble — IT Technical Specialist Intern
 - Procter & Gamble — R&D Intern - AI Research Engineer
@@ -1073,6 +1078,7 @@ _Generated 2026-11-29_
 - Trinity Life Sciences — Data Science Intern
 - TruStage — Information Technology Development and Infrastructure Intern
 - TTP — Electronic Engineer Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - UiPath — Software Engineer Intern
 - UiPath — Software Engineer Intern
 - UL Solutions — SAR Laboratory Intern
@@ -1164,6 +1170,7 @@ _Generated 2026-11-29_
 - Workstream — Full Stack Engineer Intern
 - WTW — Data Analyst Intern
 - Zebra Technologies — Product Management Intern
+- Zillow — Software Development Engineer Intern
 - Zipline — Aircraft Software Integration Intern
 - Zipline — Hardware Test Intern - Spring 2027
 - Zipline — Hardware Test Intern - Summer 2027

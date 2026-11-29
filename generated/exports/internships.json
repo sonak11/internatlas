@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 11828,
+  "count": 11830,
   "internships": [
     {
       "schema_version": "1.0",
@@ -182198,7 +182198,7 @@
         "discovered": "2026-10-27",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03",
@@ -333868,7 +333868,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -333919,7 +333919,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -333970,7 +333970,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -419406,7 +419406,7 @@
         "discovered": "2026-11-27",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -482031,6 +482031,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "sandia-national-laboratories-undergraduate-cyber-security-initiatives-intern-2027",
+      "company": {
+        "name": "Sandia National Laboratories",
+        "slug": "sandia-national-laboratories"
+      },
+      "role": "Undergraduate Cyber Security Initiatives Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/1M9",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Albuquerque",
+          "state": "NM",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": true,
+        "security_clearance_required": false,
+        "visa_sponsorship": "no"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-29",
+        "discovered": "2026-11-29",
+        "last_verified": "2026-11-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -591346,7 +591398,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -628848,6 +628900,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "wyvern-data-science-intern-2027",
+      "company": {
+        "name": "Wyvern",
+        "slug": "wyvern"
+      },
+      "role": "Data Science Intern",
+      "category": "data-science",
+      "apply_url": "https://go.vansh.nyc/1M8",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Canada",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-26",
+        "discovered": "2026-11-29",
+        "last_verified": "2026-11-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03",
+        "remote-available"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "x-development-phd-residency-intern-operations-research-and-optimization-2026",
       "company": {
         "name": "X Development",
@@ -632902,7 +633006,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-11-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify",
