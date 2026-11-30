@@ -7,13 +7,12 @@
   },
   "role": "Data Analytics Engineer Intern",
   "category": "data-engineering",
-  "apply_url": "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Arity---Data-Analytics-Engineer-Intern_R36286",
+  "apply_url": "https://go.vansh.nyc/fe",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Illinois",
       "country": "USA"
     }
   ],
@@ -46,6 +45,7 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

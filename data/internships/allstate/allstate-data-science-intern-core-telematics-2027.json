@@ -5,15 +5,14 @@
     "name": "Allstate",
     "slug": "allstate"
   },
-  "role": "Data Science Intern - Core Telematics",
+  "role": "Data Science Intern, Core Telematics",
   "category": "data-science",
-  "apply_url": "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Arity---Data-Science-Intern--Core-Telematics-_R36285",
+  "apply_url": "https://go.vansh.nyc/ff",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Illinois",
       "country": "USA"
     }
   ],
@@ -48,6 +47,7 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

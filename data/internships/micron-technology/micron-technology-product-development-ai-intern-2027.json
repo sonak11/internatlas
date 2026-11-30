@@ -1,30 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "stantec-data-scientist-intern-water-2027-2541e0",
+  "id": "micron-technology-product-development-ai-intern-2027",
   "company": {
-    "name": "Stantec",
-    "slug": "stantec"
+    "name": "Micron Technology",
+    "slug": "micron-technology"
   },
-  "role": "Data Scientist Intern - Water",
-  "category": "data-science",
-  "apply_url": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005",
+  "role": "Product Development AI Intern",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/1Ma",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Boston",
-      "state": "MA",
-      "country": "USA"
-    },
-    {
-      "city": "Denver",
-      "state": "CO",
-      "country": "USA"
-    },
-    {
-      "city": "San Diego",
-      "state": "CA",
+      "city": "Boise",
+      "state": "ID",
       "country": "USA"
     }
   ],
@@ -35,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -52,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-23",
-    "discovered": "2026-11-23",
+    "posted": "2026-11-29",
+    "discovered": "2026-11-30",
     "last_verified": "2026-11-30"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

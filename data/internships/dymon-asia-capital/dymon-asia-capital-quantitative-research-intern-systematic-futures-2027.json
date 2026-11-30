@@ -1,20 +1,23 @@
 {
   "schema_version": "1.0",
-  "id": "tiktok-machine-learning-engineer-intern-brand-ads-2027-656a4e",
+  "id": "dymon-asia-capital-quantitative-research-intern-systematic-futures-2027",
   "company": {
-    "name": "TikTok",
-    "slug": "tiktok"
+    "name": "Dymon Asia Capital",
+    "slug": "dymon-asia-capital"
   },
-  "role": "Machine Learning Engineer Intern - Brand Ads",
-  "category": "machine-learning",
-  "apply_url": "https://lifeattiktok.com/search/7668654528822954245",
+  "role": "Quantitative Research Intern - Systematic Futures",
+  "category": "quant",
+  "apply_url": "https://job-boards.anz.greenhouse.io/dymonasiacapitalsingaporepteltd/jobs/4010070201",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Jose",
-      "state": "CA",
+      "city": "London",
+      "country": "UK"
+    },
+    {
+      "city": "Singapore",
       "country": "USA"
     }
   ],
@@ -26,7 +29,8 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [
-      "masters"
+      "masters",
+      "phd"
     ],
     "citizenship_required": false,
     "security_clearance_required": false,
@@ -42,8 +46,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-08-04",
-    "discovered": "2026-11-01",
+    "posted": "2026-11-30",
+    "discovered": "2026-11-30",
     "last_verified": "2026-11-30"
   },
   "status": "open",

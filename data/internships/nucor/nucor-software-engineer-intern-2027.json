@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "garmin-data-scientist-intern-2027-ed1bff",
+  "id": "nucor-software-engineer-intern-2027",
   "company": {
-    "name": "Garmin",
-    "slug": "garmin"
+    "name": "Nucor",
+    "slug": "nucor"
   },
-  "role": "Data Scientist Intern",
-  "category": "data-science",
-  "apply_url": "https://go.vansh.nyc/1nn",
+  "role": "Software Engineer Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/1Mc",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Louisville",
-      "state": "CO",
+      "city": "Rock Hill",
+      "state": "SC",
       "country": "USA"
     }
   ],
@@ -40,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-13",
-    "discovered": "2026-11-23",
+    "posted": "2026-11-30",
+    "discovered": "2026-11-30",
     "last_verified": "2026-11-30"
   },
   "status": "open",

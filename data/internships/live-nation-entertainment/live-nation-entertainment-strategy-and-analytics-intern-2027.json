@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "t-mobile-software-engineer-intern-2027-8922ae",
+  "id": "live-nation-entertainment-strategy-and-analytics-intern-2027",
   "company": {
-    "name": "T-Mobile",
-    "slug": "t-mobile"
+    "name": "Live Nation Entertainment",
+    "slug": "live-nation-entertainment"
   },
-  "role": "Software Engineer Intern",
+  "role": "Strategy and Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering-Internship_REQ382091",
-  "season": "summer",
+  "apply_url": "https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Beverly-Hills-CA-USA/Strategy-and-Analytics-Intern_JR-94525",
+  "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "Beverly Hills",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -25,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-24",
-    "discovered": "2026-11-28",
+    "posted": "2026-11-30",
+    "discovered": "2026-11-30",
     "last_verified": "2026-11-30"
   },
   "status": "open",
