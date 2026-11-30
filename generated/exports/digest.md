@@ -1,6 +1,6 @@
-# 📬 InternAtlas Weekly Digest — 2026-11-29
+# 📬 InternAtlas Weekly Digest — 2026-11-30
 
-## 🆕 New this week (383)
+## 🆕 New this week (376)
 
 - **ABB** — [Software Engineer Intern](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791) · software-engineering · —
 - **ABB** — [Software Intern](https://go.vansh.nyc/1Kd) · software-engineering · —
@@ -190,7 +190,6 @@
 - **Kinaxis** — [Data Foundations Intern, Data & Analytics](https://go.vansh.nyc/1IM) · software-engineering · —
 - **Kudu Dynamics** — [Software Engineering Intern](https://go.vansh.nyc/1Hh) · software-engineering · —
 - **L3Harris Technologies** — [Software Engineer Intern](https://go.vansh.nyc/1J1) · software-engineering · —
-- **LabCorp** — [Bioinformatics Intern](https://go.vansh.nyc/1GM) · software-engineering · —
 - **Legrand** — [Electrical Engineer Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948) · software-engineering · —
 - **Leidos** — [Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Software-Engineering-Intern_R-00197526) · software-engineering · —
 - **Lifeway** — [Front-End Engineer Intern](https://hq-lifeway.icims.com/jobs/27216/job?mobile=true&needsRedirect=false) · software-engineering · —
@@ -203,7 +202,6 @@
 - **MDA** — [Junior Security Administrator Intern](https://go.vansh.nyc/1GI) · security · —
 - **MITRE** — [Cyber Operations Engineer Intern](https://go.vansh.nyc/1HS) · software-engineering · —
 - **MITRE** — [Cybersecurity and Information Security Intern](https://go.vansh.nyc/1GC) · security · —
-- **MITRE** — [Embedded Security Intern, Electronics Prototype](https://go.vansh.nyc/1GA) · security · —
 - **MITRE** — [Generative and Agentic AI Intern](https://go.vansh.nyc/1GB) · ai · —
 - **ManTech** — [C++ Developer Intern](https://mantech.avature.net/en_US/careers/JobDetail/67268) · software-engineering · —
 - **ManTech** — [CNO Developer Intern](https://go.vansh.nyc/1H5) · software-engineering · —
@@ -230,9 +228,6 @@
 - **Nasdaq** — [Data Engineer Intern](https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379) · data-engineering · —
 - **Nasdaq** — [Data Engineering Intern](https://go.vansh.nyc/1Jl) · data-engineering · —
 - **National Interstate Insurance** — [Quality Assurance Intern](https://go.vansh.nyc/1Iy) · software-engineering · —
-- **Neogen** — [Embedded Systems Engineer Intern](https://go.vansh.nyc/1Gp) · embedded · —
-- **Neros Technologies** — [Firmware/Embedded Software Engineer Intern](https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007) · embedded · —
-- **Neros Technologies** — [Firmware/Embedded Software Engineer Intern](https://go.vansh.nyc/1Go) · embedded · —
 - **Neuralink** — [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) · hardware · —
 - **Neuralink** — [Electrical Test Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/8197808003) · software-engineering · —
 - **Nintendo** — [IT Platform Engineer Intern](https://go.vansh.nyc/1GU) · cloud · —
@@ -329,8 +324,6 @@
 - **State Employees' Credit Union** — [Product Strategy Business Intelligence Analyst Intern](https://ncsecu.wd1.myworkdayjobs.com/secu/job/North-Carolina/Intern---Product-Strategy-Business-Intelligence-Analyst_JR-16978) · software-engineering · —
 - **State Street** — [Software Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801504) · software-engineering · —
 - **State Street** — [Software Engineer Intern](https://go.vansh.nyc/1LI) · software-engineering · —
-- **State Street** — [Software Engineering Intern](https://go.vansh.nyc/1Hi) · software-engineering · —
-- **State Street** — [Software Engineering Intern](https://go.vansh.nyc/1HE) · software-engineering · —
 - **Super** — [Data Engineering Intern](https://go.vansh.nyc/1IL) · data-engineering · —
 - **Swiss Re** — [Client Data Management Intern](https://go.vansh.nyc/1Kj) · software-engineering · —
 - **Synopsys** — [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19725) · software-engineering · —

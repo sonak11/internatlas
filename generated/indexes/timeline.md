@@ -2874,8 +2874,6 @@
 - MDA — [Software Engineering Intern](https://go.vansh.nyc/Rk)
 - MDA — [Student Cyber Security Analyst Intern](https://go.vansh.nyc/1fU)
 - MDA Space — [Engineering Intern - Test Procedure Engineering](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=23ba7a5c-469f-40f6-b33c-6e7bcbcf5355)
-- MDA Space — [Engineering Student Intern - Digital Electronics Test Station Design](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=080ac9a6-c9f4-4d51-bcf6-b4085e35e941)
-- MDA Space — [Engineering Student Intern - FPGA](https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=216d347b-2abb-43e8-8fbc-268adecf0aa3)
 - Medline — [Product Management Intern - Summer 2027](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983)
 - Medpace — [AI Engineer Intern](https://careers.medpace.com/jobs/12863?icims=1)
 - Medpace — [Clinical Informatics Intern](https://careers.medpace.com/jobs/12988?icims=1)

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Statistics
 
-_Generated 2026-11-29_
+_Generated 2026-11-30_
 
 ## Top hiring companies
 
@@ -173,9 +173,6 @@ _Generated 2026-11-29_
 - Bank of Montreal — AI Developer Co-op Intern
 - Bank of Montreal — Data Analyst Co-op Intern
 - Bank of Montreal — Software Engineer Co-op Intern
-- Bank of Montreal — UX/UI Designer Co-op Intern
-- Bank of Montreal — UX/UI Designer Co-op Intern
-- Bank of Montreal — Workforce Analyst Co-op Intern
 - Barclays — Customer and Digital Data and Analytics Intern
 - Barclays — Data and Analytics Intern - Customer and Digital
 - Barclays — Technology Developer Intern
@@ -305,7 +302,6 @@ _Generated 2026-11-29_
 - Cook Group — Applied AI & Full Stack Development Intern
 - Cook Group — Artificial Intelligence & Innovation Intern
 - Corning — Image Analysis Intern
-- Corning — Optical Metrology Engineer Intern
 - Corteva — R&D Intern, Computer & Data Science
 - CoStar Group — Vision & Learning Intern
 - Coveo — Frontend Developer Intern
@@ -339,12 +335,10 @@ _Generated 2026-11-29_
 - Draper — Software Engineering & DevOps Intern
 - Duolingo — Product Manager, MBA Intern
 - DV Trading — Data Center Engineer Intern
-- E2 Consulting Engineers — Data Analyst Intern
 - East Penn Manufacturing — Research & Development Intern
 - East Penn Manufacturing — Research & Development Intern
 - Edison International — Intern - Multiple Teams
 - EHC — Data Management Intern
-- Eight Sleep — Firmware Intern
 - Election Systems & Software — Information Systems Software Developer Intern
 - Electronic Arts — AI Engineer Intern, Creative Innovations, Character Pipelines
 - Electronic Arts — AI/ML Software Engineer Co-op Intern
@@ -508,8 +502,6 @@ _Generated 2026-11-29_
 - Impulse Space — Flight Software Engineer Intern - Summer 2027
 - InfiniteQuant — Quantitative Developer Intern
 - Ingredion — AI & Data Scientist Intern
-- Ingredion — Digital Innovation Intern
-- Ingredion — Digital Innovation Intern
 - Insomniac Games — Undergraduate Gameplay Programming Intern
 - Insomniac Games — Undergraduate Tech Art Intern
 - Intel — Compiler Engineering Intern
@@ -552,13 +544,6 @@ _Generated 2026-11-29_
 - J.M. Smucker — Finance Technology Intern
 - Jabil — Software Engineering Intern
 - Jane Street — Hardware Engineer (FPGA/ASIC) Intern
-- JM Family — Analytics Intern
-- JM Family — Data Engineer Intern
-- JM Family — Software Engineer Intern
-- JM Family Enterprises — Analytics Intern
-- JM Family Enterprises — Data Engineering Intern
-- JM Family Enterprises — Software Analyst Intern
-- JM Family Enterprises — Software Engineer Intern
 - JMP Statistical Discovery — C++ Software Development Intern
 - JMP Statistical Discovery — Software Development Intern, C++
 - Johns Hopkins Applied Physics Laboratory — Artificial Intelligence and Complex Systems Intern
@@ -592,7 +577,6 @@ _Generated 2026-11-29_
 - KLA Corporation — Software Engineer Intern
 - KLA Corporation — Software Engineer Intern - C++ - Linux
 - Koch Industries — Product Management Intern
-- Kodiak Robotics — Data Engineering Intern
 - Kudu Dynamics — AI/Automation Development Intern, Assessment & Authorization
 - Kudu Dynamics — Junior Software Engineer/Data Scientist Intern
 - Kyndryl — Marketing Intern - Marketing Analysis
@@ -647,6 +631,8 @@ _Generated 2026-11-29_
 - Mawer Investment Management — AI Orchestrator Student Intern
 - MBDA — Electronic Engineer Intern
 - MDA Space — Engineering Intern - Test Procedures Engineering
+- MDA Space — Engineering Student Intern - Digital Electronics Test Station Design
+- MDA Space — Engineering Student Intern - FPGA
 - MDA Space — Engineering Student Intern - FPGA Verification
 - MDA Space — Engineering Student Intern - PCB Design and Electronic Integration
 - MDA Space — Engineering Student Intern - Python Test Data Processing
@@ -667,7 +653,6 @@ _Generated 2026-11-29_
 - Midland States Bank — AI Solutions Engineer Intern
 - Midland States Bank — Security Analyst Intern
 - Milliman — Data Analyst Intern
-- MITRE — Data Science Intern
 - Molina Healthcare — Customer Experience & Analytics Intern - Undergraduate
 - Molina Healthcare — Data Analytics Intern
 - Motorola — Android Application Developer Intern - Summer 2027
@@ -816,7 +801,6 @@ _Generated 2026-11-29_
 - Roblox — Software Engineer Intern
 - Roblox — Software Engineer Intern
 - Rockefeller Capital Management — Analyst Intern, Core Platforms
-- Rocket Lab USA — Flight Software Intern
 - Rocket Mortgage — Customer Correspondence Analyst Intern
 - Rocket Mortgage — Data Analyst Intern
 - Rockland Trust — Business Intelligence (BI) Intern
@@ -991,7 +975,6 @@ _Generated 2026-11-29_
 - T-Mobile — Software Engineer Intern - T-Ads
 - T-Mobile — Software Engineer Intern, T-Ads
 - T-Mobile — Software Engineering AI Intern
-- TC Energy — Enterprise Security Intern, Detection & Response
 - TD Bank — Technology Intern
 - Terranova — Software Engineer Intern
 - Terranova — Software Engineering Intern
@@ -1102,7 +1085,6 @@ _Generated 2026-11-29_
 - V2X — Artificial Intelligence Intern
 - V2X — Artificial Intelligence Intern
 - V2X — Electrical Engineer Intern
-- Valley Children's Specialty Medical Group — IT Security Intern
 - Valon — Software Engineer Intern
 - Vanguard — Data Analyst Intern - College to Corporate IT
 - Vanguard — Data Science Intern - College to Corporate IT
