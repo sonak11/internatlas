@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "nelnet-it-software-engineer-intern-2027-a4325e",
+  "id": "johns-hopkins-applied-physics-laboratory-engineer-analyst-intern-isrt-and-bmc2-applications-2027",
   "company": {
-    "name": "Nelnet",
-    "slug": "nelnet"
+    "name": "Johns Hopkins Applied Physics Laboratory",
+    "slug": "johns-hopkins-applied-physics-laboratory"
   },
-  "role": "IT Software Engineer Intern",
+  "role": "Engineer/Analyst Intern - ISRT and BMC2 Applications",
   "category": "software-engineering",
-  "apply_url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Lincoln-NE/Intern---IT-Software-Engineer--Summer-2027-_R23352",
+  "apply_url": "https://careers.jhuapl.edu/jobs/60678?icims=1&lang=en-us",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Lincoln",
-      "state": "NE",
+      "city": "Laurel",
+      "state": "MD",
       "country": "USA"
     }
   ],
@@ -25,7 +25,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,9 +43,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-17",
-    "discovered": "2026-11-28",
-    "last_verified": "2026-11-30"
+    "posted": "2026-11-30",
+    "discovered": "2026-12-01",
+    "last_verified": "2026-12-01"
   },
   "status": "open",
   "tags": [

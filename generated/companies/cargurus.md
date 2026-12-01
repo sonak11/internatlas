@@ -15,12 +15,12 @@
 | CarGurus | [Finance AI Solutions Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8231798) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Product Data Analyst Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8230677) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Product Data Analyst Intern](https://go.vansh.nyc/1xI) | Boston, MA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
-| CarGurus | [Product Management Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8230686) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Software Development Engineer Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8231504) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Software Development Engineer Intern](https://go.vansh.nyc/1wZ) | Boston, MA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Software Development Engineer Intern, Full Stack](https://go.vansh.nyc/1wW) | Boston, MA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Software Engineer Intern - Full Stack](https://job-boards.greenhouse.io/ecjobb/jobs/8230777) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
 | CarGurus | [Software Engineer Intern - Full Stack](https://job-boards.greenhouse.io/ecjobb/jobs/8230763) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
+| CarGurus | [Product Management Intern](https://job-boards.greenhouse.io/ecjobb/jobs/8230686) | Boston, MA | Onsite | 2026-09-30 | Rolling | 🔴 Closed | ❔ |
 | CarGurus | [Site Reliability Engineer Intern](https://go.vansh.nyc/1xJ) | Boston, MA | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
 
 ## Related

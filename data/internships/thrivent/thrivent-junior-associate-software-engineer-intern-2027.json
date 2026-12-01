@@ -1,19 +1,18 @@
 {
   "schema_version": "1.0",
-  "id": "formulary-financial-software-engineer-intern-2027-ff80d7",
+  "id": "thrivent-junior-associate-software-engineer-intern-2027",
   "company": {
-    "name": "Formulary Financial",
-    "slug": "formulary-financial"
+    "name": "Thrivent",
+    "slug": "thrivent"
   },
-  "role": "Software Engineer Intern",
+  "role": "Junior Associate Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/formulary/bbc4fef5-3cff-4879-89bc-65aba1214b04/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/1Mq",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -27,7 +26,7 @@
     "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
-    "visa_sponsorship": "unknown"
+    "visa_sponsorship": "no"
   },
   "interview": {},
   "tech": {
@@ -39,13 +38,14 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-08",
-    "discovered": "2026-11-11",
-    "last_verified": "2026-11-30"
+    "posted": "2026-11-30",
+    "discovered": "2026-12-01",
+    "last_verified": "2026-12-01"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

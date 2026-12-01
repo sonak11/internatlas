@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "garmin-software-engineering-intern-2027-531044",
+  "id": "amentum-visualization-intern-hls-2027",
   "company": {
-    "name": "Garmin",
-    "slug": "garmin"
+    "name": "Amentum",
+    "slug": "amentum"
   },
-  "role": "Software Engineering Intern",
+  "role": "Visualization Intern, HLS",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1GZ",
+  "apply_url": "https://go.vansh.nyc/1Mz",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Louisville",
-      "state": "CO",
+      "city": "Huntsville",
+      "state": "AL",
       "country": "USA"
     }
   ],
@@ -26,9 +26,9 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [],
-    "citizenship_required": false,
+    "citizenship_required": true,
     "security_clearance_required": false,
-    "visa_sponsorship": "unknown"
+    "visa_sponsorship": "no"
   },
   "interview": {},
   "tech": {
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-23",
-    "discovered": "2026-11-23",
-    "last_verified": "2026-11-30"
+    "posted": "2026-11-30",
+    "discovered": "2026-12-01",
+    "last_verified": "2026-12-01"
   },
   "status": "open",
   "tags": [

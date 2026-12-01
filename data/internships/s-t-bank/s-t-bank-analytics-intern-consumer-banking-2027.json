@@ -1,20 +1,19 @@
 {
   "schema_version": "1.0",
-  "id": "aon3d-software-developer-intern-2027-04f8e6",
+  "id": "s-t-bank-analytics-intern-consumer-banking-2027",
   "company": {
-    "name": "AON3D",
-    "slug": "aon3d"
+    "name": "S&T Bank",
+    "slug": "s-t-bank"
   },
-  "role": "Software Developer Intern",
+  "role": "Analytics Intern - Consumer Banking",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
-  "season": "winter",
+  "apply_url": "https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Analytics--Consumer-Banking_R-1802",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Montreal",
-      "country": "QC"
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -39,11 +38,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-20",
-    "discovered": "2026-11-20",
-    "last_verified": "2026-11-21"
+    "posted": "2026-11-30",
+    "discovered": "2026-12-01",
+    "last_verified": "2026-12-01"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

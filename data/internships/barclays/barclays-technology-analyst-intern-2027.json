@@ -7,13 +7,13 @@
   },
   "role": "Technology Analyst Intern",
   "category": "software-engineering",
-  "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Glasgow_JR-0000129503",
+  "apply_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Northampton-Barclays-Campus-Pavilion-Drive/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Northampton_JR-0000129498",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Glasgow",
+      "city": "Northampton",
       "country": "UK"
     }
   ],
@@ -41,9 +41,9 @@
   "dates": {
     "posted": "2026-09-09",
     "discovered": "2026-09-09",
-    "last_verified": "2026-09-26"
+    "last_verified": "2026-12-01"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

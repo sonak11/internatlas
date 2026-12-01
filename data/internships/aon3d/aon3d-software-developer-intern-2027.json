@@ -7,14 +7,14 @@
   },
   "role": "Software Developer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1EC",
+  "apply_url": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
   "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Montreal",
-      "country": "Canada"
+      "country": "QC"
     }
   ],
   "compensation": {
@@ -41,11 +41,11 @@
   "dates": {
     "posted": "2026-11-20",
     "discovered": "2026-11-20",
-    "last_verified": "2026-11-21"
+    "last_verified": "2026-12-01"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

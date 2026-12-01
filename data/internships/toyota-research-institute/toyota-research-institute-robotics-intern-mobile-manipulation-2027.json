@@ -1,20 +1,21 @@
 {
   "schema_version": "1.0",
-  "id": "fanatics-product-intern-2027-fb9ce6",
+  "id": "toyota-research-institute-robotics-intern-mobile-manipulation-2027",
   "company": {
-    "name": "Fanatics",
-    "slug": "fanatics"
+    "name": "Toyota Research Institute",
+    "slug": "toyota-research-institute"
   },
-  "role": "Product Intern",
+  "role": "Robotics Intern, Mobile Manipulation",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009",
+  "apply_url": "https://go.vansh.nyc/1Mu",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "London",
-      "country": "UK"
+      "city": "Los Altos",
+      "state": "CA",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -39,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-18",
-    "discovered": "2026-11-18",
-    "last_verified": "2026-11-30"
+    "posted": "2026-11-30",
+    "discovered": "2026-12-01",
+    "last_verified": "2026-12-01"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
