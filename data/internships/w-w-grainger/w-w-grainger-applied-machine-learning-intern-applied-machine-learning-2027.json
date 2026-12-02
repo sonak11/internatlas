@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "w-w-grainger-applied-machine-learning-intern-applied-machine-learning-2027",
+  "company": {
+    "name": "W.W. Grainger",
+    "slug": "w-w-grainger"
+  },
+  "role": "Applied Machine Learning Intern - Applied Machine Learning",
+  "category": "machine-learning",
+  "apply_url": "https://jobs.grainger.com/job/CHICAGO-GTG-Intern-Applied-Machine-Learning,-Summer-2027-IL-60661-4555/1454927600/?ats=successfactors",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Chicago",
+      "state": "IL",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-01",
+    "discovered": "2026-12-02",
+    "last_verified": "2026-12-02"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

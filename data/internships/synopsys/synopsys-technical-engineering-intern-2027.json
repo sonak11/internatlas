@@ -7,14 +7,15 @@
   },
   "role": "Technical-Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19725",
+  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19905",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mississauga",
-      "country": "ON"
+      "city": "Sunnyvale",
+      "state": "CA",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -42,9 +43,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-27",
+    "posted": "2026-12-01",
     "discovered": "2026-10-17",
-    "last_verified": "2026-12-01"
+    "last_verified": "2026-12-02"
   },
   "status": "open",
   "tags": [

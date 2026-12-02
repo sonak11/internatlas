@@ -17,6 +17,7 @@
 | Lucid Motors | [Infotainment Software Intern](https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [Infotainment Software Intern](https://go.vansh.nyc/1DU) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [Infotainment SW Validation Automation Intern](https://go.vansh.nyc/1E2) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
+| Lucid Motors | [IT Infrastructure Intern](https://go.vansh.nyc/1NS) | Newark, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [OTA Test and Validation Automation Intern](https://go.vansh.nyc/1DJ) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [Product Security Engineering Intern](https://go.vansh.nyc/1DW) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [Software Engineer Intern, SDET](https://go.vansh.nyc/1Dw) | Newark, CA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
@@ -26,4 +27,4 @@
 
 ## Related
 
-Browse more roles in: [⚙️ Embedded](../categories/embedded.md), [🧠 Machine Learning](../categories/machine-learning.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)
+Browse more roles in: [☁️ Cloud](../categories/cloud.md), [⚙️ Embedded](../categories/embedded.md), [🧠 Machine Learning](../categories/machine-learning.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)

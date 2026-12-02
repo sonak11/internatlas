@@ -12,6 +12,7 @@
 | Apple | [Hardware Engineering Intern](https://go.vansh.nyc/1tl) | USA | Onsite | 2026-05-21 | Rolling | 🟢 Open | ❔ |
 | Apple | [Hardware Technologies Engineering Intern](https://go.vansh.nyc/1tk) | USA | Onsite | 2026-05-21 | Rolling | 🟢 Open | ❔ |
 | Apple | [Machine Learning and Artificial Intelligence Undergrad Intern](https://go.vansh.nyc/19Z) | USA | Onsite | 2026-05-21 | Rolling | 🟢 Open | ❔ |
+| Apple | [Machine Learning Research Intern - Science of Training](https://jobs.apple.com/en-us/details/200697050) | Cambridge | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Apple | [Software Engineer Intern, Undergrad](https://go.vansh.nyc/33) | USA | Onsite | 2026-05-22 | Rolling | 🟢 Open | ❔ |
 | Apple | [Software Engineering Intern, Masters](https://go.vansh.nyc/32) | USA | Onsite | 2026-05-22 | Rolling | 🟢 Open | ❔ |
 | Apple | [Aeon Modeling Software Intern](https://go.vansh.nyc/D1) | USA | Onsite | 2026-10-20 | Rolling | 🔴 Closed | ❔ |

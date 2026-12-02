@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Wyvern | [Data Science Intern](https://go.vansh.nyc/1M8) | Canada | Onsite | 2026-11-26 | Rolling | 🟢 Open | ❔ |
+| Wyvern | [Data Science Intern](https://go.vansh.nyc/1M8) | Canada | Onsite | 2026-11-26 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

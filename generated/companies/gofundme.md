@@ -6,8 +6,9 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| GoFundMe | [Decision Science Intern](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | SF | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | GoFundMe | [MBA Product Management Intern](https://job-boards.greenhouse.io/gofundme/jobs/8304644) | SF | Onsite | 2026-10-21 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 
-Browse more roles in: [🧭 Product](../categories/product.md)
+Browse more roles in: [🧭 Product](../categories/product.md), [💻 Software Engineering](../categories/software-engineering.md)
