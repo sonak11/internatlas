@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "withum-technology-innovation-intern-2027",
+  "company": {
+    "name": "Withum",
+    "slug": "withum"
+  },
+  "role": "Technology Innovation Intern",
+  "category": "software-engineering",
+  "apply_url": "https://withum.wd108.myworkdayjobs.com/CR_Career_Site/job/Whippany/Technology-Innovation-Summer-Internship-2027_JR-100748",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Hanover",
+      "state": "NJ",
+      "country": "USA"
+    },
+    {
+      "city": "NYC",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-02",
+    "discovered": "2026-12-03",
+    "last_verified": "2026-12-03"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

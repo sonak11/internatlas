@@ -7,14 +7,14 @@
   },
   "role": "AI & Internal Tools Software Engineer Intern",
   "category": "ai",
-  "apply_url": "https://go.vansh.nyc/ch",
+  "apply_url": "https://job-boards.greenhouse.io/inversionspace/jobs/4745076005",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Playa Vista",
-      "state": "CA",
+      "state": "LA",
       "country": "USA"
     }
   ],
@@ -45,11 +45,11 @@
   "dates": {
     "posted": "2026-10-19",
     "discovered": "2026-10-19",
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-03"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

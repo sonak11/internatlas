@@ -3,10 +3,9 @@
   "id": "affirm-software-engineer-intern-summer-2027-2027",
   "company": {
     "name": "Affirm",
-    "slug": "affirm",
-    "career_page": "https://www.affirm.com/careers"
+    "slug": "affirm"
   },
-  "role": "Software Engineer Intern (Summer 2027)",
+  "role": "Software Engineer Intern - Summer 2027",
   "category": "software-engineering",
   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
   "season": "summer",
@@ -14,11 +13,11 @@
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Francisco",
+      "city": "SF",
       "country": "USA"
     },
     {
-      "city": "SF",
+      "city": "San Francisco",
       "country": "USA"
     }
   ],
@@ -46,11 +45,11 @@
   "dates": {
     "posted": "2026-10-02",
     "discovered": "2026-10-03",
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-03"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

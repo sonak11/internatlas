@@ -5,16 +5,19 @@
     "name": "Affirm",
     "slug": "affirm"
   },
-  "role": "Software Engineer Intern, Machine Learning",
+  "role": "Software Engineer Intern - Machine Learning",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1nR",
+  "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
+      "city": "SF",
+      "country": "USA"
+    },
+    {
       "city": "San Francisco",
-      "state": "CA",
       "country": "USA"
     }
   ],
@@ -42,11 +45,11 @@
   "dates": {
     "posted": "2026-10-02",
     "discovered": "2026-10-03",
-    "last_verified": "2026-11-13"
+    "last_verified": "2026-12-03"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
