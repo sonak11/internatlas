@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "general-motors-machine-learning-engineer-intern-av-ai-platform-2027-b56705",
+  "id": "tesla-software-engineer-intern-robotaxi-2027",
   "company": {
-    "name": "General Motors",
-    "slug": "general-motors"
+    "name": "Tesla",
+    "slug": "tesla"
   },
-  "role": "Machine Learning Engineer Intern, AV/AI Platform",
-  "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1sp",
+  "role": "Software Engineer Intern - Robotaxi",
+  "category": "software-engineering",
+  "apply_url": "https://www.tesla.com/careers/search/job/291830",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Sunnyvale",
-      "state": "CA",
+      "city": "Austin",
+      "state": "TX",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-02",
-    "discovered": "2026-11-11",
+    "posted": "2026-12-04",
+    "discovered": "2026-12-04",
     "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

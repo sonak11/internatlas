@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Costello Medical | [Health Economics Intern](https://apply.workable.com/costello-medical/j/B1F662A16C/apply) | London +3 | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
+| Costello Medical | [Health Economics Intern](https://apply.workable.com/costello-medical/j/B1F662A16C/apply) | London +3 | Onsite | 2026-12-03 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

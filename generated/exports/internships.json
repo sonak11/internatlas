@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-04",
-  "count": 12388,
+  "count": 12398,
   "internships": [
     {
       "schema_version": "1.0",
@@ -6597,7 +6597,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -23005,6 +23005,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "amazon-software-engineer-intern-2027-9af1b5",
+      "company": {
+        "name": "Amazon",
+        "slug": "amazon"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "SF",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "amazon-software-engineer-intern-2027-ffb8ac",
       "company": {
         "name": "Amazon",
@@ -23534,6 +23585,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "amazon-software-engineering-intern-2027",
+      "company": {
+        "name": "Amazon",
+        "slug": "amazon"
+      },
+      "role": "Software Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1Sa",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -48036,7 +48139,7 @@
         "discovered": "2026-11-06",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -63856,7 +63959,7 @@
         "discovered": "2026-10-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -73234,7 +73337,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -73288,7 +73391,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -80990,7 +81093,7 @@
         "discovered": "2026-09-15",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -81096,7 +81199,7 @@
         "discovered": "2026-09-15",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -114541,6 +114644,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "capula-trading-and-research-intern-2027-76f06a",
+      "company": {
+        "name": "Capula",
+        "slug": "capula"
+      },
+      "role": "Trading and Research Intern",
+      "category": "quant",
+      "apply_url": "https://go.vansh.nyc/1S9",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "capula-trading-and-research-intern-2027",
       "company": {
         "name": "Capula",
@@ -125095,7 +125250,7 @@
         "discovered": "2026-11-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -127006,7 +127161,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -127110,7 +127265,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -149589,7 +149744,7 @@
         "discovered": "2026-11-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -151697,7 +151852,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -170400,7 +170555,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -170452,7 +170607,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -203178,7 +203333,7 @@
         "discovered": "2026-09-23",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -225733,7 +225888,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "general-motors-machine-learning-engineer-intern-av-ai-platform-2027-b56705",
+      "id": "general-motors-machine-learning-engineer-intern-av-ai-platform-2027",
       "company": {
         "name": "General Motors",
         "slug": "general-motors"
@@ -225741,58 +225896,6 @@
       "role": "Machine Learning Engineer Intern, AV/AI Platform",
       "category": "machine-learning",
       "apply_url": "https://go.vansh.nyc/1sp",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Sunnyvale",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-10-02",
-        "discovered": "2026-11-11",
-        "last_verified": "2026-12-04"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "general-motors-machine-learning-engineer-intern-av-ai-platform-2027",
-      "company": {
-        "name": "General Motors",
-        "slug": "general-motors"
-      },
-      "role": "Machine Learning Engineer Intern - AV/AI Platform",
-      "category": "machine-learning",
-      "apply_url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -225834,7 +225937,7 @@
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -234455,7 +234558,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -264840,7 +264943,7 @@
         "discovered": "2026-07-21",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -270615,7 +270718,7 @@
         "discovered": "2026-11-21",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -284990,7 +285093,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -288742,6 +288845,58 @@
         "last_verified": "2026-11-17"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "invitation-homes-software-engineering-intern-2027",
+      "company": {
+        "name": "Invitation Homes",
+        "slug": "invitation-homes"
+      },
+      "role": "Software Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1Sb",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Dallas",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -299854,7 +300009,7 @@
         "discovered": "2026-11-23",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -306744,6 +306899,61 @@
         "last_verified": "2026-09-22"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "keysight-technologies-machine-learning-engineer-intern-2027",
+      "company": {
+        "name": "Keysight Technologies",
+        "slug": "keysight-technologies"
+      },
+      "role": "Machine Learning Engineer Intern",
+      "category": "machine-learning",
+      "apply_url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Santa Rosa",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -314884,7 +315094,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -317410,7 +317620,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -319562,7 +319772,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -324133,7 +324343,7 @@
         "discovered": "2026-11-13",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -324185,7 +324395,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -329533,7 +329743,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -341440,7 +341650,7 @@
         "discovered": "2026-09-08",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -341492,7 +341702,7 @@
         "discovered": "2026-09-08",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -389556,7 +389766,7 @@
         "discovered": "2026-09-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -391986,7 +392196,7 @@
         "discovered": "2026-11-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -392732,7 +392942,7 @@
         "discovered": "2026-08-06",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -400219,6 +400429,67 @@
         "auto-ingested",
         "src:simplify",
         "remote-available"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "nvidia-phd-research-intern-user-simulation-and-advanced-synthetic-d-2027",
+      "company": {
+        "name": "NVIDIA",
+        "slug": "nvidia"
+      },
+      "role": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation",
+      "category": "research",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Canada",
+          "country": "USA"
+        },
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "country": "USA"
+        },
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -411790,9 +412061,9 @@
       "dates": {
         "posted": "2026-08-31",
         "discovered": "2026-09-03",
-        "last_verified": "2026-10-23"
+        "last_verified": "2026-12-04"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -436348,7 +436619,7 @@
         "discovered": "2026-10-29",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -437707,6 +437978,58 @@
         "last_verified": "2026-08-31"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "proofpoint-ai-gtm-engineer-intern-marketing-intelligence-2027",
+      "company": {
+        "name": "Proofpoint",
+        "slug": "proofpoint"
+      },
+      "role": "AI GTM Engineer Intern - Marketing Intelligence",
+      "category": "ai",
+      "apply_url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -450090,7 +450413,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -457788,6 +458111,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "relex-solutions-technical-analyst-intern-2027",
+      "company": {
+        "name": "Relex Solutions",
+        "slug": "relex-solutions"
+      },
+      "role": "Technical Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1Sc",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Atlanta",
+          "state": "GA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-02",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -475005,7 +475380,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -475062,7 +475437,7 @@
         "discovered": "2026-09-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -488471,7 +488846,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -488577,7 +488952,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -515921,7 +516296,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -518977,7 +519352,7 @@
         "discovered": "2026-12-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -538603,7 +538978,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -538663,7 +539038,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -538824,7 +539199,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -539033,7 +539408,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -539088,7 +539463,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -539771,7 +540146,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -539877,7 +540252,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -539929,7 +540304,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -539981,7 +540356,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -540033,7 +540408,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -540297,7 +540672,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -544926,6 +545301,61 @@
     },
     {
       "schema_version": "1.0",
+      "id": "sunday-robotics-robotics-systems-engineer-intern-2027",
+      "company": {
+        "name": "Sunday Robotics",
+        "slug": "sunday-robotics"
+      },
+      "role": "Robotics Systems Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50/application?embed=true",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Redwood City",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "sundt-support-group-intern-data-engineering-2027",
       "company": {
         "name": "Sundt",
@@ -548617,6 +549047,57 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "synopsys-software-engineering-intern-year-in-industry-2027",
+      "company": {
+        "name": "Synopsys",
+        "slug": "synopsys"
+      },
+      "role": "Software Engineering Intern - Year in Industry",
+      "category": "software-engineering",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/19805",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Horsham",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -564931,7 +565412,7 @@
         "discovered": "2026-08-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -565508,7 +565989,7 @@
         "discovered": "2026-09-18",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -571224,6 +571705,58 @@
         "last_verified": "2026-08-29"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "tesla-software-engineer-intern-robotaxi-2027",
+      "company": {
+        "name": "Tesla",
+        "slug": "tesla"
+      },
+      "role": "Software Engineer Intern - Robotaxi",
+      "category": "software-engineering",
+      "apply_url": "https://www.tesla.com/careers/search/job/291830",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Austin",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-04"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -581950,7 +582483,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588101,7 +588634,7 @@
         "discovered": "2026-08-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588155,7 +588688,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588209,7 +588742,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588315,7 +588848,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588369,7 +588902,7 @@
         "discovered": "2026-09-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588423,7 +588956,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588531,7 +589064,7 @@
         "discovered": "2026-09-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588637,7 +589170,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588741,9 +589274,9 @@
       "dates": {
         "posted": "2026-03-02",
         "discovered": "2026-07-17",
-        "last_verified": "2026-10-28"
+        "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588797,7 +589330,7 @@
         "discovered": "2026-08-11",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588903,7 +589436,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -588957,7 +589490,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589011,7 +589544,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589065,7 +589598,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589227,7 +589760,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589281,7 +589814,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589389,7 +589922,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589443,7 +589976,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589551,7 +590084,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589605,7 +590138,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589659,7 +590192,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589819,7 +590352,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589871,7 +590404,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -589977,7 +590510,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590241,7 +590774,7 @@
         "discovered": "2026-11-17",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590344,7 +590877,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590395,7 +590928,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590498,7 +591031,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590550,7 +591083,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590658,7 +591191,7 @@
         "discovered": "2026-10-10",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590712,7 +591245,7 @@
         "discovered": "2026-10-10",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590814,7 +591347,7 @@
         "discovered": "2026-08-17",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590868,7 +591401,7 @@
         "discovered": "2026-08-05",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -590922,7 +591455,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591082,7 +591615,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591241,7 +591774,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591295,7 +591828,7 @@
         "discovered": "2026-08-13",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591349,7 +591882,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591455,7 +591988,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591563,7 +592096,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591723,7 +592256,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591880,7 +592413,7 @@
         "discovered": "2026-09-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -591986,7 +592519,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592094,7 +592627,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592200,7 +592733,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592412,7 +592945,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592628,7 +593161,7 @@
         "discovered": "2026-08-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592736,7 +593269,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592788,7 +593321,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -592948,7 +593481,7 @@
         "discovered": "2026-10-27",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593110,7 +593643,7 @@
         "discovered": "2026-07-17",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593164,7 +593697,7 @@
         "discovered": "2026-08-20",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593218,7 +593751,7 @@
         "discovered": "2026-10-08",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593272,7 +593805,7 @@
         "discovered": "2026-10-08",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593326,7 +593859,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593380,7 +593913,7 @@
         "discovered": "2026-11-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593434,7 +593967,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593486,7 +594019,7 @@
         "discovered": "2026-11-13",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593540,7 +594073,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593594,7 +594127,7 @@
         "discovered": "2026-10-08",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593648,7 +594181,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593700,7 +594233,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593858,7 +594391,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -593964,7 +594497,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594018,7 +594551,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594179,7 +594712,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594233,7 +594766,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594341,7 +594874,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594395,7 +594928,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594449,7 +594982,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594503,7 +595036,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594557,7 +595090,7 @@
         "discovered": "2026-08-17",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594609,7 +595142,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594713,7 +595246,7 @@
         "discovered": "2026-10-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594767,7 +595300,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594821,7 +595354,7 @@
         "discovered": "2026-08-31",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594929,7 +595462,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -594983,7 +595516,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595035,7 +595568,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595193,7 +595726,7 @@
         "discovered": "2026-09-18",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595245,7 +595778,7 @@
         "discovered": "2026-10-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595299,7 +595832,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595407,7 +595940,7 @@
         "discovered": "2026-08-06",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595459,7 +595992,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595563,7 +596096,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595667,7 +596200,7 @@
         "discovered": "2026-10-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595721,7 +596254,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595827,7 +596360,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595983,7 +596516,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596087,7 +596620,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596191,7 +596724,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596245,7 +596778,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596351,7 +596884,7 @@
         "discovered": "2026-11-26",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596405,7 +596938,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596565,7 +597098,7 @@
         "discovered": "2026-08-05",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596617,7 +597150,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596723,7 +597256,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596989,7 +597522,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597095,7 +597628,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597147,7 +597680,7 @@
         "discovered": "2026-08-19",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597253,7 +597786,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597307,7 +597840,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597361,7 +597894,7 @@
         "discovered": "2026-11-13",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597415,7 +597948,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597571,7 +598104,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597675,7 +598208,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597727,7 +598260,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597779,7 +598312,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597831,7 +598364,7 @@
         "discovered": "2026-08-22",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -597883,7 +598416,7 @@
         "discovered": "2026-08-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598041,7 +598574,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598094,7 +598627,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598200,7 +598733,7 @@
         "discovered": "2026-08-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598252,7 +598785,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598678,7 +599211,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598731,7 +599264,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598783,7 +599316,7 @@
         "discovered": "2026-08-05",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598837,7 +599370,7 @@
         "discovered": "2026-08-13",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598889,7 +599422,7 @@
         "discovered": "2026-08-06",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -598995,7 +599528,7 @@
         "discovered": "2026-08-14",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599155,7 +599688,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599209,7 +599742,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599263,7 +599796,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599317,7 +599850,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599423,7 +599956,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599477,7 +600010,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599585,7 +600118,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599639,7 +600172,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599693,7 +600226,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599747,7 +600280,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599801,7 +600334,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599909,7 +600442,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -599963,7 +600496,7 @@
         "discovered": "2026-07-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600017,7 +600550,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600071,7 +600604,7 @@
         "discovered": "2026-07-17",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600125,7 +600658,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600179,7 +600712,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600495,7 +601028,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600549,7 +601082,7 @@
         "discovered": "2026-08-22",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600603,7 +601136,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600657,7 +601190,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600711,7 +601244,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600765,7 +601298,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600873,7 +601406,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600927,7 +601460,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601087,7 +601620,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601195,7 +601728,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601303,7 +601836,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601463,7 +601996,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601623,7 +602156,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601835,7 +602368,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601889,7 +602422,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -601943,7 +602476,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602051,7 +602584,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602211,7 +602744,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602475,7 +603008,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602581,7 +603114,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602689,7 +603222,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602950,7 +603483,7 @@
         "discovered": "2026-08-20",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603056,7 +603589,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603216,7 +603749,7 @@
         "discovered": "2026-08-20",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603376,7 +603909,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603641,7 +604174,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603799,7 +604332,7 @@
         "discovered": "2026-11-12",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603853,7 +604386,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -603961,7 +604494,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -604121,7 +604654,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -604229,7 +604762,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -604701,7 +605234,7 @@
         "discovered": "2026-08-06",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -605661,7 +606194,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -610034,7 +610567,7 @@
         "discovered": "2026-10-29",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -622681,9 +623214,9 @@
       "dates": {
         "posted": "2026-11-30",
         "discovered": "2026-12-01",
-        "last_verified": "2026-12-02"
+        "last_verified": "2026-12-04"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -629651,7 +630184,7 @@
       },
       "role": "Manufacturing Software Engineer Intern",
       "category": "software-engineering",
-      "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969",
+      "apply_url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -629684,11 +630217,11 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-24",
+        "posted": "2026-12-04",
         "discovered": "2026-11-24",
-        "last_verified": "2026-11-25"
+        "last_verified": "2026-12-04"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -657269,7 +657802,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -657320,7 +657853,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-04"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
