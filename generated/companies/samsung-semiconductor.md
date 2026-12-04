@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | Samsung Semiconductor | [AI Application Engineer Intern](https://go.vansh.nyc/19X) | Folsom, CA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
 | Samsung Semiconductor | [AI Storage Systems Engineering Intern](https://go.vansh.nyc/1Oz) | San Jose, CA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
+| Samsung Semiconductor | [Architecture Research Engineer Intern, Agentic AI Workload Characterization](https://go.vansh.nyc/1QJ) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | Samsung Semiconductor | [Architecture Research Engineer Intern, MoE Placement for Serving at Scale](https://go.vansh.nyc/1Cm) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | Samsung Semiconductor | [Compiler Engineer Intern](https://go.vansh.nyc/1yw) | San Jose, CA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | Samsung Semiconductor | [LLM Inference Acceleration Architecture Intern, Distributed Memory-Centric Accelerators](https://go.vansh.nyc/1Cw) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |

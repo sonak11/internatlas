@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "rockwell-automation-firmware-and-software-test-development-intern-2027",
+  "company": {
+    "name": "Rockwell Automation",
+    "slug": "rockwell-automation"
+  },
+  "role": "Firmware and Software Test Development Intern",
+  "category": "embedded",
+  "apply_url": "https://go.vansh.nyc/1R5",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Mequon",
+      "state": "WI",
+      "country": "USA"
+    },
+    {
+      "city": "Milwaukee",
+      "state": "WI",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "no"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-10-27",
+    "discovered": "2026-12-04",
+    "last_verified": "2026-12-04"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:vanshb03"
+  ]
+}

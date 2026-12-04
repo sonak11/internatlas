@@ -10,8 +10,9 @@
 | Calamos Investments | [Cloud Engineer Intern](https://go.vansh.nyc/1FX) | Naperville, IL | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❔ |
 | Calamos Investments | [Data Engineering Intern](https://go.vansh.nyc/1FY) | Naperville, IL | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❔ |
 | Calamos Investments | [Information Security Intern](https://go.vansh.nyc/1FV) | Naperville, IL | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❔ |
+| Calamos Investments | [Information Technology Research and Development Intern](https://go.vansh.nyc/1QR) | Naperville, IL | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Calamos Investments | [IT Architecture & Sales Systems Intern](https://go.vansh.nyc/1Fs) | Naperville, IL | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 
-Browse more roles in: [☁️ Cloud](../categories/cloud.md), [🛠 Data Engineering](../categories/data-engineering.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)
+Browse more roles in: [☁️ Cloud](../categories/cloud.md), [🛠 Data Engineering](../categories/data-engineering.md), [🔬 Research](../categories/research.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)

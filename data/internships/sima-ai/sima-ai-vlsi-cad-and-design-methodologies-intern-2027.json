@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "sima-ai-vlsi-cad-and-design-methodologies-intern-2027",
+  "company": {
+    "name": "SiMa.ai",
+    "slug": "sima-ai"
+  },
+  "role": "VLSI CAD and Design Methodologies Intern",
+  "category": "design",
+  "apply_url": "https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false",
+  "season": "winter",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "San Jose",
+      "state": "CA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-03",
+    "discovered": "2026-12-04",
+    "last_verified": "2026-12-04"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

@@ -9,6 +9,7 @@
 | Shamrock Foods Company | [Data Analytics Engineer Intern](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Shamrock Foods Company | [Data Analytics Engineer Intern](https://go.vansh.nyc/1Og) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Shamrock Foods Company | [Data Science Intern - Workforce Intelligence](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) | Phoenix, AZ | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
+| Shamrock Foods Company | [Data Science Intern, Workforce Intelligence](https://go.vansh.nyc/1QY) | Phoenix, AZ | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | Shamrock Foods Company | [Produce Analytics Intern](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=478bcd6d-2767-41e9-8488-2169115664ea) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Shamrock Foods Company | [Sales Analytics Intern](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=e5a6d7aa-444c-42e3-bfa9-402bbce503bf) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 

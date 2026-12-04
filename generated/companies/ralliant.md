@@ -24,6 +24,7 @@
 | Ralliant | [Software Platform Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) | Beaverton, OR | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | Ralliant | [Software Platform Engineer Intern](https://go.vansh.nyc/1MS) | Beaverton, OR | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | Ralliant | [System Level Verification Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11168) | USA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
+| Ralliant | [System Level Verification Engineer Intern](https://go.vansh.nyc/1QM) | USA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

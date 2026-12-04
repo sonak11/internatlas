@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "cell-signaling-technology-automation-intern-2027",
+  "company": {
+    "name": "Cell Signaling Technology",
+    "slug": "cell-signaling-technology"
+  },
+  "role": "Automation Intern",
+  "category": "software-engineering",
+  "apply_url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731465006",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Danvers",
+      "state": "MA",
+      "country": "USA"
+    },
+    {
+      "city": "Beverly",
+      "state": "MA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-11-22",
+    "discovered": "2026-12-04",
+    "last_verified": "2026-12-04"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

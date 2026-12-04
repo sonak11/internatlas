@@ -6,8 +6,8 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Tokio Marine North America Services | [Information Technology Intern](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209) | Bala Cynwyd, PA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Tokio Marine North America Services | [Information Technology Intern](https://go.vansh.nyc/1NB) | Bala Cynwyd, PA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| Tokio Marine North America Services | [Information Technology Intern](https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209) | Bala Cynwyd, PA | Onsite | 2026-12-01 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

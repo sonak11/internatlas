@@ -5,9 +5,9 @@
     "name": "NVIDIA",
     "slug": "nvidia"
   },
-  "role": "Software Engineer Intern - AI Inference Systems",
+  "role": "Software Engineer Intern, AI Inference Systems",
   "category": "ai",
-  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+  "apply_url": "https://go.vansh.nyc/1PF",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -44,12 +44,12 @@
   "dates": {
     "posted": "2026-12-02",
     "discovered": "2026-12-03",
-    "last_verified": "2026-12-03"
+    "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify",
+    "src:vanshb03",
     "remote-available"
   ]
 }

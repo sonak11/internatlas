@@ -7,13 +7,14 @@
   },
   "role": "AI Engineer Intern",
   "category": "ai",
-  "apply_url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606",
+  "apply_url": "https://go.vansh.nyc/1Rt",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -41,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-21",
+    "posted": "2026-12-03",
     "discovered": "2026-09-21",
-    "last_verified": "2026-09-25"
+    "last_verified": "2026-12-04"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

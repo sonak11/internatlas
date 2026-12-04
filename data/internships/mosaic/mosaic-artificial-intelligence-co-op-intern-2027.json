@@ -7,13 +7,13 @@
   },
   "role": "Artificial Intelligence Co-op Intern",
   "category": "ai",
-  "apply_url": "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Spring-2027_64729",
-  "season": "spring",
+  "apply_url": "https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Artificial-Intelligence-Co-Op-Intern---Summer-2027_65420",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Tampa",
+      "city": "Lithia",
       "state": "FL",
       "country": "USA"
     }
@@ -25,7 +25,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,9 +43,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-08-20",
+    "posted": "2026-11-03",
     "discovered": "2026-08-21",
-    "last_verified": "2026-12-03"
+    "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [

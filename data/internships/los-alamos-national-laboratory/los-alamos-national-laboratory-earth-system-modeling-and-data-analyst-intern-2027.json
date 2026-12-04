@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "los-alamos-national-laboratory-earth-system-modeling-and-data-analyst-intern-2027",
+  "company": {
+    "name": "Los Alamos National Laboratory",
+    "slug": "los-alamos-national-laboratory"
+  },
+  "role": "Earth System Modeling and Data Analyst Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/1Rw",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-03",
+    "discovered": "2026-12-04",
+    "last_verified": "2026-12-04"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:vanshb03"
+  ]
+}

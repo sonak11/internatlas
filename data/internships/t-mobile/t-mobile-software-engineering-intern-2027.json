@@ -7,12 +7,14 @@
   },
   "role": "Software Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Lq",
+  "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
+      "city": "Atlanta",
+      "state": "GA",
       "country": "USA"
     }
   ],
@@ -38,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-25",
+    "posted": "2026-12-02",
     "discovered": "2026-11-02",
-    "last_verified": "2026-12-02"
+    "last_verified": "2026-12-04"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

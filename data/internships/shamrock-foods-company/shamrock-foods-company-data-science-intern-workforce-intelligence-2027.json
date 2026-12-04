@@ -5,9 +5,9 @@
     "name": "Shamrock Foods Company",
     "slug": "shamrock-foods-company"
   },
-  "role": "Data Science Intern - Workforce Intelligence",
+  "role": "Data Science Intern, Workforce Intelligence",
   "category": "data-science",
-  "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df",
+  "apply_url": "https://go.vansh.nyc/1QY",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-02",
     "discovered": "2026-12-03",
-    "last_verified": "2026-12-03"
+    "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

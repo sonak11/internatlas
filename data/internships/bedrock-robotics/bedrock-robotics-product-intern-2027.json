@@ -7,13 +7,14 @@
   },
   "role": "Product Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/bedrock-robotics/e199e72a-0361-40dc-8fd3-e02e534af85a/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/1Qn",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "SF",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -43,11 +44,11 @@
   "dates": {
     "posted": "2026-10-01",
     "discovered": "2026-10-02",
-    "last_verified": "2026-12-03"
+    "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

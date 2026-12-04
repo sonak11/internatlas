@@ -17,6 +17,7 @@
 | Micron Technology | [Product Development AI Intern](https://go.vansh.nyc/1Ma) | Boise, ID | Onsite | 2026-11-29 | Rolling | 🟢 Open | ❔ |
 | Micron Technology | [SMAI Probe AI Engineer Intern](https://go.vansh.nyc/cE) | Boise, ID | Onsite | 2026-10-20 | Rolling | 🟢 Open | ❔ |
 | Micron Technology | [SSD Firmware Intern, CICD](https://go.vansh.nyc/1d7) | Longmont, CO | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
+| Micron Technology | [SSD Hardware Engineering Intern](https://go.vansh.nyc/1QH) | Longmont, CO | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
 | Micron Technology | [System Engineer Intern, HBM](https://go.vansh.nyc/1bI) | Boise, ID | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | Micron Technology | [Advanced Modeling and AI Solutions Intern](https://go.vansh.nyc/1GW) | Boise, ID | Onsite | 2026-11-23 | Rolling | 🔴 Closed | ❔ |
 | Micron Technology | [Advanced Spectroscopy and Nanoscale Materials Characterization Intern](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/XMLNAME-2027-Summer-Intern--Advanced-Spectroscopy-and-Nanoscale-Materials-Characterization_JR109071) | Boise, ID | Onsite | 2026-08-24 | Rolling | 🔴 Closed | ❔ |

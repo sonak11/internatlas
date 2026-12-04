@@ -6,7 +6,9 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Siemens Digital Industries Software | [Strategic Student Program Digital Enterprise Software Applications Intern](https://go.vansh.nyc/1Q7) | Santa Clara, CA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 | Siemens Digital Industries Software | [Strategic Student Program Digital Enterprise Software Applications Intern](https://go.vansh.nyc/18V) | Chicago, IL | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
+| Siemens Digital Industries Software | [Strategic Student Program Digital Enterprise Software Applications Intern](https://go.vansh.nyc/1Q6) | Detroit, MI | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 | Siemens Digital Industries Software | [Strategic Student Program Digital Enterprise Software Applications Intern](https://go.vansh.nyc/18U) | Charlotte, MI | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 
 ## Related

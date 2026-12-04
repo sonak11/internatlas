@@ -5,16 +5,17 @@
     "name": "Lyft",
     "slug": "lyft"
   },
-  "role": "Software Engineer Intern - Backend",
+  "role": "Software Engineer Intern, Backend",
   "category": "software-engineering",
-  "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
+  "apply_url": "https://go.vansh.nyc/Qm",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Montreal",
-      "country": "QC"
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -43,11 +44,11 @@
   "dates": {
     "posted": "2026-09-11",
     "discovered": "2026-09-11",
-    "last_verified": "2026-12-03"
+    "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

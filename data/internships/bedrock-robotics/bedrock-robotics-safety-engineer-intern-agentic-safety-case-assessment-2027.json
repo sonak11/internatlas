@@ -5,15 +5,16 @@
     "name": "Bedrock Robotics",
     "slug": "bedrock-robotics"
   },
-  "role": "Safety Engineer Intern - Agentic Safety Case Assessment",
+  "role": "Safety Engineer Intern, Agentic Safety Case Assessment",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/bedrock-robotics/cb06dc4f-3e78-4546-897d-b39ba12a9178/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/1Qp",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "SF",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -41,11 +42,11 @@
   "dates": {
     "posted": "2026-09-25",
     "discovered": "2026-09-26",
-    "last_verified": "2026-12-03"
+    "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

@@ -5,20 +5,20 @@
     "name": "Rivian and Volkswagen Group Technologies",
     "slug": "rivian-and-volkswagen-group-technologies"
   },
-  "role": "Software Engineering Intern - Applications - Infotainment & Mobile",
+  "role": "Software Engineering Intern, Applications, Infotainment & Mobile",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/c5c0f2e3-ae78-4ca6-94f8-b6940d3cdb69/application?embed=true",
-  "season": "winter",
+  "apply_url": "https://go.vansh.nyc/1PK",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Palo Alto",
+      "city": "Irvine",
       "state": "CA",
       "country": "USA"
     },
     {
-      "city": "Irvine",
+      "city": "Palo Alto",
       "state": "CA",
       "country": "USA"
     }
@@ -47,13 +47,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-04",
+    "posted": "2026-12-02",
     "discovered": "2026-09-05",
-    "last_verified": "2026-10-04"
+    "last_verified": "2026-12-04"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
