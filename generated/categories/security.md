@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**331** tracked · **187** open now
+**333** tracked · **188** open now
 
 ## Current openings
 
@@ -26,6 +26,7 @@
 | [Astera Labs](generated/companies/astera-labs.md) | [Cybersecurity Engineer Intern](https://go.vansh.nyc/1uY) | San Jose, CA | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [AT&T](generated/companies/at-t.md) | [Cybersecurity Intern](https://go.vansh.nyc/1MC) | Middletown, NJ +2 | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❌ |
 | [Atlassian](generated/companies/atlassian.md) | [Security Engineer Intern](https://go.vansh.nyc/QW) | Seattle, WA | Onsite | 2026-10-18 | Rolling | 🟢 Open | ❔ |
+| [ATSG](generated/companies/atsg.md) | [Cybersecurity Intern, ATG](https://go.vansh.nyc/1Sw) | Wilmington, OH | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [Auto-Owners Insurance](generated/companies/auto-owners-insurance.md) | [IT Security Engineer Intern](https://go.vansh.nyc/1c6) | Lansing, MI | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❌ |
 | [AutoNation](generated/companies/autonation.md) | [Security Architecture, Engineering and Operations Intern](https://go.vansh.nyc/1Nm) | USA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❌ |
 | [Bank of China USA](generated/companies/bank-of-china-usa.md) | [Information/Cybersecurity Intern, ADC/RSD](https://go.vansh.nyc/1ON) | New York, NY | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
@@ -182,7 +183,6 @@
 | [Tevora](generated/companies/tevora.md) | [Cybersecurity Intern, Payments](https://go.vansh.nyc/12d) | Fairfax, VA +1 | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [Tevora](generated/companies/tevora.md) | [Cybersecurity Intern, Solutions](https://go.vansh.nyc/12e) | Irvine, CA +1 | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [Tevora](generated/companies/tevora.md) | [Cybersecurity Intern, Threat](https://go.vansh.nyc/12f) | Irvine, CA +1 | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
-| [The Nuclear Company](generated/companies/the-nuclear-company.md) | [Security Engineer Intern](https://go.vansh.nyc/XL) | Washington, DC | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❌ |
 | [TikTok](generated/companies/tiktok.md) | [Software Engineer Intern, Privacy and Security](https://go.vansh.nyc/6l) | San Jose, CA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ✅ |
 | [Towne Family of Companies](generated/companies/towne-family-of-companies.md) | [Information Security Intern](https://go.vansh.nyc/1Rc) | Suffolk, VA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Trace3](generated/companies/trace3.md) | [Security Intern](https://go.vansh.nyc/1yN) | Irvine, CA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
@@ -190,6 +190,7 @@
 | [UL Solutions](generated/companies/ul-solutions.md) | [Cyber Security Intern](https://go.vansh.nyc/CU) | Northbrook, IL | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
 | [United Parcel Service (UPS)](generated/companies/united-parcel-service-ups.md) | [Information Security Intern](https://go.vansh.nyc/1g5) | USA | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❌ |
 | [Verkada](generated/companies/verkada.md) | [Security Software Engineer Intern](https://job-boards.greenhouse.io/verkada/jobs/5213881007) | San Mateo, CA +1 | Onsite | 2026-08-25 | Rolling | 🟢 Open | ❔ |
+| [Visa](generated/companies/visa.md) | [Associate Cybersecurity Engineer Intern](https://go.vansh.nyc/1Sj) | Ashburn, VA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❌ |
 | [Wellmark](generated/companies/wellmark.md) | [Cyber Security Intern](https://go.vansh.nyc/1to) | Des Moines, IA | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | [Wellmark](generated/companies/wellmark.md) | [Security Analyst Intern](https://go.vansh.nyc/1ty) | Des Moines, IA | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
 | [Wells Fargo](generated/companies/wells-fargo.md) | [Technology Intern, Cybersecurity](https://go.vansh.nyc/1R1) | Charlotte, NC | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
@@ -328,6 +329,7 @@
 | [The Federal Reserve System](generated/companies/the-federal-reserve-system.md) | [Information Security Intern](https://go.vansh.nyc/1iJ) | Atlanta, GA | Onsite | 2026-11-05 | Rolling | 🔴 Closed | ❌ |
 | [The Federal Reserve System](generated/companies/the-federal-reserve-system.md) | [Supervision & Regulation Intern, Cybersecurity](https://go.vansh.nyc/19i) | Atlanta, GA | Onsite | 2026-11-02 | Rolling | 🔴 Closed | ❌ |
 | [The Mosaic Company](generated/companies/the-mosaic-company.md) | [Cybersecurity Co-Op/Intern](https://mosaic.wd5.myworkdayjobs.com/mosaic/job/US---Tampa-FL-Lithia-area/Co-op-Student-Admin_64613-1) | Tampa, FL | Onsite | 2026-07-27 | Rolling | 🔴 Closed | ❌ |
+| [The Nuclear Company](generated/companies/the-nuclear-company.md) | [Security Engineer Intern](https://go.vansh.nyc/XL) | Washington, DC | Onsite | 2026-10-28 | Rolling | 🔴 Closed | ❌ |
 | [TikTok](generated/companies/tiktok.md) | [Security Software Engineer Project Intern, Product Security](https://go.vansh.nyc/RN) | San Jose, CA | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | [TMX Group](generated/companies/tmx-group.md) | [Jr. Security Analyst Student Intern](https://go.vansh.nyc/1gt) | Toronto | Onsite | 2026-11-04 | Rolling | 🔴 Closed | ❔ |
 | [TMX Group](generated/companies/tmx-group.md) | [Junior Cybersecurity Operations Analyst Intern](https://go.vansh.nyc/1gM) | Toronto | Onsite | 2026-11-04 | Rolling | 🔴 Closed | ❔ |
@@ -355,6 +357,7 @@
 - Adobe (3)
 - Oceaneering (3)
 - Robinhood (3)
+- Visa (3)
 - ServiceNow (3)
 - Aerospace Corporation (2)
 - American Equity Investment Life Insurance Company (2)
@@ -392,7 +395,6 @@
 - Snowflake (2)
 - The Federal Reserve System (2)
 - TMX Group (2)
-- Visa (2)
 - Zoetis (2)
 - 1st Source (1)
 - ADT (1)
@@ -406,6 +408,7 @@
 - Astera Labs (1)
 - AT&T (1)
 - Atlassian (1)
+- ATSG (1)
 - Auto-Owners Insurance (1)
 - AutoNation (1)
 - Bank of China USA (1)
@@ -492,7 +495,6 @@
 - Southern Farm Bureau Life Insurance (1)
 - Southwest Power Pool (1)
 - State of Wisconsin Investment Board (1)
-- The Nuclear Company (1)
 - Towne Family of Companies (1)
 - Trace3 (1)
 - Two Six Technologies (1)
@@ -576,6 +578,7 @@
 - TC Energy (1)
 - TensorWave (1)
 - The Mosaic Company (1)
+- The Nuclear Company (1)
 - Together AI (1)
 - Valley Children's Specialty Medical Group (1)
 - Workday (1)

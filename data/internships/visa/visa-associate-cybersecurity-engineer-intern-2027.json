@@ -1,20 +1,21 @@
 {
   "schema_version": "1.0",
-  "id": "giro-software-development-and-artificial-intelligence-intern-2027-7065d3",
+  "id": "visa-associate-cybersecurity-engineer-intern-2027",
   "company": {
-    "name": "GIRO",
-    "slug": "giro"
+    "name": "Visa",
+    "slug": "visa"
   },
-  "role": "Software Development and Artificial Intelligence Intern",
-  "category": "ai",
-  "apply_url": "https://go.vansh.nyc/1Pa",
-  "season": "winter",
+  "role": "Associate Cybersecurity Engineer Intern",
+  "category": "security",
+  "apply_url": "https://go.vansh.nyc/1Sj",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Montreal",
-      "country": "Canada"
+      "city": "Ashburn",
+      "state": "VA",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -27,7 +28,7 @@
     "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
-    "visa_sponsorship": "unknown"
+    "visa_sponsorship": "no"
   },
   "interview": {},
   "tech": {
@@ -39,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-02",
-    "discovered": "2026-12-03",
+    "posted": "2026-12-04",
+    "discovered": "2026-12-04",
     "last_verified": "2026-12-04"
   },
   "status": "open",

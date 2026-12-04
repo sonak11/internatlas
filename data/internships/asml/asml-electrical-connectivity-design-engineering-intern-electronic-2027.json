@@ -1,20 +1,21 @@
 {
   "schema_version": "1.0",
-  "id": "giro-front-end-web-development-intern-2027-feeb12",
+  "id": "asml-electrical-connectivity-design-engineering-intern-electronic-2027",
   "company": {
-    "name": "GIRO",
-    "slug": "giro"
+    "name": "ASML",
+    "slug": "asml"
   },
-  "role": "Front-End Web Development Intern",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1wh",
-  "season": "winter",
+  "role": "Electrical Connectivity Design Engineering Intern - Electronics Development",
+  "category": "design",
+  "apply_url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Montreal",
-      "country": "Canada"
+      "city": "Wilton",
+      "state": "CT",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -39,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-12",
-    "discovered": "2026-11-21",
+    "posted": "2026-12-04",
+    "discovered": "2026-12-04",
     "last_verified": "2026-12-04"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
