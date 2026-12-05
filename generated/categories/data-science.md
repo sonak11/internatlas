@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**506** tracked · **217** open now
+**508** tracked · **219** open now
 
 ## Current openings
 
@@ -160,6 +160,8 @@
 | [Reyes Coca-Cola](generated/companies/reyes-coca-cola.md) | [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) | Niles, IL | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [Reyes Coca-Cola](generated/companies/reyes-coca-cola.md) | [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us) | Irvine, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [Reyes Coca-Cola](generated/companies/reyes-coca-cola.md) | [Data Science Intern](https://go.vansh.nyc/1RT) | Irvine, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
+| [Reyes Coca-Cola Bottling](generated/companies/reyes-coca-cola-bottling.md) | [Data Science Intern](https://go.vansh.nyc/1Tf) | Irvine, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❌ |
+| [Reyes Coca-Cola Bottling](generated/companies/reyes-coca-cola-bottling.md) | [Data Science Intern](https://go.vansh.nyc/1Te) | Niles, IL | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❌ |
 | [Roblox](generated/companies/roblox.md) | [[2027] Data Scientist - PhD Intern](https://careers.roblox.com/jobs/8242619?gh_jid=8242619) | San Mateo, CA | Onsite | 2026-10-08 | Rolling | 🟢 Open | ❔ |
 | [Sallie Mae](generated/companies/sallie-mae.md) | [Data Science and Engineering Intern](https://go.vansh.nyc/1zR) | Newark, DE +1 | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
 | [SAS](generated/companies/sas.md) | [Data Science Research Intern](https://go.vansh.nyc/H0) | Bloomington, MN | Onsite | 2026-09-30 | Rolling | 🟢 Open | ❔ |
@@ -592,6 +594,7 @@
 - Publicis Groupe (2)
 - RaceTrac (2)
 - Reyes Beverage Group (2)
+- Reyes Coca-Cola Bottling (2)
 - Sallie Mae (2)
 - SAS (2)
 - Shamrock Foods Company (2)

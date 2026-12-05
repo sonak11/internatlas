@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-05
 
-## 🆕 New this week (639)
+## 🆕 New this week (646)
 
 - **7-Eleven** — [Customer Insights Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) · software-engineering · —
 - **AQR Capital Management** — [Arbitrage Micro-Intern](https://go.vansh.nyc/1OU) · software-engineering · —
@@ -120,6 +120,7 @@
 - **Chicago White Sox** — [Research & Development Intern](https://go.vansh.nyc/1Sx) · research · —
 - **Chick-fil-A** — [Digital Transformation and Technology Software Engineer Intern](https://go.vansh.nyc/1Se) · software-engineering · —
 - **Chick-fil-A** — [Digital Transformation and Technology Software Engineer Intern - Summer 2027](https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us) · software-engineering · —
+- **Chick-fil-A** — [Digital Transformation & Technology Software Engineer Intern](https://go.vansh.nyc/1Tg) · software-engineering · —
 - **Chick-fil-A** — [Digital Transformation & Technology Software Engineer Intern](https://go.vansh.nyc/1Sf) · software-engineering · —
 - **Cisco** — [Data Engineer I Intern](https://go.vansh.nyc/1Mm) · data-engineering · —
 - **Citi** — [Markets Analyst Intern, Quantitative Analysis](https://go.vansh.nyc/1LL) · quant · —
@@ -407,6 +408,8 @@
 - **Reyes Coca-Cola** — [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us) · data-science · —
 - **Reyes Coca-Cola** — [Data Science Intern](https://jobportal.reyescocacola.com/jobs/42963?icims=1&lang=en-us) · data-science · —
 - **Reyes Coca-Cola** — [Data Science Intern](https://go.vansh.nyc/1RT) · data-science · —
+- **Reyes Coca-Cola Bottling** — [Data Science Intern](https://go.vansh.nyc/1Tf) · data-science · —
+- **Reyes Coca-Cola Bottling** — [Data Science Intern](https://go.vansh.nyc/1Te) · data-science · —
 - **Rivet Industries** — [Hardware Engineer Intern](https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true) · hardware · —
 - **Rivian** — [FPGA Design Engineering Intern - FPGA Design](https://careers.rivian.com/jobs/38593?icims=1&lang=en-us) · hardware · —
 - **Rivian** — [FPGA Design Intern](https://go.vansh.nyc/1OF) · hardware · —
@@ -437,6 +440,7 @@
 - **Robinhood** — [Software Engineer Intern - iOS](https://boards.greenhouse.io/robinhood/jobs/8417735) · software-engineering · —
 - **Robinhood** — [Software Engineering Intern, iOS](https://go.vansh.nyc/1Np) · software-engineering · —
 - **Robinhood** — [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src%3D&gh_jid=8417735) · software-engineering · —
+- **Roche** — [Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666) · software-engineering · —
 - **Roche** — [Computational Science Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266) · software-engineering · —
 - **Roche** — [Product Definition Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687) · software-engineering · —
 - **Rodriguez Services** — [Full-Stack Software Engineer Intern](https://go.vansh.nyc/1NM) · software-engineering · —
@@ -459,6 +463,8 @@
 - **Sanofi** — [Smart Factory Intern](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242) · software-engineering · —
 - **Schneider Electric** — [Digital Security Intern](https://go.vansh.nyc/1OI) · security · —
 - **Schneider Electric** — [Product & Marketing Intern](https://se.jibeapply.com/jobs/142117?icims=1&lang=en-us) · software-engineering · —
+- **Seven Research** — [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) · machine-learning · —
+- **Seven Research** — [Machine Learning Engineer Intern](https://go.vansh.nyc/1Tc) · machine-learning · —
 - **Shamrock Foods Company** — [Data Analytics Engineer Intern](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) · data-engineering · —
 - **Shamrock Foods Company** — [Data Analytics Engineer Intern](https://go.vansh.nyc/1Og) · data-engineering · —
 - **Shamrock Foods Company** — [Data Science Intern - Workforce Intelligence](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df) · data-science · —
@@ -569,6 +575,7 @@
 - **The Andersons** — [Application Development Intern - Information Services](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Application-Development-Intern---Information-Services--Summer-2027-_R12469) · software-engineering · —
 - **The Andersons** — [Data Analytics Intern - Information Services](https://andersonsinc.wd1.myworkdayjobs.com/TheAndersonsCareers/job/Maumee-OH/Data-Analytics-Intern---Information-Services--Summer-2027-_R12474) · software-engineering · —
 - **The Hartford** — [Model & AI Risk Management Intern](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Hartford-CT/Intern--Model---AI-Risk-Management_R2627969) · ai · —
+- **The Home Depot** — [AI Machine Learning Developer Intern](https://go.vansh.nyc/1Td) · machine-learning · —
 - **Thornton Tomasetti** — [AI & Computer Vision Intern](https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675) · ai · —
 - **Thornton Tomasetti** — [AI & Computer Vision Intern](https://go.vansh.nyc/1MI) · ai · —
 - **Thrivent** — [Junior Associate Software Engineer Intern](https://go.vansh.nyc/1Mq) · software-engineering · —

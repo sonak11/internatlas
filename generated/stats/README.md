@@ -33,10 +33,10 @@ _Generated 2026-12-05_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7194 | `██████████████` |
+| software-engineering | 7196 | `██████████████` |
 | ai | 1177 | `██` |
-| machine-learning | 582 | `█` |
-| data-science | 506 | `█` |
+| machine-learning | 585 | `█` |
+| data-science | 508 | `█` |
 | quant | 417 | `█` |
 | hardware | 406 | `█` |
 | embedded | 381 | `█` |
@@ -54,9 +54,12 @@ _Generated 2026-12-05_
 - 2026-12-05 — **McKinstry**: [AI Software Development Intern](https://go.vansh.nyc/1SQ)
 - 2026-12-05 — **North Carolina's Electric Cooperatives**: [Cybersecurity Intern](https://go.vansh.nyc/1SR)
 - 2026-12-05 — **North Carolina's Electric Cooperatives**: [Data Analyst Intern](https://go.vansh.nyc/1T6)
+- 2026-12-05 — **Seven Research**: [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)
+- 2026-12-05 — **Seven Research**: [Machine Learning Engineer Intern](https://go.vansh.nyc/1Tc)
 - 2026-12-05 — **Starfish Space**: [Software Engineer Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true)
 - 2026-12-05 — **Starfish Space**: [Software Engineer Intern](https://go.vansh.nyc/1T4)
 - 2026-12-05 — **TerraPower**: [Operations Technical Data Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009)
+- 2026-12-05 — **The Home Depot**: [AI Machine Learning Developer Intern](https://go.vansh.nyc/1Td)
 - 2026-12-05 — **University Corporation for Atmospheric Research**: [NSF Unidata Student Intern](https://go.vansh.nyc/1T9)
 - 2026-12-04 — **Abbott**: [Commercial Excellence Intern - Ani](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174)
 - 2026-12-04 — **Advanced Energy**: [Firmware Engineer Intern](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)
@@ -66,9 +69,6 @@ _Generated 2026-12-05_
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621263/software-engineering-intern)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621265/software-engineering-intern)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://go.vansh.nyc/1T3)
-- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621262/software-engineering-intern)
-- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621267/software-engineering-intern)
-- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10619681/software-engineering-intern)
 
 ## Recently closed
 
@@ -803,6 +803,7 @@ _Generated 2026-12-05_
 - Northrop Grumman — Electronics Engineer Intern
 - Northrop Grumman — Software Engineer Intern
 - Northrop Grumman — Software Engineer Intern
+- Northrop Grumman — Software Engineer Intern
 - Northrop Grumman — Software Engineer Intern - Aeronautics Systems
 - Northrop Grumman — Software Engineering Intern
 - Northwestern Mutual — Quantitative Analyst Intern - Public Investments
@@ -841,6 +842,7 @@ _Generated 2026-12-05_
 - Papa John's — Digital Development Intern
 - Parallel Systems — Hardware Engineering Intern - Mechanical and Electrical
 - ParetoHealth — Analytics Intern
+- ParetoHealth — Product Manager Intern
 - ParetoHealth — Software Engineer Intern
 - ParetoHealth — Software Engineering Intern
 - Parsons — Computer Vision/Robotics Intern
@@ -893,6 +895,7 @@ _Generated 2026-12-05_
 - Rakuten International — eReader Quality Assurance Intern
 - Ralliant — Software Engineer Intern
 - Ralliant — Software Engineering Intern
+- Raymond James Financial — Technology Summer Associate Intern
 - Reach Labs — Hardware Prototyping Intern
 - Red Bull — Data Science Intern
 - Red Ventures — Data Science Intern - Launch Program
@@ -972,6 +975,7 @@ _Generated 2026-12-05_
 - Sanofi — NCES Statistician Intern
 - Saputo — Data Engineer Intern, Enterprise Analytics
 - Saputo — Packaging Data and Sustainability Intern
+- SAS — Cybersecurity Compliance and AI Automation Intern
 - SAS — Data Scientist Intern
 - SAS — Econometrics Intern
 - SAS — Time Series Foundation Model Intern
@@ -1225,7 +1229,6 @@ _Generated 2026-12-05_
 - Trimble — Software Engineer Intern
 - Trimble — Software Engineer Intern
 - TTP — Electronic Engineer Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uber Freight — Software Engineer Intern
 - Uber Freight — Software Engineer Intern - Summer 2027
 - Uhaul — Data Analyst Intern
