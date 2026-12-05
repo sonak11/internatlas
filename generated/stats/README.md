@@ -14,7 +14,7 @@ _Generated 2026-12-05_
 | ByteDance | 125 |
 | NVIDIA | 112 |
 | Qualcomm | 96 |
-| Amazon | 94 |
+| Amazon | 95 |
 | Royal Bank of Canada | 93 |
 | Marvell | 91 |
 | Waymo | 89 |
@@ -33,7 +33,7 @@ _Generated 2026-12-05_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7189 | `██████████████` |
+| software-engineering | 7194 | `██████████████` |
 | ai | 1177 | `██` |
 | machine-learning | 582 | `█` |
 | data-science | 506 | `█` |
@@ -42,33 +42,33 @@ _Generated 2026-12-05_
 | embedded | 381 | `█` |
 | product | 352 | `█` |
 | research | 352 | `█` |
-| security | 335 | `█` |
+| security | 336 | `█` |
 | design | 303 | `█` |
 | data-engineering | 275 | `█` |
 | cloud | 224 | `█` |
 
 ## Newest listings
 
+- 2026-12-05 — **General Dynamics Information Technology**: [Security Technical Intern](https://go.vansh.nyc/1Ta)
+- 2026-12-05 — **Lazard**: [Data Governance Intern](https://go.vansh.nyc/1T8)
 - 2026-12-05 — **McKinstry**: [AI Software Development Intern](https://go.vansh.nyc/1SQ)
 - 2026-12-05 — **North Carolina's Electric Cooperatives**: [Cybersecurity Intern](https://go.vansh.nyc/1SR)
+- 2026-12-05 — **North Carolina's Electric Cooperatives**: [Data Analyst Intern](https://go.vansh.nyc/1T6)
 - 2026-12-05 — **Starfish Space**: [Software Engineer Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true)
 - 2026-12-05 — **Starfish Space**: [Software Engineer Intern](https://go.vansh.nyc/1T4)
 - 2026-12-05 — **TerraPower**: [Operations Technical Data Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009)
+- 2026-12-05 — **University Corporation for Atmospheric Research**: [NSF Unidata Student Intern](https://go.vansh.nyc/1T9)
 - 2026-12-04 — **Abbott**: [Commercial Excellence Intern - Ani](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174)
 - 2026-12-04 — **Advanced Energy**: [Firmware Engineer Intern](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)
 - 2026-12-04 — **Air Combat Effectiveness Consulting Group**: [AI Application Developer Intern](https://go.vansh.nyc/1T5)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621264/software-engineering-intern)
+- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://go.vansh.nyc/1T7)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621263/software-engineering-intern)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621265/software-engineering-intern)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://go.vansh.nyc/1T3)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621262/software-engineering-intern)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621267/software-engineering-intern)
 - 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10619681/software-engineering-intern)
-- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://amazon.jobs/en/jobs/10621266/software-engineering-intern)
-- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://go.vansh.nyc/1T1)
-- 2026-12-04 — **Amazon**: [Software Engineer Intern](https://go.vansh.nyc/1T2)
-- 2026-12-04 — **Amazon**: [Software Engineering Intern](https://go.vansh.nyc/1Sa)
-- 2026-12-04 — **Ambiq**: [Verification Engineer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009)
 
 ## Recently closed
 
@@ -308,6 +308,7 @@ _Generated 2026-12-05_
 - Citadel — Software Engineer Intern
 - Citi — Technology Analyst Intern, Application Development
 - Citi — Technology Summer Analyst Intern - Application Development
+- Citizens Energy Group — IT Security Intern
 - Citizens Energy Group — Meter Services Data Analytics Intern
 - Citizens Financial Group — Data Engineer Intern - Enterprise Technology & Security
 - Citizens Financial Group — Software Engineer Intern
@@ -359,10 +360,17 @@ _Generated 2026-12-05_
 - DraftKings — Data Science Intern
 - DraftKings — Software Engineer Intern
 - Draper — Software Engineering & DevOps Intern
+- DreamWorks Animation — Advertising & Partnerships: Ad Products Intern
 - DreamWorks Animation — Advertising & Partnerships: Data Science Intern
 - DreamWorks Animation — Audience Insights & Analytics Intern
 - DreamWorks Animation — Data Science Intern, Advertising & Partnerships
 - DreamWorks Animation — Digital Transformation AR/VR Intern
+- DreamWorks Animation — Media Tech: Data – AI & Machine Learning Intern
+- DreamWorks Animation — Media Tech: Data – AI & Machine Learning Intern
+- DreamWorks Animation — Media Tech: Product & Engineering Intern
+- DreamWorks Animation — Software Engineer Intern
+- DreamWorks Animation — Streaming Platforms – Product Management Intern
+- DreamWorks Animation — Studio Operations – Data Analytics Intern
 - DriveWealth — AI Consulting Associate Program – AI Engineer Intern
 - DriveWealth — AI Consulting Associate Program Brokerage Intern
 - DriveWealth — AI Consulting Associate Program Brokerage Intern
@@ -524,6 +532,7 @@ _Generated 2026-12-05_
 - ibotta — Software Engineer Intern
 - ICF International — Cloud Engineer Intern, AWS/Azure
 - Idaho National Laboratory — Electric Vehicle Charging Data Analysis Intern
+- Idaho National Laboratory — Infrastructure Data Integration & Risk-Informed Maintenance Pilot Intern
 - Idaho National Laboratory — PSION Development Intern
 - Idaho National Laboratory — Spatial Computing Intern
 - IMC Trading — Quantitative Research Intern 2027
@@ -634,6 +643,7 @@ _Generated 2026-12-05_
 - Leonardo — Software Engineer Intern
 - Lettuce Entertain You — Lettuce Corporate Intern - Marketing Analytics
 - Lettuce Entertain You — Lettuce Corporate Intern - Marketing Analytics
+- LexisNexis Risk Solutions — Product Management Intern - Insurance
 - Life Fitness — IT Intern
 - Life Fitness — Marketing Analytics Intern
 - Light & Wonder — Software Engineering Intern
@@ -741,6 +751,7 @@ _Generated 2026-12-05_
 - National Laboratory of the Rockies — Focused Ion Beam, Electron Microscopy, and Autonomous Characterization Intern - Multiple Teams
 - National Laboratory of the Rockies — Graduate Intern
 - National Life — IT Application Development Intern
+- Nationwide — State Product Analyst Intern - Personal Lines
 - Navy Federal — AI Engineering Intern
 - Navy Federal — Associate Data Engineer Intern
 - Navy Federal — Associate Data Scientist Intern
@@ -749,9 +760,18 @@ _Generated 2026-12-05_
 - Navy Federal — Data Engineer Intern
 - Navy Federal — Data Scientist Intern
 - NBCUniversal — Business Data Intern - Film IT
+- NBCUniversal — Cybersecurity, Governance & Security Engineering Intern, Media Tech
+- NBCUniversal — Data, AI & Machine Learning Intern, Media Tech
+- NBCUniversal — Data, AI & Machine Learning Intern, Media Tech
 - NBCUniversal — Data Science Intern, Advertising & Partnerships
 - NBCUniversal — Digital Transformation AR/VR Intern
 - NBCUniversal — Digital Transformation AR/VR Intern
+- NBCUniversal — Media Tech: Product & Engineering Intern
+- NBCUniversal — Product & Engineering Intern, Media Tech
+- NBCUniversal — Software Engineer Intern
+- NBCUniversal — Software Engineer Intern
+- NBCUniversal — Software Engineering Intern
+- NBCUniversal — Software Engineering Intern
 - NBCUniversal — Technology Intern, NBC News Group
 - Nelnet — IT Software Engineer Intern
 - Neros Technologies — Autonomy Intern
@@ -921,6 +941,7 @@ _Generated 2026-12-05_
 - Royal Bank of Canada — Data Engineer Intern
 - Royal Bank of Canada — Developer Intern
 - Royal Caribbean Group — Guest Travel Services Intern
+- RTX — Electro-Optics Systems Engineer Intern
 - RTX — Electronic Warfare Electrical Engineer Intern
 - RTX — Embedded System Engineering Intern
 - RTX — FPGA Electrical Engineer Intern
@@ -1091,6 +1112,8 @@ _Generated 2026-12-05_
 - Stryker — Data Analytics Intern
 - Stryker — Data Analytics Intern
 - Stryker — Software Engineering Intern - Multiple Teams
+- Super — Data Engineer Intern
+- Super — Data Engineering Intern
 - Susquehanna International Group (SIG) — Quantitative Strategy Developer Intern
 - Susquehanna International Group (SIG) — Trading System Engineer Intern
 - Sycamore — Member of Technical Staff Intern

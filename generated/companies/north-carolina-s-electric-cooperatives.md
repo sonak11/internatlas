@@ -7,7 +7,8 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | North Carolina's Electric Cooperatives | [Cybersecurity Intern](https://go.vansh.nyc/1SR) | Raleigh, NC | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
+| North Carolina's Electric Cooperatives | [Data Analyst Intern](https://go.vansh.nyc/1T6) | Raleigh, NC | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 
-Browse more roles in: [🔐 Security](../categories/security.md)
+Browse more roles in: [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)

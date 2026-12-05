@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-05",
-  "count": 12499,
+  "count": 12505,
   "internships": [
     {
       "schema_version": "1.0",
@@ -23077,6 +23077,58 @@
       "dates": {
         "posted": "2026-10-01",
         "discovered": "2026-10-26",
+        "last_verified": "2026-12-05"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "amazon-software-engineer-intern-2027-1e495a",
+      "company": {
+        "name": "Amazon",
+        "slug": "amazon"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1T7",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-05",
         "last_verified": "2026-12-05"
       },
       "status": "open",
@@ -135637,7 +135689,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -174120,7 +174172,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -174377,7 +174429,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -174429,7 +174481,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -174480,7 +174532,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -174531,7 +174583,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -174582,7 +174634,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -174634,7 +174686,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -223249,6 +223301,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "general-dynamics-information-technology-security-technical-intern-2027",
+      "company": {
+        "name": "General Dynamics Information Technology",
+        "slug": "general-dynamics-information-technology"
+      },
+      "role": "Security Technical Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/1Ta",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Windsor Mill",
+          "state": "MD",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": true,
+        "security_clearance_required": false,
+        "visa_sponsorship": "no"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-05",
+        "discovered": "2026-12-05",
+        "last_verified": "2026-12-05"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -272450,7 +272554,7 @@
         "discovered": "2026-11-24",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -321457,7 +321561,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "lazard-data-governance-intern-2027",
+      "id": "lazard-data-governance-intern-2027-ad2a0f",
       "company": {
         "name": "Lazard",
         "slug": "lazard"
@@ -321506,6 +321610,60 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lazard-data-governance-intern-2027",
+      "company": {
+        "name": "Lazard",
+        "slug": "lazard"
+      },
+      "role": "Data Governance Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1T8",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-05",
+        "discovered": "2026-12-05",
+        "last_verified": "2026-12-05"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -324795,7 +324953,7 @@
         "discovered": "2026-11-03",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -376262,7 +376420,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -379305,7 +379463,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -379357,7 +379515,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -379409,7 +379567,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -379771,7 +379929,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -379823,7 +379981,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -379926,7 +380084,7 @@
         "discovered": "2026-11-12",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -379978,7 +380136,7 @@
         "discovered": "2026-11-12",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -380134,7 +380292,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -380186,7 +380344,7 @@
         "discovered": "2026-11-09",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -392661,6 +392819,58 @@
       "role": "Cybersecurity Intern",
       "category": "security",
       "apply_url": "https://go.vansh.nyc/1SR",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Raleigh",
+          "state": "NC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-05",
+        "discovered": "2026-12-05",
+        "last_verified": "2026-12-05"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "north-carolina-s-electric-cooperatives-data-analyst-intern-2027",
+      "company": {
+        "name": "North Carolina's Electric Cooperatives",
+        "slug": "north-carolina-s-electric-cooperatives"
+      },
+      "role": "Data Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1T6",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -489506,7 +489716,7 @@
         "discovered": "2026-10-14",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -549429,7 +549639,7 @@
         "discovered": "2026-09-05",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -549480,7 +549690,7 @@
         "discovered": "2026-11-25",
         "last_verified": "2026-12-05"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -557345,6 +557555,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "tactile-medical-payer-relations-intern-2027",
+      "company": {
+        "name": "Tactile Medical",
+        "slug": "tactile-medical"
+      },
+      "role": "Payer Relations Intern",
+      "category": "software-engineering",
+      "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Minneapolis",
+          "state": "MN",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2026-12-05",
+        "last_verified": "2026-12-05"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -628219,6 +628481,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "university-corporation-for-atmospheric-research-nsf-unidata-student-intern-2027",
+      "company": {
+        "name": "University Corporation for Atmospheric Research",
+        "slug": "university-corporation-for-atmospheric-research"
+      },
+      "role": "NSF Unidata Student Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1T9",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boulder",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-05",
+        "discovered": "2026-12-05",
+        "last_verified": "2026-12-05"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {

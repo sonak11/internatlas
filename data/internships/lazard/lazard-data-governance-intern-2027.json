@@ -7,13 +7,14 @@
   },
   "role": "Data Governance Intern",
   "category": "software-engineering",
-  "apply_url": "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6894",
+  "apply_url": "https://go.vansh.nyc/1T8",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -41,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-04",
+    "posted": "2026-12-05",
     "discovered": "2026-12-05",
     "last_verified": "2026-12-05"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
