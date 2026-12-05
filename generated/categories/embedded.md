@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**379** tracked · **173** open now
+**381** tracked · **175** open now
 
 ## Current openings
 
@@ -142,6 +142,8 @@
 | [Solidigm](generated/companies/solidigm.md) | [Software Development & Firmware Engineering Intern](https://go.vansh.nyc/Mi) | Rancho Cordova, CA +2 | Onsite | 2026-09-05 | Rolling | 🟢 Open | ❔ |
 | [Solidigm](generated/companies/solidigm.md) | [Software Development & Firmware Engineering Intern - Multiple Teams](https://jobs.smartrecruiters.com/Solidigm/744000147613629) | Rancho Cordova, CA +2 | Onsite | 2026-09-05 | Rolling | 🟢 Open | ❔ |
 | [stealth-startup-community](generated/companies/stealth-startup-community.md) | [Embedded Firmware and Controls Engineer Intern](https://go.vansh.nyc/X4) | Austin, TX | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
+| [Tactile Medical](generated/companies/tactile-medical.md) | [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Minneapolis, MN | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| [Tactile Medical](generated/companies/tactile-medical.md) | [Digital Firmware Engineer Intern](https://go.vansh.nyc/1SK) | Minneapolis, MN | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [TASI Measurement](generated/companies/tasi-measurement.md) | [Embedded Engineer Intern](https://go.vansh.nyc/1Fr) | Kent, WA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Terranova](generated/companies/terranova.md) | [Embedded Systems Intern](https://jobs.ashbyhq.com/terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da/application?embed=true) | Berkeley, CA | Onsite | 2026-07-21 | Rolling | 🟢 Open | ❔ |
 | [Terranova](generated/companies/terranova.md) | [Embedded Systems Intern](https://go.vansh.nyc/1lu) | Berkeley, CA | Onsite | 2026-09-26 | Rolling | 🟢 Open | ❔ |
@@ -450,6 +452,7 @@
 - Shure (2)
 - SK hynix (2)
 - Solidigm (2)
+- Tactile Medical (2)
 - Terranova (2)
 - Verkada (2)
 - Vermeer (2)

@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | RaceTrac | [Compliance Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Compliance-Intern_R10021169) | Atlanta, GA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| RaceTrac | [Data Governance Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Governance-Intern_R10021042) | Atlanta, GA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | RaceTrac | [Data Science Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Data-Science-Intern_R10021041-1) | Atlanta, GA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | RaceTrac | [Data Science Intern](https://go.vansh.nyc/1NW) | Atlanta, GA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | RaceTrac | [Enterprise Analytics Intern](https://racetrac.wd5.myworkdayjobs.com/ssc/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Enterprise-Analytics-Intern_R10021040) | Atlanta, GA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "cibc-payments-associate-intern-master-s-student-alternate-solutio-2027",
+  "company": {
+    "name": "CIBC",
+    "slug": "cibc"
+  },
+  "role": "Payments Associate Intern - Master’s Student - Alternate Solutions Group",
+  "category": "software-engineering",
+  "apply_url": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Payments--Alternate-Solutions-Group--Summer-2027-Associate_2619549",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Toronto",
+      "country": "ON"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-04",
+    "discovered": "2026-12-05",
+    "last_verified": "2026-12-05"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

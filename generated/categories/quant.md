@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📈 Quant Internships
 
-**415** tracked · **199** open now
+**417** tracked · **201** open now
 
 ## Current openings
 
@@ -183,6 +183,8 @@
 | [Sygaldry Technologies](generated/companies/sygaldry-technologies.md) | [Quantum Hardware Intern](https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true) | Ann Arbor, MI | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Talos](generated/companies/talos.md) | [Quantitative Analyst Intern](https://jobs.ashbyhq.com/Talos-Trading/d6d0c99a-f281-4efe-89c4-026f7f5edc2b/application?embed=true) | NYC | Onsite | 2026-09-08 | Rolling | 🟢 Open | ❔ |
 | [Talos](generated/companies/talos.md) | [Software Engineer Intern - Trading](https://jobs.ashbyhq.com/Talos-Trading/42cad756-c312-4142-a9b7-18ed76f61c5d/application?embed=true) | London | Onsite | 2026-09-16 | Rolling | 🟢 Open | ❔ |
+| [Teza Technologies](generated/companies/teza-technologies.md) | [Quantitative Research Intern](https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true) | London +2 | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| [Teza Technologies](generated/companies/teza-technologies.md) | [Quantitative Research Intern](https://go.vansh.nyc/1SW) | Austin, TX | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [Tower Research](generated/companies/tower-research.md) | [Quantitative Developer Intern](https://go.vansh.nyc/38) | Chicago, IL +1 | Onsite | 2026-07-07 | Rolling | 🟢 Open | ❔ |
 | [Tower Research Capital](generated/companies/tower-research-capital.md) | [Quantitative Developer Intern](https://www.tower-research.com/open-positions/?gh_jid=8044334) | Chicago, IL +1 | Onsite | 2026-07-05 | Rolling | 🟢 Open | ❔ |
 | [Tower Research Capital](generated/companies/tower-research-capital.md) | [Quantitative Research Intern - Central Execution Research](https://www.tower-research.com/open-positions/?gh_jid=8113986) | London | Onsite | 2026-08-12 | Rolling | 🟢 Open | ❔ |
@@ -475,6 +477,7 @@
 - Qube Research & Technologies (2)
 - Susquehanna International Group (2)
 - Talos (2)
+- Teza Technologies (2)
 - TransMarket Group (2)
 - Voloridge (2)
 - Xantium (2)

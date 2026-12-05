@@ -1,19 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "tiktok-product-operations-intern-2027-f56d5f",
+  "id": "tesla-service-engineer-intern-product-support-engineer-service-eng-2027",
   "company": {
-    "name": "TikTok",
-    "slug": "tiktok"
+    "name": "Tesla",
+    "slug": "tesla"
   },
-  "role": "Product Operations Intern",
+  "role": "Service Engineer Intern - Product Support Engineer - Service Engineering",
   "category": "software-engineering",
-  "apply_url": "https://lifeattiktok.com/search/7704784971953916213",
+  "apply_url": "https://www.tesla.com/careers/search/job/292179",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "state": "LA",
+      "city": "Palo Alto",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -24,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -41,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-07",
-    "discovered": "2026-11-10",
-    "last_verified": "2026-12-04"
+    "posted": "2026-12-04",
+    "discovered": "2026-12-05",
+    "last_verified": "2026-12-05"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

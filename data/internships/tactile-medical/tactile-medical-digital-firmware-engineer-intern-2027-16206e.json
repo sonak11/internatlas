@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "tactile-medical-digital-firmware-engineer-intern-2027-16206e",
+  "company": {
+    "name": "Tactile Medical",
+    "slug": "tactile-medical"
+  },
+  "role": "Digital Firmware Engineer Intern",
+  "category": "embedded",
+  "apply_url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Minneapolis",
+      "state": "MN",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-04",
+    "discovered": "2026-12-05",
+    "last_verified": "2026-12-05"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

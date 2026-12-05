@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "rescale-agentic-ai-solutions-intern-2027-f05c19",
+  "company": {
+    "name": "Rescale",
+    "slug": "rescale"
+  },
+  "role": "Agentic AI Solutions Intern",
+  "category": "ai",
+  "apply_url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true",
+  "season": "spring",
+  "year": 2027,
+  "work_mode": "remote",
+  "locations": [],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-04",
+    "discovered": "2026-12-05",
+    "last_verified": "2026-12-05"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}
