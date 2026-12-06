@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "synopsys-technical-engineering-intern-2027-82bdef",
+  "id": "frost-security-analyst-intern-2027",
   "company": {
-    "name": "Synopsys",
-    "slug": "synopsys"
+    "name": "Frost",
+    "slug": "frost"
   },
-  "role": "Technical Engineering Intern",
-  "category": "software-engineering",
-  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19923",
+  "role": "Security Analyst Intern",
+  "category": "security",
+  "apply_url": "https://go.vansh.nyc/1Ts",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Sunnyvale",
-      "state": "CA",
+      "city": "San Antonio",
+      "state": "TX",
       "country": "USA"
     }
   ],
@@ -25,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-03",
-    "discovered": "2026-12-04",
+    "posted": "2026-12-06",
+    "discovered": "2026-12-06",
     "last_verified": "2026-12-06"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

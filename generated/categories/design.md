@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🎨 Design Internships
 
-**303** tracked · **139** open now
+**306** tracked · **142** open now
 
 ## Current openings
 
@@ -120,6 +120,9 @@
 | [SK hynix](generated/companies/sk-hynix.md) | [ECC Design Engineering Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | San Jose, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [SK hynix memory solutions America Inc.](generated/companies/sk-hynix-memory-solutions-america-inc.md) | [ECC Design Engineering Intern](https://go.vansh.nyc/1PL) | San Jose, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [Skydio](generated/companies/skydio.md) | [Product Design Engineer Intern](https://go.vansh.nyc/BB) | San Mateo, CA | Onsite | 2026-10-25 | Rolling | 🟢 Open | ❔ |
+| [Skyworks](generated/companies/skyworks.md) | [Analog Design Intern](https://careers.skyworksinc.com/job/Austin-Analog-Design-Intern-TX-78702/1420551800/?ats=successfactors) | USA | Onsite | 2026-08-18 | Rolling | 🟢 Open | ❔ |
+| [Skyworks](generated/companies/skyworks.md) | [Radio Frequency Module Design Intern](https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Summer-Intern-IA-52411/1427591700/?ats=successfactors) | Cedar Rapids, IA | Onsite | 2026-09-08 | Rolling | 🟢 Open | ❔ |
+| [Skyworks](generated/companies/skyworks.md) | [Timing Analog Mixed Signal Design Intern](https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors) | USA | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Stripe](generated/companies/stripe.md) | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332683) | Toronto | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [Stripe](generated/companies/stripe.md) | [Product Design Intern](https://stripe.com/jobs/search?gh_jid=8332681) | San Francisco | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [Systems Planning and Analysis](generated/companies/systems-planning-and-analysis.md) | [UI/UX Software Intern](https://go.vansh.nyc/1xp) | Alexandria, VA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -337,6 +340,7 @@
 - Lightmatter (3)
 - Neuralink (3)
 - Ralliant (3)
+- Skyworks (3)
 - Tenstorrent (3)
 - Texas Instruments (3)
 - Zoox (3)

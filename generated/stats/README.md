@@ -33,23 +33,25 @@ _Generated 2026-12-06_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7202 | `██████████████` |
-| ai | 1177 | `██` |
-| machine-learning | 585 | `█` |
+| software-engineering | 7209 | `██████████████` |
+| ai | 1178 | `██` |
+| machine-learning | 586 | `█` |
 | data-science | 509 | `█` |
 | quant | 418 | `█` |
 | hardware | 406 | `█` |
 | embedded | 381 | `█` |
-| product | 352 | `█` |
+| product | 354 | `█` |
 | research | 352 | `█` |
-| security | 337 | `█` |
-| design | 303 | `█` |
+| security | 339 | `█` |
+| design | 306 | `█` |
 | data-engineering | 275 | `█` |
 | cloud | 224 | `█` |
 
 ## Newest listings
 
+- 2026-12-06 — **Frost**: [Security Analyst Intern](https://go.vansh.nyc/1Ts)
 - 2026-12-06 — **Keyrock**: [DeFi Quantitative Research Intern - Digital Assets Market Making](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true)
+- 2026-12-06 — **RGA Reinsurance Company**: [Global Technology Intern](https://go.vansh.nyc/1Tr)
 - 2026-12-05 — **CCC Intelligent Solutions**: [Security Intern](https://go.vansh.nyc/1Tk)
 - 2026-12-05 — **General Dynamics Information Technology**: [Security Technical Intern](https://go.vansh.nyc/1Ta)
 - 2026-12-05 — **KLA**: [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)
@@ -67,8 +69,6 @@ _Generated 2026-12-06_
 - 2026-12-05 — **University Corporation for Atmospheric Research**: [NSF Unidata Student Intern](https://go.vansh.nyc/1T9)
 - 2026-12-05 — **US Foods**: [Application Developer Intern](https://go.vansh.nyc/1Tj)
 - 2026-12-04 — **Abbott**: [Commercial Excellence Intern - Ani](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174)
-- 2026-12-04 — **Advanced Energy**: [Firmware Engineer Intern](https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1455962400/?ats=successfactors)
-- 2026-12-04 — **Air Combat Effectiveness Consulting Group**: [AI Application Developer Intern](https://go.vansh.nyc/1T5)
 
 ## Recently closed
 
@@ -174,7 +174,6 @@ _Generated 2026-12-06_
 - Belvedere Trading — Quantitative Trading Intern - Summer 2027
 - Belvedere Trading — Quantitative Trading Intern - Winter Quarter 2027
 - Best Egg — Software Engineering Intern
-- Biohub — AI Research Scientist Intern
 - Bissell — AI & Automation Intern
 - Bissell — AI & Automation Intern
 - BlackRock — Quantitative Master’s Internship - Technology - Analytics & Modeling
@@ -513,6 +512,7 @@ _Generated 2026-12-06_
 - iA — Industrial Engineer Intern
 - ibotta — Software Engineer Intern
 - ICF International — Cloud Engineer Intern, AWS/Azure
+- Idaho National Laboratory — Digital Engineering Intern
 - Idaho National Laboratory — Electric Vehicle Charging Data Analysis Intern
 - Idaho National Laboratory — Infrastructure Data Integration & Risk-Informed Maintenance Pilot Intern
 - Idaho National Laboratory — PSION Development Intern
@@ -609,6 +609,7 @@ _Generated 2026-12-06_
 - Kyndryl — Marketing Intern - Marketing Analysis
 - L3Harris Technologies — Data Architect Intern
 - L3Harris Technologies — Embedded Software Engineering Intern
+- LabCorp — Financial Analytics & Technology Intern - Financial Analytics Team
 - LabCorp — People Analytics Intern
 - Lazard — Quantitative Research Intern
 - Lean TECHniques — Software Engineer Intern
@@ -1176,7 +1177,6 @@ _Generated 2026-12-06_
 - Toshiba Global Commerce Solutions — AI Data Science & Business Analytics Intern
 - Tower Research Capital — Quantitative Trader/Researcher Intern
 - Toyota — Data Science Intern, TFS
-- Toyota Research Institute — Human Interactive Driving Research Intern - Perception for Driving at the Limits
 - Trace3 — Data and Analytics Engineer Intern
 - TravisMathew — Product Development Intern
 - TRC Companies — Software Engineer Intern
@@ -1188,6 +1188,7 @@ _Generated 2026-12-06_
 - Trimble — Software Engineer Intern
 - Trimble — Software Engineer Intern
 - TTP — Electronic Engineer Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uber Freight — Software Engineer Intern
 - Uber Freight — Software Engineer Intern - Summer 2027
 - Uhaul — Data Analyst Intern
@@ -1210,6 +1211,7 @@ _Generated 2026-12-06_
 - Verisk — Data Science/AI Intern
 - Verisk — Integration Analyst Intern
 - Verisk — Software Engineer Intern
+- Verizon Communications — Marketing Technology Engineering Intern
 - Verkada — Sales Development Representative, Internship
 - Verkada — Technical Support Engineering Intern - Summer 2027
 - Vermeer — Software Engineer Intern - IT
@@ -1227,6 +1229,7 @@ _Generated 2026-12-06_
 - Visa — Software Engineer Intern
 - Vizient — Summer Intern - Digital Collaboration & Data Insights
 - Walleye Capital — Equity Volatility Quant Researcher Intern
+- Walmart — Software Engineer 2 Intern
 - Waste Management — Data Science Intern
 - Waymo — 2027 Summer Intern, MS/PhD, ML Systems & Behavior Discovery
 - Waymo — 2027 Summer Intern, MS/PhD, Perception, Robotics
