@@ -365,7 +365,7 @@
 | [CALSTART](../companies/calstart.md) | 0/3 | research, software-engineering |
 | [CARIAD](../companies/cariad.md) | 2/3 | cloud, software-engineering |
 | [CAS](../companies/cas.md) | 12/15 | cloud, machine-learning, product, software-engineering |
-| [CCC Intelligent Solutions](../companies/ccc-intelligent-solutions.md) | 0/4 | ai, data-science |
+| [CCC Intelligent Solutions](../companies/ccc-intelligent-solutions.md) | 1/5 | ai, data-science, security |
 | [CCLIM - Quantitative Equity](../companies/cclim-quantitative-equity.md) | 1/1 | quant |
 | [CDM Smith](../companies/cdm-smith.md) | 0/1 | software-engineering |
 | [CFS Energy](../companies/cfs-energy.md) | 0/2 | software-engineering |
@@ -558,7 +558,7 @@
 | [Covestro](../companies/covestro.md) | 0/2 | software-engineering |
 | [Cowboy Space](../companies/cowboy-space.md) | 1/1 | software-engineering |
 | [Cox](../companies/cox.md) | 0/11 | ai, data-science, product, software-engineering |
-| [Crane Co.](../companies/crane-co.md) | 2/2 | software-engineering |
+| [Crane Co.](../companies/crane-co.md) | 3/3 | software-engineering |
 | [Create Music Group](../companies/create-music-group.md) | 0/1 | research |
 | [Creatify Lab](../companies/creatify-lab.md) | 1/1 | software-engineering |
 | [Creative Artists Agency](../companies/creative-artists-agency.md) | 1/2 | software-engineering |
@@ -657,7 +657,7 @@
 | [Dow Chemical Company](../companies/dow-chemical-company.md) | 0/1 | data-engineering |
 | [Dow Jones](../companies/dow-jones.md) | 0/16 | data-science, research, software-engineering |
 | [DraftKings](../companies/draftkings.md) | 5/11 | data-engineering, data-science, software-engineering |
-| [Draper](../companies/draper.md) | 10/17 | cloud, embedded, hardware, security, software-engineering |
+| [Draper](../companies/draper.md) | 11/18 | cloud, embedded, hardware, security, software-engineering |
 | [DreamWorks Animation](../companies/dreamworks-animation.md) | 0/11 | data-science, machine-learning, product, software-engineering |
 | [DriveTime](../companies/drivetime.md) | 6/9 | data-science, software-engineering |
 | [DriveWealth](../companies/drivewealth.md) | 1/10 | ai |
@@ -1162,7 +1162,7 @@
 | [KBR Wyle Services](../companies/kbr-wyle-services.md) | 4/4 | software-engineering |
 | [KION Group](../companies/kion-group.md) | 0/1 | software-engineering |
 | [KKR](../companies/kkr.md) | 0/2 | data-science, quant |
-| [KLA](../companies/kla.md) | 12/21 | ai, embedded, machine-learning, research, software-engineering |
+| [KLA](../companies/kla.md) | 14/23 | ai, embedded, machine-learning, research, software-engineering |
 | [KLA Corporation](../companies/kla-corporation.md) | 1/4 | research, software-engineering |
 | [KOSTAL Group](../companies/kostal-group.md) | 1/1 | software-engineering |
 | [KPMG](../companies/kpmg.md) | 1/4 | ai, software-engineering |
@@ -1177,7 +1177,7 @@
 | [Kepler Communications](../companies/kepler-communications.md) | 0/3 | embedded, hardware, software-engineering |
 | [Ketjen](../companies/ketjen.md) | 1/1 | data-science |
 | [KeyBank](../companies/keybank.md) | 1/5 | quant, software-engineering |
-| [Keyrock](../companies/keyrock.md) | 4/4 | quant |
+| [Keyrock](../companies/keyrock.md) | 5/5 | quant |
 | [Keysight Technologies](../companies/keysight-technologies.md) | 24/37 | ai, cloud, data-science, embedded, hardware, machine-learning, software-engineering |
 | [Khan Academy](../companies/khan-academy.md) | 0/1 | software-engineering |
 | [Kiewit](../companies/kiewit.md) | 4/4 | machine-learning, security |
@@ -1568,7 +1568,7 @@
 | [ParetoHealth](../companies/paretohealth.md) | 0/4 | product, software-engineering |
 | [Park National Bank](../companies/park-national-bank.md) | 1/1 | data-science |
 | [Parkdepot](../companies/parkdepot.md) | 1/1 | software-engineering |
-| [Parsons](../companies/parsons.md) | 3/12 | data-science, embedded, machine-learning, software-engineering |
+| [Parsons](../companies/parsons.md) | 5/14 | data-science, embedded, machine-learning, software-engineering |
 | [Parspec](../companies/parspec.md) | 1/1 | ai |
 | [Pason & IWS Career](../companies/pason-iws-career.md) | 1/1 | software-engineering |
 | [Pason Systems](../companies/pason-systems.md) | 1/1 | software-engineering |
@@ -1719,7 +1719,7 @@
 | [Range](../companies/range.md) | 1/1 | software-engineering |
 | [RapDev](../companies/rapdev.md) | 0/1 | software-engineering |
 | [Raptor Maps](../companies/raptor-maps.md) | 0/1 | software-engineering |
-| [Raymond James Financial](../companies/raymond-james-financial.md) | 1/3 | software-engineering |
+| [Raymond James Financial](../companies/raymond-james-financial.md) | 0/3 | software-engineering |
 | [Raytheon](../companies/raytheon.md) | 0/1 | software-engineering |
 | [Reach Labs](../companies/reach-labs.md) | 0/1 | hardware |
 | [Ready to?](../companies/ready-to.md) | 2/2 | software-engineering |
@@ -2190,7 +2190,7 @@
 | [UMB](../companies/umb.md) | 2/3 | ai, quant, software-engineering |
 | [URBN](../companies/urbn.md) | 0/2 | data-science, software-engineering |
 | [US Acute Care Solutions](../companies/us-acute-care-solutions.md) | 0/1 | software-engineering |
-| [US Foods](../companies/us-foods.md) | 1/1 | software-engineering |
+| [US Foods](../companies/us-foods.md) | 2/2 | software-engineering |
 | [US Internships Public Careers Site](../companies/us-internships-public-careers-site.md) | 0/8 | machine-learning, software-engineering |
 | [USAA](../companies/usaa.md) | 0/12 | data-science, machine-learning, product, quant, software-engineering |
 | [USAFacts](../companies/usafacts.md) | 2/2 | ai, research |
