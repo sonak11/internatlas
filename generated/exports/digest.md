@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-06
 
-## 🆕 New this week (653)
+## 🆕 New this week (655)
 
 - **7-Eleven** — [Customer Insights Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Customer-Insights-Intern_R26_6025) · software-engineering · —
 - **AQR Capital Management** — [Arbitrage Micro-Intern](https://go.vansh.nyc/1OU) · software-engineering · —
@@ -98,6 +98,7 @@
 - **Cambridge Associates** — [Data Science & AI Engineer Intern](https://cambridgeassociates.wd5.myworkdayjobs.com/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493) · ai · —
 - **Canadian Tire** — [Business Analyst Student Intern - Months](https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Business-Analyst-Student--12-Months----Winter-2027_JR168743) · software-engineering · —
 - **Capcom** — [Data Science & Business Analytics Intern](https://go.vansh.nyc/1Sh) · data-science · —
+- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx) · ai · —
 - **Capula** — [Trading and Research Intern](https://go.vansh.nyc/1S9) · quant · —
 - **CareBridge** — [Engineering Graduate Intern](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Graduate-Intern---Summer-2027_JR209082-2) · software-engineering · —
 - **CareBridge** — [Engineering Intern](https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2) · software-engineering · —
@@ -504,6 +505,7 @@
 - **Spotify** — [Research Scientist Intern - Content Platform](https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply) · research · —
 - **Spotify** — [Research Scientist Intern - Personalization](https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304/apply) · research · —
 - **Spotify** — [Research Scientist Intern - Personalization](https://jobs.lever.co/spotify/47c5651e-c37c-4bcd-bee5-2a1e701b0c94/apply) · research · —
+- **Squarepoint Capital** — [Software Developer Intern](https://go.vansh.nyc/1Tw) · software-engineering · —
 - **Stand Insurance** — [Applied Science Software Engineer Intern](https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true) · software-engineering · —
 - **Stand Insurance** — [Applied Science Software Engineering Intern](https://go.vansh.nyc/1MG) · software-engineering · —
 - **Staples** — [Print & Marketing Services Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) · software-engineering · —

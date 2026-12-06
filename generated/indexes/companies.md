@@ -404,7 +404,7 @@
 | [CapTech Consulting](../companies/captech-consulting.md) | 0/4 | data-engineering, software-engineering |
 | [Capacity](../companies/capacity.md) | 0/1 | software-engineering |
 | [Capcom](../companies/capcom.md) | 1/1 | data-science |
-| [Capital Blue Cross](../companies/capital-blue-cross.md) | 4/4 | ai, data-engineering, security, software-engineering |
+| [Capital Blue Cross](../companies/capital-blue-cross.md) | 5/5 | ai, data-engineering, security, software-engineering |
 | [Capital Group](../companies/capital-group.md) | 0/2 | software-engineering |
 | [Capital One](../companies/capital-one.md) | 5/21 | ai, data-engineering, data-science, research, security, software-engineering |
 | [Capital Power](../companies/capital-power.md) | 2/4 | data-science, software-engineering |
@@ -1938,7 +1938,7 @@
 | [Skyband Systems](../companies/skyband-systems.md) | 3/5 | hardware, software-engineering |
 | [Skydio](../companies/skydio.md) | 26/36 | cloud, design, embedded, hardware, machine-learning, product, software-engineering |
 | [Skyward](../companies/skyward.md) | 0/1 | software-engineering |
-| [Skyworks](../companies/skyworks.md) | 7/7 | ai, design, machine-learning, software-engineering |
+| [Skyworks](../companies/skyworks.md) | 8/8 | ai, design, machine-learning, software-engineering |
 | [Smartly.io](../companies/smartly-io.md) | 0/2 | software-engineering |
 | [Smarty](../companies/smarty.md) | 0/2 | product, software-engineering |
 | [Smith+Nephew](../companies/smith-nephew.md) | 0/8 | ai, embedded, software-engineering |
@@ -1977,7 +1977,7 @@
 | [Spotify](../companies/spotify.md) | 4/4 | research |
 | [SpreeAI](../companies/spreeai.md) | 0/4 | machine-learning, software-engineering |
 | [Springs Window Fashions](../companies/springs-window-fashions.md) | 5/13 | ai, product, software-engineering |
-| [Squarepoint Capital](../companies/squarepoint-capital.md) | 3/3 | quant, software-engineering |
+| [Squarepoint Capital](../companies/squarepoint-capital.md) | 4/4 | quant, software-engineering |
 | [StackAV](../companies/stackav.md) | 1/1 | research |
 | [StackAdapt](../companies/stackadapt.md) | 0/3 | machine-learning, software-engineering |
 | [Stand Insurance](../companies/stand-insurance.md) | 2/3 | software-engineering |
@@ -2063,7 +2063,7 @@
 | [TSC](../companies/tsc.md) | 0/1 | software-engineering |
 | [TTM Technologies](../companies/ttm-technologies.md) | 4/4 | software-engineering |
 | [TTP](../companies/ttp.md) | 1/2 | software-engineering |
-| [TWG Global](../companies/twg-global.md) | 4/4 | ai, data-science |
+| [TWG Global](../companies/twg-global.md) | 1/4 | ai, data-science |
 | [Tacit](../companies/tacit.md) | 1/3 | data-science, hardware, software-engineering |
 | [Tactile Medical](../companies/tactile-medical.md) | 6/6 | embedded, software-engineering |
 | [Talos](../companies/talos.md) | 6/6 | quant, software-engineering |

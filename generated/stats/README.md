@@ -33,8 +33,8 @@ _Generated 2026-12-06_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7209 | `██████████████` |
-| ai | 1178 | `██` |
+| software-engineering | 7211 | `██████████████` |
+| ai | 1179 | `██` |
 | machine-learning | 586 | `█` |
 | data-science | 509 | `█` |
 | quant | 418 | `█` |
@@ -49,9 +49,11 @@ _Generated 2026-12-06_
 
 ## Newest listings
 
+- 2026-12-06 — **Capital Blue Cross**: [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)
 - 2026-12-06 — **Frost**: [Security Analyst Intern](https://go.vansh.nyc/1Ts)
 - 2026-12-06 — **Keyrock**: [DeFi Quantitative Research Intern - Digital Assets Market Making](https://jobs.ashbyhq.com/keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1/application?embed=true)
 - 2026-12-06 — **RGA Reinsurance Company**: [Global Technology Intern](https://go.vansh.nyc/1Tr)
+- 2026-12-06 — **Squarepoint Capital**: [Software Developer Intern](https://go.vansh.nyc/1Tw)
 - 2026-12-05 — **CCC Intelligent Solutions**: [Security Intern](https://go.vansh.nyc/1Tk)
 - 2026-12-05 — **General Dynamics Information Technology**: [Security Technical Intern](https://go.vansh.nyc/1Ta)
 - 2026-12-05 — **KLA**: [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)
@@ -67,8 +69,6 @@ _Generated 2026-12-06_
 - 2026-12-05 — **TerraPower**: [Operations Technical Data Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009)
 - 2026-12-05 — **The Home Depot**: [AI Machine Learning Developer Intern](https://go.vansh.nyc/1Td)
 - 2026-12-05 — **University Corporation for Atmospheric Research**: [NSF Unidata Student Intern](https://go.vansh.nyc/1T9)
-- 2026-12-05 — **US Foods**: [Application Developer Intern](https://go.vansh.nyc/1Tj)
-- 2026-12-04 — **Abbott**: [Commercial Excellence Intern - Ani](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174)
 
 ## Recently closed
 
@@ -1188,6 +1188,9 @@ _Generated 2026-12-06_
 - Trimble — Software Engineer Intern
 - Trimble — Software Engineer Intern
 - TTP — Electronic Engineer Intern
+- TWG Global — AI Engineer Intern - Summer 2027
+- TWG Global — Data Science Intern - MAQR
+- TWG Global — Data Science Intern - SOLT
 - Tyler Technologies — Software Development Intern - Summer 2027
 - Uber Freight — Software Engineer Intern
 - Uber Freight — Software Engineer Intern - Summer 2027
