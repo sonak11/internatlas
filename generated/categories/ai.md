@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1179** tracked · **527** open now
+**1180** tracked · **528** open now
 
 ## Current openings
 
@@ -398,6 +398,7 @@
 | [Schnucks](generated/companies/schnucks.md) | [Data Science Generative AI Intern](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971) | St. Louis, MO +3 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Scout AI](generated/companies/scout-ai.md) | [AI Engineer Intern - Fury Team](https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99/application?embed=true) | Sunnyvale, CA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Scout AI](generated/companies/scout-ai.md) | [AI Engineer Intern, Fury Team](https://go.vansh.nyc/hV) | Sunnyvale, CA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
+| [SemiAnalysis](generated/companies/semianalysis.md) | [AI Tokenomics Intern](https://go.vansh.nyc/1TB) | San Francisco, CA | Onsite | 2026-12-06 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI & Distribution Analytics Intern](https://go.vansh.nyc/11Q) | USA | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI Automation Intern, WMS & DC Systems](https://go.vansh.nyc/11M) | USA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI Platform Infrastructure Intern, Technology](https://go.vansh.nyc/11N) | USA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
@@ -1513,6 +1514,7 @@
 - SambaNova (1)
 - Samsung (1)
 - Schnucks (1)
+- SemiAnalysis (1)
 - Sharp Electronics (1)
 - SimIS (1)
 - Skyworks (1)
