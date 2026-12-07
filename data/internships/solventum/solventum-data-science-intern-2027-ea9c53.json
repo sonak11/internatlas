@@ -1,24 +1,21 @@
 {
   "schema_version": "1.0",
-  "id": "workday-machine-learning-engineer-intern-2027-48b60d",
+  "id": "solventum-data-science-intern-2027-ea9c53",
   "company": {
-    "name": "Workday",
-    "slug": "workday"
+    "name": "Solventum",
+    "slug": "solventum"
   },
-  "role": "Machine Learning Engineer Intern",
-  "category": "machine-learning",
-  "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
-  "season": "winter",
+  "role": "Data Science Intern",
+  "category": "data-science",
+  "apply_url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Toronto",
-      "country": "ON"
-    },
-    {
-      "city": "Vancouver",
-      "country": "BC"
+      "city": "Eagan",
+      "state": "MN",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -45,11 +42,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-09",
-    "discovered": "2026-10-26",
-    "last_verified": "2026-11-18"
+    "posted": "2026-12-06",
+    "discovered": "2026-12-07",
+    "last_verified": "2026-12-07"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

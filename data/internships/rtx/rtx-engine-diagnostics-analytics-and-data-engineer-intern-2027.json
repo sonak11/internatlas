@@ -1,19 +1,24 @@
 {
   "schema_version": "1.0",
-  "id": "lseg-finance-engineer-intern-2027-e55607",
+  "id": "rtx-engine-diagnostics-analytics-and-data-engineer-intern-2027",
   "company": {
-    "name": "LSEG",
-    "slug": "lseg"
+    "name": "RTX",
+    "slug": "rtx"
   },
-  "role": "Finance Engineer Intern",
-  "category": "software-engineering",
-  "apply_url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/New-York-City-United-States/Intern---Finance-Engineer_R0124268",
+  "role": "Engine Diagnostics Analytics and Data Engineer Intern",
+  "category": "data-engineering",
+  "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "Connecticut",
+      "country": "USA"
+    },
+    {
+      "city": "East Hartford",
+      "state": "CT",
       "country": "USA"
     }
   ],
@@ -39,8 +44,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-14",
-    "discovered": "2026-10-14",
+    "posted": "2026-12-06",
+    "discovered": "2026-12-07",
     "last_verified": "2026-12-07"
   },
   "status": "open",

@@ -5,16 +5,24 @@
     "name": "Microsoft",
     "slug": "microsoft"
   },
-  "role": "Software Engineer Intern, CoreAI",
+  "role": "Software Engineer Intern - CoreAI",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/19t",
+  "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
+      "city": "SF",
+      "country": "USA"
+    },
+    {
       "city": "Redmond",
       "state": "WA",
+      "country": "USA"
+    },
+    {
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -42,13 +50,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-02",
+    "posted": "2026-12-07",
     "discovered": "2026-08-03",
     "last_verified": "2026-12-07"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

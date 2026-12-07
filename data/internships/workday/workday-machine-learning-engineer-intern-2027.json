@@ -7,15 +7,18 @@
   },
   "role": "Machine Learning Engineer Intern",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/Gs",
-  "season": "summer",
+  "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
+  "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Pleasanton",
-      "state": "CA",
-      "country": "USA"
+      "city": "Toronto",
+      "country": "ON"
+    },
+    {
+      "city": "Vancouver",
+      "country": "BC"
     }
   ],
   "compensation": {
@@ -44,11 +47,11 @@
   "dates": {
     "posted": "2026-10-09",
     "discovered": "2026-10-10",
-    "last_verified": "2026-11-23"
+    "last_verified": "2026-12-07"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

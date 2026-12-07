@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "advance-auto-parts-data-science-intern-2027-b0b669",
+  "id": "rtx-statistics-data-analytics-intern-2027",
   "company": {
-    "name": "Advance Auto Parts",
-    "slug": "advance-auto-parts"
+    "name": "RTX",
+    "slug": "rtx"
   },
-  "role": "Data Science Intern",
-  "category": "data-science",
-  "apply_url": "https://go.vansh.nyc/1Gi",
+  "role": "Statistics & Data Analytics Intern",
+  "category": "software-engineering",
+  "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Raleigh",
-      "state": "NC",
+      "city": "East Hartford",
+      "state": "CT",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-21",
-    "discovered": "2026-11-22",
+    "posted": "2026-12-06",
+    "discovered": "2026-12-07",
     "last_verified": "2026-12-07"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

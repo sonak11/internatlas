@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-07",
-  "count": 12549,
+  "count": 12556,
   "internships": [
     {
       "schema_version": "1.0",
@@ -7315,58 +7315,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "advance-auto-parts-data-science-intern-2027-b0b669",
-      "company": {
-        "name": "Advance Auto Parts",
-        "slug": "advance-auto-parts"
-      },
-      "role": "Data Science Intern",
-      "category": "data-science",
-      "apply_url": "https://go.vansh.nyc/1Gi",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Raleigh",
-          "state": "NC",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-11-21",
-        "discovered": "2026-11-22",
-        "last_verified": "2026-12-07"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "advance-auto-parts-data-science-intern-2027",
       "company": {
         "name": "Advance Auto Parts",
@@ -7374,7 +7322,7 @@
       },
       "role": "Data Science Intern",
       "category": "data-science",
-      "apply_url": "https://advanceauto.wd5.myworkdayjobs.com/advanceexternalcareers/job/Raleigh-NC/Data-Science-Intern_R-0620261-1",
+      "apply_url": "https://go.vansh.nyc/1Gi",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -7409,14 +7357,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-20",
+        "posted": "2026-11-21",
         "discovered": "2026-11-21",
         "last_verified": "2026-12-07"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -45383,7 +45331,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -61344,7 +61292,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -80998,6 +80946,57 @@
       "role": "Data Analyst Intern",
       "category": "software-engineering",
       "apply_url": "https://go.vansh.nyc/1TI",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Calgary",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-05",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "black-diamond-group-software-engineer-intern-2027",
+      "company": {
+        "name": "Black Diamond Group",
+        "slug": "black-diamond-group"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1TN",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -112726,7 +112725,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -123751,7 +123750,7 @@
         "discovered": "2026-09-19",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -128348,7 +128347,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -128400,7 +128399,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -128450,7 +128449,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -141198,6 +141197,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "clyde-companies-enterprise-business-solutions-intern-2027",
+      "company": {
+        "name": "Clyde Companies",
+        "slug": "clyde-companies"
+      },
+      "role": "Enterprise Business Solutions Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1TM",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Lindon",
+          "state": "UT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "clyde-companies-finance-intern-2026",
       "company": {
         "name": "Clyde Companies",
@@ -141344,6 +141395,58 @@
       "dates": {
         "posted": "2026-12-01",
         "discovered": "2026-12-02",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "cme-group-data-analytics-intern-2027-8a4632",
+      "company": {
+        "name": "CME Group",
+        "slug": "cme-group"
+      },
+      "role": "Data & Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1TO",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "no"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-07",
         "last_verified": "2026-12-07"
       },
       "status": "open",
@@ -222092,7 +222195,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -264400,6 +264503,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "honeywell-aerospace-embedded-software-engineer-intern-2027",
+      "company": {
+        "name": "Honeywell Aerospace",
+        "slug": "honeywell-aerospace"
+      },
+      "role": "Embedded Software Engineer Intern",
+      "category": "embedded",
+      "apply_url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/99122790",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Tewkesbury",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "honeywell-aerospace-information-systems-data-science-intern-2027",
       "company": {
         "name": "Honeywell Aerospace",
@@ -277214,7 +277368,7 @@
         "discovered": "2026-07-17",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -277534,7 +277688,7 @@
         "discovered": "2026-07-31",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -279157,9 +279311,9 @@
       "dates": {
         "posted": "2026-09-03",
         "discovered": "2026-09-07",
-        "last_verified": "2026-11-21"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -279271,7 +279425,7 @@
         "discovered": "2026-08-19",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -320977,7 +321131,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -332001,7 +332155,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "lseg-finance-engineer-intern-2027-e55607",
+      "id": "lseg-finance-engineer-intern-2027",
       "company": {
         "name": "LSEG",
         "slug": "lseg"
@@ -332016,57 +332170,6 @@
         {
           "city": "NYC",
           "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-10-14",
-        "discovered": "2026-10-14",
-        "last_verified": "2026-12-07"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "lseg-finance-engineer-intern-2027",
-      "company": {
-        "name": "LSEG",
-        "slug": "lseg"
-      },
-      "role": "Finance Engineer Intern",
-      "category": "software-engineering",
-      "apply_url": "https://lseg.wd3.myworkdayjobs.com/Graduate_Careers/job/London-United-Kingdom/Intern---Finance-Engineer_R0124269",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "London",
-          "country": "UK"
         }
       ],
       "compensation": {
@@ -362635,6 +362738,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "microsoft-software-engineer-intern-coreai-2027-8c26f2",
+      "company": {
+        "name": "Microsoft",
+        "slug": "microsoft"
+      },
+      "role": "Software Engineer Intern, CoreAI",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/19t",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-02",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "microsoft-software-engineer-intern-coreai-2027-bd0c6b",
       "company": {
         "name": "Microsoft",
@@ -362691,16 +362846,24 @@
         "name": "Microsoft",
         "slug": "microsoft"
       },
-      "role": "Software Engineer Intern, CoreAI",
+      "role": "Software Engineer Intern - CoreAI",
       "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/19t",
+      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
+          "city": "SF",
+          "country": "USA"
+        },
+        {
           "city": "Redmond",
           "state": "WA",
+          "country": "USA"
+        },
+        {
+          "city": "NYC",
           "country": "USA"
         }
       ],
@@ -362728,14 +362891,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-02",
+        "posted": "2026-12-07",
         "discovered": "2026-08-03",
         "last_verified": "2026-12-07"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -381722,7 +381885,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "ncr-voyix-software-engineer-intern-2027",
+      "id": "ncr-voyix-software-engineer-intern-2027-f52565",
       "company": {
         "name": "NCR Voyix",
         "slug": "ncr-voyix"
@@ -381763,13 +381926,65 @@
       },
       "dates": {
         "posted": "2026-12-04",
-        "discovered": "2026-12-05",
+        "discovered": "2026-12-07",
         "last_verified": "2026-12-07"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ncr-voyix-software-engineer-intern-2027",
+      "company": {
+        "name": "NCR Voyix",
+        "slug": "ncr-voyix"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1TP",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Atlanta",
+          "state": "GA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-05",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -394485,7 +394700,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -425276,7 +425491,7 @@
         "discovered": "2026-11-29",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -425330,7 +425545,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -425436,7 +425651,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -425724,7 +425939,7 @@
         "discovered": "2026-11-29",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -425798,7 +426013,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -425944,7 +426159,7 @@
         "discovered": "2026-11-05",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -426018,7 +426233,7 @@
         "discovered": "2026-11-29",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -491559,6 +491774,62 @@
     },
     {
       "schema_version": "1.0",
+      "id": "rtx-engine-diagnostics-analytics-and-data-engineer-intern-2027",
+      "company": {
+        "name": "RTX",
+        "slug": "rtx"
+      },
+      "role": "Engine Diagnostics Analytics and Data Engineer Intern",
+      "category": "data-engineering",
+      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Connecticut",
+          "country": "USA"
+        },
+        {
+          "city": "East Hartford",
+          "state": "CT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-06",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "rtx-engine-performance-intern-2027",
       "company": {
         "name": "RTX",
@@ -500501,6 +500772,60 @@
     },
     {
       "schema_version": "1.0",
+      "id": "rtx-statistics-data-analytics-intern-2027",
+      "company": {
+        "name": "RTX",
+        "slug": "rtx"
+      },
+      "role": "Statistics & Data Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Statistics---Data-Analytics-Intern---Summer-2027_01891089",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "East Hartford",
+          "state": "CT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-06",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "rtx-sustainment-data-and-analytics-intern-2027-23fa48",
       "company": {
         "name": "RTX",
@@ -500755,7 +501080,7 @@
         "discovered": "2026-10-09",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -508881,7 +509206,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -509039,7 +509364,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -533378,6 +533703,112 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "solventum-data-science-intern-2027-ea9c53",
+      "company": {
+        "name": "Solventum",
+        "slug": "solventum"
+      },
+      "role": "Data Science Intern",
+      "category": "data-science",
+      "apply_url": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Eagan",
+          "state": "MN",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-06",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "solventum-data-science-intern-2027",
+      "company": {
+        "name": "Solventum",
+        "slug": "solventum"
+      },
+      "role": "Data Science Intern",
+      "category": "data-science",
+      "apply_url": "https://go.vansh.nyc/1TT",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Eagan",
+          "state": "MN",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-06",
+        "discovered": "2026-12-07",
+        "last_verified": "2026-12-07"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -606669,7 +607100,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-07"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -614367,9 +614798,9 @@
       "dates": {
         "posted": "2026-09-18",
         "discovered": "2026-09-19",
-        "last_verified": "2026-11-17"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -614636,9 +615067,9 @@
       "dates": {
         "posted": "2026-09-18",
         "discovered": "2026-09-19",
-        "last_verified": "2026-11-18"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -614744,9 +615175,9 @@
       "dates": {
         "posted": "2026-09-18",
         "discovered": "2026-09-19",
-        "last_verified": "2026-11-18"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -614948,9 +615379,9 @@
       "dates": {
         "posted": "2026-09-18",
         "discovered": "2026-09-19",
-        "last_verified": "2026-11-18"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -664738,63 +665169,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "workday-machine-learning-engineer-intern-2027-48b60d",
-      "company": {
-        "name": "Workday",
-        "slug": "workday"
-      },
-      "role": "Machine Learning Engineer Intern",
-      "category": "machine-learning",
-      "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
-      "season": "winter",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Toronto",
-          "country": "ON"
-        },
-        {
-          "city": "Vancouver",
-          "country": "BC"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-10-09",
-        "discovered": "2026-10-26",
-        "last_verified": "2026-11-18"
-      },
-      "status": "closed",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "workday-machine-learning-engineer-intern-2027-e9f60a",
       "company": {
         "name": "Workday",
@@ -664856,15 +665230,18 @@
       },
       "role": "Machine Learning Engineer Intern",
       "category": "machine-learning",
-      "apply_url": "https://go.vansh.nyc/Gs",
-      "season": "summer",
+      "apply_url": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
+      "season": "winter",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "Pleasanton",
-          "state": "CA",
-          "country": "USA"
+          "city": "Toronto",
+          "country": "ON"
+        },
+        {
+          "city": "Vancouver",
+          "country": "BC"
         }
       ],
       "compensation": {
@@ -664893,12 +665270,12 @@
       "dates": {
         "posted": "2026-10-09",
         "discovered": "2026-10-10",
-        "last_verified": "2026-11-23"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -665054,9 +665431,9 @@
       "dates": {
         "posted": "2026-10-09",
         "discovered": "2026-10-10",
-        "last_verified": "2026-11-18"
+        "last_verified": "2026-12-07"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
