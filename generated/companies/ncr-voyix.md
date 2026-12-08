@@ -6,8 +6,8 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| NCR Voyix | [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) | Atlanta, GA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | NCR Voyix | [Software Engineer Intern](https://go.vansh.nyc/1TP) | Atlanta, GA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
+| NCR Voyix | [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3) | Atlanta, GA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

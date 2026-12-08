@@ -47,9 +47,9 @@
   "dates": {
     "posted": "2026-10-06",
     "discovered": "2026-10-26",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-08"
   },
-  "status": "open",
+  "status": "closed",
   "tags": [
     "auto-ingested",
     "src:vanshb03"

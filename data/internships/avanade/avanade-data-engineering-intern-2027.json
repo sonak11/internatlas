@@ -7,14 +7,14 @@
   },
   "role": "Data Engineering Intern",
   "category": "data-engineering",
-  "apply_url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
+  "apply_url": "https://go.vansh.nyc/1Nt",
   "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Ottawa",
-      "country": "ON"
+      "country": "Canada"
     }
   ],
   "compensation": {
@@ -41,11 +41,11 @@
   "dates": {
     "posted": "2026-11-13",
     "discovered": "2026-12-02",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-08"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

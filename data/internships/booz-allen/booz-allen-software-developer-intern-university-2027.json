@@ -7,14 +7,14 @@
   },
   "role": "Software Developer Intern - University",
   "category": "software-engineering",
-  "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Software-Developer-Intern---Annapolis-Junction--MD_R0248403",
+  "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Annapolis Junction",
-      "state": "MD",
+      "city": "Honolulu",
+      "state": "HI",
       "country": "USA"
     }
   ],
@@ -42,9 +42,9 @@
   "dates": {
     "posted": "2026-09-01",
     "discovered": "2026-08-27",
-    "last_verified": "2026-12-04"
+    "last_verified": "2026-12-08"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

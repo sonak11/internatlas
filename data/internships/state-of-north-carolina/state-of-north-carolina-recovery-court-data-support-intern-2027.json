@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "state-of-north-carolina-recovery-court-data-support-intern-2027",
+  "company": {
+    "name": "State of North Carolina",
+    "slug": "state-of-north-carolina"
+  },
+  "role": "Recovery Court Data Support Intern",
+  "category": "software-engineering",
+  "apply_url": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-Wake/Recovery-Court-Data-Support_JR-129901",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "North Carolina",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-07",
+    "discovered": "2026-12-08",
+    "last_verified": "2026-12-08"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

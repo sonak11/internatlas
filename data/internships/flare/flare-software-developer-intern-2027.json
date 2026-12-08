@@ -7,14 +7,14 @@
   },
   "role": "Software Developer Intern",
   "category": "software-engineering",
-  "apply_url": "https://flare.bamboohr.com/careers/29/",
+  "apply_url": "https://go.vansh.nyc/1ED",
   "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Montreal",
-      "country": "QC"
+      "country": "Canada"
     }
   ],
   "compensation": {
@@ -41,11 +41,11 @@
   "dates": {
     "posted": "2026-11-20",
     "discovered": "2026-11-20",
-    "last_verified": "2026-12-07"
+    "last_verified": "2026-12-08"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
