@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**350** tracked · **202** open now
+**351** tracked · **203** open now
 
 ## Current openings
 
@@ -203,6 +203,7 @@
 | [UL Solutions](generated/companies/ul-solutions.md) | [Cyber Security Intern](https://go.vansh.nyc/CU) | Northbrook, IL | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
 | [United Parcel Service (UPS)](generated/companies/united-parcel-service-ups.md) | [Information Security Intern](https://go.vansh.nyc/1g5) | USA | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❌ |
 | [Verkada](generated/companies/verkada.md) | [Security Software Engineer Intern](https://job-boards.greenhouse.io/verkada/jobs/5213881007) | San Mateo, CA +1 | Onsite | 2026-08-25 | Rolling | 🟢 Open | ❔ |
+| [ViaSat](generated/companies/viasat.md) | [Cybersecurity Software Engineer Intern](https://go.vansh.nyc/1UL) | Carlsbad, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Visa](generated/companies/visa.md) | [Associate Cybersecurity Engineer Intern](https://go.vansh.nyc/1Sj) | Ashburn, VA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❌ |
 | [W J Deutsch & Sons](generated/companies/w-j-deutsch-sons.md) | [Cybersecurity Intern](https://go.vansh.nyc/1SV) | Stamford, CT | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [Wellmark](generated/companies/wellmark.md) | [Cyber Security Intern](https://go.vansh.nyc/1to) | Des Moines, IA | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
@@ -527,6 +528,7 @@
 - UL Solutions (1)
 - United Parcel Service (UPS) (1)
 - Verkada (1)
+- ViaSat (1)
 - W J Deutsch & Sons (1)
 - Wells Fargo (1)
 - Welltower (1)

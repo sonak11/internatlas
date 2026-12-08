@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Ambiq | [Verification Engineer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009) | Austin, TX | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| Ambiq | [Verification Engineer Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009) | Austin, TX | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

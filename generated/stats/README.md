@@ -8,7 +8,7 @@ _Generated 2026-12-08_
 
 | Company | Listings |
 |---|---|
-| TikTok | 314 |
+| TikTok | 310 |
 | Tesla | 309 |
 | RTX | 252 |
 | ByteDance | 126 |
@@ -21,7 +21,7 @@ _Generated 2026-12-08_
 | American Express | 79 |
 | Booz Allen | 79 |
 | AMD | 78 |
-| Northrop Grumman | 66 |
+| Northrop Grumman | 67 |
 | Anduril | 63 |
 | General Motors | 61 |
 | L3Harris Technologies | 56 |
@@ -33,8 +33,8 @@ _Generated 2026-12-08_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7278 | `██████████████` |
-| ai | 1196 | `██` |
+| software-engineering | 7283 | `██████████████` |
+| ai | 1201 | `██` |
 | machine-learning | 588 | `█` |
 | data-science | 513 | `█` |
 | quant | 417 | `█` |
@@ -42,33 +42,33 @@ _Generated 2026-12-08_
 | embedded | 384 | `█` |
 | product | 356 | `█` |
 | research | 354 | `█` |
-| security | 350 | `█` |
+| security | 351 | `█` |
 | design | 310 | `█` |
-| data-engineering | 275 | `█` |
-| cloud | 226 | `█` |
+| data-engineering | 276 | `█` |
+| cloud | 225 | `█` |
 
 ## Newest listings
 
 - 2026-12-08 — **ByteDance**: [Software Engineer Intern, Infrastructure Distributed Storage](https://go.vansh.nyc/1UD)
+- 2026-12-08 — **ConocoPhillips**: [Information Technology Intern](https://go.vansh.nyc/1UQ)
+- 2026-12-08 — **Haskell**: [System Analytics Intern](https://go.vansh.nyc/1UR)
+- 2026-12-08 — **MongoDB**: [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940)
+- 2026-12-08 — **MongoDB**: [2027 - Finance Intern, San Francisco](https://www.mongodb.com/careers/job/?gh_jid=8462946)
+- 2026-12-08 — **MongoDB**: [2027 - Tax Intern, New York City](https://www.mongodb.com/careers/job/?gh_jid=8462947)
+- 2026-12-08 — **Samsung Semiconductor**: [Generative AI Software Engineer Intern](https://go.vansh.nyc/1UO)
 - 2026-12-08 — **Smartsheet**: [Software Engineering Intern - Vsactual](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760)
+- 2026-12-08 — **Smartsheet Job Ads**: [Software Engineering Intern, Vsactual](https://go.vansh.nyc/1UF)
 - 2026-12-08 — **Synopsys**: [R&D Intern - AI-Driven FPGA](https://synopsys.avature.net/careers/JobDetail/20005)
 - 2026-12-08 — **Synopsys**: [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19910)
+- 2026-12-08 — **Thorlabs**: [Graduate Software Engineering Scholarship Programme Intern](https://apply.workable.com/thorlabs/j/B8F04DB426/apply)
+- 2026-12-08 — **ViaSat**: [Cybersecurity Software Engineer Intern](https://go.vansh.nyc/1UL)
 - 2026-12-07 — **AbbVie**: [RDQA External Partner Oversight Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017292445)
+- 2026-12-07 — **AeroVironment**: [Data Analytics and GenAI Intern](https://go.vansh.nyc/1UJ)
 - 2026-12-07 — **AeroVironment**: [Data Analytics and GenAI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515)
+- 2026-12-07 — **AeroVironment**: [Data Analytics and Generative AI Intern](https://go.vansh.nyc/1UK)
 - 2026-12-07 — **AeroVironment**: [Data Analytics and Generative AI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513)
+- 2026-12-07 — **Ally Financial**: [Technology Intern, Software Engineering](https://go.vansh.nyc/1UN)
 - 2026-12-07 — **Ally Financial**: [Technology Intern - Software Engineering](https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501)
-- 2026-12-07 — **Austin Sensing Company**: [Electrical Engineer Intern](https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true)
-- 2026-12-07 — **Austin Sensing Company**: [R&D Special Projects Engineer Intern](https://jobs.ashbyhq.com/austinsensing/abaff9ac-1f80-49de-b56d-fd776b74e3e6/application?embed=true)
-- 2026-12-07 — **Austin Sensing Company**: [Software Test Engineer Intern](https://go.vansh.nyc/1Ug)
-- 2026-12-07 — **Booz Allen**: [Quantum Computing Research Intern - University](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254832)
-- 2026-12-07 — **Bristol Myers Squibb**: [Data Science Intern - Data Science - Pharmacometric Programming](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Summer-Intern--Data-Science---Pharmacometric-Programming_R1609303)
-- 2026-12-07 — **Bristol Myers Squibb**: [Deep Learning & Foundation Models for Drug Discovery Intern](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Deep-Learning---Foundation-Models-for-Drug-Discovery-Intern--PhD-_R1609297)
-- 2026-12-07 — **Cboe**: [Data Analyst Co-op Intern - Equities Execution Consulting](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895)
-- 2026-12-07 — **Clyde Companies**: [Enterprise Business Solutions Intern](https://go.vansh.nyc/1TM)
-- 2026-12-07 — **CME Group**: [Data & Analytics Intern](https://go.vansh.nyc/1TO)
-- 2026-12-07 — **Cooper Standard**: [AI & Digital Tools Intern - Fluids Product Development](https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594)
-- 2026-12-07 — **CoStar Group**: [Product Intern](https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond---CoStar-Tower/Product-Intern---Richmond--VA--Summer-2027-_R39900-1)
-- 2026-12-07 — **Crane Co.**: [Software Engineer Intern](https://go.vansh.nyc/1Ux)
 
 ## Recently closed
 
@@ -92,6 +92,7 @@ _Generated 2026-12-08_
 - Airbnb — Software Engineering Intern
 - Alcon — Electrical & Computer Engineering Intern
 - Alcon — Software, Data & AI Engineering Intern
+- Alexion — Business Partner Intern - Business Partner
 - Allied Consultants — AI/ML Engineer Intern
 - Allstate — Data Analytics Engineer Intern
 - Allstate — Data Science Intern, Core Telematics
@@ -108,6 +109,7 @@ _Generated 2026-12-08_
 - Amazon — Hardware Development Engineer Intern
 - Amazon — Software Development Engineer Intern, Robotics
 - Amazon.com Services LLC — Hardware Development Engineer Intern
+- Ambiq — Verification Engineer Intern
 - AMCA — Electrical Engineering Internship - Summer 2027
 - AMCA — Software Engineer Intern
 - AMD — Hardware Engineering Intern
@@ -285,7 +287,6 @@ _Generated 2026-12-08_
 - CAS — CAS 2027 Technology Summer Intern - Business Data Governance
 - Centene — Community Impact Data & Reporting Intern
 - Centene — Data Analyst Intern
-- Centene — Data and Analytics Intern - Undergraduate
 - Centene — Pharmacy Services Data Analytics Intern
 - Centene — Software Engineer Intern - Undergraduate
 - CesiumAstro — Embedded Software Engineer Intern
@@ -379,6 +380,7 @@ _Generated 2026-12-08_
 - DriveWealth — AI Consulting Associate Program – AI Engineer Intern
 - DriveWealth — AI Consulting Associate Program Brokerage Intern
 - DriveWealth — AI Consulting Associate Program Brokerage Intern
+- DriveWealth — AI Consulting Associate Program People Analytics Intern
 - DriveWealth — AI Consulting Associate Program Product Owner Intern
 - DriveWealth — AI Consulting Associate Program Product Owner Intern
 - DriveWealth — AI Engineer Intern, AI Consulting Associate Program
@@ -394,6 +396,7 @@ _Generated 2026-12-08_
 - EHC — Data Management Intern
 - Electronic Arts — Analytics Intern
 - Electronic Arts — C++ Software Engineer Intern
+- Electronic Arts — Data and AI Engineer Intern
 - Electronic Arts — Software Engineer Intern
 - Electronic Arts — Software Engineer Intern
 - Electronic Arts — Software Engineer Intern, C++
@@ -423,6 +426,7 @@ _Generated 2026-12-08_
 - First Merchants Bank — Treasury Management Product Intern
 - Fiserv — Technology Intern, Cybersecurity
 - Fiserv — Technology Intern, Cybersecurity
+- Flagright — Product Operations Intern
 - Flint — Engineering Intern
 - Flint — Engineering Intern - Summer 2027
 - Fonds de solidarité FTQ — Business Intelligence and M365 Solutions Intern
@@ -477,6 +481,7 @@ _Generated 2026-12-08_
 - GlobalFoundries — AI Processor Hardware/Software Integration Engineer Intern
 - GlobalFoundries — Device Engineer Intern - Silicon Photonics
 - GlobalFoundries — Failure Analysis Engineering Intern
+- GlobalFoundries — New Product Development Test Engineer Intern
 - GM Financial — Cloud Engineer Intern
 - GM Financial — Data Engineer Intern
 - GM financial — Data Engineer Intern
@@ -533,12 +538,14 @@ _Generated 2026-12-08_
 - Idaho National Laboratory — Digital Engineering Intern
 - Idaho National Laboratory — Electric Vehicle Charging Data Analysis Intern
 - Idaho National Laboratory — Infrastructure Data Integration & Risk-Informed Maintenance Pilot Intern
+- Idaho National Laboratory — NSUF Agentic Workflow Development Intern
 - Idaho National Laboratory — PSION Development Intern
 - Idaho National Laboratory — Spatial Computing Intern
 - IMC Trading — Hardware Machine Learning PhD Research Internship
 - IMC Trading — Quantitative Research Intern 2027
 - IMC Trading — Quantitative Trader Intern 2027
 - IMC Trading — Quantitative Trader Intern
+- IMC Trading — Software Engineer Intern 2027
 - IMC Trading — Software Engineer Intern
 - IMC Trading — Software Engineer Intern
 - IMC Trading — SYD - 2027  - Machine Learning Intern
@@ -729,6 +736,7 @@ _Generated 2026-12-08_
 - MDA Space — Engineering Student Intern - Python Test Data Processing
 - Medpace — Information Security Intern
 - Merck — Future Talent Program Intern - AI/ML Biomedical Imaging and Computational Pathology
+- Meta — Software Engineer Intern - Systems and Infrastructure - PhD
 - MetLife — Data & Analytics Intern
 - MetLife — Data & Analytics Intern
 - MetLife — Global Technology Intern
@@ -740,6 +748,9 @@ _Generated 2026-12-08_
 - Micron Technology — IT Software Engineer Intern
 - Micron Technology — Machine Learning Engineering Intern
 - Micron Technology — Next-Generation HBM Architecture Intern
+- Microsoft — Full-Stack Product Engineer Intern - Web + Services
+- Microsoft — Software Engineer: AI/ML & LLM Intern
+- Microsoft — Software Engineer Intern - Cloud & Distributed Backend
 - Midland States Bank — AI Solutions Engineer Intern
 - Midland States Bank — Security Analyst Intern
 - Milliman — Data Analyst Intern
@@ -847,6 +858,7 @@ _Generated 2026-12-08_
 - OLG — Analytics Engineering & Measurement Intern
 - OLG — Data & Analytics Student Intern
 - OLG — Forensic Investigations Intern
+- OLG — Information Governance Specialist Student Intern
 - ONE Finance — AI Research Intern
 - OpenArt AI — Early Adopter & Product Builder Intern, Creative AI
 - Oregon State University — Student Developer Intern - CASS Software Development Group
@@ -879,6 +891,7 @@ _Generated 2026-12-08_
 - PayPal — Software Engineer Intern
 - Peak Energy — Test Engineer Intern
 - Penn Engineering — AI & Data Intern
+- Pennsylvania State University — AI/ML Research Support Intern - Visualization and Decision Support Division
 - Philips — AI-Agentic Embedded Software Development Intern
 - Philips — Electrical Engineer Intern
 - Philips — Embedded Software Development Intern, AI-Agentic
@@ -972,6 +985,7 @@ _Generated 2026-12-08_
 - Royal Bank of Canada — Data Engineer Intern
 - Royal Bank of Canada — Developer Intern
 - Royal Caribbean Group — Guest Travel Services Intern
+- RTX — Advanced Effector Guidance Systems Electrical Engineer Intern
 - RTX — Electrical Engineer Intern
 - RTX — Electrical Engineer Intern
 - RTX — Electro-Optics Systems Engineer Intern
@@ -1167,7 +1181,6 @@ _Generated 2026-12-08_
 - Tapestry — E-Commerce Intern - E-Commerce
 - TC Energy — Intelligent Operations Technology Intern
 - TC Energy — Intelligent Operations Technology Intern
-- Teledyne — Software Engineer Intern - NHRC
 - Tensordyne — System Software / Embedded Intern
 - Tensordyne — System Software Intern, Embedded
 - Tesla — Commercial UI Software Engineer Intern
@@ -1228,6 +1241,8 @@ _Generated 2026-12-08_
 - Thomson Reuters — Applied Research Intern - NLP/ML/GenAI
 - TikTok — AI Product Operations Intern
 - TikTok — Applied Scientist Intern - Recommendation AI Lab
+- TikTok — Backend Software Engineer Intern, PGC-Digital Content Center
+- TikTok — Backend Software Engineer Intern, Search
 - TikTok — Client Solutions Manager Intern - GBS-LATAM
 - TikTok — Data Science Project Intern, Advertisement
 - TikTok — Data Scientist Project Intern, TikTok Integrity and Safety
@@ -1242,8 +1257,14 @@ _Generated 2026-12-08_
 - TikTok — Product Operations Intern
 - TikTok — Product Solutions and Operations Intern - Ads Interface and Platform Product
 - TikTok — Product Solutions and Operations Project Intern - Ads Interface and Platform Product
+- TikTok — Research Engineer Intern, Agentic Systems & AI Infrastructure - TikTok-Generalized Arch
 - TikTok — Security Software Engineer Project Intern, Product Security
+- TikTok — Software Development Engineer in Test Intern, Testing
 - TikTok — Software Engineer Intern - Global E-Commerce Search Infrastructure
+- TikTok — Software Engineer Intern, Growth Innovation
+- TikTok — Software Engineer Intern, Shoot Experience Optimization
+- TikTok — Software Engineer Intern, TikTok-Agentic Creation-AIGC
+- TikTok — Software Engineer Intern, TikTok-Social-Friending
 - TikTok — Software Engineer Project Intern, Content AI Infrastructure
 - TikTok — Software Engineer Project Intern, Global E-Commerce Search Infrastructure
 - TikTok — Software Engineer Project Intern, Lead Ads
@@ -1272,12 +1293,14 @@ _Generated 2026-12-08_
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uber Freight — Software Engineer Intern
 - Uber Freight — Software Engineer Intern - Summer 2027
 - Uhaul — Data Analyst Intern
 - Uhaul — Data Analyst Intern
 - Uhaul — Rates & Distribution Intern
 - UiPath — Software Engineer Intern
+- UL Solutions — SAR Laboratory Intern
 - Ulteig — GIS Intern
 - United Parcel Service — Finance Analytics Intern - Global Finance
 - University of Maine - Presque Isle — Programmer Intern
@@ -1339,6 +1362,7 @@ _Generated 2026-12-08_
 - xAI — Software Engineer Intern/Co-op
 - xAI — Software Engineering Intern Co-op
 - Zebra Technologies — Electrical Engineer Intern - Advanced Data Capture
+- Zebra Technologies — Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing
 - Zebra Technologies — Product Management Intern
 - Zebra Technologies — Product Management Intern - Gen AI
 - Zillow — Applied Scientist Intern - Economics

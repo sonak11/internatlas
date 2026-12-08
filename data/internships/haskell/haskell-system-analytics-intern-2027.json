@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "tiktok-software-engineer-intern-intelligent-creation-camera-2027-720f5a",
+  "id": "haskell-system-analytics-intern-2027",
   "company": {
-    "name": "TikTok",
-    "slug": "tiktok"
+    "name": "Haskell",
+    "slug": "haskell"
   },
-  "role": "Software Engineer Intern - Intelligent Creation-Camera",
+  "role": "System Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://lifeattiktok.com/search/7668862422178318597",
+  "apply_url": "https://go.vansh.nyc/1UR",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Jose",
-      "state": "CA",
+      "city": "Atlanta",
+      "state": "GA",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-08-04",
-    "discovered": "2026-10-25",
+    "posted": "2026-12-08",
+    "discovered": "2026-12-08",
     "last_verified": "2026-12-08"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

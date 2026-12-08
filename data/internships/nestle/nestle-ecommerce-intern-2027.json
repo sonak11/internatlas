@@ -1,20 +1,19 @@
 {
   "schema_version": "1.0",
-  "id": "tiktok-backend-software-engineer-intern-product-infrastructure-2027-2ff396",
+  "id": "nestle-ecommerce-intern-2027",
   "company": {
-    "name": "TikTok",
-    "slug": "tiktok"
+    "name": "Nestle",
+    "slug": "nestle"
   },
-  "role": "Backend Software Engineer Intern - Product Infrastructure",
-  "category": "cloud",
-  "apply_url": "https://lifeattiktok.com/search/7667935633764370741",
+  "role": "Ecommerce Intern",
+  "category": "software-engineering",
+  "apply_url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Jose",
-      "state": "CA",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -25,9 +24,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,8 +39,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-08-04",
-    "discovered": "2026-10-25",
+    "posted": "2026-12-04",
+    "discovered": "2026-12-08",
     "last_verified": "2026-12-08"
   },
   "status": "open",

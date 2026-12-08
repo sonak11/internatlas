@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-08",
-  "count": 12655,
+  "count": 12666,
   "internships": [
     {
       "schema_version": "1.0",
@@ -9609,6 +9609,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "aerovironment-data-analytics-and-genai-intern-2027-4e7bda",
+      "company": {
+        "name": "AeroVironment",
+        "slug": "aerovironment"
+      },
+      "role": "Data Analytics and GenAI Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1UJ",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Albuquerque",
+          "state": "NM",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "aerovironment-data-analytics-and-genai-intern-2027",
       "company": {
         "name": "AeroVironment",
@@ -9659,6 +9711,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "aerovironment-data-analytics-and-generative-ai-intern-2027-dfe03b",
+      "company": {
+        "name": "AeroVironment",
+        "slug": "aerovironment"
+      },
+      "role": "Data Analytics and Generative AI Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/1UK",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Simi Valley",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -15119,7 +15223,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -16788,6 +16892,63 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ally-financial-technology-intern-software-engineering-2027-cb56b6",
+      "company": {
+        "name": "Ally Financial",
+        "slug": "ally-financial"
+      },
+      "role": "Technology Intern, Software Engineering",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1UN",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Detroit",
+          "state": "MI",
+          "country": "USA"
+        },
+        {
+          "city": "Charlotte",
+          "state": "NC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -25309,7 +25470,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -98173,6 +98334,62 @@
     },
     {
       "schema_version": "1.0",
+      "id": "bristol-myers-squibb-agentic-ai-enterprise-workflow-automation-intern-2027",
+      "company": {
+        "name": "Bristol Myers Squibb",
+        "slug": "bristol-myers-squibb"
+      },
+      "role": "Agentic AI & Enterprise Workflow Automation Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/1UG",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        },
+        {
+          "city": "Princeton",
+          "state": "NJ",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03",
+        "remote-available"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "bristol-myers-squibb-data-science-intern-data-science-pharmacometric-programming-2027",
       "company": {
         "name": "Bristol Myers Squibb",
@@ -124133,9 +124350,9 @@
       "dates": {
         "posted": "2026-09-18",
         "discovered": "2026-09-19",
-        "last_verified": "2026-12-07"
+        "last_verified": "2026-12-08"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -148419,6 +148636,68 @@
     },
     {
       "schema_version": "1.0",
+      "id": "conocophillips-information-technology-intern-2027",
+      "company": {
+        "name": "ConocoPhillips",
+        "slug": "conocophillips"
+      },
+      "role": "Information Technology Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1UQ",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Bartlesville",
+          "state": "OK",
+          "country": "USA"
+        },
+        {
+          "city": "Houston",
+          "state": "TX",
+          "country": "USA"
+        },
+        {
+          "city": "Anchorage",
+          "state": "AK",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "conocophillips-trading-analytics-intern-2027",
       "company": {
         "name": "ConocoPhillips",
@@ -150423,6 +150702,58 @@
         "last_verified": "2026-11-23"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "cooper-standard-ai-digital-tools-intern-fluids-product-development-2027-e10bec",
+      "company": {
+        "name": "Cooper Standard",
+        "slug": "cooper-standard"
+      },
+      "role": "AI & Digital Tools Intern, Fluids Product Development",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/1UH",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Northville",
+          "state": "MI",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -176671,7 +177002,7 @@
         "discovered": "2026-11-18",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -184398,7 +184729,7 @@
         "discovered": "2026-10-13",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -210649,7 +210980,7 @@
         "discovered": "2026-08-19",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -236853,7 +237184,7 @@
         "discovered": "2026-10-24",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -252264,6 +252595,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "haskell-system-analytics-intern-2027",
+      "company": {
+        "name": "Haskell",
+        "slug": "haskell"
+      },
+      "role": "System Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1UR",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Atlanta",
+          "state": "GA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -274661,7 +275044,7 @@
         "discovered": "2026-11-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -278699,7 +279082,7 @@
         "discovered": "2026-08-12",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -357548,7 +357931,7 @@
         "discovered": "2026-10-07",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -363268,7 +363651,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -364387,7 +364770,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -364655,7 +365038,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -369860,7 +370243,7 @@
       },
       "role": "2027 - AI and People Transformation Intern, NYC",
       "category": "ai",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8346138",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -369892,7 +370275,7 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-19",
+        "posted": "2026-12-08",
         "discovered": "2026-11-19",
         "last_verified": "2026-12-08"
       },
@@ -369912,7 +370295,7 @@
       },
       "role": "2027 - Finance Intern, San Francisco",
       "category": "software-engineering",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8346144",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462946",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -369944,7 +370327,7 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-20",
+        "posted": "2026-12-08",
         "discovered": "2026-11-20",
         "last_verified": "2026-12-08"
       },
@@ -370145,7 +370528,7 @@
       },
       "role": "2027 - Tax Intern, New York City",
       "category": "software-engineering",
-      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8301842",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8462947",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -370177,7 +370560,7 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-19",
+        "posted": "2026-12-08",
         "discovered": "2026-11-19",
         "last_verified": "2026-12-08"
       },
@@ -385269,6 +385652,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "nestle-ecommerce-intern-2027",
+      "company": {
+        "name": "Nestle",
+        "slug": "nestle"
+      },
+      "role": "Ecommerce Intern",
+      "category": "software-engineering",
+      "apply_url": "https://jobdetails.nestle.com/job/New-York-2027-Nespresso-Ecommerce-Internship-NY-10001/1463616833/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "NYC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "netapp-data-analyst-intern-2027",
       "company": {
         "name": "NetApp",
@@ -396570,7 +397004,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "northrop-grumman-ai-and-data-analyst-intern-2027",
+      "id": "northrop-grumman-ai-and-data-analyst-intern-2027-b504de",
       "company": {
         "name": "Northrop Grumman",
         "slug": "northrop-grumman"
@@ -396620,6 +397054,60 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "northrop-grumman-ai-and-data-analyst-intern-2027",
+      "company": {
+        "name": "Northrop Grumman",
+        "slug": "northrop-grumman"
+      },
+      "role": "AI and Data Analyst Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/1UI",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Falls Church",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -413490,7 +413978,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -430228,7 +430716,7 @@
         "discovered": "2026-09-04",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -491905,7 +492393,7 @@
         "discovered": "2026-11-22",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -512151,6 +512639,58 @@
       "dates": {
         "posted": "2026-11-13",
         "discovered": "2026-11-13",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "samsung-semiconductor-generative-ai-software-engineer-intern-2027",
+      "company": {
+        "name": "Samsung Semiconductor",
+        "slug": "samsung-semiconductor"
+      },
+      "role": "Generative AI Software Engineer Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/1UO",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
+        "discovered": "2026-12-08",
         "last_verified": "2026-12-08"
       },
       "status": "open",
@@ -535092,6 +535632,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "smartsheet-job-ads-software-engineer-intern-find-team-2027",
+      "company": {
+        "name": "Smartsheet Job Ads",
+        "slug": "smartsheet-job-ads"
+      },
+      "role": "Software Engineer Intern, Find Team",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1UE",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Bellevue",
+          "state": "WA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "smartsheet-job-ads-software-engineering-intern-table-team-2027",
       "company": {
         "name": "Smartsheet Job Ads",
@@ -535133,6 +535725,58 @@
       },
       "dates": {
         "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "smartsheet-job-ads-software-engineering-intern-vsactual-2027",
+      "company": {
+        "name": "Smartsheet Job Ads",
+        "slug": "smartsheet-job-ads"
+      },
+      "role": "Software Engineering Intern, Vsactual",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1UF",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Bellevue",
+          "state": "WA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
         "discovered": "2026-12-08",
         "last_verified": "2026-12-08"
       },
@@ -564802,6 +565446,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "takeda-process-data-engineer-intern-2027",
+      "company": {
+        "name": "Takeda",
+        "slug": "takeda"
+      },
+      "role": "Process Data Engineer Intern",
+      "category": "data-engineering",
+      "apply_url": "https://go.vansh.nyc/1UP",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Lexington",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "talos-quantitative-analyst-intern-2027",
       "company": {
         "name": "Talos",
@@ -568053,7 +568749,7 @@
         "discovered": "2026-08-14",
         "last_verified": "2026-12-08"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600468,6 +601164,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "thorlabs-graduate-software-engineering-scholarship-programme-intern-2027",
+      "company": {
+        "name": "Thorlabs",
+        "slug": "thorlabs"
+      },
+      "role": "Graduate Software Engineering Scholarship Programme Intern",
+      "category": "software-engineering",
+      "apply_url": "https://apply.workable.com/thorlabs/j/B8F04DB426/apply",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Ely",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
+        "discovered": "2026-12-08",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "thornton-tomasetti-ai-computer-vision-intern-2027-e6ce9f",
       "company": {
         "name": "Thornton Tomasetti",
@@ -602909,7 +603656,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -602917,7 +603664,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tiktok-backend-software-engineer-intern-product-infrastructure-2027-2ff396",
+      "id": "tiktok-backend-software-engineer-intern-product-infrastructure-2027",
       "company": {
         "name": "TikTok",
         "slug": "tiktok"
@@ -602960,67 +603707,13 @@
       },
       "dates": {
         "posted": "2026-08-04",
-        "discovered": "2026-10-25",
-        "last_verified": "2026-12-08"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "tiktok-backend-software-engineer-intern-product-infrastructure-2027",
-      "company": {
-        "name": "TikTok",
-        "slug": "tiktok"
-      },
-      "role": "Backend Software Engineer Intern, Product Infrastructure",
-      "category": "cloud",
-      "apply_url": "https://go.vansh.nyc/64",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Jose",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-08-04",
         "discovered": "2026-08-04",
         "last_verified": "2026-12-08"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -603069,7 +603762,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -612410,7 +613103,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -613430,7 +614123,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -613868,60 +614561,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tiktok-software-engineer-intern-2027-d3637f",
-      "company": {
-        "name": "TikTok",
-        "slug": "tiktok"
-      },
-      "role": "Software Engineer Intern",
-      "category": "software-engineering",
-      "apply_url": "https://lifeattiktok.com/search/7662700594251958581",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Jose",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-08-03",
-        "discovered": "2026-10-25",
-        "last_verified": "2026-12-08"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "tiktok-software-engineer-intern-2027-d3bf89",
       "company": {
         "name": "TikTok",
@@ -613983,7 +614622,7 @@
       },
       "role": "Software Engineer Intern",
       "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/65",
+      "apply_url": "https://lifeattiktok.com/search/7662700594251958581",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -614018,14 +614657,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-08-04",
+        "posted": "2026-08-03",
         "discovered": "2026-08-03",
         "last_verified": "2026-12-08"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -614298,7 +614937,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tiktok-software-engineer-intern-agentic-creation-effect-platform-2027-3fe2b9",
+      "id": "tiktok-software-engineer-intern-agentic-creation-effect-platform-2027",
       "company": {
         "name": "TikTok",
         "slug": "tiktok"
@@ -614341,67 +614980,13 @@
       },
       "dates": {
         "posted": "2026-08-03",
-        "discovered": "2026-10-25",
-        "last_verified": "2026-12-08"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "tiktok-software-engineer-intern-agentic-creation-effect-platform-2027",
-      "company": {
-        "name": "TikTok",
-        "slug": "tiktok"
-      },
-      "role": "Software Engineer Intern, Agentic Creation-Effect Platform",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/6o",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Jose",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-08-04",
         "discovered": "2026-08-03",
         "last_verified": "2026-12-08"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -615464,7 +616049,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -615472,7 +616057,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tiktok-software-engineer-intern-intelligent-creation-camera-2027-720f5a",
+      "id": "tiktok-software-engineer-intern-intelligent-creation-camera-2027",
       "company": {
         "name": "TikTok",
         "slug": "tiktok"
@@ -615513,65 +616098,13 @@
       },
       "dates": {
         "posted": "2026-08-04",
-        "discovered": "2026-10-25",
-        "last_verified": "2026-12-08"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "tiktok-software-engineer-intern-intelligent-creation-camera-2027",
-      "company": {
-        "name": "TikTok",
-        "slug": "tiktok"
-      },
-      "role": "Software Engineer Intern, Intelligent Creation-Camera",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/62",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Jose",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-08-04",
         "discovered": "2026-08-04",
         "last_verified": "2026-12-08"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -616627,7 +617160,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -616734,7 +617267,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -617108,7 +617641,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -631526,7 +632059,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -633142,7 +633675,7 @@
         "discovered": "2026-12-08",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -649384,6 +649917,58 @@
       "dates": {
         "posted": "2026-09-10",
         "discovered": "2026-11-04",
+        "last_verified": "2026-12-08"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "viasat-cybersecurity-software-engineer-intern-2027",
+      "company": {
+        "name": "ViaSat",
+        "slug": "viasat"
+      },
+      "role": "Cybersecurity Software Engineer Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/1UL",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Carlsbad",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
+        "discovered": "2026-12-08",
         "last_verified": "2026-12-08"
       },
       "status": "open",
@@ -674975,7 +675560,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-08"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
