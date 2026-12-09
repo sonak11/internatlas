@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| The Aerospace Corporation | [Data Engineer Intern](https://go.vansh.nyc/1Vz) | Chantilly, VA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | The Aerospace Corporation | [Data Engineer Intern](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) | Colorado Springs, CO | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | The Aerospace Corporation | [Data Engineer Intern](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396) | Chantilly, VA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | The Aerospace Corporation | [Software Engineering Intern - Software Tools and Assurance](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Software-Tools-and-Assurance-Engineering-Grad-Intern_R016753) | El Segundo, CA | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |

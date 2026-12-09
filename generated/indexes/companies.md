@@ -55,6 +55,7 @@
 | [Ace Hardware](../companies/ace-hardware.md) | 0/1 | software-engineering |
 | [Ace Hardware Corporation](../companies/ace-hardware-corporation.md) | 0/1 | software-engineering |
 | [Acima](../companies/acima.md) | 0/1 | software-engineering |
+| [Acquired Data Solutions](../companies/acquired-data-solutions.md) | 1/1 | software-engineering |
 | [AcreTrader](../companies/acretrader.md) | 0/1 | software-engineering |
 | [Acron Aviation](../companies/acron-aviation.md) | 0/1 | software-engineering |
 | [Activision Blizzard](../companies/activision-blizzard.md) | 3/4 | cloud, software-engineering |
@@ -237,6 +238,7 @@
 | [AutoNation](../companies/autonation.md) | 1/1 | security |
 | [AutoZone](../companies/autozone.md) | 5/5 | data-science, software-engineering |
 | [Autodesk](../companies/autodesk.md) | 0/42 | ai, cloud, machine-learning, product, research, software-engineering |
+| [Autonomique](../companies/autonomique.md) | 1/1 | ai |
 | [Availity](../companies/availity.md) | 0/1 | software-engineering |
 | [Avanade](../companies/avanade.md) | 1/2 | data-engineering, software-engineering |
 | [Avary.ai](../companies/avary-ai.md) | 1/1 | software-engineering |
@@ -271,7 +273,7 @@
 | [Bandwidth Inc.](../companies/bandwidth-inc.md) | 2/2 | cloud, software-engineering |
 | [Bank of China USA](../companies/bank-of-china-usa.md) | 3/6 | security, software-engineering |
 | [Bank of Montreal](../companies/bank-of-montreal.md) | 9/53 | ai, data-science, design, hardware, machine-learning, quant, research, software-engineering |
-| [Banner Engineering](../companies/banner-engineering.md) | 1/1 | software-engineering |
+| [Banner Engineering](../companies/banner-engineering.md) | 0/1 | software-engineering |
 | [Barclays](../companies/barclays.md) | 6/17 | data-science, quant, software-engineering |
 | [Baringa](../companies/baringa.md) | 0/1 | ai |
 | [Barkback](../companies/barkback.md) | 1/1 | software-engineering |
@@ -279,7 +281,7 @@
 | [Barr](../companies/barr.md) | 0/2 | data-science, software-engineering |
 | [Barrios](../companies/barrios.md) | 2/2 | software-engineering |
 | [Barry's](../companies/barry-s.md) | 1/1 | software-engineering |
-| [Base Power](../companies/base-power.md) | 0/1 | embedded |
+| [Base Power](../companies/base-power.md) | 1/1 | embedded |
 | [Basis Research Institute](../companies/basis-research-institute.md) | 1/1 | research |
 | [Bask](../companies/bask.md) | 5/5 | ai, machine-learning, software-engineering |
 | [Bask Health](../companies/bask-health.md) | 7/7 | ai, machine-learning, software-engineering |
@@ -330,7 +332,7 @@
 | [Boeing](../companies/boeing.md) | 1/6 | ai, data-science, software-engineering |
 | [Bombardier](../companies/bombardier.md) | 1/5 | ai, software-engineering |
 | [Boom Supersonic](../companies/boom-supersonic.md) | 0/1 | software-engineering |
-| [Booz Allen](../companies/booz-allen.md) | 8/79 | ai, data-science, hardware, quant, security, software-engineering |
+| [Booz Allen](../companies/booz-allen.md) | 7/79 | ai, data-science, hardware, quant, security, software-engineering |
 | [Booz Allen Hamilton](../companies/booz-allen-hamilton.md) | 6/21 | data-science, design, hardware, quant, security, software-engineering |
 | [BorgWarner](../companies/borgwarner.md) | 0/5 | software-engineering |
 | [Bosch](../companies/bosch.md) | 5/7 | ai, research, security, software-engineering |
@@ -338,7 +340,7 @@
 | [Bose](../companies/bose.md) | 1/2 | machine-learning |
 | [Boson Ai](../companies/boson-ai.md) | 1/1 | software-engineering |
 | [Boston Consulting Group](../companies/boston-consulting-group.md) | 0/1 | ai |
-| [Boston Scientific](../companies/boston-scientific.md) | 11/25 | ai, data-engineering, data-science, design, embedded, hardware, software-engineering |
+| [Boston Scientific](../companies/boston-scientific.md) | 10/24 | ai, data-engineering, data-science, design, embedded, hardware, software-engineering |
 | [Bot Auto](../companies/bot-auto.md) | 2/3 | ai, machine-learning |
 | [Botpress Technologies](../companies/botpress-technologies.md) | 1/2 | software-engineering |
 | [Bound](../companies/bound.md) | 1/2 | product, software-engineering |
@@ -379,7 +381,7 @@
 | [CHAOS Industries](../companies/chaos-industries.md) | 0/2 | software-engineering |
 | [CHS](../companies/chs.md) | 0/4 | data-engineering, software-engineering |
 | [CIBC](../companies/cibc.md) | 3/7 | software-engineering |
-| [CME Group](../companies/cme-group.md) | 3/5 | quant, software-engineering |
+| [CME Group](../companies/cme-group.md) | 2/4 | quant, software-engineering |
 | [CMI Media Group](../companies/cmi-media-group.md) | 0/1 | software-engineering |
 | [CNA Insurance](../companies/cna-insurance.md) | 1/4 | ai, data-engineering, security, software-engineering |
 | [CNO Financial Group](../companies/cno-financial-group.md) | 0/3 | ai, security, software-engineering |
@@ -422,7 +424,7 @@
 | [CarGurus](../companies/cargurus.md) | 9/16 | ai, cloud, data-engineering, product, software-engineering |
 | [Carbon Robotics](../companies/carbon-robotics.md) | 0/1 | hardware |
 | [Cardinal Health](../companies/cardinal-health.md) | 2/3 | software-engineering |
-| [CareBridge](../companies/carebridge.md) | 2/2 | software-engineering |
+| [CareBridge](../companies/carebridge.md) | 0/2 | software-engineering |
 | [CareSource](../companies/caresource.md) | 2/16 | ai, data-science, security, software-engineering |
 | [Carlisle Companies](../companies/carlisle-companies.md) | 1/1 | product |
 | [Carnegie Mellon SEI](../companies/carnegie-mellon-sei.md) | 1/1 | software-engineering |
@@ -458,7 +460,7 @@
 | [Chamberlain Group](../companies/chamberlain-group.md) | 0/1 | product |
 | [Chanel](../companies/chanel.md) | 0/1 | software-engineering |
 | [ChargePoint](../companies/chargepoint.md) | 0/1 | software-engineering |
-| [Charles Schwab](../companies/charles-schwab.md) | 1/5 | data-engineering, product, software-engineering |
+| [Charles Schwab](../companies/charles-schwab.md) | 0/5 | data-engineering, product, software-engineering |
 | [Charta Health](../companies/charta-health.md) | 1/1 | software-engineering |
 | [Charter Manufacturing](../companies/charter-manufacturing.md) | 2/4 | software-engineering |
 | [Chatham Financial](../companies/chatham-financial.md) | 2/2 | software-engineering |
@@ -494,13 +496,13 @@
 | [Clay](../companies/clay.md) | 0/1 | software-engineering |
 | [Clean Harbors](../companies/clean-harbors.md) | 0/2 | software-engineering |
 | [Clera](../companies/clera.md) | 0/3 | software-engineering |
-| [Clerkie](../companies/clerkie.md) | 1/1 | software-engineering |
+| [Clerkie](../companies/clerkie.md) | 0/1 | software-engineering |
 | [Cleveland-Cliffs](../companies/cleveland-cliffs.md) | 0/1 | software-engineering |
 | [Clinical Ink](../companies/clinical-ink.md) | 1/1 | software-engineering |
 | [Clinton Foundation](../companies/clinton-foundation.md) | 0/1 | software-engineering |
 | [Clorox](../companies/clorox.md) | 0/1 | software-engineering |
 | [Cloudflare](../companies/cloudflare.md) | 12/51 | ai, data-engineering, product, research, software-engineering |
-| [Clyde Companies](../companies/clyde-companies.md) | 7/11 | security, software-engineering |
+| [Clyde Companies](../companies/clyde-companies.md) | 6/11 | security, software-engineering |
 | [Clēnera](../companies/cl-nera.md) | 0/2 | data-engineering |
 | [CoBank](../companies/cobank.md) | 0/1 | software-engineering |
 | [CoStar Group](../companies/costar-group.md) | 1/16 | data-science, embedded, security, software-engineering |
@@ -512,7 +514,7 @@
 | [Cohere](../companies/cohere.md) | 0/3 | machine-learning, research, software-engineering |
 | [Coherent](../companies/coherent.md) | 1/1 | software-engineering |
 | [Cohesity](../companies/cohesity.md) | 2/3 | software-engineering |
-| [Coinbase](../companies/coinbase.md) | 32/46 | data-engineering, data-science, design, machine-learning, product, research, security, software-engineering |
+| [Coinbase](../companies/coinbase.md) | 31/46 | data-engineering, data-science, design, machine-learning, product, research, security, software-engineering |
 | [Cole Engineering Services](../companies/cole-engineering-services.md) | 0/2 | ai, software-engineering |
 | [Colgate-Palmolive](../companies/colgate-palmolive.md) | 5/5 | product, software-engineering |
 | [Collier Aerospace](../companies/collier-aerospace.md) | 0/3 | ai, software-engineering |
@@ -689,6 +691,7 @@
 | [EMC Insurance](../companies/emc-insurance.md) | 1/9 | data-science, security, software-engineering |
 | [ENFOS](../companies/enfos.md) | 2/2 | software-engineering |
 | [EP Wealth Advisors](../companies/ep-wealth-advisors.md) | 3/3 | ai, security |
+| [EPRI](../companies/epri.md) | 1/1 | data-science |
 | [EQ Bank](../companies/eq-bank.md) | 1/3 | ai, software-engineering |
 | [EQT Corporation](../companies/eqt-corporation.md) | 1/2 | ai, software-engineering |
 | [ETC](../companies/etc.md) | 1/1 | software-engineering |
@@ -723,7 +726,7 @@
 | [Ema](../companies/ema.md) | 1/1 | ai |
 | [Emergent Holdings](../companies/emergent-holdings.md) | 1/1 | software-engineering |
 | [Emerging Tech](../companies/emerging-tech.md) | 0/1 | software-engineering |
-| [Emerson Electric](../companies/emerson-electric.md) | 2/6 | hardware, software-engineering |
+| [Emerson Electric](../companies/emerson-electric.md) | 3/7 | cloud, hardware, software-engineering |
 | [Emory University](../companies/emory-university.md) | 0/1 | software-engineering |
 | [Empirical Foods](../companies/empirical-foods.md) | 0/1 | software-engineering |
 | [Enact Mortgage Insurance](../companies/enact-mortgage-insurance.md) | 0/5 | data-science, software-engineering |
@@ -756,7 +759,7 @@
 | [Eragon](../companies/eragon.md) | 0/1 | ai |
 | [Ercot](../companies/ercot.md) | 0/1 | ai |
 | [Ergotron](../companies/ergotron.md) | 0/1 | software-engineering |
-| [Ericsson](../companies/ericsson.md) | 7/7 | ai, security |
+| [Ericsson](../companies/ericsson.md) | 8/8 | ai, security, software-engineering |
 | [Eridu AI](../companies/eridu-ai.md) | 0/1 | software-engineering |
 | [Erie Insurance Group](../companies/erie-insurance-group.md) | 0/1 | software-engineering |
 | [Ernst & Young](../companies/ernst-young.md) | 13/13 | ai, data-engineering, product, quant, software-engineering |
@@ -776,7 +779,7 @@
 | [Exclusive Networks](../companies/exclusive-networks.md) | 0/1 | software-engineering |
 | [Exelon](../companies/exelon.md) | 0/1 | data-science |
 | [Exowatt](../companies/exowatt.md) | 4/5 | ai |
-| [Expedia Group](../companies/expedia-group.md) | 12/19 | machine-learning, security, software-engineering |
+| [Expedia Group](../companies/expedia-group.md) | 11/19 | machine-learning, security, software-engineering |
 | [Exploration Technology Corp.](../companies/exploration-technology-corp.md) | 0/1 | software-engineering |
 | [Express](../companies/express.md) | 0/1 | security |
 | [ExxonMobil](../companies/exxonmobil.md) | 1/1 | quant |
@@ -894,7 +897,7 @@
 | [Geico](../companies/geico.md) | 0/1 | machine-learning |
 | [Gemini](../companies/gemini.md) | 0/6 | product, software-engineering |
 | [GenMD](../companies/genmd.md) | 1/2 | ai |
-| [Genentech](../companies/genentech.md) | 5/15 | ai, machine-learning, research, software-engineering |
+| [Genentech](../companies/genentech.md) | 4/15 | ai, machine-learning, research, software-engineering |
 | [Generac](../companies/generac.md) | 1/7 | data-science, embedded, software-engineering |
 | [General Astronautics](../companies/general-astronautics.md) | 0/1 | software-engineering |
 | [General Dynamics](../companies/general-dynamics.md) | 0/1 | software-engineering |
@@ -1038,7 +1041,7 @@
 | [Huck Adventures](../companies/huck-adventures.md) | 1/1 | research |
 | [Hudl](../companies/hudl.md) | 0/2 | product, software-engineering |
 | [Hudson River Trading](../companies/hudson-river-trading.md) | 10/13 | data-science, hardware, quant, software-engineering |
-| [Human Computer Lab](../companies/human-computer-lab.md) | 3/4 | machine-learning, software-engineering |
+| [Human Computer Lab](../companies/human-computer-lab.md) | 0/4 | machine-learning, software-engineering |
 | [Humana](../companies/humana.md) | 0/5 | software-engineering |
 | [Humanscale](../companies/humanscale.md) | 0/1 | design |
 | [Humble Robotics](../companies/humble-robotics.md) | 0/1 | embedded |
@@ -1080,7 +1083,7 @@
 | [Illinois Tool Works](../companies/illinois-tool-works.md) | 14/15 | product, software-engineering |
 | [Illumio](../companies/illumio.md) | 12/13 | ai, cloud, product, security, software-engineering |
 | [Immuta](../companies/immuta.md) | 0/3 | research, software-engineering |
-| [Impulse Space](../companies/impulse-space.md) | 5/11 | hardware, security, software-engineering |
+| [Impulse Space](../companies/impulse-space.md) | 4/11 | hardware, security, software-engineering |
 | [Inbulks](../companies/inbulks.md) | 1/1 | software-engineering |
 | [Incident IQ](../companies/incident-iq.md) | 0/1 | software-engineering |
 | [Indie](../companies/indie.md) | 3/3 | design, software-engineering |
@@ -1153,7 +1156,7 @@
 | [Jack Henry](../companies/jack-henry.md) | 0/1 | software-engineering |
 | [Jain Global](../companies/jain-global.md) | 4/7 | data-engineering, quant, software-engineering |
 | [Jane Street](../companies/jane-street.md) | 12/16 | data-engineering, hardware, machine-learning, quant, research, security, software-engineering |
-| [Javelin Global Commodities](../companies/javelin-global-commodities.md) | 1/1 | software-engineering |
+| [Javelin Global Commodities](../companies/javelin-global-commodities.md) | 2/2 | software-engineering |
 | [Jewelers Mutual Group](../companies/jewelers-mutual-group.md) | 5/5 | data-science, software-engineering |
 | [Jobs at UHS](../companies/jobs-at-uhs.md) | 1/1 | security |
 | [John D. and Catherine T. MacArthur Foundation](../companies/john-d-and-catherine-t-macarthur-foundation.md) | 0/1 | software-engineering |
@@ -1193,13 +1196,13 @@
 | [Kepler Communications](../companies/kepler-communications.md) | 1/3 | embedded, hardware, software-engineering |
 | [Ketjen](../companies/ketjen.md) | 1/1 | data-science |
 | [KeyBank](../companies/keybank.md) | 1/5 | quant, software-engineering |
-| [Keyrock](../companies/keyrock.md) | 6/6 | quant |
+| [Keyrock](../companies/keyrock.md) | 7/7 | quant |
 | [Keysight Technologies](../companies/keysight-technologies.md) | 24/38 | ai, cloud, data-science, embedded, hardware, machine-learning, software-engineering |
 | [Khan Academy](../companies/khan-academy.md) | 0/1 | software-engineering |
 | [Kiewit](../companies/kiewit.md) | 4/4 | machine-learning, security |
 | [Kimball Electronics](../companies/kimball-electronics.md) | 0/1 | security |
 | [Kimley-Horn](../companies/kimley-horn.md) | 0/4 | data-science, software-engineering |
-| [Kinaxis](../companies/kinaxis.md) | 1/19 | ai, cloud, machine-learning, software-engineering |
+| [Kinaxis](../companies/kinaxis.md) | 0/19 | ai, cloud, machine-learning, software-engineering |
 | [Kinder Morgan](../companies/kinder-morgan.md) | 2/4 | software-engineering |
 | [Kira Learning](../companies/kira-learning.md) | 2/2 | software-engineering |
 | [Kirin](../companies/kirin.md) | 0/2 | ai, quant |
@@ -1234,7 +1237,7 @@
 | [Legrand](../companies/legrand.md) | 3/3 | embedded, product, software-engineering |
 | [Leidos](../companies/leidos.md) | 5/30 | ai, cloud, data-engineering, data-science, design, hardware, machine-learning, security, software-engineering |
 | [Leland](../companies/leland.md) | 0/1 | ai |
-| [Lendable](../companies/lendable.md) | 1/2 | software-engineering |
+| [Lendable](../companies/lendable.md) | 0/2 | software-engineering |
 | [Lennox](../companies/lennox.md) | 1/1 | ai |
 | [Lennox International](../companies/lennox-international.md) | 2/4 | ai, software-engineering |
 | [Leonardo](../companies/leonardo.md) | 5/6 | software-engineering |
@@ -1340,7 +1343,7 @@
 | [McKesson](../companies/mckesson.md) | 1/15 | ai, software-engineering |
 | [McKinstry](../companies/mckinstry.md) | 5/5 | ai |
 | [Medline](../companies/medline.md) | 1/7 | ai, product, software-engineering |
-| [Medpace](../companies/medpace.md) | 10/17 | ai, data-engineering, security, software-engineering |
+| [Medpace](../companies/medpace.md) | 11/17 | ai, data-engineering, security, software-engineering |
 | [Medpace, Inc.](../companies/medpace-inc.md) | 1/3 | ai, data-engineering, software-engineering |
 | [Medtronic](../companies/medtronic.md) | 0/4 | software-engineering |
 | [Meijer](../companies/meijer.md) | 0/3 | data-science, software-engineering |
@@ -1424,7 +1427,7 @@
 | [NREL](../companies/nrel.md) | 1/1 | cloud |
 | [NTT DATA AIVista](../companies/ntt-data-aivista.md) | 0/1 | ai |
 | [NUVACORE](../companies/nuvacore.md) | 0/1 | software-engineering |
-| [NVIDIA](../companies/nvidia.md) | 77/115 | ai, design, hardware, machine-learning, product, quant, research, security, software-engineering |
+| [NVIDIA](../companies/nvidia.md) | 76/115 | ai, design, hardware, machine-learning, product, quant, research, security, software-engineering |
 | [NXP](../companies/nxp.md) | 1/1 | software-engineering |
 | [NXP Semiconductors](../companies/nxp-semiconductors.md) | 0/23 | ai, data-engineering, data-science, design, hardware, machine-learning, software-engineering |
 | [Nasdaq](../companies/nasdaq.md) | 2/7 | data-engineering, research, software-engineering |
@@ -1504,7 +1507,7 @@
 | [Notion](../companies/notion.md) | 11/22 | ai, data-science, design, software-engineering |
 | [Novanta](../companies/novanta.md) | 0/1 | software-engineering |
 | [Novogradac](../companies/novogradac.md) | 0/1 | software-engineering |
-| [Nuclear Promise X](../companies/nuclear-promise-x.md) | 2/2 | software-engineering |
+| [Nuclear Promise X](../companies/nuclear-promise-x.md) | 0/2 | software-engineering |
 | [Nucor](../companies/nucor.md) | 0/2 | software-engineering |
 | [Nuovo Photography](../companies/nuovo-photography.md) | 0/2 | software-engineering |
 | [Nuro](../companies/nuro.md) | 0/3 | ai, software-engineering |
@@ -1599,7 +1602,7 @@
 | [PathAI](../companies/pathai.md) | 0/2 | machine-learning |
 | [Pathlabs](../companies/pathlabs.md) | 1/1 | ai |
 | [PatientPoint](../companies/patientpoint.md) | 2/2 | data-engineering, software-engineering |
-| [Patreon](../companies/patreon.md) | 4/5 | product, software-engineering |
+| [Patreon](../companies/patreon.md) | 0/5 | product, software-engineering |
 | [Pattern](../companies/pattern.md) | 0/3 | ai, data-science |
 | [PayPal](../companies/paypal.md) | 7/15 | data-science, machine-learning, security, software-engineering |
 | [Peak Energy](../companies/peak-energy.md) | 2/3 | software-engineering |
@@ -1726,8 +1729,8 @@
 | [RR Donnelley](../companies/rr-donnelley.md) | 0/2 | software-engineering |
 | [RRS Group](../companies/rrs-group.md) | 0/3 | software-engineering |
 | [RSM](../companies/rsm.md) | 0/7 | ai, software-engineering |
-| [RTX](../companies/rtx.md) | 15/252 | ai, cloud, data-engineering, data-science, design, embedded, hardware, machine-learning, research, security, software-engineering |
-| [Rabobank](../companies/rabobank.md) | 1/1 | software-engineering |
+| [RTX](../companies/rtx.md) | 14/252 | ai, cloud, data-engineering, data-science, design, embedded, hardware, machine-learning, research, security, software-engineering |
+| [Rabobank](../companies/rabobank.md) | 0/1 | software-engineering |
 | [RaceTrac](../companies/racetrac.md) | 15/15 | ai, data-science, software-engineering |
 | [Rackner](../companies/rackner.md) | 1/1 | software-engineering |
 | [Radiance Technologies](../companies/radiance-technologies.md) | 6/12 | software-engineering |
@@ -1792,9 +1795,9 @@
 | [Rhombus](../companies/rhombus.md) | 0/1 | software-engineering |
 | [Richemont](../companies/richemont.md) | 0/1 | software-engineering |
 | [Richmond National](../companies/richmond-national.md) | 1/1 | security |
-| [Ricoh](../companies/ricoh.md) | 4/5 | software-engineering |
+| [Ricoh](../companies/ricoh.md) | 3/5 | software-engineering |
 | [Ridgeline](../companies/ridgeline.md) | 0/1 | software-engineering |
-| [Riot Games](../companies/riot-games.md) | 4/6 | data-engineering, design, machine-learning, software-engineering |
+| [Riot Games](../companies/riot-games.md) | 5/6 | data-engineering, design, machine-learning, software-engineering |
 | [Rippling](../companies/rippling.md) | 2/7 | machine-learning, software-engineering |
 | [Rise8](../companies/rise8.md) | 0/1 | product |
 | [Ritual](../companies/ritual.md) | 1/1 | software-engineering |
@@ -1873,7 +1876,7 @@
 | [SambaNova Systems](../companies/sambanova-systems.md) | 4/4 | design, hardware, software-engineering |
 | [Samsara](../companies/samsara.md) | 7/11 | software-engineering |
 | [Samsung](../companies/samsung.md) | 4/5 | ai, data-engineering, research, software-engineering |
-| [Samsung Research America](../companies/samsung-research-america.md) | 9/15 | ai, design, machine-learning, software-engineering |
+| [Samsung Research America](../companies/samsung-research-america.md) | 10/16 | ai, design, machine-learning, software-engineering |
 | [Samsung Research America Internship](../companies/samsung-research-america-internship.md) | 2/3 | ai, design |
 | [Samsung Semiconductor](../companies/samsung-semiconductor.md) | 11/12 | ai, design, embedded, research, software-engineering |
 | [Sandhills Global](../companies/sandhills-global.md) | 1/1 | software-engineering |
@@ -2000,7 +2003,7 @@
 | [Specialisterne](../companies/specialisterne.md) | 0/1 | software-engineering |
 | [Spectrum Control](../companies/spectrum-control.md) | 0/1 | software-engineering |
 | [Spirit AeroSystems](../companies/spirit-aerosystems.md) | 0/2 | software-engineering |
-| [Spotify](../companies/spotify.md) | 4/4 | research |
+| [Spotify](../companies/spotify.md) | 0/4 | research |
 | [SpreeAI](../companies/spreeai.md) | 0/4 | machine-learning, software-engineering |
 | [Springs Window Fashions](../companies/springs-window-fashions.md) | 5/13 | ai, product, software-engineering |
 | [Squarepoint Capital](../companies/squarepoint-capital.md) | 4/4 | quant, software-engineering |
@@ -2021,8 +2024,8 @@
 | [State Farm](../companies/state-farm.md) | 0/12 | data-science, software-engineering |
 | [State Street](../companies/state-street.md) | 20/37 | ai, data-engineering, data-science, quant, security, software-engineering |
 | [State of Maryland](../companies/state-of-maryland.md) | 1/1 | quant |
-| [State of Nebraska](../companies/state-of-nebraska.md) | 2/3 | software-engineering |
-| [State of North Carolina](../companies/state-of-north-carolina.md) | 8/12 | data-engineering, data-science, research, software-engineering |
+| [State of Nebraska](../companies/state-of-nebraska.md) | 1/3 | software-engineering |
+| [State of North Carolina](../companies/state-of-north-carolina.md) | 7/12 | data-engineering, data-science, research, software-engineering |
 | [State of Wisconsin Investment Board](../companies/state-of-wisconsin-investment-board.md) | 5/7 | data-engineering, data-science, security, software-engineering |
 | [Steel](../companies/steel.md) | 1/1 | software-engineering |
 | [Steel Dynamics](../companies/steel-dynamics.md) | 0/4 | security, software-engineering |
@@ -2061,14 +2064,14 @@
 | [Symbotic](../companies/symbotic.md) | 4/5 | software-engineering |
 | [Synchrony Financial](../companies/synchrony-financial.md) | 1/6 | software-engineering |
 | [Syngenta Group](../companies/syngenta-group.md) | 0/3 | data-science, software-engineering |
-| [Synopsys](../companies/synopsys.md) | 12/14 | ai, research, software-engineering |
+| [Synopsys](../companies/synopsys.md) | 13/15 | ai, research, software-engineering |
 | [Syntax](../companies/syntax.md) | 1/1 | software-engineering |
 | [Synthesis](../companies/synthesis.md) | 0/1 | quant |
 | [Syntiant](../companies/syntiant.md) | 0/1 | machine-learning |
 | [Syska Hennessy Group](../companies/syska-hennessy-group.md) | 0/1 | software-engineering |
 | [Systems Planning and Analysis](../companies/systems-planning-and-analysis.md) | 5/7 | data-engineering, design, software-engineering |
 | [Systems Planning and Analysis (SPA)](../companies/systems-planning-and-analysis-spa.md) | 0/1 | software-engineering |
-| [T-Mobile](../companies/t-mobile.md) | 14/59 | ai, cloud, data-engineering, data-science, product, security, software-engineering |
+| [T-Mobile](../companies/t-mobile.md) | 12/58 | ai, cloud, data-engineering, data-science, product, security, software-engineering |
 | [T. Rowe Price](../companies/t-rowe-price.md) | 0/4 | quant, software-engineering |
 | [T.D. Williamson](../companies/t-d-williamson.md) | 2/2 | software-engineering |
 | [TASI Measurement](../companies/tasi-measurement.md) | 1/1 | embedded |
@@ -2091,7 +2094,7 @@
 | [TTP](../companies/ttp.md) | 1/2 | software-engineering |
 | [TWG Global](../companies/twg-global.md) | 1/4 | ai, data-science |
 | [Tacit](../companies/tacit.md) | 1/3 | data-science, hardware, software-engineering |
-| [Tactile Medical](../companies/tactile-medical.md) | 6/6 | embedded, software-engineering |
+| [Tactile Medical](../companies/tactile-medical.md) | 5/6 | embedded, software-engineering |
 | [Takeda](../companies/takeda.md) | 2/2 | data-engineering, data-science |
 | [Talos](../companies/talos.md) | 6/6 | quant, software-engineering |
 | [Tanium](../companies/tanium.md) | 2/2 | product, software-engineering |
@@ -2115,7 +2118,7 @@
 | [Terranova](../companies/terranova.md) | 3/7 | ai, embedded, software-engineering |
 | [Terranox AI](../companies/terranox-ai.md) | 0/1 | machine-learning |
 | [Tesco](../companies/tesco.md) | 0/1 | software-engineering |
-| [Tesla](../companies/tesla.md) | 143/314 | ai, cloud, data-engineering, design, embedded, hardware, machine-learning, product, security, software-engineering |
+| [Tesla](../companies/tesla.md) | 142/314 | ai, cloud, data-engineering, design, embedded, hardware, machine-learning, product, security, software-engineering |
 | [Tessera Labs](../companies/tessera-labs.md) | 0/3 | product, software-engineering |
 | [Tevora](../companies/tevora.md) | 5/13 | security |
 | [Texas A&M International University](../companies/texas-a-m-international-university.md) | 0/1 | software-engineering |
@@ -2125,7 +2128,7 @@
 | [Textron](../companies/textron.md) | 3/15 | embedded, software-engineering |
 | [Teza Technologies](../companies/teza-technologies.md) | 2/2 | quant |
 | [Thales](../companies/thales.md) | 0/2 | software-engineering |
-| [The Aerospace Corporation](../companies/the-aerospace-corporation.md) | 3/14 | data-engineering, embedded, machine-learning, software-engineering |
+| [The Aerospace Corporation](../companies/the-aerospace-corporation.md) | 4/15 | data-engineering, embedded, machine-learning, software-engineering |
 | [The Allen Institute for AI](../companies/the-allen-institute-for-ai.md) | 4/4 | ai, research |
 | [The American Housing Corporation](../companies/the-american-housing-corporation.md) | 2/2 | software-engineering |
 | [The Andersons](../companies/the-andersons.md) | 3/3 | ai, software-engineering |
@@ -2138,7 +2141,7 @@
 | [The Focusrite Group](../companies/the-focusrite-group.md) | 0/1 | software-engineering |
 | [The Friedkin Group](../companies/the-friedkin-group.md) | 0/1 | ai |
 | [The Hartford](../companies/the-hartford.md) | 2/10 | ai, data-engineering, data-science, software-engineering |
-| [The Home Depot](../companies/the-home-depot.md) | 3/10 | ai, data-science, machine-learning, product, software-engineering |
+| [The Home Depot](../companies/the-home-depot.md) | 2/10 | ai, data-science, machine-learning, product, software-engineering |
 | [The Hub Project](../companies/the-hub-project.md) | 0/1 | software-engineering |
 | [The MJ Companies](../companies/the-mj-companies.md) | 0/2 | software-engineering |
 | [The Marzetti Company](../companies/the-marzetti-company.md) | 2/5 | ai, software-engineering |
@@ -2158,7 +2161,7 @@
 | [Thornton Tomasetti](../companies/thornton-tomasetti.md) | 2/2 | ai |
 | [Thrivent](../companies/thrivent.md) | 4/5 | software-engineering |
 | [Tighe & Bond](../companies/tighe-bond.md) | 0/1 | software-engineering |
-| [TikTok](../companies/tiktok.md) | 247/310 | ai, cloud, data-engineering, data-science, machine-learning, product, research, security, software-engineering |
+| [TikTok](../companies/tiktok.md) | 248/310 | ai, cloud, data-engineering, data-science, machine-learning, product, research, security, software-engineering |
 | [Tinder](../companies/tinder.md) | 5/5 | data-science, machine-learning, software-engineering |
 | [Toast](../companies/toast.md) | 0/1 | software-engineering |
 | [TobogganLabs](../companies/tobogganlabs.md) | 0/1 | data-science |
@@ -2213,7 +2216,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 8/11 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |
 | [UCAR - The University Corporation for Atmospheric Research](../companies/ucar-the-university-corporation-for-atmospheric-research.md) | 1/1 | research |
@@ -2450,7 +2453,7 @@
 | [exacare ai](../companies/exacare-ai.md) | 0/1 | software-engineering |
 | [fab2](../companies/fab2.md) | 8/10 | cloud, design, embedded, software-engineering |
 | [i3](../companies/i3.md) | 3/3 | embedded, security, software-engineering |
-| [iA](../companies/ia.md) | 1/3 | data-engineering, software-engineering |
+| [iA](../companies/ia.md) | 0/3 | data-engineering, software-engineering |
 | [iCapital Network](../companies/icapital-network.md) | 7/7 | cloud, product, software-engineering |
 | [iHeartMedia](../companies/iheartmedia.md) | 2/3 | product, research |
 | [iRhythm Technologies](../companies/irhythm-technologies.md) | 0/1 | software-engineering |
@@ -2461,7 +2464,7 @@
 | [k-ID](../companies/k-id.md) | 1/2 | software-engineering |
 | [lowRISC CIC](../companies/lowrisc-cic.md) | 1/1 | design |
 | [onepot](../companies/onepot.md) | 1/1 | machine-learning |
-| [onsemi](../companies/onsemi.md) | 19/26 | ai, design, software-engineering |
+| [onsemi](../companies/onsemi.md) | 18/26 | ai, design, software-engineering |
 | [pony.ai](../companies/pony-ai.md) | 0/1 | machine-learning |
 | [stealth-startup-community](../companies/stealth-startup-community.md) | 1/1 | embedded |
 | [tarte cosmetics](../companies/tarte-cosmetics.md) | 0/1 | software-engineering |

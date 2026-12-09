@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "boston-scientific-software-engineer-intern-2027-1b341d",
+  "id": "synopsys-technical-engineering-intern-2027-e489d7",
   "company": {
-    "name": "Boston Scientific",
-    "slug": "boston-scientific"
+    "name": "Synopsys",
+    "slug": "synopsys"
   },
-  "role": "Software Engineer Intern",
+  "role": "Technical Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Vk",
+  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19910",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Arden Hills",
-      "state": "MN",
+      "city": "Austin",
+      "state": "TX",
       "country": "USA"
     }
   ],
@@ -25,7 +25,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +50,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

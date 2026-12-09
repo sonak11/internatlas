@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-09",
-  "count": 12757,
+  "count": 12764,
   "internships": [
     {
       "schema_version": "1.0",
@@ -4363,6 +4363,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "acquired-data-solutions-test-integration-engineer-intern-2027",
+      "company": {
+        "name": "Acquired Data Solutions",
+        "slug": "acquired-data-solutions"
+      },
+      "role": "Test Integration Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://acquiredata.bamboohr.com/careers/26/",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Rockville",
+          "state": "MD",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -69872,6 +69924,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "autonomique-robotics-physical-ai-manipulation-intern-2027",
+      "company": {
+        "name": "Autonomique",
+        "slug": "autonomique"
+      },
+      "role": "Robotics/Physical AI Manipulation Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/1VD",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "autozone-data-science-intern-2027-70d32e",
       "company": {
         "name": "AutoZone",
@@ -76342,7 +76446,7 @@
         "discovered": "2026-12-09",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -77785,9 +77889,9 @@
       "dates": {
         "posted": "2026-05-27",
         "discovered": "2026-08-07",
-        "last_verified": "2026-12-08"
+        "last_verified": "2026-12-09"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -89539,7 +89643,7 @@
         "discovered": "2026-09-01",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -95951,7 +96055,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "boston-scientific-software-engineer-intern-2027-1b341d",
+      "id": "boston-scientific-software-engineer-intern-2027",
       "company": {
         "name": "Boston Scientific",
         "slug": "boston-scientific"
@@ -95999,58 +96103,6 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "boston-scientific-software-engineer-intern-2027",
-      "company": {
-        "name": "Boston Scientific",
-        "slug": "boston-scientific"
-      },
-      "role": "Software Engineer Intern",
-      "category": "software-engineering",
-      "apply_url": "https://bostonscientific.eightfold.ai/careers/job/563602813542891",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Arden Hills",
-          "state": "MN",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-08",
-        "discovered": "2026-12-09",
-        "last_verified": "2026-12-09"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
       ]
     },
     {
@@ -117953,7 +118005,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -118025,7 +118077,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -128242,7 +128294,7 @@
         "discovered": "2026-09-26",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -139535,7 +139587,7 @@
         "discovered": "2026-08-29",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -142814,7 +142866,7 @@
         "discovered": "2026-08-28",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -143030,58 +143082,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "cme-group-data-analytics-intern-2027-8a4632",
-      "company": {
-        "name": "CME Group",
-        "slug": "cme-group"
-      },
-      "role": "Data & Analytics Intern",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/1TO",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Chicago",
-          "state": "IL",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "no"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-07",
-        "discovered": "2026-12-07",
-        "last_verified": "2026-12-09"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "cme-group-data-analytics-intern-2027",
       "company": {
         "name": "CME Group",
@@ -143089,7 +143089,7 @@
       },
       "role": "Data & Analytics Intern",
       "category": "software-engineering",
-      "apply_url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+      "apply_url": "https://go.vansh.nyc/1TO",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -143124,14 +143124,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-12-03",
+        "posted": "2026-12-07",
         "discovered": "2026-12-04",
         "last_verified": "2026-12-09"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -146438,7 +146438,7 @@
         "discovered": "2026-10-22",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -188570,6 +188570,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "emerson-electric-cloud-software-engineer-intern-2027",
+      "company": {
+        "name": "Emerson Electric",
+        "slug": "emerson-electric"
+      },
+      "role": "Cloud Software Engineer Intern",
+      "category": "cloud",
+      "apply_url": "https://go.vansh.nyc/1VG",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Austin",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "emerson-electric-hardware-design-engineer-intern-2027",
       "company": {
         "name": "Emerson Electric",
@@ -193710,6 +193762,59 @@
     },
     {
       "schema_version": "1.0",
+      "id": "epri-energy-supply-student-internship-data-analytics-and-data-sci-2027",
+      "company": {
+        "name": "EPRI",
+        "slug": "epri"
+      },
+      "role": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+      "category": "data-science",
+      "apply_url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Charlotte",
+          "state": "NC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify",
+        "remote-available"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "eq-bank-commercial-lending-ai-engineer-intern-2027",
       "company": {
         "name": "EQ Bank",
@@ -195260,6 +195365,58 @@
       "dates": {
         "posted": "2026-12-02",
         "discovered": "2026-12-03",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ericsson-integration-engineer-intern-2027",
+      "company": {
+        "name": "Ericsson",
+        "slug": "ericsson"
+      },
+      "role": "Integration Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/1VK",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Plano",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "no"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-07",
+        "discovered": "2026-12-09",
         "last_verified": "2026-12-09"
       },
       "status": "open",
@@ -201021,7 +201178,7 @@
         "discovered": "2026-10-22",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -224048,7 +224205,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -271279,7 +271436,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -271334,7 +271491,7 @@
         "discovered": "2026-09-03",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -271444,7 +271601,7 @@
         "discovered": "2026-07-17",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -273389,7 +273546,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -281637,7 +281794,7 @@
         "discovered": "2026-11-24",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -299159,6 +299316,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "javelin-global-commodities-software-engineering-intern-2027-9daae1",
+      "company": {
+        "name": "Javelin Global Commodities",
+        "slug": "javelin-global-commodities"
+      },
+      "role": "Software Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "London",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "javelin-global-commodities-software-engineering-intern-2027",
       "company": {
         "name": "Javelin Global Commodities",
@@ -312677,6 +312885,61 @@
     },
     {
       "schema_version": "1.0",
+      "id": "keyrock-innovation-quant-developer-intern-defi-corporate-development-2027",
+      "company": {
+        "name": "Keyrock",
+        "slug": "keyrock"
+      },
+      "role": "Innovation Quant Developer Intern - DeFi/Corporate Development",
+      "category": "quant",
+      "apply_url": "https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7/application?embed=true",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "London",
+          "country": "UK"
+        },
+        {
+          "city": "Brussels",
+          "country": "Belgium"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-10-29",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "keyrock-quantitative-analyst-intern-digital-assets-market-making-hig-2027",
       "company": {
         "name": "Keyrock",
@@ -315618,7 +315881,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -328717,7 +328980,7 @@
         "discovered": "2026-10-19",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -355813,8 +356076,8 @@
       },
       "role": "Information Security Intern",
       "category": "security",
-      "apply_url": "https://go.vansh.nyc/1wn",
-      "season": "spring",
+      "apply_url": "https://go.vansh.nyc/1VH",
+      "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
@@ -355846,11 +356109,11 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-12",
+        "posted": "2026-12-09",
         "discovered": "2026-11-12",
-        "last_verified": "2026-12-04"
+        "last_verified": "2026-12-09"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -405585,7 +405848,7 @@
         "discovered": "2026-11-06",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -405636,7 +405899,7 @@
         "discovered": "2026-09-18",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -411609,7 +411872,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -417545,7 +417808,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -431149,7 +431412,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -431202,7 +431465,7 @@
         "discovered": "2026-10-19",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -431259,7 +431522,7 @@
         "discovered": "2026-10-19",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -431311,7 +431574,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -463204,7 +463467,7 @@
         "discovered": "2026-12-08",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -476215,7 +476478,7 @@
         "discovered": "2026-10-27",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -476675,9 +476938,9 @@
       "dates": {
         "posted": "2026-11-11",
         "discovered": "2026-11-12",
-        "last_verified": "2026-11-14"
+        "last_verified": "2026-12-09"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -498838,7 +499101,7 @@
         "discovered": "2026-10-13",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -515010,6 +515273,61 @@
         "last_verified": "2026-12-04"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "samsung-research-america-machine-learning-research-engineer-intern-ai-agent-security-2027",
+      "company": {
+        "name": "Samsung Research America",
+        "slug": "samsung-research-america"
+      },
+      "role": "Machine Learning Research Engineer Intern - AI Agent Security",
+      "category": "machine-learning",
+      "apply_url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -548261,7 +548579,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -548314,7 +548632,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -548367,7 +548685,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -548420,7 +548738,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -552807,7 +553125,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -553477,7 +553795,7 @@
         "discovered": "2026-12-08",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -564549,7 +564867,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "synopsys-technical-engineering-intern-2027",
+      "id": "synopsys-technical-engineering-intern-2027-e489d7",
       "company": {
         "name": "Synopsys",
         "slug": "synopsys"
@@ -564593,6 +564911,61 @@
       },
       "dates": {
         "posted": "2026-12-08",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "synopsys-technical-engineering-intern-2027",
+      "company": {
+        "name": "Synopsys",
+        "slug": "synopsys"
+      },
+      "role": "Technical-Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://synopsys.avature.net/careers/JobDetail/19905",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-01",
         "discovered": "2026-10-17",
         "last_verified": "2026-12-09"
       },
@@ -567270,7 +567643,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -568195,58 +568568,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "t-mobile-software-engineering-intern-2027-d2a1f2",
-      "company": {
-        "name": "T-Mobile",
-        "slug": "t-mobile"
-      },
-      "role": "Software Engineering Intern",
-      "category": "software-engineering",
-      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Atlanta",
-          "state": "GA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-08",
-        "discovered": "2026-12-09",
-        "last_verified": "2026-12-09"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "t-mobile-software-engineering-intern-2027-e93a7e",
       "company": {
         "name": "T-Mobile",
@@ -568308,7 +568629,7 @@
       },
       "role": "Software Engineering Intern",
       "category": "software-engineering",
-      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383974",
+      "apply_url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383978",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -568341,7 +568662,7 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-12-02",
+        "posted": "2026-12-08",
         "discovered": "2026-11-02",
         "last_verified": "2026-12-09"
       },
@@ -569082,7 +569403,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -580514,7 +580835,7 @@
         "discovered": "2026-11-03",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -595136,6 +595457,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "the-aerospace-corporation-data-engineer-intern-2027-adb3b0",
+      "company": {
+        "name": "The Aerospace Corporation",
+        "slug": "the-aerospace-corporation"
+      },
+      "role": "Data Engineer Intern",
+      "category": "data-engineering",
+      "apply_url": "https://go.vansh.nyc/1Vz",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chantilly",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-08",
+        "discovered": "2026-12-09",
+        "last_verified": "2026-12-09"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "the-aerospace-corporation-data-engineer-intern-2027-fca3b4",
       "company": {
         "name": "The Aerospace Corporation",
@@ -599141,7 +599514,7 @@
         "discovered": "2026-12-05",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -608310,7 +608683,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-09"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -608463,9 +608836,9 @@
       "dates": {
         "posted": "2026-09-14",
         "discovered": "2026-10-23",
-        "last_verified": "2026-12-04"
+        "last_verified": "2026-12-09"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -616645,9 +617018,9 @@
       "dates": {
         "posted": "2026-11-07",
         "discovered": "2026-08-25",
-        "last_verified": "2026-12-07"
+        "last_verified": "2026-12-09"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -616820,14 +617193,13 @@
       },
       "role": "Product Operations Project Intern - Search Model Data",
       "category": "software-engineering",
-      "apply_url": "https://lifeattiktok.com/search/7715241627905100037",
+      "apply_url": "https://lifeattiktok.com/search/7715247750312544517",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "San Jose",
-          "state": "CA",
+          "city": "SF",
           "country": "USA"
         }
       ],
@@ -636293,9 +636665,9 @@
       "dates": {
         "posted": "2026-09-21",
         "discovered": "2026-09-22",
-        "last_verified": "2026-12-08"
+        "last_verified": "2026-12-09"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
