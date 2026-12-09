@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "elevance-health-undergraduate-clinical-analytics-intern-2027-091acb",
+  "id": "idt-ai-software-engineer-intern-2027",
   "company": {
-    "name": "Elevance Health",
-    "slug": "elevance-health"
+    "name": "IDT",
+    "slug": "idt"
   },
-  "role": "Undergraduate Clinical Analytics Intern",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1K7",
+  "role": "AI Software Engineer Intern",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/1Vg",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chicago",
-      "state": "IL",
+      "city": "Mount Laurel",
+      "state": "NJ",
       "country": "USA"
     }
   ],
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-24",
-    "discovered": "2026-11-28",
-    "last_verified": "2026-12-08"
+    "posted": "2026-12-08",
+    "discovered": "2026-12-09",
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [

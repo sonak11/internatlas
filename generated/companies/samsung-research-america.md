@@ -8,6 +8,8 @@
 |---|---|---|---|---|---|---|---|
 | Samsung Research America | [2027 Spring/Summer Intern - Memory and Personalization](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) | Mountain View, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Samsung Research America | [AI Wireless Research Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) | Berkeley Heights, NJ | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
+| Samsung Research America | [Computational Designer Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| Samsung Research America | [Computational Designer Intern - 3D Specialist](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Samsung Research America | [Computer Vision Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002) | Mountain View, CA | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | Samsung Research America | [Generative AI based Imaging and Video R&D Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8927216002) | Plano, TX | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | Samsung Research America | [Memory Subsystem Intern - SoC Architecture](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8949357002) | Mountain View, CA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
@@ -22,4 +24,4 @@
 
 ## Related
 
-Browse more roles in: [🤖 AI](../categories/ai.md), [🧠 Machine Learning](../categories/machine-learning.md), [💻 Software Engineering](../categories/software-engineering.md)
+Browse more roles in: [🤖 AI](../categories/ai.md), [🎨 Design](../categories/design.md), [🧠 Machine Learning](../categories/machine-learning.md), [💻 Software Engineering](../categories/software-engineering.md)

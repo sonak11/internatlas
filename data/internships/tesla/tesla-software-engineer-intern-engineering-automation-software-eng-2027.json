@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "id": "pinterest-machine-learning-intern-2027-f28ff2",
+  "id": "tesla-software-engineer-intern-engineering-automation-software-eng-2027",
   "company": {
-    "name": "Pinterest",
-    "slug": "pinterest"
+    "name": "Tesla",
+    "slug": "tesla"
   },
-  "role": "Machine Learning Intern",
-  "category": "machine-learning",
-  "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+  "role": "Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering",
+  "category": "software-engineering",
+  "apply_url": "https://www.tesla.com/careers/search/job/291577",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -18,21 +18,12 @@
       "country": "USA"
     },
     {
-      "city": "Seattle",
-      "state": "WA",
-      "country": "USA"
-    },
-    {
-      "city": "SF",
-      "country": "USA"
-    },
-    {
-      "city": "NYC",
-      "country": "USA"
-    },
-    {
-      "city": "San Francisco",
+      "city": "Fremont",
       "state": "CA",
+      "country": "USA"
+    },
+    {
+      "city": "California",
       "country": "USA"
     }
   ],
@@ -58,9 +49,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-01",
-    "discovered": "2026-10-04",
-    "last_verified": "2026-12-08"
+    "posted": "2026-12-08",
+    "discovered": "2026-12-09",
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [

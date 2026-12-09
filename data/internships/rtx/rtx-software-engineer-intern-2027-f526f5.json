@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "f5-software-development-engineer-intern-2027-56058e",
+  "id": "rtx-software-engineer-intern-2027-f526f5",
   "company": {
-    "name": "F5",
-    "slug": "f5"
+    "name": "RTX",
+    "slug": "rtx"
   },
-  "role": "Software Development Engineer Intern",
+  "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/F0",
+  "apply_url": "https://go.vansh.nyc/1N0",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Seattle",
-      "state": "WA",
+      "city": "El Segundo",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-06",
-    "discovered": "2026-10-26",
-    "last_verified": "2026-12-08"
+    "posted": "2026-11-30",
+    "discovered": "2026-12-09",
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [

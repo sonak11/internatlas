@@ -7,7 +7,8 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Takeda | [Process Data Engineer Intern](https://go.vansh.nyc/1UP) | Lexington, MA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
+| Takeda | [R&D Quality Data Science Intern](https://go.vansh.nyc/1V2) | Lexington, MA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 
-Browse more roles in: [🛠 Data Engineering](../categories/data-engineering.md)
+Browse more roles in: [🛠 Data Engineering](../categories/data-engineering.md), [📊 Data Science](../categories/data-science.md)

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "firefly-aerospace-guidance-navigation-controls-gnc-intern-2027",
+  "company": {
+    "name": "Firefly Aerospace",
+    "slug": "firefly-aerospace"
+  },
+  "role": "Guidance, Navigation, & Controls (GNC) Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/1Vp",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Cedar Park",
+      "state": "TX",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": true,
+    "security_clearance_required": false,
+    "visa_sponsorship": "no"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-07",
+    "discovered": "2026-12-09",
+    "last_verified": "2026-12-09"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:vanshb03"
+  ]
+}

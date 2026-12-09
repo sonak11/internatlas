@@ -5,9 +5,9 @@
     "name": "Ally Financial",
     "slug": "ally-financial"
   },
-  "role": "Technology Intern - Software Engineering",
+  "role": "Technology Intern, Software Engineering",
   "category": "software-engineering",
-  "apply_url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
+  "apply_url": "https://go.vansh.nyc/1UN",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -47,11 +47,11 @@
   "dates": {
     "posted": "2026-12-07",
     "discovered": "2026-12-08",
-    "last_verified": "2026-12-08"
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

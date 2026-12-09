@@ -7,14 +7,27 @@
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://careers.viasat.com/jobs/7757?icims=1",
+  "apply_url": "https://careers.viasat.com/jobs/12557?icims=1&lang=en-us",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Germantown",
-      "state": "MD",
+      "city": "California",
+      "country": "USA"
+    },
+    {
+      "city": "San Jose",
+      "state": "CA",
+      "country": "USA"
+    },
+    {
+      "city": "Carlsbad",
+      "state": "CA",
+      "country": "USA"
+    },
+    {
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -25,7 +38,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,11 +55,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-02",
+    "posted": "2026-12-08",
     "discovered": "2026-11-05",
-    "last_verified": "2026-11-10"
+    "last_verified": "2026-12-09"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

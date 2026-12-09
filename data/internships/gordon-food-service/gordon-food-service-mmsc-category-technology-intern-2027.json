@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "f5-software-developer-intern-2027-106dd1",
+  "id": "gordon-food-service-mmsc-category-technology-intern-2027",
   "company": {
-    "name": "F5",
-    "slug": "f5"
+    "name": "Gordon Food Service",
+    "slug": "gordon-food-service"
   },
-  "role": "Software Developer Intern",
+  "role": "MMSC Category Technology Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/F6",
+  "apply_url": "https://gfs.wd5.myworkdayjobs.com/usprivate-gfs/job/Wyoming-Michigan/MMSC-Category-Technology-Internship_R-57187-2",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Jose",
-      "state": "CA",
+      "city": "Wyoming",
+      "state": "MI",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-06",
-    "discovered": "2026-10-26",
-    "last_verified": "2026-12-08"
+    "posted": "2026-12-08",
+    "discovered": "2026-12-09",
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

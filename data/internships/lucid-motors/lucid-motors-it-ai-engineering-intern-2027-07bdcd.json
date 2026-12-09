@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "ally-financial-technology-intern-software-engineering-2027-cb56b6",
+  "id": "lucid-motors-it-ai-engineering-intern-2027-07bdcd",
   "company": {
-    "name": "Ally Financial",
-    "slug": "ally-financial"
+    "name": "Lucid Motors",
+    "slug": "lucid-motors"
   },
-  "role": "Technology Intern, Software Engineering",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1UN",
+  "role": "IT AI Engineering Intern",
+  "category": "ai",
+  "apply_url": "https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Detroit",
-      "state": "MI",
-      "country": "USA"
-    },
-    {
-      "city": "Charlotte",
-      "state": "NC",
+      "city": "Newark",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -30,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -45,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-07",
-    "discovered": "2026-12-08",
-    "last_verified": "2026-12-08"
+    "posted": "2026-12-08",
+    "discovered": "2026-12-09",
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -7,18 +7,32 @@
   },
   "role": "Machine Learning Intern",
   "category": "machine-learning",
-  "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
+  "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Toronto",
-      "country": "ON"
+      "city": "Palo Alto",
+      "state": "CA",
+      "country": "USA"
     },
     {
-      "city": "Toronto",
-      "state": "ON",
+      "city": "Seattle",
+      "state": "WA",
+      "country": "USA"
+    },
+    {
+      "city": "SF",
+      "country": "USA"
+    },
+    {
+      "city": "NYC",
+      "country": "USA"
+    },
+    {
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -46,7 +60,7 @@
   "dates": {
     "posted": "2026-10-01",
     "discovered": "2026-10-02",
-    "last_verified": "2026-12-08"
+    "last_verified": "2026-12-09"
   },
   "status": "open",
   "tags": [
