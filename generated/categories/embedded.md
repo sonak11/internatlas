@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**388** tracked · **175** open now
+**390** tracked · **177** open now
 
 ## Current openings
 
@@ -86,6 +86,8 @@
 | [Marvell](generated/companies/marvell.md) | [Firmware Engineer Intern - MS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1) | Santa Clara, CA | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
 | [Micron Technology](generated/companies/micron-technology.md) | [Embedded Software Engineering Intern](https://go.vansh.nyc/XX) | Boise, ID | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [Micron Technology](generated/companies/micron-technology.md) | [SSD Firmware Intern, CICD](https://go.vansh.nyc/1d7) | Longmont, CO | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
+| [Motorola Solutions](generated/companies/motorola-solutions.md) | [Embedded Software Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) | Schaumburg, IL | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| [Motorola Solutions](generated/companies/motorola-solutions.md) | [Embedded Software Intern](https://go.vansh.nyc/1WY) | Schaumburg, IL | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Neogen](generated/companies/neogen.md) | [Embedded Systems Engineer Intern](https://go.vansh.nyc/1Gp) | Oakdale, MN | Onsite | 2026-11-22 | Rolling | 🟢 Open | ❔ |
 | [Neuralink](generated/companies/neuralink.md) | [Electrical Engineer Intern - Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/7702527003) | Austin, TX +1 | Onsite | 2026-04-16 | Rolling | 🟢 Open | ❔ |
 | [Neuralink](generated/companies/neuralink.md) | [Electrical Engineer Intern, Implant Embedded Systems](https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003) | Austin | Onsite | 2026-04-15 | Rolling | 🟢 Open | ❔ |
@@ -420,6 +422,7 @@
 - Honeywell Aerospace (4)
 - Lucid Motors (4)
 - Lutron (4)
+- Motorola Solutions (4)
 - Skydio (4)
 - Zurn Elkay Water Solutions (4)
 - Ciena (4)
@@ -475,7 +478,6 @@
 - Itron (2)
 - Johns Hopkins Applied Physics Laboratory (2)
 - Mettler Toledo (2)
-- Motorola Solutions (2)
 - Neros Technologies (2)
 - Renesas Electronics (2)
 - Revel (2)

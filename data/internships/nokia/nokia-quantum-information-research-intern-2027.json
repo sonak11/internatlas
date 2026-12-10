@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "reyes-coca-cola-data-science-intern-2027-540750",
+  "id": "nokia-quantum-information-research-intern-2027",
   "company": {
-    "name": "Reyes Coca-Cola",
-    "slug": "reyes-coca-cola"
+    "name": "Nokia",
+    "slug": "nokia"
   },
-  "role": "Data Science Intern",
-  "category": "data-science",
-  "apply_url": "https://jobportal.reyescocacola.com/jobs/42962?icims=1&lang=en-us",
+  "role": "Quantum Information Research Intern",
+  "category": "quant",
+  "apply_url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Niles",
-      "state": "IL",
+      "city": "New Providence",
+      "state": "NJ",
       "country": "USA"
     }
   ],
@@ -25,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-03",
-    "discovered": "2026-12-04",
+    "posted": "2026-12-10",
+    "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },
   "status": "open",

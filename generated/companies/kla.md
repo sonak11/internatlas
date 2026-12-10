@@ -10,6 +10,8 @@
 | KLA | [Algorithm Engineering Intern, GPU/CUDA](https://go.vansh.nyc/8h) | Milpitas, CA | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
 | KLA | [Applications Engineering Intern](https://go.vansh.nyc/1Rl) | Ann Arbor, MI | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
 | KLA | [Computational & Electromagnetics Intern](https://go.vansh.nyc/1Jz) | Ann Arbor, MI | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
+| KLA | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) | Ann Arbor, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| KLA | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) | Ann Arbor, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | KLA | [Electrical Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759) | Milpitas, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | KLA | [Electrical Engineer Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1) | Milpitas, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | KLA | [Engineering AI Analytics for Robotics Intern](https://go.vansh.nyc/1N3) | Milpitas, CA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |

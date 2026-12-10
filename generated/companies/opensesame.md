@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | OpenSesame | [AI Intern](https://go.vansh.nyc/1OH) | USA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
+| OpenSesame | [AI Intern](https://boards.greenhouse.io/opensesame/jobs/8435502) | Remote | Remote | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | OpenSesame | [AI Product Builder Intern](https://go.vansh.nyc/fx) | USA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | OpenSesame | [Product Intern](https://boards.greenhouse.io/opensesame/jobs/8418204) | Remote | Remote | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | OpenSesame | [Software Engineer Intern](https://boards.greenhouse.io/opensesame/jobs/8418272) | Remote | Remote | 2026-11-25 | Rolling | 🟢 Open | ❔ |

@@ -7,15 +7,11 @@
   },
   "role": "AI Intern",
   "category": "ai",
-  "apply_url": "https://go.vansh.nyc/1OH",
+  "apply_url": "https://boards.greenhouse.io/opensesame/jobs/8435502",
   "season": "summer",
   "year": 2027,
-  "work_mode": "onsite",
-  "locations": [
-    {
-      "country": "USA"
-    }
-  ],
+  "work_mode": "remote",
+  "locations": [],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -38,14 +34,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-02",
+    "posted": "2026-12-01",
     "discovered": "2026-12-03",
     "last_verified": "2026-12-10"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03",
-    "remote-available"
+    "src:simplify"
   ]
 }

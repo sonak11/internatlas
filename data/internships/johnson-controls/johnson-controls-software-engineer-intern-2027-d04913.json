@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "elevance-health-undergraduate-clinical-analytics-intern-2027-091acb",
+  "id": "johnson-controls-software-engineer-intern-2027-d04913",
   "company": {
-    "name": "Elevance Health",
-    "slug": "elevance-health"
+    "name": "Johnson Controls",
+    "slug": "johnson-controls"
   },
-  "role": "Undergraduate Clinical Analytics Intern",
+  "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1K7",
+  "apply_url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chicago",
-      "state": "IL",
+      "city": "Glendale",
+      "state": "WI",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-24",
+    "posted": "2026-12-10",
     "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

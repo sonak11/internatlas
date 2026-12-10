@@ -1,20 +1,21 @@
 {
   "schema_version": "1.0",
-  "id": "axon-software-engineer-intern-2027-309912",
+  "id": "kla-edge-ai-smart-sensors-intern-2027",
   "company": {
-    "name": "Axon",
-    "slug": "axon"
+    "name": "KLA",
+    "slug": "kla"
   },
-  "role": "Software Engineer Intern",
-  "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003",
+  "role": "Edge AI / Smart Sensors Intern",
+  "category": "ai",
+  "apply_url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "London",
-      "country": "UK"
+      "city": "Ann Arbor",
+      "state": "MI",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -39,7 +40,7 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-20",
+    "posted": "2026-12-10",
     "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },

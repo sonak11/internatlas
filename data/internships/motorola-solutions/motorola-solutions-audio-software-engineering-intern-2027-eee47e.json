@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "aon-it-ai-engineer-intern-2027-e37f5f",
+  "id": "motorola-solutions-audio-software-engineering-intern-2027-eee47e",
   "company": {
-    "name": "Aon",
-    "slug": "aon"
+    "name": "Motorola Solutions",
+    "slug": "motorola-solutions"
   },
-  "role": "IT / AI Engineer Intern",
-  "category": "ai",
-  "apply_url": "https://jobs.aon.com/jobs/110099?icims=1",
+  "role": "Audio Software Engineering Intern",
+  "category": "software-engineering",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chicago",
-      "state": "IL",
+      "city": "Plantation",
+      "state": "FL",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,8 +42,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-21",
-    "discovered": "2026-10-25",
+    "posted": "2026-12-09",
+    "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },
   "status": "open",

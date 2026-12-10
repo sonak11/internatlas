@@ -1,24 +1,18 @@
 {
   "schema_version": "1.0",
-  "id": "virtu-financial-2027-internship-frontend-engineer-ui-2027",
+  "id": "state-of-north-carolina-from-pixels-to-populations-intern-computer-vision-and-camera-2027",
   "company": {
-    "name": "Virtu Financial",
-    "slug": "virtu-financial",
-    "career_page": "https://www.virtu.com/careers"
+    "name": "State of North Carolina",
+    "slug": "state-of-north-carolina"
   },
-  "role": "2027 Internship - Frontend Engineer (UI)",
-  "category": "design",
-  "apply_url": "https://job-boards.greenhouse.io/virtu/jobs/8657500002",
+  "role": "From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/1X1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "country": "USA"
-    },
-    {
-      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -44,13 +38,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-07-29",
-    "discovered": "2026-10-28",
+    "posted": "2026-12-10",
+    "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:vanshb03"
   ]
 }

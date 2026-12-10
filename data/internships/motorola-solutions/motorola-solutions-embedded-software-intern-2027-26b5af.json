@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "id": "gcm-grosvenor-software-engineer-intern-2027-ef1b88",
+  "id": "motorola-solutions-embedded-software-intern-2027-26b5af",
   "company": {
-    "name": "GCM Grosvenor",
-    "slug": "gcm-grosvenor"
+    "name": "Motorola Solutions",
+    "slug": "motorola-solutions"
   },
-  "role": "Software Engineer Intern",
-  "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8015792003",
+  "role": "Embedded Software Intern",
+  "category": "embedded",
+  "apply_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chicago",
+      "city": "Schaumburg",
       "state": "IL",
       "country": "USA"
     }
@@ -40,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-09",
-    "discovered": "2026-10-26",
+    "posted": "2026-12-10",
+    "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },
   "status": "open",

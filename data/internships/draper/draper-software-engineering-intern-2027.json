@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "nlight-software-engineer-intern-2027-039883",
+  "id": "draper-software-engineering-intern-2027",
   "company": {
-    "name": "nLIGHT",
-    "slug": "nlight"
+    "name": "Draper",
+    "slug": "draper"
   },
-  "role": "Software Engineer Intern",
+  "role": "Software Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false",
+  "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Camas",
-      "state": "WA",
+      "city": "Cambridge",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -40,7 +40,7 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-09",
+    "posted": "2026-12-10",
     "discovered": "2026-12-10",
     "last_verified": "2026-12-10"
   },
