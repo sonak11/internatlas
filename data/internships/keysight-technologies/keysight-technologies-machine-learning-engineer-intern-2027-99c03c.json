@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "keysight-technologies-machine-learning-engineer-intern-2027-99c03c",
+  "company": {
+    "name": "Keysight Technologies",
+    "slug": "keysight-technologies"
+  },
+  "role": "Machine Learning Engineer Intern",
+  "category": "machine-learning",
+  "apply_url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Santa Rosa",
+      "state": "CA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-04",
+    "discovered": "2026-12-10",
+    "last_verified": "2026-12-10"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

@@ -10,6 +10,7 @@
 | Crane Co. | [Software Engineer Intern](https://go.vansh.nyc/1Ux) | Saddle Brook, NJ | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Crane Co. | [Software Engineer Intern](https://go.vansh.nyc/1Tp) | Lynnwood, WA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Crane Co. | [Software Engineer Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036) | Lynnwood, WA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| Crane Co. | [Test Engineer Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) | Lynnwood, WA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

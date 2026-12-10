@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**518** tracked · **217** open now
+**520** tracked · **216** open now
 
 ## Current openings
 
@@ -24,6 +24,8 @@
 | [AutoZone](generated/companies/autozone.md) | [Data Science Intern](https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155461) | Memphis, TN | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Barclays](generated/companies/barclays.md) | [Customer and Digital Data Scientist Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-Glasgow_JR-0000129291) | Glasgow | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Baxter International](generated/companies/baxter-international.md) | [Data Science Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---Data-Science_JR-214618-1) | Round Lake, IL | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| [Bayesian Health](generated/companies/bayesian-health.md) | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true) | Remote | Remote | 2026-12-09 | Rolling | 🟢 Open | ❔ |
+| [Bayesian Health](generated/companies/bayesian-health.md) | [Data Science Intern](https://go.vansh.nyc/1W6) | USA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Beli](generated/companies/beli.md) | [Data Science Intern](https://go.vansh.nyc/11U) | New York, NY | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [Bloom Energy](generated/companies/bloom-energy.md) | [Data Science Intern](https://go.vansh.nyc/1vm) | San Jose, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Bloom Energy](generated/companies/bloom-energy.md) | [RMCC Data Science Intern](https://go.vansh.nyc/1vI) | San Jose, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -48,9 +50,6 @@
 | [Capital Technology Group](generated/companies/capital-technology-group.md) | [Data Engineering and Data Science Intern](https://go.vansh.nyc/1Hu) | Silver Spring, MD | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | [Carnival Corporation](generated/companies/carnival-corporation.md) | [Revenue Data Science Intern](https://go.vansh.nyc/1Ah) | Miami, FL | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | [Citadel](generated/companies/citadel.md) | [Sector Data Scientist Intern](https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/) | NYC | Onsite | 2026-08-10 | Rolling | 🟢 Open | ❔ |
-| [Civil Design](generated/companies/civil-design.md) | [GIS/Data Science Intern](https://go.vansh.nyc/1Qx) | Saint Louis, MO | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
-| [Civil Design](generated/companies/civil-design.md) | [GIS/Data Science Intern](https://go.vansh.nyc/1Qy) | Effingham, IL | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
-| [Civil Design](generated/companies/civil-design.md) | [GIS/Data Science Intern](https://go.vansh.nyc/1QA) | Collinsville, IL | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Commerce Bank](generated/companies/commerce-bank.md) | [Data Science Intern](https://commercebank.wd1.myworkdayjobs.com/CommerceJobs/job/MO---Kansas-City-DowntownPlaza---Kansas-City---KC-Downtown-Trust-Building-922-Walnut-64106/Intern-EABI---Data-Science-Summer-2027_38483) | Kansas City, MO | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Constellation Brands](generated/companies/constellation-brands.md) | [Data Science Intern](https://go.vansh.nyc/1DX) | Rochester, NY | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [CVS Health](generated/companies/cvs-health.md) | [Data Science Intern, Innovation & Technology](https://go.vansh.nyc/fm) | New York, NY | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -292,6 +291,9 @@
 | [Celestica](generated/companies/celestica.md) | [SCM Data Scientist Intern](https://go.vansh.nyc/QZ) | Toronto | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | [Cisco](generated/companies/cisco.md) | [Data Science Analyst II Intern](https://go.vansh.nyc/1F1) | San Jose, CA | Onsite | 2026-11-20 | Rolling | 🔴 Closed | ❔ |
 | [Citizens Financial Group](generated/companies/citizens-financial-group.md) | [Data Science Intern - Multiple Teams](https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49280) | Boston, MA +2 | Onsite | 2026-09-11 | Rolling | 🔴 Closed | ❔ |
+| [Civil Design](generated/companies/civil-design.md) | [GIS/Data Science Intern](https://go.vansh.nyc/1Qx) | Saint Louis, MO | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
+| [Civil Design](generated/companies/civil-design.md) | [GIS/Data Science Intern](https://go.vansh.nyc/1Qy) | Effingham, IL | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
+| [Civil Design](generated/companies/civil-design.md) | [GIS/Data Science Intern](https://go.vansh.nyc/1QA) | Collinsville, IL | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
 | [Clarios](generated/companies/clarios.md) | [Data Science Intern](https://clarios.wd5.myworkdayjobs.com/clarioscareers/job/United-States-Wisconsin-Milwaukee/Data-Science-Intern--Summer-2027-_WD50211) | Milwaukee, WI | Onsite | 2026-09-17 | Rolling | 🔴 Closed | ❔ |
 | [Coinbase](generated/companies/coinbase.md) | [Data Science Intern](https://www.coinbase.com/careers/positions/8175462?gh_jid=8175462) | Hybrid | Onsite | 2026-09-08 | Rolling | 🔴 Closed | ❔ |
 | [Coinbase](generated/companies/coinbase.md) | [Data Science Intern - Strategy, Execution, & Analytics - Platform](https://boards.greenhouse.io/embed/job_app?token=8175462) | SF | Onsite | 2026-09-09 | Rolling | 🔴 Closed | ❔ |
@@ -548,7 +550,6 @@
 - Ardian (3)
 - ASML (3)
 - Capital One (3)
-- Civil Design (3)
 - CVS Health (3)
 - Figma (3)
 - Hudson River Trading (3)
@@ -559,6 +560,7 @@
 - The Federal Reserve System (3)
 - Waymo (3)
 - American Express (3)
+- Civil Design (3)
 - Coinbase (3)
 - Highmark Health (3)
 - Intact (3)
@@ -576,6 +578,7 @@
 - APEX Analytix (2)
 - Atlassian (2)
 - AutoZone (2)
+- Bayesian Health (2)
 - Bloom Energy (2)
 - Bristol Myers Squibb (2)
 - C3.ai (2)

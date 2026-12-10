@@ -5,16 +5,15 @@
     "name": "Absci",
     "slug": "absci"
   },
-  "role": "AI Research Intern, Antibody Design",
+  "role": "AI Research Intern - Antibody Design",
   "category": "ai",
-  "apply_url": "https://go.vansh.nyc/1Vn",
+  "apply_url": "https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -42,11 +41,11 @@
   "dates": {
     "posted": "2026-12-08",
     "discovered": "2026-12-09",
-    "last_verified": "2026-12-09"
+    "last_verified": "2026-12-10"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

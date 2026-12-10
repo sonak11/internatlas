@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "id": "untillabs-robotics-software-intern-2027-5eb9bc",
+  "company": {
+    "name": "UntilLabs",
+    "slug": "untillabs"
+  },
+  "role": "Robotics & Software Intern",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply",
+  "season": "winter",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-10",
+    "discovered": "2026-12-10",
+    "last_verified": "2026-12-10"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

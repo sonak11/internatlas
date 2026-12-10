@@ -7,11 +7,16 @@
   },
   "role": "Machine Learning Engineer Intern",
   "category": "machine-learning",
-  "apply_url": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+  "apply_url": "https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
+    {
+      "city": "Loveland",
+      "state": "CO",
+      "country": "USA"
+    },
     {
       "city": "Santa Rosa",
       "state": "CA",
@@ -43,9 +48,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-04",
+    "posted": "2026-12-09",
     "discovered": "2026-12-04",
-    "last_verified": "2026-12-09"
+    "last_verified": "2026-12-10"
   },
   "status": "open",
   "tags": [

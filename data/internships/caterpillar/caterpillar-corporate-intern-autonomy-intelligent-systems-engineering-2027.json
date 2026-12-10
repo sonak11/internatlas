@@ -7,33 +7,27 @@
   },
   "role": "Corporate Intern - Autonomy & Intelligent Systems Engineering",
   "category": "software-engineering",
-  "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering_R0000392394",
+  "apply_url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Peoria",
-      "state": "IL",
-      "country": "USA"
-    },
-    {
       "city": "SF",
-      "country": "USA"
-    },
-    {
-      "city": "Pittsburgh",
-      "state": "PA",
-      "country": "USA"
-    },
-    {
-      "city": "Mossville",
-      "state": "IL",
       "country": "USA"
     },
     {
       "city": "Irving",
       "state": "TX",
+      "country": "USA"
+    },
+    {
+      "city": "Tucson",
+      "state": "AZ",
+      "country": "USA"
+    },
+    {
+      "city": "Illinois",
       "country": "USA"
     }
   ],
@@ -59,11 +53,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-03",
+    "posted": "2026-12-09",
     "discovered": "2026-09-04",
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-10"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

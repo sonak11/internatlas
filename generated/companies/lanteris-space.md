@@ -6,8 +6,10 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Lanteris Space | [Flight Software Engineering Intern](https://go.vansh.nyc/1Wb) | Palo Alto, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
+| Lanteris Space | [Flight Software Intern, Integrated Computer Unit (ICU)](https://go.vansh.nyc/1Wa) | Palo Alto, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Lanteris Space | [Quality Engineering Intern, AI Integration & Data Analytics](https://go.vansh.nyc/1Um) | San Jose, CA +1 | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❌ |
 
 ## Related
 
-Browse more roles in: [🤖 AI](../categories/ai.md)
+Browse more roles in: [🤖 AI](../categories/ai.md), [💻 Software Engineering](../categories/software-engineering.md)

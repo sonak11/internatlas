@@ -8,13 +8,13 @@
   },
   "role": "Sales Development Representative, Internship",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/4995135007",
+  "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/4866879007",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Austin",
+      "city": "San Mateo",
       "country": "USA"
     }
   ],
@@ -40,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-02",
+    "posted": "2025-09-09",
     "discovered": "2026-11-03",
-    "last_verified": "2026-12-04"
+    "last_verified": "2026-12-10"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:ats"

@@ -7,7 +7,7 @@
   },
   "role": "Machine Intelligence Intern",
   "category": "software-engineering",
-  "apply_url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Machine-Intelligence-Intern--Summer-2027-_JR003212",
+  "apply_url": "https://go.vansh.nyc/1To",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -15,6 +15,9 @@
     {
       "city": "Cambridge",
       "state": "MA",
+      "country": "USA"
+    },
+    {
       "country": "USA"
     }
   ],
@@ -42,12 +45,12 @@
   "dates": {
     "posted": "2026-12-04",
     "discovered": "2026-12-05",
-    "last_verified": "2026-12-09"
+    "last_verified": "2026-12-10"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify",
+    "src:vanshb03",
     "remote-available"
   ]
 }

@@ -7,13 +7,13 @@
   },
   "role": "Data Analyst Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/D6",
+  "apply_url": "https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Saint Louis",
+      "city": "St. Louis",
       "state": "MO",
       "country": "USA"
     }
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-21",
+    "posted": "2026-12-09",
     "discovered": "2026-10-26",
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-12-10"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
