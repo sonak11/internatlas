@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| nLIGHT | [Software Engineer Intern](https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false) | Camas, WA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
+| nLIGHT | [Software Engineer Intern](https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false) | Camas, WA | Onsite | 2026-12-09 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

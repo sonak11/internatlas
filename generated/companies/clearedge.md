@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| ClearEdge | [Software Engineer Intern, Artificial Intelligence/Machine Learning](https://go.vansh.nyc/1WV) | Annapolis Junction, MD | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| ClearEdge | [Software Engineer Intern, Artificial Intelligence/Machine Learning](https://go.vansh.nyc/1WV) | Annapolis Junction, MD | Onsite | 2026-12-10 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

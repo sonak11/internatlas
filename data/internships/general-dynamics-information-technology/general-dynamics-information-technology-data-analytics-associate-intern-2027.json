@@ -7,13 +7,13 @@
   },
   "role": "Data Analytics Associate Intern",
   "category": "software-engineering",
-  "apply_url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Technical-Intern_RQ232200",
+  "apply_url": "https://go.vansh.nyc/1XM",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Falls Church",
+      "city": "Chantilly",
       "state": "VA",
       "country": "USA"
     }
@@ -42,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-10",
+    "posted": "2026-12-10",
     "discovered": "2026-11-13",
-    "last_verified": "2026-11-13"
+    "last_verified": "2026-12-11"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

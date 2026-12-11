@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "id": "excellus-bcbs-college-intern-ai-engineering-2027",
+  "company": {
+    "name": "Excellus BCBS",
+    "slug": "excellus-bcbs"
+  },
+  "role": "College Intern - AI Engineering",
+  "category": "ai",
+  "apply_url": "https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2",
+  "season": "spring",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Rochester",
+      "state": "NY",
+      "country": "USA"
+    },
+    {
+      "city": "De Witt",
+      "state": "NY",
+      "country": "USA"
+    },
+    {
+      "city": "Utica",
+      "state": "NY",
+      "country": "USA"
+    },
+    {
+      "city": "Albany",
+      "state": "NY",
+      "country": "USA"
+    },
+    {
+      "city": "Binghamton",
+      "state": "NY",
+      "country": "USA"
+    },
+    {
+      "city": "Buffalo",
+      "state": "NY",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-10",
+    "discovered": "2026-12-11",
+    "last_verified": "2026-12-11"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

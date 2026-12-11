@@ -1,20 +1,24 @@
 {
   "schema_version": "1.0",
-  "id": "synopsys-technical-engineering-intern-2027-20ccfe",
+  "id": "labcorp-tax-treasury-risk-management-data-science-analytics-intern-t-2027",
   "company": {
-    "name": "Synopsys",
-    "slug": "synopsys"
+    "name": "LabCorp",
+    "slug": "labcorp"
   },
-  "role": "Technical-Engineering Intern",
-  "category": "software-engineering",
-  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19905",
-  "season": "summer",
+  "role": "Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics",
+  "category": "data-science",
+  "apply_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722",
+  "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Sunnyvale",
-      "state": "CA",
+      "city": "Research Triangle Park",
+      "country": "Durham"
+    },
+    {
+      "city": "Burlington",
+      "state": "NC",
       "country": "USA"
     }
   ],
@@ -42,9 +46,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-01",
-    "discovered": "2026-12-10",
-    "last_verified": "2026-12-10"
+    "posted": "2026-12-10",
+    "discovered": "2026-12-11",
+    "last_verified": "2026-12-11"
   },
   "status": "open",
   "tags": [

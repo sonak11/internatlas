@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "id": "bnsf-railway-tech-intern-2027",
+  "company": {
+    "name": "BNSF Railway",
+    "slug": "bnsf-railway"
+  },
+  "role": "Tech Intern",
+  "category": "software-engineering",
+  "apply_url": "https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Fort Worth",
+      "state": "TX",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-11",
+    "discovered": "2026-12-11",
+    "last_verified": "2026-12-11"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify",
+    "remote-available"
+  ]
+}

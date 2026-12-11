@@ -71,9 +71,9 @@
   "dates": {
     "posted": "2026-10-06",
     "discovered": "2026-10-07",
-    "last_verified": "2026-12-08"
+    "last_verified": "2026-12-11"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"
