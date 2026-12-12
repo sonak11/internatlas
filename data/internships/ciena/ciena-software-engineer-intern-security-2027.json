@@ -5,9 +5,9 @@
     "name": "Ciena",
     "slug": "ciena"
   },
-  "role": "Software Engineer Intern - Security",
+  "role": "Software Engineer Intern, Security",
   "category": "security",
-  "apply_url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Software-Engineer--Security----Intern--Winter-2027-_R031926",
+  "apply_url": "https://go.vansh.nyc/cp",
   "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-10-20",
     "discovered": "2026-10-20",
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-12"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

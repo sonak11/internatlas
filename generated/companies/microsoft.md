@@ -17,6 +17,7 @@
 | Microsoft | [Research Intern - Deep Learning Group](https://apply.careers.microsoft.com/careers/job/1970393557076095) | Redmond, WA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | Microsoft | [Research Intern - Frontier Tuning](https://apply.careers.microsoft.com/careers/job/1970393557075074) | Boston, MA +6 | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
 | Microsoft | [Research Intern - Mind Gliders](https://apply.careers.microsoft.com/careers/job/1970393557109739) | Cambridge, MA +1 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| Microsoft | [Research Intern - OneDrive - SharePoint](https://apply.careers.microsoft.com/careers/job/1970393557136624) | Redmond, WA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | Microsoft | [Research Intern - Quantum Applications](https://apply.careers.microsoft.com/careers/job/1970393557076525) | Redmond, WA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Microsoft | [Research Intern, AI/Machine Learning Numerics & Efficiency](https://go.vansh.nyc/1Dx) | Redmond, WA +1 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | Microsoft | [Research Intern, Computer Vision and Deep Learning](https://go.vansh.nyc/1Cv) | Redmond, WA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |

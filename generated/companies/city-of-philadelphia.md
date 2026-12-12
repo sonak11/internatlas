@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| City of Philadelphia | [H.O.M.E Optimization Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267) | Philadelphia, PA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
+| City of Philadelphia | [H.O.M.E Optimization Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267) | Philadelphia, PA | Onsite | 2026-12-09 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

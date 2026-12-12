@@ -16,6 +16,7 @@
 | Lockheed Martin | [Software Engineer Intern](https://go.vansh.nyc/UC) | Huntsville, AL | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Software Engineer Intern](https://go.vansh.nyc/1q0) | Mt Laurel Township, NJ | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❌ |
 | Lockheed Martin | [Software Engineer Intern](https://go.vansh.nyc/1CG) | Owego, NY | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❌ |
+| Lockheed Martin | [Software Engineer Intern, OOP](https://go.vansh.nyc/1Yb) | Huntsville, AL | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❌ |
 | Lockheed Martin | [Software Engineer Intern, Simulation](https://go.vansh.nyc/1XB) | Orlando, FL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❌ |
 
 ## Related

@@ -7,20 +7,14 @@
   },
   "role": "Software Development Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/IL",
-  "season": "summer",
+  "apply_url": "https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh",
+  "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Seattle",
-      "state": "WA",
-      "country": "USA"
-    },
-    {
-      "city": "Arlington",
-      "state": "VA",
-      "country": "USA"
+      "city": "Edinburgh",
+      "country": "UK"
     }
   ],
   "compensation": {
@@ -45,13 +39,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-18",
+    "posted": "2026-12-11",
     "discovered": "2026-07-17",
-    "last_verified": "2026-12-11"
+    "last_verified": "2026-12-12"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -7,28 +7,14 @@
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/OFallon-Missouri/Software-Engineer-Intern--Summer-2027---United-States_R-287618-1",
+  "apply_url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "O'Fallon",
-      "state": "MO",
-      "country": "USA"
-    },
-    {
-      "city": "Arlington County",
-      "country": "Arlington"
-    },
-    {
-      "city": "NYC",
-      "country": "USA"
-    },
-    {
-      "city": "Atlanta",
-      "state": "GA",
-      "country": "USA"
+      "city": "Toronto",
+      "country": "ON"
     }
   ],
   "compensation": {
@@ -53,11 +39,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-08-24",
+    "posted": "2026-12-11",
     "discovered": "2026-08-24",
-    "last_verified": "2026-10-02"
+    "last_verified": "2026-12-12"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

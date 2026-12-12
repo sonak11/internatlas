@@ -1,20 +1,25 @@
 {
   "schema_version": "1.0",
-  "id": "general-dynamics-information-technology-artificial-intelligence-machine-learning-intern-defense-agen-2027-c2f17e",
+  "id": "the-clearing-house-chips-tech-intern-2027",
   "company": {
-    "name": "General Dynamics Information Technology",
-    "slug": "general-dynamics-information-technology"
+    "name": "The Clearing House",
+    "slug": "the-clearing-house"
   },
-  "role": "Artificial Intelligence/Machine Learning Intern, Defense Agencies",
-  "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1Xs",
+  "role": "Chips Tech Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/1YD",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Falls Church",
-      "state": "VA",
+      "city": "Winston-Salem",
+      "state": "NC",
+      "country": "USA"
+    },
+    {
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -40,9 +45,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-10",
-    "discovered": "2026-12-11",
-    "last_verified": "2026-12-11"
+    "posted": "2026-12-11",
+    "discovered": "2026-12-12",
+    "last_verified": "2026-12-12"
   },
   "status": "open",
   "tags": [
