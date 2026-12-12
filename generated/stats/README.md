@@ -11,7 +11,7 @@ _Generated 2026-12-12_
 | TikTok | 319 |
 | Tesla | 315 |
 | RTX | 253 |
-| ByteDance | 126 |
+| ByteDance | 128 |
 | NVIDIA | 116 |
 | Amazon | 109 |
 | Marvell | 100 |
@@ -25,7 +25,7 @@ _Generated 2026-12-12_
 | Anduril | 63 |
 | General Motors | 62 |
 | T-Mobile | 60 |
-| Johns Hopkins Applied Physics Laboratory | 57 |
+| Johns Hopkins Applied Physics Laboratory | 58 |
 | L3Harris Technologies | 57 |
 | Robinhood | 57 |
 
@@ -33,23 +33,26 @@ _Generated 2026-12-12_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7527 | `██████████████` |
-| ai | 1266 | `██` |
+| software-engineering | 7534 | `██████████████` |
+| ai | 1268 | `██` |
 | machine-learning | 603 | `█` |
-| data-science | 531 | `█` |
+| data-science | 532 | `█` |
 | quant | 424 | `█` |
-| hardware | 418 | `█` |
+| hardware | 421 | `█` |
 | embedded | 394 | `█` |
 | security | 365 | `█` |
 | product | 363 | `█` |
-| research | 362 | `█` |
+| research | 363 | `█` |
 | design | 322 | `█` |
 | data-engineering | 282 | `█` |
 | cloud | 231 | `█` |
 
 ## Newest listings
 
+- 2026-12-12 — **Hubcareers Docusign**: [Software Engineer Intern](https://go.vansh.nyc/1YR)
+- 2026-12-12 — **Leidos**: [Software Engineering Intern](https://go.vansh.nyc/1YO)
 - 2026-12-12 — **Tesla**: [Product Engineer Intern - Applications Engineering](https://www.tesla.com/careers/search/job/292724)
+- 2026-12-12 — **Tiffany & Co.**: [Digital Product Analytics Intern](https://go.vansh.nyc/1YM)
 - 2026-12-11 — **Abbott**: [Statistical Programmer Intern - Year in industry placement](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429)
 - 2026-12-11 — **Abbott**: [Statistician Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596)
 - 2026-12-11 — **Alayacare**: [Fullstack Developer Intern](https://go.vansh.nyc/1Yd)
@@ -66,9 +69,6 @@ _Generated 2026-12-12_
 - 2026-12-11 — **Amazon**: [Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo](https://go.vansh.nyc/1XU)
 - 2026-12-11 — **Amazon**: [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo)
 - 2026-12-11 — **Amazon**: [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh)
-- 2026-12-11 — **American Family Insurance Group**: [Application Billing Center Developer Intern](https://go.vansh.nyc/1Y9)
-- 2026-12-11 — **APEX Analytix**: [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a)
-- 2026-12-11 — **Atlas Copco Group**: [Applications Engineer Intern, AI](https://go.vansh.nyc/1XY)
 
 ## Recently closed
 
@@ -266,6 +266,7 @@ _Generated 2026-12-12_
 - Centene — Data and Analytics Intern - Undergraduate
 - Centene — Pharmacy Services Data Analytics Intern
 - Centene — Software Engineer Intern - Undergraduate
+- Centific — Robotics Intern
 - CesiumAstro — Embedded Software Engineer Intern
 - CesiumAstro — Embedded Software Engineer Intern
 - CesiumAstro — Software Engineering Intern
@@ -444,6 +445,7 @@ _Generated 2026-12-12_
 - Garmin — Electrical Design Engineer Intern
 - Garmin — Software Engineer Intern
 - Garmin — Software Engineer Intern, Real Time Aviation Data
+- Garner Health — Associate Software Engineer Intern
 - Gartner — Data Analyst Intern
 - GCM Grosvenor — Cybersecurity Intern
 - GCM Grosvenor — IT Product & Strategy Intern
@@ -465,6 +467,7 @@ _Generated 2026-12-12_
 - General Motors — Embedded and Systems Engineering Intern, Digital Product
 - General Motors — Embedded and Systems Engineering Intern - Digital Product
 - General Motors — Research and Development Intern - Vehicle Health Management
+- General Motors — Software Engineer Intern - AV/AI Platform
 - General Motors — Summer Intern - AI & Hardware Analytics - Adpt
 - General Motors — Systems/Calibration Engineer Intern - ADAS Drive
 - General Motors — Systems Engineer Intern - Asd
@@ -772,6 +775,7 @@ _Generated 2026-12-12_
 - Mom's Meals — Salesforce Developer Intern
 - Mom's Meals — Software Quality Assurance (QA) Intern
 - MongoDB — 2027 - Software Engineer Intern, Dublin - 6 Month Internship
+- Moog — Computer Science Intern - Data Analytics
 - Moog — Electrical Engineer Intern
 - Motorola Solutions — Global Customer Data Management Intern
 - Motorola Solutions — Mission Critical Networks Software Engineer Intern
@@ -821,6 +825,7 @@ _Generated 2026-12-12_
 - NBCUniversal — Software Engineering Intern
 - NBCUniversal — Software Engineering Intern
 - NCR Voyix — Software Engineer Intern
+- Neighbor — Data Scientist Intern - Current PhD
 - Nelnet — IT Software Engineer Intern
 - Nelnet — IT Software Engineer Intern
 - Neros Technologies — Autonomy Intern
@@ -830,6 +835,7 @@ _Generated 2026-12-12_
 - Nestle — Ecommerce Intern
 - Netflix — Video Algorithms Intern - Video Coding - Gaussian Splatting
 - Netsmart — Revenue Cycle Management Operations Analyst Intern - Revenue Cycle Management
+- Neuralink — Electrical Engineer Intern - Implant Embedded Systems
 - Newmont — Resource Modeling Intern
 - Newrez — Software Developer Intern
 - NextEra Energy — Software Engineering Intern - Technical
@@ -853,6 +859,7 @@ _Generated 2026-12-12_
 - Nokia — Optical Test Co-op Intern
 - North Atlantic Industries — Software Engineer Intern
 - North Atlantic Industries — Test Engineer Intern
+- Northrop Grumman — AI and Data Analyst Intern
 - Northrop Grumman — AI/ML Engineering Intern
 - Northrop Grumman — Artificial Intelligence/Machine Learning Engineer Intern
 - Northrop Grumman — Computer Systems Analyst Intern
@@ -935,6 +942,7 @@ _Generated 2026-12-12_
 - Philips — Embedded Software Development Intern, AI-Agentic
 - Philips — Marketing Operations Analyst Intern
 - Philips — Product Investigations Lab Intern
+- Philips — Service Operations Intern
 - PIMCO — Quantitative Research Analyst Intern - Client Solutions & Analytics
 - Pinterest — Product Design Intern (USA)
 - Pinterest — Software Engineer Intern
@@ -1165,6 +1173,7 @@ _Generated 2026-12-12_
 - Stantec — Data Scientist Intern - Water
 - Starkey — Systems Engineering Intern – Data Analytics
 - State Employees' Credit Union — Product Strategy Business Intelligence Analyst Intern
+- State of Nebraska — Data Intern
 - State of North Carolina — Environmental Science Intern
 - State of North Carolina — Groundwater Quality Data & Visualization Intern
 - State of North Carolina — Recovery Court Data Support Intern
@@ -1404,6 +1413,7 @@ _Generated 2026-12-12_
 - Wellmark — Software Engineer Intern, Technology Health Plan
 - Wellmark — Software Engineer Intern - Technology Healthcare Innovation
 - Wellmark — Software Engineer Intern - Technology Healthcare Innovation
+- Wells Fargo — Technology Intern, Data Engineering
 - Western Digital — Software Engineering Intern
 - Western & Southern Financial Group — Enterprise Architecture Information Technology Intern
 - Western & Southern Financial Group — Software Developer Intern, Agency Systems
