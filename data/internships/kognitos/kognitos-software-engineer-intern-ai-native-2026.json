@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "hubcareers-docusign-software-engineer-intern-2027",
+  "id": "kognitos-software-engineer-intern-ai-native-2026",
   "company": {
-    "name": "Hubcareers Docusign",
-    "slug": "hubcareers-docusign"
+    "name": "Kognitos",
+    "slug": "kognitos"
   },
-  "role": "Software Engineer Intern",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1YR",
-  "season": "summer",
-  "year": 2027,
+  "role": "Software Engineer Intern - AI-Native",
+  "category": "ai",
+  "apply_url": "https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5/application?embed=true",
+  "season": "fall",
+  "year": 2026,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chicago",
-      "state": "IL",
+      "city": "San Jose",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -28,7 +28,7 @@
     "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
-    "visa_sponsorship": "no"
+    "visa_sponsorship": "unknown"
   },
   "interview": {},
   "tech": {
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-12",
-    "discovered": "2026-12-12",
-    "last_verified": "2026-12-12"
+    "posted": "2026-08-27",
+    "discovered": "2026-12-13",
+    "last_verified": "2026-12-13"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -1,12 +1,12 @@
 <!-- ⚠️ AUTO-GENERATED FILE — do not edit by hand.
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
-# Hubcareers Docusign
+# CarMax
 
 ## Current openings
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Hubcareers Docusign | [Software Engineer Intern](https://go.vansh.nyc/1YR) | Chicago, IL | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❌ |
+| CarMax | [Technology Intern, Auto Finance Credit](https://go.vansh.nyc/1Z1) | Richmond, VA | Onsite | 2026-12-13 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

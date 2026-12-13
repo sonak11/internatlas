@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**394** tracked · **175** open now
+**396** tracked · **177** open now
 
 ## Current openings
 
@@ -149,6 +149,8 @@
 | [Tactile Medical](generated/companies/tactile-medical.md) | [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Minneapolis, MN | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [Tactile Medical](generated/companies/tactile-medical.md) | [Digital Firmware Engineer Intern](https://go.vansh.nyc/1SK) | Minneapolis, MN | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [TASI Measurement](generated/companies/tasi-measurement.md) | [Embedded Engineer Intern](https://go.vansh.nyc/1Fr) | Kent, WA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
+| [Terranova](generated/companies/terranova.md) | [Embedded Systems Engineer Intern](https://go.vansh.nyc/1YW) | Berkeley, CA | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
+| [Terranova](generated/companies/terranova.md) | [Embedded Systems Engineer Intern - Summer 2027](https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true) | Berkeley, CA | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
 | [Terranova](generated/companies/terranova.md) | [Embedded Systems Intern](https://jobs.ashbyhq.com/terranova/8fdce1f7-a1df-4e64-8f10-c78771a399da/application?embed=true) | Berkeley, CA | Onsite | 2026-07-21 | Rolling | 🟢 Open | ❔ |
 | [Terranova](generated/companies/terranova.md) | [Embedded Systems Intern](https://go.vansh.nyc/1lu) | Berkeley, CA | Onsite | 2026-09-26 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Content Integration Engineer Intern, Vehicle Firmware](https://go.vansh.nyc/1aA) | Palo Alto, CA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
@@ -428,6 +430,7 @@
 - Lutron (4)
 - Motorola Solutions (4)
 - Skydio (4)
+- Terranova (4)
 - Zurn Elkay Water Solutions (4)
 - Ciena (4)
 - Aerospace Corporation (3)
@@ -469,7 +472,6 @@
 - Solidigm (2)
 - Space Kinetic (2)
 - Tactile Medical (2)
-- Terranova (2)
 - Verkada (2)
 - Vermeer (2)
 - Zebra Technologies (2)

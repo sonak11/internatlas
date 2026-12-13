@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**365** tracked · **206** open now
+**368** tracked · **209** open now
 
 ## Current openings
 
@@ -74,6 +74,7 @@
 | [General Dynamics Mission Systems, Inc.](generated/companies/general-dynamics-mission-systems-inc.md) | [Cybersecurity Defense and Resilience Intern](https://go.vansh.nyc/1Pl) | Scottsdale, AZ | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
 | [General Dynamics Mission Systems, Inc.](generated/companies/general-dynamics-mission-systems-inc.md) | [Systems Intern, Cybersecurity and Linux Administration](https://go.vansh.nyc/1rI) | San Antonio, TX | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❌ |
 | [General Matter](generated/companies/general-matter.md) | [Information Security Engineer Intern](https://go.vansh.nyc/9J) | Los Angeles, CA | Onsite | 2026-10-15 | Rolling | 🟢 Open | ❔ |
+| [Genuine Parts Company](generated/companies/genuine-parts-company.md) | [Technology Intern, Cybersecurity](https://go.vansh.nyc/1YS) | USA | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
 | [German American Bank](generated/companies/german-american-bank.md) | [Information Security Intern](https://go.vansh.nyc/1Lt) | Whitehall, OH | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [German American Bank](generated/companies/german-american-bank.md) | [Information Security Intern](https://go.vansh.nyc/1Ls) | Jasper, IN +1 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Green Bay Packaging](generated/companies/green-bay-packaging.md) | [Cybersecurity Intern](https://go.vansh.nyc/1xs) | Green Bay, WI | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -181,6 +182,7 @@
 | [Samsung Research America](generated/companies/samsung-research-america.md) | [Software Engineer Intern - Knox Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) | Mountain View, CA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Sandia National Laboratories](generated/companies/sandia-national-laboratories.md) | [Undergraduate Cyber Security Initiatives Intern](https://go.vansh.nyc/1M9) | Albuquerque, NM | Onsite | 2026-11-29 | Rolling | 🟢 Open | ❌ |
 | [Schneider Electric](generated/companies/schneider-electric.md) | [Digital Security Intern](https://go.vansh.nyc/1OI) | Boston, MA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
+| [Schneider Electric](generated/companies/schneider-electric.md) | [Security Analyst Intern](https://go.vansh.nyc/1YU) | Victoria | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
 | [Schonfeld](generated/companies/schonfeld.md) | [Cybersecurity Operations Intern](https://go.vansh.nyc/1Aj) | New York, NY | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | [Servco Pacific](generated/companies/servco-pacific.md) | [Cybersecurity Analyst Intern](https://go.vansh.nyc/1HV) | Honolulu, HI | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Signet Jewelers](generated/companies/signet-jewelers.md) | [Information Security Intern](https://go.vansh.nyc/1MF) | Akron, OH | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
@@ -188,6 +190,7 @@
 | [Southern Farm Bureau Life Insurance](generated/companies/southern-farm-bureau-life-insurance.md) | [Cyber Security Intern](https://go.vansh.nyc/1G1) | Jackson, MS | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❔ |
 | [Southwest Power Pool](generated/companies/southwest-power-pool.md) | [Identity and Access Management (IAM) Analyst Intern, Information Security and Access Management](https://go.vansh.nyc/1FI) | Little Rock, AR | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❌ |
 | [State of Wisconsin Investment Board](generated/companies/state-of-wisconsin-investment-board.md) | [Information Security Intern](https://go.vansh.nyc/1C9) | Madison, WI | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
+| [Tarrant Regional Water District](generated/companies/tarrant-regional-water-district.md) | [Cyber Security Student Assistant Intern](https://go.vansh.nyc/1Z0) | Fort Worth, TX | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Red Team Security Engineer Intern, Vehicle Software](https://go.vansh.nyc/1b1) | Palo Alto, CA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - Information Security - Spring 2027](https://www.tesla.com/careers/search/job/281473) | Bellevue, WA | Onsite | 2026-08-27 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern, Information Security](https://go.vansh.nyc/1b8) | Bellevue, WA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
@@ -420,6 +423,7 @@
 - OCLC (2)
 - ProArch (2)
 - Salesforce (2)
+- Schneider Electric (2)
 - TikTok (2)
 - Wellmark (2)
 - 1Password (2)
@@ -476,6 +480,7 @@
 - Frost (1)
 - Garmin (1)
 - General Matter (1)
+- Genuine Parts Company (1)
 - Green Bay Packaging (1)
 - HeartFlow (1)
 - Highmark Health (1)
@@ -527,7 +532,6 @@
 - Royal Electric Company (1)
 - Samsung Research America (1)
 - Sandia National Laboratories (1)
-- Schneider Electric (1)
 - Schonfeld (1)
 - Servco Pacific (1)
 - Signet Jewelers (1)
@@ -535,6 +539,7 @@
 - Southern Farm Bureau Life Insurance (1)
 - Southwest Power Pool (1)
 - State of Wisconsin Investment Board (1)
+- Tarrant Regional Water District (1)
 - The Clearing House (1)
 - Towne Family of Companies (1)
 - Trace3 (1)
