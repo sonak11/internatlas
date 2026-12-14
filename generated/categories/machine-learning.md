@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🧠 Machine Learning Internships
 
-**603** tracked · **360** open now
+**604** tracked · **361** open now
 
 ## Current openings
 
@@ -114,6 +114,7 @@
 | [Hook Music](generated/companies/hook-music.md) | [Machine Learning Engineering Intern, Recommendation Systems](https://go.vansh.nyc/1sf) | USA | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | [Hyundai Motor Company](generated/companies/hyundai-motor-company.md) | [ADAS Perception & Machine Learning Engineering Intern](https://go.vansh.nyc/1Xr) | Superior Township, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Hyundai Motor Company](generated/companies/hyundai-motor-company.md) | [ADAS Perception & Machine Learning Engineering Intern](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) | Superior Township, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| [Hyundai Motor Company](generated/companies/hyundai-motor-company.md) | [ADAS Perception & ML Engineering Intern](https://go.vansh.nyc/1Z4) | Superior Charter Township, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [IMC Trading](generated/companies/imc-trading.md) | [Deep Learning Research Intern - 2027 - Sydney](https://job-boards.eu.greenhouse.io/imc/jobs/4956547101) | Sydney | Onsite | 2026-08-24 | Rolling | 🟢 Open | ❔ |
 | [IMC Trading](generated/companies/imc-trading.md) | [Deep Learning Research Intern - Summer 2027 - Amsterdam](https://job-boards.eu.greenhouse.io/imc/jobs/4912874101) | Amsterdam | Onsite | 2026-07-06 | Rolling | 🟢 Open | ❔ |
 | [IMC Trading](generated/companies/imc-trading.md) | [Deep Learning Research Intern - Summer 2027 - New York](https://job-boards.eu.greenhouse.io/imc/jobs/4907430101) | New York +1 | Onsite | 2026-07-01 | Rolling | 🟢 Open | ❔ |
@@ -652,6 +653,7 @@
 - Apple (3)
 - Calico Labs (3)
 - Epic Games (3)
+- Hyundai Motor Company (3)
 - Keysight Technologies (3)
 - LinkedIn (3)
 - Lyft (3)
@@ -673,7 +675,6 @@
 - Enovation Controls (2)
 - Expedia Group (2)
 - G-Research (2)
-- Hyundai Motor Company (2)
 - Intermountain Healthcare (2)
 - Jane Street (2)
 - Johnson & Johnson (2)

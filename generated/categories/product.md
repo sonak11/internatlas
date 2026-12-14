@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🧭 Product Internships
 
-**365** tracked · **159** open now
+**366** tracked · **160** open now
 
 ## Current openings
 
@@ -128,6 +128,7 @@
 | [SOTI](generated/companies/soti.md) | [Associate Product Manager Intern](https://go.vansh.nyc/hh) | Mississauga | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Springs Window Fashions](generated/companies/springs-window-fashions.md) | [Product Management Intern](https://careers-springswindowfashions.icims.com/jobs/12892/job?mobile=true&needsRedirect=false) | Long Island City | Onsite | 2026-08-22 | Rolling | 🟢 Open | ❔ |
 | [Tanium](generated/companies/tanium.md) | [Product Management Intern](https://job-boards.greenhouse.io/tanium/jobs/8181019) | Durham, NC +3 | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| [TE Connectivity](generated/companies/te-connectivity.md) | [Product Management Intern](https://go.vansh.nyc/1Zf) | Middletown, PA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [TE Connectivity](generated/companies/te-connectivity.md) | [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Middletown, PA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Commercial Charging Product Management Intern - Energy Engineering](https://www.tesla.com/careers/search/job/283156) | Palo Alto, CA | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Internship - Product Management - Megapack Services - Winter/Spring 2027](https://www.tesla.com/careers/search/job/287443) | Fremont, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -427,6 +428,7 @@
 - Philips (2)
 - Royal Bank of Canada (2)
 - Shure (2)
+- TE Connectivity (2)
 - 1Password (2)
 - Cadence Solutions (2)
 - Datadog (2)
@@ -488,7 +490,6 @@
 - Smartsheet (1)
 - Snowflake (1)
 - Tanium (1)
-- TE Connectivity (1)
 - Total Quality Logistics (1)
 - Tradeweb (1)
 - Uber (1)

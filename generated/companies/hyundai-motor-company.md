@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | Hyundai Motor Company | [ADAS Perception & Machine Learning Engineering Intern](https://go.vansh.nyc/1Xr) | Superior Township, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Hyundai Motor Company | [ADAS Perception & Machine Learning Engineering Intern](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) | Superior Township, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| Hyundai Motor Company | [ADAS Perception & ML Engineering Intern](https://go.vansh.nyc/1Z4) | Superior Charter Township, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Hyundai Motor Company | [ADAS Software Engineer Intern](https://go.vansh.nyc/1RV) | Superior Township, MI | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | Hyundai Motor Company | [ADAS Software Engineer Intern](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Software-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1455680500/?ats=successfactors) | Superior Township, MI | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | Hyundai Motor Company | [Mobile App Validation Intern](https://go.vansh.nyc/1St) | Superior Charter Township, MI | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❌ |
