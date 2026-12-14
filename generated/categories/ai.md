@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1273** tracked · **578** open now
+**1276** tracked · **579** open now
 
 ## Current openings
 
@@ -126,8 +126,6 @@
 | [Camping World](generated/companies/camping-world.md) | [AI Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088) | Chicago, IL +1 | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Camping World](generated/companies/camping-world.md) | [BI & AI Analyst Intern](https://go.vansh.nyc/1M2) | Chicago, IL | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [Camping World](generated/companies/camping-world.md) | [BI & AI Analyst Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/BI---AI-Analyst-Intern_26_09294) | Chicago, IL | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
-| [Capital Blue Cross](generated/companies/capital-blue-cross.md) | [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx) | Harrisburg, PA | Onsite | 2026-12-06 | Rolling | 🟢 Open | ❔ |
-| [Capital Blue Cross](generated/companies/capital-blue-cross.md) | [Data Science, Analytics & AI Intern](https://go.vansh.nyc/1Ku) | Harrisburg, PA | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | [Capital One](generated/companies/capital-one.md) | [AI Engineer Intern](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-Master-s--AI-Engineering-Internship-Program---Summer-2027_R249109-1) | San Jose, CA +2 | Onsite | 2026-09-08 | Rolling | 🟢 Open | ❔ |
 | [Capital One](generated/companies/capital-one.md) | [AI Engineering Intern](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-PhD--AI-Engineering-Internship-Program---Summer-2027_R249110-1) | San Jose, CA +2 | Onsite | 2026-09-08 | Rolling | 🟢 Open | ❔ |
 | [Carnegie Mellon University](generated/companies/carnegie-mellon-university.md) | [AI Engineer Intern - Mission Innovation Lab](https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1) | Pittsburgh, PA | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
@@ -269,6 +267,8 @@
 | [Intercontinental Exchange](generated/companies/intercontinental-exchange.md) | [Agentic AI Data Science Intern](https://careers-ice.icims.com/jobs/14070/job?mobile=true&needsRedirect=false) | Jacksonville, FL | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Intuit](generated/companies/intuit.md) | [AI Research Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-phd-ai-research-intern/27595/100620927776) | Mountain View, CA | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
 | [Intuit](generated/companies/intuit.md) | [AI Scientist Intern](https://jobs.intuit.com/job/mountain-view/summer-2027-ai-science-intern/27595/100620927536) | NYC +3 | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
+| [Invenergy](generated/companies/invenergy.md) | [Applied AI Intern - Enterprise Analytics & AI](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Applied-AI--Enterprise-Analytics---AI-_R11904-1) | Chicago, IL | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
+| [Invenergy](generated/companies/invenergy.md) | [Applied AI Intern, Enterprise Analytics & AI](https://go.vansh.nyc/1ZE) | Chicago, IL | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Johns Hopkins APL](generated/companies/johns-hopkins-apl.md) | [Artificial Intelligence Intern, Information Fusion](https://go.vansh.nyc/1oQ) | Laurel, MD | Onsite | 2026-11-09 | Rolling | 🟢 Open | ❔ |
 | [Johns Hopkins Applied Physics Laboratory](generated/companies/johns-hopkins-applied-physics-laboratory.md) | [Artificial Intelligence and Complex Systems Intern](https://careers.jhuapl.edu/jobs/60935?icims=1&lang=en-us) | Laurel, MD | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Johns Hopkins Applied Physics Laboratory](generated/companies/johns-hopkins-applied-physics-laboratory.md) | [Artificial Intelligence Intern - Information Fusion](https://careers.jhuapl.edu/jobs/60673?icims=1&lang=en-us) | Laurel, MD | Onsite | 2026-11-09 | Rolling | 🟢 Open | ❔ |
@@ -307,6 +307,7 @@
 | [Mawer Investment Management](generated/companies/mawer-investment-management.md) | [AI Orchestrator Student Intern](https://go.vansh.nyc/1FR) | Calgary | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [McKinstry](generated/companies/mckinstry.md) | [AI Intern](https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false) | Seattle, WA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [McKinstry](generated/companies/mckinstry.md) | [AI Intern](https://go.vansh.nyc/1SM) | Seattle, WA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| [Medical Associates](generated/companies/medical-associates.md) | [IT AI Development Intern](https://go.vansh.nyc/1Zu) | Dubuque, IA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Medpace](generated/companies/medpace.md) | [AI Engineer Intern](https://careers.medpace.com/jobs/12863?icims=1) | London | Onsite | 2026-07-21 | Rolling | 🟢 Open | ❔ |
 | [Medpace, Inc.](generated/companies/medpace-inc.md) | [AI Engineer Intern](https://careers.medpace.com/jobs/12729?lang=en-us&icims=1) | Cincinnati, OH | Onsite | 2026-05-14 | Rolling | 🟢 Open | ❔ |
 | [Meridian Credit Union](generated/companies/meridian-credit-union.md) | [Data and Artificial Intelligence Student Intern](https://go.vansh.nyc/1Fg) | Etobicoke +1 | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -715,6 +716,8 @@
 | [Camping World](generated/companies/camping-world.md) | [Junior AI Engineering Intern](https://go.vansh.nyc/1CA) | Chicago, IL | Onsite | 2026-11-18 | Rolling | 🔴 Closed | ❔ |
 | [Canva](generated/companies/canva.md) | [PhD Research Scientist Intern - Edge AI](https://jobs.smartrecruiters.com/Canva/6000000001295782) | London | Onsite | 2026-08-07 | Rolling | 🔴 Closed | ❔ |
 | [Canva](generated/companies/canva.md) | [PhD Research Scientist Intern - Generative AI](https://jobs.smartrecruiters.com/Canva/6000000001289897) | SF | Onsite | 2026-08-06 | Rolling | 🔴 Closed | ❔ |
+| [Capital Blue Cross](generated/companies/capital-blue-cross.md) | [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx) | Harrisburg, PA | Onsite | 2026-12-06 | Rolling | 🔴 Closed | ❔ |
+| [Capital Blue Cross](generated/companies/capital-blue-cross.md) | [Data Science, Analytics & AI Intern](https://go.vansh.nyc/1Ku) | Harrisburg, PA | Onsite | 2026-11-25 | Rolling | 🔴 Closed | ❔ |
 | [CareSource](generated/companies/caresource.md) | [AI Intern](https://go.vansh.nyc/105) | USA | Onsite | 2026-10-29 | Rolling | 🔴 Closed | ❔ |
 | [CareSource](generated/companies/caresource.md) | [AI Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Intern_R14123) | Remote | Remote | 2026-10-29 | Rolling | 🔴 Closed | ❔ |
 | [CareSource](generated/companies/caresource.md) | [Full Stack AI Development Intern](https://go.vansh.nyc/106) | USA | Onsite | 2026-10-29 | Rolling | 🔴 Closed | ❔ |
@@ -1436,7 +1439,6 @@
 - By Light Professional IT Services (2)
 - C3.ai (2)
 - CACI (2)
-- Capital Blue Cross (2)
 - Capital One (2)
 - Clarios (2)
 - Cooper Standard (2)
@@ -1453,6 +1455,7 @@
 - GIRO (2)
 - iCapital Network (2)
 - Idaho National Laboratory (2)
+- Invenergy (2)
 - Johns Hopkins APL (2)
 - Lennox International (2)
 - Lucid Motors (2)
@@ -1492,6 +1495,7 @@
 - Bissell (2)
 - Blackberry (2)
 - Canva (2)
+- Capital Blue Cross (2)
 - CCC Intelligent Solutions (2)
 - Cone Health (2)
 - CrowdStrike (2)
@@ -1612,6 +1616,7 @@
 - Lightmatter (1)
 - Lockheed Martin (1)
 - Luminance (1)
+- Medical Associates (1)
 - Medpace (1)
 - Medpace, Inc. (1)
 - Meridian Credit Union (1)

@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Dana | [Electrical Design and Embedded Software Engineer Intern](https://go.vansh.nyc/1Y2) | Boucherville | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
+| Dana | [Electrical Design and Embedded Software Engineer Intern](https://go.vansh.nyc/1Y2) | Boucherville | Onsite | 2026-12-11 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 
