@@ -7,6 +7,8 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Staples | [Full Stack Software Engineer Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77145) | Austin, TX | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
+| Staples | [Marketing Technology Software Engineer Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) | Framingham, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
+| Staples | [MarTech Software Engineer Intern](https://go.vansh.nyc/20s) | Framingham, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Staples | [Print & Marketing Services Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78289) | Framingham, MA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | Staples | [Software Engineer Intern - Enterprise Product & Pricing Platforms](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151) | Framingham, MA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | Staples | [Software Engineer Intern, Enterprise Product & Pricing Platforms](https://go.vansh.nyc/1PA) | Framingham, MA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |

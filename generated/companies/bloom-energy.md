@@ -8,8 +8,10 @@
 |---|---|---|---|---|---|---|---|
 | Bloom Energy | [AI Solutions Engineer Intern](https://go.vansh.nyc/1vK) | San Jose, CA | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | Bloom Energy | [Data Science Intern](https://go.vansh.nyc/1vm) | San Jose, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
+| Bloom Energy | [Procurement Data Analyst Intern](https://go.vansh.nyc/20T) | San Jose, CA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
+| Bloom Energy | [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) | San Jose, CA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Bloom Energy | [RMCC Data Science Intern](https://go.vansh.nyc/1vI) | San Jose, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 
-Browse more roles in: [🤖 AI](../categories/ai.md), [📊 Data Science](../categories/data-science.md)
+Browse more roles in: [🤖 AI](../categories/ai.md), [📊 Data Science](../categories/data-science.md), [💻 Software Engineering](../categories/software-engineering.md)

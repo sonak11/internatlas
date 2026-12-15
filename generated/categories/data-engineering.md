@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**284** tracked · **107** open now
+**285** tracked · **108** open now
 
 ## Current openings
 
@@ -61,11 +61,12 @@
 | [Lutron](generated/companies/lutron.md) | [Data Engineering Intern](https://go.vansh.nyc/1Dm) | Coopersburg, PA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Lutron](generated/companies/lutron.md) | [Data Engineering Intern](https://go.vansh.nyc/1Dk) | Philadelphia, PA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Lyft](generated/companies/lyft.md) | [Data Engineer Intern](https://go.vansh.nyc/Ql) | Toronto | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
-| [Lyft](generated/companies/lyft.md) | [Data Engineer Intern](https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002) | Toronto | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | [Mackenzie Investments](generated/companies/mackenzie-investments.md) | [Data Engineer Intern - Pod Data Enablement](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Mackenzie Investments](generated/companies/mackenzie-investments.md) | [Data Engineering Intern, Pod Data Enablement](https://go.vansh.nyc/1XD) | Toronto | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | [Marmon Holdings](generated/companies/marmon-holdings.md) | [Data Engineering Intern Co-op](https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Milwaukee-WI/Data-Engineering-Intern-OR-Student-Co-Op_JR0000037453-1) | Milwaukee, WI | Onsite | 2026-05-16 | Rolling | 🟢 Open | ❔ |
+| [Medpace](generated/companies/medpace.md) | [Data Engineer Intern](https://go.vansh.nyc/1ZI) | Cincinnati, OH | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Medpace](generated/companies/medpace.md) | [Data Engineer Intern](https://go.vansh.nyc/1wk) | Cincinnati, OH | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
+| [Medpace](generated/companies/medpace.md) | [Data Engineer Intern](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) | Cincinnati, OH | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Medpace](generated/companies/medpace.md) | [Data Engineer Intern - Spring 2027](https://careers.medpace.com/jobs/12921?icims=1) | Cincinnati, OH | Onsite | 2026-08-10 | Rolling | 🟢 Open | ❔ |
 | [Nasdaq](generated/companies/nasdaq.md) | [Data Engineering Intern](https://go.vansh.nyc/1Jl) | Denver, CO | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [National Interstate Insurance](generated/companies/national-interstate-insurance.md) | [Data Engineer Developer Intern](https://go.vansh.nyc/1Ek) | Cincinnati, OH | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
@@ -302,6 +303,7 @@
 - Paccar (6)
 - American Express (6)
 - CVS Health (5)
+- Medpace (4)
 - Navy Federal (4)
 - State Street (4)
 - Systems Planning and Analysis (4)
@@ -328,9 +330,7 @@
 - ID.me (2)
 - Invenergy (2)
 - Lutron (2)
-- Lyft (2)
 - Marmon Holdings (2)
-- Medpace (2)
 - Nasdaq (2)
 - National Interstate Insurance (2)
 - Octaura (2)
@@ -380,6 +380,7 @@
 - Jane Street (1)
 - Jump Trading (1)
 - LPL Financial Holdings (1)
+- Lyft (1)
 - Nexus Cognitive Technologies (1)
 - NexusOne (1)
 - PatientPoint (1)

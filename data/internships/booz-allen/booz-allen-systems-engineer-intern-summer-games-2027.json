@@ -7,14 +7,14 @@
   },
   "role": "Systems Engineer Intern - Summer Games",
   "category": "software-engineering",
-  "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Detroit-MI/University---2027-Summer-Games--Systems-Engineer-Intern---Royal-Oaks--MI_R0252341",
+  "apply_url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/San-Diego-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Detroit",
-      "state": "MI",
+      "city": "San Diego",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -40,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-26",
+    "posted": "2026-09-01",
     "discovered": "2026-09-01",
-    "last_verified": "2026-12-04"
+    "last_verified": "2026-12-15"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

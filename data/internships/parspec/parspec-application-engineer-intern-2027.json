@@ -7,7 +7,7 @@
   },
   "role": "Application Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/20F",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -44,11 +44,11 @@
   "dates": {
     "posted": "2026-12-07",
     "discovered": "2026-12-08",
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-15"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

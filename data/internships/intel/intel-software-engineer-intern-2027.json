@@ -7,34 +7,14 @@
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Bachelor-s_JR0286834",
-  "season": "spring",
+  "apply_url": "https://go.vansh.nyc/211",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Austin",
-      "state": "TX",
-      "country": "USA"
-    },
-    {
-      "city": "Santa Clara",
-      "state": "CA",
-      "country": "USA"
-    },
-    {
       "city": "Hillsboro",
       "state": "OR",
-      "country": "USA"
-    },
-    {
-      "city": "Folsom",
-      "state": "CA",
-      "country": "USA"
-    },
-    {
-      "city": "Phoenix",
-      "state": "AZ",
       "country": "USA"
     }
   ],
@@ -63,13 +43,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-02",
+    "posted": "2026-12-14",
     "discovered": "2026-09-03",
-    "last_verified": "2026-11-14"
+    "last_verified": "2026-12-15"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

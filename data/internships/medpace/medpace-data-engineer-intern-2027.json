@@ -7,8 +7,8 @@
   },
   "role": "Data Engineer Intern",
   "category": "data-engineering",
-  "apply_url": "https://go.vansh.nyc/1wk",
-  "season": "spring",
+  "apply_url": "https://careers.medpace.com/jobs/14444?icims=1&lang=en-us",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-12",
+    "posted": "2026-12-14",
     "discovered": "2026-11-12",
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-15"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

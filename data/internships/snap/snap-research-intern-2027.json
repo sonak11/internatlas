@@ -7,7 +7,7 @@
   },
   "role": "Research Intern",
   "category": "research",
-  "apply_url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689",
+  "apply_url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Bellevue-Washington/Research-Intern---UMAP-2027_H127RI",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,9 +42,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-04",
+    "posted": "2026-12-07",
     "discovered": "2026-12-05",
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-15"
   },
   "status": "open",
   "tags": [

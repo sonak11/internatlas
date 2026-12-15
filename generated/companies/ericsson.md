@@ -14,6 +14,7 @@
 | Ericsson | [Integration Engineer Intern](https://go.vansh.nyc/1VK) | Plano, TX | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❌ |
 | Ericsson | [Security Analyst Intern](https://go.vansh.nyc/1Q4) | Plano, TX | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❌ |
 | Ericsson | [Technology and AI Intern](https://go.vansh.nyc/1gz) | Plano, TX | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❌ |
+| Ericsson | [Verification Intern](https://go.vansh.nyc/21e) | Austin, TX | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❌ |
 
 ## Related
 

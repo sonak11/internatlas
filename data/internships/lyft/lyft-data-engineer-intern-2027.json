@@ -7,14 +7,14 @@
   },
   "role": "Data Engineer Intern",
   "category": "data-engineering",
-  "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+  "apply_url": "https://go.vansh.nyc/Ql",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Toronto",
-      "country": "ON"
+      "country": "Canada"
     }
   ],
   "compensation": {
@@ -43,11 +43,11 @@
   "dates": {
     "posted": "2026-09-11",
     "discovered": "2026-09-11",
-    "last_verified": "2026-12-14"
+    "last_verified": "2026-12-15"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
