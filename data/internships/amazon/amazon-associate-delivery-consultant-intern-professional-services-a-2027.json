@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "crocs-applied-ai-intern-2027-ed4cc1",
+  "id": "amazon-associate-delivery-consultant-intern-professional-services-a-2027",
   "company": {
-    "name": "Crocs",
-    "slug": "crocs"
+    "name": "Amazon",
+    "slug": "amazon"
   },
-  "role": "Applied AI Intern",
-  "category": "ai",
-  "apply_url": "https://go.vansh.nyc/20w",
+  "role": "Associate Delivery Consultant Intern - Professional Services A2C Delivery",
+  "category": "software-engineering",
+  "apply_url": "https://amazon.jobs/en/jobs/10572959/associate-delivery-consultant-intern-professional-services-a2c-delivery-2027",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Broomfield",
-      "state": "CO",
-      "country": "USA"
+      "city": "London",
+      "country": "UK"
     }
   ],
   "compensation": {
@@ -25,7 +24,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +41,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-14",
-    "discovered": "2026-12-15",
+    "posted": "2026-11-18",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Nemours | [Information Security Intern](https://go.vansh.nyc/21p) | Jacksonville, FL | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
+| Nemours | [Information Security Intern](https://go.vansh.nyc/21p) | Jacksonville, FL | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

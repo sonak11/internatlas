@@ -9,6 +9,7 @@
 | Lockheed Martin | [AI Intern, IT Health Digital Solutions](https://go.vansh.nyc/1WM) | Fort Worth, TX +5 | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/208) | Grand Prairie, TX | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/1Xx) | Orlando, FL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
+| Lockheed Martin | [Data Engineer Intern](https://go.vansh.nyc/22C) | Colorado Springs, CO | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [FPGA Engineer Intern, Security Focus](https://go.vansh.nyc/1Ke) | Owego, NY | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❌ |
 | Lockheed Martin | [Software Development Intern](https://go.vansh.nyc/1pZ) | Bethesda, MD +1 | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Software Engineer Intern](https://go.vansh.nyc/1Ki) | Fort Worth, TX | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❌ |
@@ -22,4 +23,4 @@
 
 ## Related
 
-Browse more roles in: [🤖 AI](../categories/ai.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)
+Browse more roles in: [🤖 AI](../categories/ai.md), [🛠 Data Engineering](../categories/data-engineering.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)

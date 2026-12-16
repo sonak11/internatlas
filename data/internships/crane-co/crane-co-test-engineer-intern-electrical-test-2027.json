@@ -1,43 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "mongodb-2027-software-engineering-intern-amer-2027",
+  "id": "crane-co-test-engineer-intern-electrical-test-2027",
   "company": {
-    "name": "MongoDB",
-    "slug": "mongodb",
-    "career_page": "https://www.mongodb.com/careers"
+    "name": "Crane Co.",
+    "slug": "crane-co"
   },
-  "role": "2027 - Software Engineering Intern, AMER",
+  "role": "Test Engineer Intern - Electrical Test",
   "category": "software-engineering",
-  "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
+  "apply_url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Austin",
-      "country": "USA"
-    },
-    {
-      "city": "Palo Alto",
+      "city": "Burbank",
       "state": "CA",
-      "country": "USA"
-    },
-    {
-      "city": "Seattle",
-      "state": "WA",
-      "country": "USA"
-    },
-    {
-      "city": "SF",
-      "country": "USA"
-    },
-    {
-      "city": "Austin",
-      "state": "TX",
-      "country": "USA"
-    },
-    {
-      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -65,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-23",
-    "discovered": "2026-10-23",
+    "posted": "2026-12-16",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

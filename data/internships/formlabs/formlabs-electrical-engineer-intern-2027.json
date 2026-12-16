@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "viasat-system-test-automation-engineer-intern-2027-075ec4",
+  "id": "formlabs-electrical-engineer-intern-2027",
   "company": {
-    "name": "ViaSat",
-    "slug": "viasat"
+    "name": "Formlabs",
+    "slug": "formlabs"
   },
-  "role": "System Test Automation Engineer Intern",
+  "role": "Electrical Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1XJ",
+  "apply_url": "https://careers.formlabs.com/job/8148251/apply/?gh_jid=8148251",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Germantown",
-      "state": "MD",
+      "city": "Somerville",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -26,9 +26,9 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [],
-    "citizenship_required": true,
+    "citizenship_required": false,
     "security_clearance_required": false,
-    "visa_sponsorship": "no"
+    "visa_sponsorship": "unknown"
   },
   "interview": {},
   "tech": {
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-11",
-    "discovered": "2026-12-11",
+    "posted": "2026-09-14",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "formfactor-automation-software-engineer-intern-2027-b93f59",
+  "id": "cencora-it-software-development-intern-2027",
   "company": {
-    "name": "FormFactor",
-    "slug": "formfactor"
+    "name": "Cencora",
+    "slug": "cencora"
   },
-  "role": "Automation Software Engineer Intern",
+  "role": "IT Software Development Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Ye",
+  "apply_url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Livermore",
-      "state": "CA",
+      "city": "Conshohocken",
+      "state": "PA",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-11",
-    "discovered": "2026-12-12",
+    "posted": "2026-12-16",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
