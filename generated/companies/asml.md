@@ -11,6 +11,7 @@
 | ASML | [Data Analyst Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Data-Analyst_J-00355833) | San Jose, CA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | ASML | [Data Scientist Intern](https://go.vansh.nyc/1yl) | Wilton, CT | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | ASML | [Data Scientist Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) | Wilton, CT | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
+| ASML | [Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) | Austin, TX | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | ASML | [Electrical Connectivity Design Engineering Intern - Electronics Development](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209) | Wilton, CT | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | ASML | [Electrical Engineer Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102) | Wilton, CT | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | ASML | [Firmware Engineer Intern](https://go.vansh.nyc/1NN) | San Jose, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |

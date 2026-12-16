@@ -18,7 +18,6 @@
 | Celestica | [Student Intern - Analytics Centre of Excellence](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Celestica | [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) | Austin, TX | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Celestica | [Student Intern, Analytics Centre of Excellence](https://go.vansh.nyc/1Qw) | Toronto | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
-| Celestica | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Celestica | [AI / Data Science Intern](https://go.vansh.nyc/QY) | San Jose, CA | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | Celestica | [AI Engineer Intern](https://go.vansh.nyc/QX) | USA | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | Celestica | [IT Business Application Development Intern](https://go.vansh.nyc/1pV) | Toronto | Onsite | 2026-11-10 | Rolling | 🔴 Closed | ❔ |
@@ -26,6 +25,7 @@
 | Celestica | [SCM Data Scientist Intern](https://go.vansh.nyc/QZ) | Toronto | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | Celestica | [Software & Hardware Engineer Intern](https://go.vansh.nyc/R2) | Austin, TX | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | Celestica | [Software Testing Intern](https://go.vansh.nyc/R0) | Austin, TX | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
+| Celestica | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

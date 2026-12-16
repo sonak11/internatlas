@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Ralliant | [AI Product Quality & Innovation Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) | Beaverton, OR | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
+| Ralliant | [AI Product Quality & Innovation Intern](https://go.vansh.nyc/21E) | Beaverton, OR | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Ralliant | [Electrical Design Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11169) | Beaverton, OR | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | Ralliant | [Hardware Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11206) | Beaverton, OR | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Ralliant | [Marketing Analyst Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11306) | Beaverton, OR | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |

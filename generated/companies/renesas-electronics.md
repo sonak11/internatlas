@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Renesas Electronics | [Embedded Electronics Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530) | Bourne End | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Renesas Electronics | [Failure Analysis Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909) | Palm Bay, FL | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Renesas Electronics | [Reliability Stress Lab Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) | Palm Bay, FL | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Renesas Electronics | [Analog Design Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319) | Duluth, GA | Onsite | 2026-12-07 | Rolling | 🔴 Closed | ❔ |

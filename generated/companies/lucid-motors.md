@@ -19,6 +19,7 @@
 | Lucid Motors | [Infotainment SW Validation Automation Intern](https://go.vansh.nyc/1E2) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [IT AI Engineering Intern](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) | Newark, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [IT AI Engineering Intern](https://go.vansh.nyc/1V4) | Newark, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| Lucid Motors | [IT Applications Engineering Intern](https://go.vansh.nyc/22a) | Newark, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [IT Infrastructure Intern](https://go.vansh.nyc/1NS) | Newark, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [IT Salesforce Engineering Intern](https://go.vansh.nyc/1Wo) | Newark, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Lucid Motors | [OTA Test and Validation Automation Intern](https://go.vansh.nyc/1DJ) | Newark, CA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |

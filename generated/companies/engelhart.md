@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Engelhart | [AI & Agentic Platform Intern](https://job-boards.greenhouse.io/engelhart/jobs/8429849) | London | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| Engelhart | [AI & Agentic Platform Intern](https://job-boards.greenhouse.io/engelhart/jobs/8429849) | London | Onsite | 2026-12-01 | Rolling | 🔴 Closed | ❔ |
 | Engelhart | [Data Engineer Intern](https://job-boards.greenhouse.io/engelhart/jobs/8430171) | London | Onsite | 2026-12-01 | Rolling | 🔴 Closed | ❔ |
 
 ## Related

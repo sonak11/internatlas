@@ -5,9 +5,9 @@
     "name": "Shamrock Foods Company",
     "slug": "shamrock-foods-company"
   },
-  "role": "Business Analytics Intern - Commercial Sales",
+  "role": "Business Analytics Intern, Commercial Sales",
   "category": "software-engineering",
-  "apply_url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07",
+  "apply_url": "https://go.vansh.nyc/21S",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-08",
     "discovered": "2026-12-09",
-    "last_verified": "2026-12-15"
+    "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

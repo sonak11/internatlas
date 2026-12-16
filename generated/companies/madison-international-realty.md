@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Madison International Realty | [Business Analytics Intern](https://madisonint.bamboohr.com/careers/21/) | NYC | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| Madison International Realty | [Business Analytics Intern](https://madisonint.bamboohr.com/careers/21/) | NYC | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

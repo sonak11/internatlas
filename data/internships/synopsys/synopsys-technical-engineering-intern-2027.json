@@ -7,14 +7,14 @@
   },
   "role": "Technical Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19910",
+  "apply_url": "https://synopsys.avature.net/careers/JobDetail/19536",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Austin",
-      "state": "TX",
+      "city": "Sunnyvale",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -43,9 +43,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-08",
+    "posted": "2026-10-30",
     "discovered": "2026-10-17",
-    "last_verified": "2026-12-15"
+    "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [

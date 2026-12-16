@@ -1,19 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "zipline-firmware-engineer-intern-2027-21de52",
+  "id": "marvell-switch-architecture-intern-2027-eaa1bf",
   "company": {
-    "name": "Zipline",
-    "slug": "zipline"
+    "name": "Marvell",
+    "slug": "marvell"
   },
-  "role": "Firmware Engineer Intern",
-  "category": "embedded",
-  "apply_url": "https://www.zipline.com/open-roles/8020865003?gh_jid=8020865003",
+  "role": "Switch Architecture Intern",
+  "category": "software-engineering",
+  "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "South SF",
+      "city": "Santa Clara",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -24,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -39,9 +42,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-10",
-    "discovered": "2026-10-10",
-    "last_verified": "2026-12-15"
+    "posted": "2026-12-15",
+    "discovered": "2026-12-16",
+    "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [

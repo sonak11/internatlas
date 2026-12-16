@@ -7,13 +7,14 @@
   },
   "role": "Quantitative Developer Intern",
   "category": "quant",
-  "apply_url": "https://boards.greenhouse.io/point72/jobs/7609197002",
+  "apply_url": "https://go.vansh.nyc/1e",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -41,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-19",
+    "posted": "2026-04-19",
     "discovered": "2026-07-17",
-    "last_verified": "2026-12-15"
+    "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

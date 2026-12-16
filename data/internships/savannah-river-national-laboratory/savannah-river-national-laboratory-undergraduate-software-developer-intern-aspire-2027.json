@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "vertiv-software-engineer-intern-2027-d2a411",
+  "id": "savannah-river-national-laboratory-undergraduate-software-developer-intern-aspire-2027",
   "company": {
-    "name": "Vertiv",
-    "slug": "vertiv"
+    "name": "Savannah River National Laboratory",
+    "slug": "savannah-river-national-laboratory"
   },
-  "role": "Software Engineer Intern",
+  "role": "Undergraduate Software Developer Intern, ASPIRE",
   "category": "software-engineering",
-  "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284817",
+  "apply_url": "https://go.vansh.nyc/21q",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Huntsville",
-      "state": "AL",
+      "city": "Aiken",
+      "state": "SC",
       "country": "USA"
     }
   ],
@@ -25,12 +25,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
-    "citizenship_required": false,
+    "degree_levels": [],
+    "citizenship_required": true,
     "security_clearance_required": false,
-    "visa_sponsorship": "unknown"
+    "visa_sponsorship": "no"
   },
   "interview": {},
   "tech": {
@@ -42,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-11",
-    "discovered": "2026-11-12",
-    "last_verified": "2026-12-15"
+    "posted": "2026-12-15",
+    "discovered": "2026-12-16",
+    "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
