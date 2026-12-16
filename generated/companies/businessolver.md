@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Businessolver | [Software Engineer Intern](https://go.vansh.nyc/21z) | USA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
+| Businessolver | [Software Engineer Intern](https://go.vansh.nyc/21z) | USA | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

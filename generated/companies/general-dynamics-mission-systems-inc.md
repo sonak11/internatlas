@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | General Dynamics Mission Systems, Inc. | [Cybersecurity Defense and Resilience Intern](https://go.vansh.nyc/1Pl) | Scottsdale, AZ | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
+| General Dynamics Mission Systems, Inc. | [Cybersecurity Intern Engineer](https://go.vansh.nyc/233) | Huntsville, AL | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❌ |
 | General Dynamics Mission Systems, Inc. | [Data Engineering and Analytics Intern](https://go.vansh.nyc/1PP) | Scottsdale, AZ | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❌ |
 | General Dynamics Mission Systems, Inc. | [Software Engineer Intern](https://go.vansh.nyc/21r) | Dedham, MA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❌ |
 | General Dynamics Mission Systems, Inc. | [Software Test Engineering Intern](https://go.vansh.nyc/1Xb) | Dedham, MA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |

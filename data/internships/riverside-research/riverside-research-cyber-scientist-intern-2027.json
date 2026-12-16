@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "the-aerospace-corporation-data-engineer-intern-2027-adb3b0",
+  "id": "riverside-research-cyber-scientist-intern-2027",
   "company": {
-    "name": "The Aerospace Corporation",
-    "slug": "the-aerospace-corporation"
+    "name": "Riverside Research",
+    "slug": "riverside-research"
   },
-  "role": "Data Engineer Intern",
-  "category": "data-engineering",
-  "apply_url": "https://go.vansh.nyc/1Vz",
+  "role": "Cyber Scientist Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/22I",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chantilly",
-      "state": "VA",
+      "city": "Beavercreek",
+      "state": "OH",
       "country": "USA"
     }
   ],
@@ -26,9 +26,9 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [],
-    "citizenship_required": false,
+    "citizenship_required": true,
     "security_clearance_required": false,
-    "visa_sponsorship": "unknown"
+    "visa_sponsorship": "no"
   },
   "interview": {},
   "tech": {
@@ -40,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-08",
-    "discovered": "2026-12-09",
+    "posted": "2026-12-16",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",

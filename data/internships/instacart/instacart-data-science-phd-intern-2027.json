@@ -1,23 +1,18 @@
 {
   "schema_version": "1.0",
-  "id": "tesla-product-engineer-intern-applications-engineering-2027-a278bd",
+  "id": "instacart-data-science-phd-intern-2027",
   "company": {
-    "name": "Tesla",
-    "slug": "tesla"
+    "name": "Instacart",
+    "slug": "instacart",
+    "career_page": "https://instacart.careers/"
   },
-  "role": "Product Engineer Intern - Applications Engineering",
-  "category": "software-engineering",
-  "apply_url": "https://www.tesla.com/careers/search/job/292724",
+  "role": "Data Science PhD Intern",
+  "category": "data-science",
+  "apply_url": "https://instacart.careers/job/?gh_jid=8488275",
   "season": "summer",
   "year": 2027,
-  "work_mode": "onsite",
-  "locations": [
-    {
-      "city": "Fremont",
-      "state": "CA",
-      "country": "USA"
-    }
-  ],
+  "work_mode": "remote",
+  "locations": [],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -40,13 +35,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-12",
-    "discovered": "2026-12-12",
+    "posted": "2026-12-16",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:ats"
   ]
 }

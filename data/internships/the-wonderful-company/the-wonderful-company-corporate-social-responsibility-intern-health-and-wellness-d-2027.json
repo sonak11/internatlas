@@ -1,20 +1,24 @@
 {
   "schema_version": "1.0",
-  "id": "systems-planning-and-analysis-data-engineer-intern-2027-d9674e",
+  "id": "the-wonderful-company-corporate-social-responsibility-intern-health-and-wellness-d-2027",
   "company": {
-    "name": "Systems Planning and Analysis",
-    "slug": "systems-planning-and-analysis"
+    "name": "The Wonderful Company",
+    "slug": "the-wonderful-company"
   },
-  "role": "Data Engineer Intern",
-  "category": "data-engineering",
-  "apply_url": "https://spa.jibeapply.com/jobs/23698?icims=1",
+  "role": "Corporate Social Responsibility Intern - Health and Wellness Data and Analytics",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167501518",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Alexandria",
-      "state": "VA",
+      "city": "Shafter",
+      "state": "CA",
+      "country": "USA"
+    },
+    {
+      "state": "LA",
       "country": "USA"
     }
   ],
@@ -40,8 +44,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-28",
-    "discovered": "2026-10-31",
+    "posted": "2026-12-16",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",

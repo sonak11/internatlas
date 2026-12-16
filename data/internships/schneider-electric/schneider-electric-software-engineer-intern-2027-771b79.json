@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "id": "general-motors-autonomous-driving-software-engineer-intern-2027-d931e6",
+  "id": "schneider-electric-software-engineer-intern-2027-771b79",
   "company": {
-    "name": "General Motors",
-    "slug": "general-motors"
+    "name": "Schneider Electric",
+    "slug": "schneider-electric"
   },
-  "role": "Autonomous Driving Software Engineer Intern",
+  "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1nt",
+  "apply_url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Sunnyvale",
+      "city": "Irvine",
       "state": "CA",
       "country": "USA"
     }
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-08",
-    "discovered": "2026-11-09",
+    "posted": "2026-12-16",
+    "discovered": "2026-12-16",
     "last_verified": "2026-12-16"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
