@@ -1,22 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-phd-research-scientist-intern-2027",
+  "id": "physicsx-research-scientist-intern-2027",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "PhysicsX",
+    "slug": "physicsx"
   },
-  "role": "2027 Summer Intern, PhD, Research Scientist Intern",
+  "role": "Research Scientist Intern",
   "category": "research",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8337719",
+  "apply_url": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mountain View",
-      "state": "CA",
-      "country": "USA"
+      "city": "London",
+      "country": "UK"
     }
   ],
   "compensation": {
@@ -27,6 +25,7 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [
+      "masters",
       "phd"
     ],
     "citizenship_required": false,
@@ -43,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-30",
-    "discovered": "2026-10-30",
+    "posted": "2026-12-17",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

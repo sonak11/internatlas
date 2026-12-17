@@ -11,11 +11,13 @@
 | RTX | [Digital Technology Intern](https://go.vansh.nyc/1Nu) | Tucson, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | RTX | [Electrical Components Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-AZ-TUCSON-M10--3360-E-Hemisphere-Loop--BLDG-M10/Electrical-Components-Engineer-Intern--Summer-2027---Onsite-_01888885) | Tucson, AZ | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | RTX | [Engineer Intern - Agile Software Development](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engineering-Intern-Summer-2027---Agile-Software-Development---Onsite_01885359) | East Hartford, CT | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
+| RTX | [Networking and Machine Learning Research Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) | Cambridge, MA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | RTX | [Networking Research Engineer Intern](https://go.vansh.nyc/1Xh) | Cambridge, MA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | RTX | [Networking Research Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) | Cambridge, MA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | RTX | [Software Development Intern](https://go.vansh.nyc/1Mf) | Tewksbury, MA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | RTX | [Software Engineer Intern](https://go.vansh.nyc/IR) | Cambridge, MA | Onsite | 2026-09-19 | Rolling | 🟢 Open | ❔ |
 | RTX | [Software Engineer Intern](https://go.vansh.nyc/1N0) | El Segundo, CA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
+| RTX | [Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-121--350-Collins-Rd-NE--BLDG-121/Software-Engineering-Intern--Summer-2027-_01888146-1) | Cedar Rapids, IA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | RTX | [Software Engineering Intern](https://go.vansh.nyc/1Nc) | Portsmouth, RI | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❌ |
 | RTX | [Software Engineering Intern](https://go.vansh.nyc/1A3) | El Segundo, CA | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | RTX | [Statistics & Data Analytics Intern](https://go.vansh.nyc/1Zv) | East Hartford, CT | Onsite | 2026-12-06 | Rolling | 🟢 Open | ❔ |

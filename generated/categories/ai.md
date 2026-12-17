@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1352** tracked · **627** open now
+**1353** tracked · **630** open now
 
 ## Current openings
 
@@ -259,6 +259,7 @@
 | [Hex Technologies](generated/companies/hex-technologies.md) | [AI Engineer Intern](https://go.vansh.nyc/ge) | San Francisco, CA | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
 | [Hitachi](generated/companies/hitachi.md) | [AI Intern, Supply Chain](https://go.vansh.nyc/d0) | Toronto | Onsite | 2026-10-20 | Rolling | 🟢 Open | ❔ |
 | [Hitachi](generated/companies/hitachi.md) | [Research Intern - Knowledge Engineering & Generative AI](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Intern--Knowledge-Engineering---Generative-AI_R0148396) | Santa Clara, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
+| [Honeywell](generated/companies/honeywell.md) | [Cybersecurity Data Engineering & AI/Analytics Intern](https://go.vansh.nyc/23Z) | Charlotte, NC | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❌ |
 | [Honeywell Aerospace](generated/companies/honeywell-aerospace.md) | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899) | USA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Honeywell Aerospace](generated/companies/honeywell-aerospace.md) | [AI Software Engineer Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880) | USA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Honeywell Aerospace](generated/companies/honeywell-aerospace.md) | [Software AI Intern](https://go.vansh.nyc/1wr) | USA | Onsite | 2026-08-28 | Rolling | 🟢 Open | ❌ |
@@ -365,6 +366,7 @@
 | [Nissan Global](generated/companies/nissan-global.md) | [AI Robotics Research Intern](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267) | Santa Clara, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Nissan Global](generated/companies/nissan-global.md) | [Financial AI Engineer Intern](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Financial-AI-Engineering-Intern---Summer-2027---Franklin--TN_R00214241) | Franklin, TN | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
 | [Nissan Global](generated/companies/nissan-global.md) | [Physical AI Manufacturing Intern](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Smyrna-Tennessee---United-States-of-America/Physical-AI-Manufacturing-Intern---Summer-2027---Smyrna--TN_R00214526) | Smyrna, TN | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
+| [Nokia](generated/companies/nokia.md) | [AI-RAN Systems Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) | New Jersey | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Northrop Grumman](generated/companies/northrop-grumman.md) | [AI and Data Analyst Intern](https://go.vansh.nyc/1UI) | Falls Church, VA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [NVIDIA](generated/companies/nvidia.md) | [Accounting AI Solution Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1) | Canada +2 | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | [NVIDIA](generated/companies/nvidia.md) | [Agentic AI Engineer Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524) | Canada +2 | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
@@ -538,6 +540,7 @@
 | [Terranova](generated/companies/terranova.md) | [AI Intern](https://go.vansh.nyc/1gY) | Berkeley, CA | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) | Bellevue, WA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern](https://go.vansh.nyc/22Y) | Bellevue, WA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
+| [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern - Finance](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) | Bellevue, WA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware Design Verification Engineer Intern - AI Hardware - Tesla AI](https://www.tesla.com/careers/search/job/285088) | Palo Alto, CA +1 | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware Physical Design Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/281233) | Palo Alto, CA +2 | Onsite | 2026-08-26 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware RTL Design Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/285089) | Palo Alto, CA +1 | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
@@ -1251,9 +1254,7 @@
 | [Tencent](generated/companies/tencent.md) | [AI Product Manager Intern](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Product-manager-Intern_R107654-1) | London | Onsite | 2026-06-27 | Rolling | 🔴 Closed | ❔ |
 | [Tenstorrent](generated/companies/tenstorrent.md) | [CPU/AI Workload Analysis Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5158533007) | Santa Clara, CA | Onsite | 2026-06-08 | Rolling | 🔴 Closed | ❔ |
 | [Tenstorrent](generated/companies/tenstorrent.md) | [Software Engineering Intern, Power Modeling & AI Tools](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5186916007) | Santa Clara, CA | Onsite | 2026-07-27 | Rolling | 🔴 Closed | ✅ |
-| [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern - Finance](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) | Bellevue, WA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 | [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern - HR Technology & Workforce Intelligence](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) | Bellevue, WA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
-| [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern, Finance](https://go.vansh.nyc/1T0) | Bellevue, WA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 | [TerraPower](generated/companies/terrapower.md) | [AI Developer Intern, HR Technology and Workforce Intelligence](https://go.vansh.nyc/1SX) | Bellevue, WA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware Design Engineer Intern - AI Hardware Design Engineer - AI Hardware](https://www.tesla.com/careers/search/job/272462) | Palo Alto, CA +1 | Onsite | 2026-06-07 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware Signal & Power Integrity Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/285120) | Palo Alto, CA +1 | Onsite | 2026-09-29 | Rolling | 🔴 Closed | ❔ |
@@ -1402,7 +1403,6 @@
 - Rockwell Automation (6)
 - Samsung Research America (6)
 - Samsung Semiconductor (6)
-- TerraPower (6)
 - Brain Co. (6)
 - Cloudflare (6)
 - Gilead Sciences (6)
@@ -1417,6 +1417,7 @@
 - Marmon Holdings (5)
 - McKinstry (5)
 - Robert Bosch Venture Capital (5)
+- TerraPower (5)
 - The Hartford (5)
 - V2X (5)
 - Vertiv (5)
@@ -1685,6 +1686,7 @@
 - GrayMatter Robotics (1)
 - Helsing (1)
 - Hex Technologies (1)
+- Honeywell (1)
 - Hook Music (1)
 - HUB International (1)
 - ICONIQ Capital (1)
@@ -1715,6 +1717,7 @@
 - Meridian Credit Union (1)
 - MongoDB (1)
 - Moody's (1)
+- Nokia (1)
 - Palantir Technologies (1)
 - Parspec (1)
 - Pinterest (1)

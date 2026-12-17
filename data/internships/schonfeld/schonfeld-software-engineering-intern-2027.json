@@ -7,13 +7,14 @@
   },
   "role": "Software Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/schonfeld/jobs/8180089",
+  "apply_url": "https://go.vansh.nyc/23W",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "Greenwich",
+      "state": "CT",
       "country": "USA"
     }
   ],
@@ -41,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-04",
+    "posted": "2026-12-17",
     "discovered": "2026-09-05",
-    "last_verified": "2026-10-01"
+    "last_verified": "2026-12-17"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

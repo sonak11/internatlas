@@ -1,18 +1,22 @@
 {
   "schema_version": "1.0",
-  "id": "notion-software-engineering-intern-frontend-summer-2027-2027",
+  "id": "centene-data-analytics-intern-specialty-pharmacy-undergraduate-2027",
   "company": {
-    "name": "Notion",
-    "slug": "notion",
-    "career_page": "https://www.notion.com/careers"
+    "name": "Centene",
+    "slug": "centene"
   },
-  "role": "Software Engineering Intern, Frontend (Summer 2027)",
+  "role": "Data Analytics Intern - Specialty Pharmacy, Undergraduate",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413",
+  "apply_url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852",
   "season": "summer",
   "year": 2027,
-  "work_mode": "remote",
-  "locations": [],
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Missouri",
+      "country": "USA"
+    }
+  ],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -35,13 +39,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-06",
-    "discovered": "2026-11-06",
+    "posted": "2026-12-17",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-ms-phd-sensor-performance-engineer-intern-2027",
+  "id": "major-league-baseball-baseball-operations-intern-development-analysis-2027",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "Major League Baseball",
+    "slug": "major-league-baseball"
   },
-  "role": "2027 Summer Intern, MS/PhD, Sensor Performance Engineer Intern",
+  "role": "Baseball Operations Intern - Development & Analysis",
   "category": "software-engineering",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+  "apply_url": "https://job-boards.greenhouse.io/clevelandguardiansbops/jobs/8986234002",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mountain View",
-      "state": "CA",
+      "city": "Cleveland",
+      "state": "OH",
       "country": "USA"
     }
   ],
@@ -26,10 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters",
-      "phd"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -44,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-27",
-    "discovered": "2026-10-27",
+    "posted": "2026-12-15",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

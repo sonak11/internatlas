@@ -5,9 +5,9 @@
     "name": "TerraPower",
     "slug": "terrapower"
   },
-  "role": "AI Developer Intern, Finance",
+  "role": "AI Developer Intern - Finance",
   "category": "ai",
-  "apply_url": "https://go.vansh.nyc/1T0",
+  "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-04",
     "discovered": "2026-12-05",
-    "last_verified": "2026-12-16"
+    "last_verified": "2026-12-17"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

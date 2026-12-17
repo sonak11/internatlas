@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**549** tracked · **236** open now
+**550** tracked · **237** open now
 
 ## Current openings
 
@@ -108,6 +108,7 @@
 | [John Deere](generated/companies/john-deere.md) | [Part-Time Student Intern, Data Science and Analytics](https://go.vansh.nyc/1P0) | Urbandale, IA +1 | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Ketjen](generated/companies/ketjen.md) | [Data Science Intern](https://go.vansh.nyc/1fd) | Houston, TX | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Keysight Technologies](generated/companies/keysight-technologies.md) | [Data Scientist Intern](https://go.vansh.nyc/Ey) | Santa Rosa, CA | Onsite | 2026-10-04 | Rolling | 🟢 Open | ❔ |
+| [Kontoor Brands](generated/companies/kontoor-brands.md) | [Data Science Intern - Demand Planning](https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011) | Greensboro, NC | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Lawrence Livermore National Laboratory (LLNL)](generated/companies/lawrence-livermore-national-laboratory-llnl.md) | [Data Science Undergraduate Student Intern - Summer 2027](https://jobs.smartrecruiters.com/LLNL/3743990015289136) | Livermore, CA | Onsite | 2026-09-16 | Rolling | 🟢 Open | ❔ |
 | [Legend Biotech](generated/companies/legend-biotech.md) | [Data Science Intern, Omics](https://go.vansh.nyc/1Xi) | USA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [LexisNexis Risk Solutions](generated/companies/lexisnexis-risk-solutions.md) | [Data Science & Fraud Analytics Placement Intern](https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/London-Wall/Intern_R119888) | London | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -734,6 +735,7 @@
 - Instacart (1)
 - Ketjen (1)
 - Keysight Technologies (1)
+- Kontoor Brands (1)
 - Lawrence Livermore National Laboratory (LLNL) (1)
 - Legend Biotech (1)
 - LLNL (1)

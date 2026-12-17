@@ -6,20 +6,21 @@
     "slug": "waymo",
     "career_page": "https://waymo.com/careers"
   },
-  "role": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism",
+  "role": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
   "category": "machine-learning",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8208465",
+  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "London",
+      "city": "Mountain View",
       "country": "USA"
     },
     {
-      "city": "London",
-      "country": "UK"
+      "city": "Mountain View",
+      "state": "CA",
+      "country": "USA"
     }
   ],
   "compensation": {
@@ -47,11 +48,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-17",
+    "posted": "2026-11-06",
     "discovered": "2026-09-17",
-    "last_verified": "2026-11-20"
+    "last_verified": "2026-12-17"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:ats"

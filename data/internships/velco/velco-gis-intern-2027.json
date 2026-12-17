@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "smartsheet-software-engineering-intern-table-team-2027-fcd74f",
+  "id": "velco-gis-intern-2027",
   "company": {
-    "name": "Smartsheet",
-    "slug": "smartsheet"
+    "name": "VELCO",
+    "slug": "velco"
   },
-  "role": "Software Engineering Intern - Table Team",
+  "role": "GIS Intern",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526",
+  "apply_url": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "Rutland",
+      "state": "VT",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,7 +42,7 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-07",
+    "posted": "2026-12-17",
     "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },

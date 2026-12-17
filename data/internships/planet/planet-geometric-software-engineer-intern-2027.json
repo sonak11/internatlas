@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "terrapower-ai-developer-intern-finance-2027-cf4937",
+  "id": "planet-geometric-software-engineer-intern-2027",
   "company": {
-    "name": "TerraPower",
-    "slug": "terrapower"
+    "name": "Planet",
+    "slug": "planet"
   },
-  "role": "AI Developer Intern - Finance",
-  "category": "ai",
-  "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009",
+  "role": "Geometric Software Engineer Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/23O",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-04",
-    "discovered": "2026-12-05",
-    "last_verified": "2026-12-16"
+    "posted": "2026-12-17",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
