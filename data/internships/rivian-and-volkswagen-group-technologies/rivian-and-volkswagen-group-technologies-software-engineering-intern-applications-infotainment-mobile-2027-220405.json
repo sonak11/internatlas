@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "id": "rivian-and-volkswagen-group-technologies-software-engineering-intern-applications-infotainment-mobile-2027-220405",
+  "company": {
+    "name": "Rivian and Volkswagen Group Technologies",
+    "slug": "rivian-and-volkswagen-group-technologies"
+  },
+  "role": "Software Engineering Intern - Applications, Infotainment & Mobile",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b/application?embed=true",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Toronto",
+      "country": "ON"
+    },
+    {
+      "city": "Vancouver",
+      "country": "BC"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-10-23",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

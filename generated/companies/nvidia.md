@@ -25,6 +25,7 @@
 | NVIDIA | [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Toronto +1 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | NVIDIA | [Deep Learning Software Engineer Intern](https://go.vansh.nyc/1Pe) | Toronto +1 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | NVIDIA | [Developer and Performance Technology Intern](https://go.vansh.nyc/12i) | Santa Clara, CA | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
+| NVIDIA | [Developer Relations Intern, Physical AI](https://go.vansh.nyc/23v) | Santa Clara, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | NVIDIA | [Developer Technology Intern](https://go.vansh.nyc/1LH) | Santa Clara, CA +2 | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | NVIDIA | [Developer Technology Intern, AI](https://go.vansh.nyc/1Im) | Santa Clara, CA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | NVIDIA | [Enterprise Platform Technical Marketing Engineer Intern](https://go.vansh.nyc/12a) | Santa Clara, CA | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |

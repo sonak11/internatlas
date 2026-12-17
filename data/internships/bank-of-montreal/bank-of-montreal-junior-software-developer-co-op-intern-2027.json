@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "baxter-international-data-science-intern-2027-4a0f9c",
+  "id": "bank-of-montreal-junior-software-developer-co-op-intern-2027",
   "company": {
-    "name": "Baxter International",
-    "slug": "baxter-international"
+    "name": "Bank of Montreal",
+    "slug": "bank-of-montreal"
   },
-  "role": "Data Science Intern",
-  "category": "data-science",
-  "apply_url": "https://go.vansh.nyc/221",
+  "role": "Junior Software Developer Co-op Intern",
+  "category": "software-engineering",
+  "apply_url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Round Lake",
-      "state": "IL",
-      "country": "USA"
+      "city": "Toronto",
+      "country": "ON"
     }
   ],
   "compensation": {
@@ -40,13 +39,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-08",
-    "discovered": "2026-12-16",
+    "posted": "2026-11-30",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

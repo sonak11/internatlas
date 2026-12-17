@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "draftkings-data-science-intern-2027-264382",
+  "id": "paccar-product-market-intelligence-intern-2027",
   "company": {
-    "name": "DraftKings",
-    "slug": "draftkings"
+    "name": "Paccar",
+    "slug": "paccar"
   },
-  "role": "Data Science Intern",
-  "category": "data-science",
-  "apply_url": "https://draftkings.wd1.myworkdayjobs.com/Employee_Referral_Portal/job/Boston-MA/Data-Science-Intern-Referral--Summer-2027-_JR14960",
+  "role": "Product & Market Intelligence Intern",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.paccar.com/job/Renton-Summer-Internship-Product-&-Market-Intelligence-WA-98055/1464397233/?ats=successfactors",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Boston",
-      "state": "MA",
+      "city": "Renton",
+      "state": "WA",
       "country": "USA"
     }
   ],
@@ -40,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-01",
-    "discovered": "2026-12-14",
+    "posted": "2026-12-08",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
