@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Panasonic Holdings | [Data Analytics and AI Intern, Cloud Applications](https://go.vansh.nyc/23k) | Newark, NJ | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Panasonic Holdings | [Legal Technology & AI Intern](https://go.vansh.nyc/212) | USA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Panasonic Holdings | [Legal Technology & AI Intern](https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us) | New Jersey | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Panasonic Holdings | [Panasonic Transformation Group Intern](https://careers.na.panasonic.com/jobs/51289?icims=1) | De Soto, KS | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |

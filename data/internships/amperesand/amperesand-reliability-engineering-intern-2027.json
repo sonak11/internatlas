@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "smartsheet-job-ads-software-engineering-intern-resource-management-team-2027",
+  "id": "amperesand-reliability-engineering-intern-2027",
   "company": {
-    "name": "Smartsheet Job Ads",
-    "slug": "smartsheet-job-ads"
+    "name": "Amperesand",
+    "slug": "amperesand"
   },
-  "role": "Software Engineering Intern, Resource Management Team",
+  "role": "Reliability Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1X9",
-  "season": "summer",
+  "apply_url": "https://job-boards.greenhouse.io/amperesand/jobs/4557421009",
+  "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "Reno",
+      "state": "NV",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-10",
-    "discovered": "2026-12-11",
-    "last_verified": "2026-12-16"
+    "posted": "2026-12-17",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

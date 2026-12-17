@@ -1,20 +1,25 @@
 {
   "schema_version": "1.0",
-  "id": "smartsheet-job-ads-software-engineering-intern-table-team-2027",
+  "id": "woolpert-aviation-modeling-simulation-intern-2027-6eb532",
   "company": {
-    "name": "Smartsheet Job Ads",
-    "slug": "smartsheet-job-ads"
+    "name": "Woolpert",
+    "slug": "woolpert"
   },
-  "role": "Software Engineering Intern, Table Team",
+  "role": "Aviation Modeling & Simulation Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Ue",
+  "apply_url": "https://job-boards.greenhouse.io/woolpert/jobs/4430700009",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "San Rafael",
+      "state": "CA",
+      "country": "USA"
+    },
+    {
+      "city": "Berkeley",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -25,7 +30,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +47,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-07",
-    "discovered": "2026-12-08",
-    "last_verified": "2026-12-16"
+    "posted": "2026-11-11",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

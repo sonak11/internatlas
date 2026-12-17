@@ -57,6 +57,7 @@
 | Anduril | [Optical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5313298007) | Waltham, MA +1 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Anduril | [Software Engineer Intern](https://go.vansh.nyc/3h) | Atlanta, GA +5 | Onsite | 2026-07-07 | Rolling | 🟢 Open | ❔ |
 | Anduril | [Software Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5148079007) | Boston, MA +5 | Onsite | 2026-06-11 | Rolling | 🟢 Open | ❔ |
+| Anduril | [Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) | Washington, DC | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Anduril | [Software Engineer Intern, Connected Warfare](https://go.vansh.nyc/22Z) | Washington, DC | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Anduril | [Systems Engineer Intern](https://go.vansh.nyc/g5) | Boston, MA +4 | Onsite | 2026-10-06 | Rolling | 🟢 Open | ❔ |
 | Anduril | [2026 Electrical Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5261873007?gh_jid=5261873007) | Sydney | Onsite | 2026-10-08 | Rolling | 🔴 Closed | ❔ |

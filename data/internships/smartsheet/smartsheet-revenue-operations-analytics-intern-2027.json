@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "id": "smartsheet-job-ads-software-engineering-intern-agent-engineering-2027",
+  "id": "smartsheet-revenue-operations-analytics-intern-2027",
   "company": {
-    "name": "Smartsheet Job Ads",
-    "slug": "smartsheet-job-ads"
+    "name": "Smartsheet",
+    "slug": "smartsheet"
   },
-  "role": "Software Engineering Intern, Agent Engineering",
+  "role": "Revenue Operations Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Wc",
+  "apply_url": "https://go.vansh.nyc/22w",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-09",
-    "discovered": "2026-12-10",
-    "last_verified": "2026-12-16"
+    "posted": "2026-12-14",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [

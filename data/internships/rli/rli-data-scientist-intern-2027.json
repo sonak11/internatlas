@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "smartsheet-job-ads-software-engineering-intern-vsactual-2027",
+  "id": "rli-data-scientist-intern-2027",
   "company": {
-    "name": "Smartsheet Job Ads",
-    "slug": "smartsheet-job-ads"
+    "name": "RLI",
+    "slug": "rli"
   },
-  "role": "Software Engineering Intern, Vsactual",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1UF",
+  "role": "Data Scientist Intern",
+  "category": "data-science",
+  "apply_url": "https://go.vansh.nyc/23j",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "Peoria",
+      "state": "IL",
       "country": "USA"
     }
   ],
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-08",
-    "discovered": "2026-12-08",
-    "last_verified": "2026-12-16"
+    "posted": "2026-12-16",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [

@@ -1,6 +1,6 @@
-# 📬 InternAtlas Weekly Digest — 2026-12-16
+# 📬 InternAtlas Weekly Digest — 2026-12-17
 
-## 🆕 New this week (748)
+## 🆕 New this week (676)
 
 - **7-Eleven** — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · software-engineering · —
 - **7-Eleven** — [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6510) · software-engineering · —
@@ -11,12 +11,10 @@
 - **AMETEK** — [FPGA Engineer Intern](https://go.vansh.nyc/20W) · hardware · —
 - **APEX Analytix** — [Application Developer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) · software-engineering · —
 - **ASML** — [Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195) · software-engineering · —
-- **ASML** — [Optical Sensor Researcher Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394) · research · —
 - **ATSG** — [Enterprise Data Analytics Intern, ATG](https://go.vansh.nyc/21s) · software-engineering · —
 - **AbbVie** — [Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) · ai · —
 - **Abbott** — [Statistical Programmer Intern - Year in industry placement](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistical-Programmer-Internship---Year-in-industry-placement---start-mid-2027_31168429) · software-engineering · —
 - **Abbott** — [Statistician Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Witney/Statistician-Internship---Year-in-industry-placement---start-mid-2027_31169596) · software-engineering · —
-- **Acquired Data Solutions** — [Test Integration Engineer Intern](https://acquiredata.bamboohr.com/careers/26/) · software-engineering · —
 - **Acumatica** — [Developer Intern](https://jobs.smartrecruiters.com/Acumatica/744000167242234) · software-engineering · —
 - **Acumatica** — [Developer Intern](https://go.vansh.nyc/21m) · software-engineering · —
 - **Adobe** — [Design Engineer Intern](https://go.vansh.nyc/1XW) · design · —
@@ -42,12 +40,12 @@
 - **Amazon** — [Applied Scientist Intern](https://amazon.jobs/en/jobs/10597127/2027-applied-scientist-intern-phd-student-science-recruiting) · software-engineering · —
 - **Amazon** — [ASIC Engineer Intern](https://amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo) · hardware · —
 - **Amazon** — [NLP Engineer Intern, Artificial General Intelligence](https://go.vansh.nyc/22V) · software-engineering · —
-- **Amazon** — [Robotics Software Development Engineer Intern](https://go.vansh.nyc/1Ws) · software-engineering · —
+- **Amazon** — [NLP Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) · software-engineering · —
 - **Amazon** — [Software Development Engineer Intern](https://amazon.jobs/en/jobs/10626930/2027-software-dev-engineer-intern-edinburgh) · software-engineering · —
 - **Amazon** — [Software Engineer Intern](https://amazon.jobs/en/jobs/10622146/software-engineering-intern) · software-engineering · —
 - **Amazon** — [Software Engineer Intern](https://go.vansh.nyc/225) · software-engineering · —
 - **American Family Insurance Group** — [Application Billing Center Developer Intern](https://go.vansh.nyc/1Y9) · software-engineering · —
-- **American University** — [OMA Program Assistant Intern - Data - Student](https://american.wd1.myworkdayjobs.com/au/job/Main-Campus-Washington-DC/OMA-Program-Assistant--Data--Student-_R5273) · software-engineering · —
+- **Amperesand** — [Reliability Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) · software-engineering · —
 - **Amtrak** — [System Engineer Intern](https://go.vansh.nyc/22M) · software-engineering · —
 - **Amtrak** — [System Engineer Intern](https://careers.amtrak.com/job/Wilmington-Summer-2027-System-Engineer-Intern-90413059-Wilmington-DE-19801/1444775700/?ats=successfactors) · software-engineering · —
 - **Anduril** — [2027 Operational Support Specialist Intern](https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007) · hardware · —
@@ -55,9 +53,10 @@
 - **Anduril** — [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) · hardware · —
 - **Anduril** — [2027 Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) · hardware · —
 - **Anduril** — [Software Engineer Intern, Connected Warfare](https://go.vansh.nyc/22Z) · software-engineering · —
+- **Anduril** — [Software Engineer Intern - Connected Warfare](https://boards.greenhouse.io/andurilindustries/jobs/5275839007) · software-engineering · —
 - **Angi** — [AI Data Engineering Intern](https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531/application?embed=true) · ai · —
 - **Angi** — [Data Engineering Intern](https://go.vansh.nyc/21J) · data-engineering · —
-- **Aptima** — [Software Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689662) · software-engineering · —
+- **Applied Materials** — [AI/Machine Learning Engineering Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961) · machine-learning · —
 - **Arthrex** — [3D Application Developer Intern](https://go.vansh.nyc/22D) · software-engineering · —
 - **Arthrex** — [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) · software-engineering · —
 - **Asana** — [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) · software-engineering · —
@@ -67,43 +66,35 @@
 - **Ascend Learning** — [Software Engineer Intern](https://go.vansh.nyc/1ZS) · software-engineering · —
 - **Ascend Learning** — [Software Engineer Intern](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) · software-engineering · —
 - **AstraZeneca** — [Process Development AI & Data Science Engineer Intern](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) · ai · —
-- **AstraZeneca** — [Research Assistant Intern - AI Drug Discovery in Preclinical Hematology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232) · ai · —
 - **Atlantic Health System** — [Data Management Intern - Clinical Education](https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35132) · software-engineering · —
 - **Atlas Copco Group** — [Applications Engineer Intern, AI](https://go.vansh.nyc/1XY) · ai · —
 - **Atlas Copco Group** — [Business Intelligence Intern](https://go.vansh.nyc/1XZ) · software-engineering · —
 - **Atlas Copco Group** — [Data Analytics Intern](https://go.vansh.nyc/20t) · software-engineering · —
 - **Atoms** — [Electrical Engineer Intern](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) · software-engineering · —
 - **Atoms** — [Electrical Engineer Intern](https://job-boards.greenhouse.io/atoms/jobs/8980582002) · software-engineering · —
-- **Autonomique** — [Robotics/Physical AI Manipulation Intern](https://go.vansh.nyc/1VD) · ai · —
 - **Avis Budget Group** — [Ecommerce Intern](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) · software-engineering · —
 - **B. Braun Group** — [Software Engineering Intern](https://go.vansh.nyc/1Z5) · software-engineering · —
 - **B. Braun Group** — [Software Engineering Intern, Active Devices Pump](https://go.vansh.nyc/22E) · software-engineering · —
 - **BNSF Railway** — [Tech Intern](https://go.vansh.nyc/1XT) · software-engineering · —
 - **BNSF Railway** — [Tech Intern](https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors) · software-engineering · —
-- **Baird** — [Finance Data & Analytics Intern](https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2) · software-engineering · —
+- **Bank of Montreal** — [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) · quant · —
 - **Barclays** — [Customer and Digital Data Science Intern](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301) · data-science · —
 - **Barr** — [GIS Intern - GIS](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---GIS--Hybrid-_R-102467) · software-engineering · —
 - **Barracuda Networks** — [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) · data-engineering · —
 - **Barracuda Networks** — [Data Engineer Intern](https://go.vansh.nyc/22P) · data-engineering · —
 - **Baxter International** — [Commercial Analytics Intern](https://go.vansh.nyc/20R) · software-engineering · —
-- **Baxter International** — [Digital Applications SW-Systems Intern](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern--Digital-Applications-SW-Systems_JR-214575-1) · software-engineering · —
 - **Baxter International** — [R&D Software Intern](https://go.vansh.nyc/1ZH) · software-engineering · —
 - **Baxter International** — [Software Systems Engineer Intern](https://go.vansh.nyc/20S) · software-engineering · —
-- **Bayesian Health** — [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true) · data-science · —
-- **Bayesian Health** — [Data Science Intern](https://go.vansh.nyc/1W6) · data-science · —
 - **BioMarin** — [AI Data Scientist Intern](https://jobs.jobvite.com/biomarin/job/oPHcBfw3?nl=1&nl=1&fr=false) · ai · —
 - **BioMarin** — [AI Data Scientist Intern](https://go.vansh.nyc/1ZL) · ai · —
 - **BioMarin** — [Data Management Science Intern](https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false) · software-engineering · —
-- **Blackberry** — [Marketing AI & Automation Student Developer Intern](https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344) · ai · —
 - **Bloom Energy** — [Procurement Data Analyst Intern](https://go.vansh.nyc/20T) · software-engineering · —
 - **Bloom Energy** — [Procurement Data Analyst Intern](https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/Procurement-Data-Analyst-Intern_JR-26063-1) · software-engineering · —
 - **Bloomberg Industry Group** — [Engineering Intern, News Automation](https://go.vansh.nyc/1Zw) · software-engineering · —
 - **Blue Sky Innovators** — [DevSecOps and Cybersecurity Intern, CCI](https://go.vansh.nyc/1YA) · security · —
 - **Bombardier** — [Strategy & Data Analyst Intern](https://go.vansh.nyc/20E) · software-engineering · —
-- **Booz Allen** — [Software Developer Intern](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033) · software-engineering · —
 - **Bosch** — [A.I. Integration Intern](https://go.vansh.nyc/1X8) · software-engineering · —
 - **Bose** — [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) · machine-learning · —
-- **Bose** — [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) · machine-learning · —
 - **Bristol Myers Squibb** — [Data Science Intern - MS/PhD](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664) · data-science · —
 - **Businessolver** — [Software Engineer Intern](https://go.vansh.nyc/21z) · software-engineering · —
 - **CACI** — [Application Developer Intern](https://go.vansh.nyc/21Z) · software-engineering · —
@@ -112,7 +103,6 @@
 - **CACI** — [Software Development/Engineer Intern](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752) · software-engineering · —
 - **CDPHP** — [College Intern - AI Engineering](https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463) · ai · —
 - **CME Group** — [Applied AI Research Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) · ai · —
-- **Callaway Golf** — [Business Data Reporting and Analytics Intern](https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Business-Data-Reporting-and-Analytics_JR2023-16991) · software-engineering · —
 - **Cantor Fitzgerald** — [UK Technology Intern - FMX](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937) · software-engineering · —
 - **Capital One** — [Backend Software Engineer Intern, BackToTheCRedit](https://go.vansh.nyc/204) · software-engineering · —
 - **Capital One** — [Backend Software Engineer Intern, Customer Acquisitions App Experience](https://go.vansh.nyc/201) · software-engineering · —
@@ -136,7 +126,6 @@
 - **CareSource** — [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) · ai · —
 - **Carnival Corporation** — [Casino Marketing Analytics & AI Automation Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14624) · ai · —
 - **Carnival Corporation** — [Ecommerce Product Intern](https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404) · software-engineering · —
-- **Caterpillar** — [Corporate Intern - Autonomy & Intelligent Systems Engineering](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-Summer-Corporate-Intern---Autonomy---Intelligent-Systems-Engineering--AISE-_R0000409025-1) · software-engineering · —
 - **Caterpillar** — [Product Management Intern](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673) · product · —
 - **Catholic Charities Of The Archdiocese** — [Development Analytics Intern, Fund Development](https://go.vansh.nyc/22k) · software-engineering · —
 - **Celestica** — [AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) · ai · —
@@ -146,11 +135,9 @@
 - **Celestica** — [Student Intern - Software & Hardware Engineer](https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors) · hardware · —
 - **Celestica** — [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) · software-engineering · —
 - **Cencora** — [IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) · software-engineering · —
-- **Cerebras** — [Signal Integrity/Power Integrity Intern](https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75/application?embed=true) · software-engineering · —
 - **Ciena** — [Software Engineer Intern - Summer 2027](https://ciena.wd5.myworkdayjobs.com/Careers/job/UK--Edinburgh---19A-Canning-St/Software-Engineering-Internship--Summer-2027-_R032286) · software-engineering · —
 - **City of Greeley** — [AI Development and Testing Intern](https://go.vansh.nyc/1ZK) · ai · —
 - **City of New York** — [Business Analyst Intern, QA College Aide](https://go.vansh.nyc/1YJ) · software-engineering · —
-- **City of Philadelphia** — [H.O.M.E Optimization Intern](https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267) · software-engineering · —
 - **ClearEdge** — [Software Engineer Intern, Artificial Intelligence/Machine Learning](https://go.vansh.nyc/1WV) · machine-learning · —
 - **CoBot** — [AI Research Engineer Intern](https://go.vansh.nyc/229) · ai · —
 - **CoBot** — [SWE Intern, Agentic Robotics - Rising Senior Undergraduate](https://go.vansh.nyc/226) · software-engineering · —
@@ -175,7 +162,6 @@
 - **Corcept Therapeutics** — [Data Science & Engineering Intern, Market Planning & Operations](https://go.vansh.nyc/21A) · data-science · —
 - **Costco** — [Costco Digital Services Intern - Payment Services](https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=11053) · software-engineering · —
 - **Costco** — [Digital Services Intern, Payment Services](https://go.vansh.nyc/20l) · software-engineering · —
-- **Crane Co.** — [Test Engineer Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024) · software-engineering · —
 - **Crane Co.** — [Test Engineer Intern - Electrical Test](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012) · software-engineering · —
 - **Crocs** — [Applied AI Intern](https://go.vansh.nyc/20w) · ai · —
 - **Crocs** — [Business Intelligence Intern](https://careers-crocsinc.jobs.hr.cloud.sap/job/Broomfield-Business-Intelligence-Intern-CO-80021/1458015800/?ats=successfactors) · software-engineering · —
@@ -196,15 +182,12 @@
 - **Draper** — [Software Engineering Intern](https://go.vansh.nyc/1WZ) · software-engineering · —
 - **Draper** — [Software Engineering Intern](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Software-Engineering-Intern--Summer-2027-_JR003218-1) · software-engineering · —
 - **Dropbox** — [Global Collections Analyst Intern](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) · software-engineering · —
-- **EPRI** — [Energy Supply Student Internship: Data Analytics and Data Science Intern](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) · data-science · —
 - **Elevance Health** — [Commercial Product Development Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Commercial-Product-Development-Intern--Summer-2027_JR214994) · software-engineering · —
-- **Elevance Health** — [Graduate Clinical Analytics Intern](https://elevancehealth.wd1.myworkdayjobs.com/en-US/ANT/job/VA-RICHMOND-2015-STAPLES-MILL-RD/Graduate-Clinical-Analytics-Intern--Summer-2027_JR210775-2) · software-engineering · —
-- **Emerson Collective** — [Data Intern](https://jobs.lever.co/emersoncollective/5209b0ac-a8a3-4280-a9b3-92086a2482b5/apply) · software-engineering · —
-- **Emerson Electric** — [Cloud Software Engineer Intern](https://go.vansh.nyc/1VG) · cloud · —
 - **Empire State Realty Trust** — [AI Intern](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) · ai · —
 - **Empire State Realty Trust** — [AI Intern](https://go.vansh.nyc/224) · ai · —
 - **Ensign-Bickford Industries** — [Data and Analytics Intern](https://go.vansh.nyc/1XI) · software-engineering · —
 - **Ensign-Bickford Industries** — [Data and Analytics Intern](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Data-and-Analytics-Intern_REQ107687) · software-engineering · —
+- **Equitable Holdings** — [Marketing Insights & Analytics Intern](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ) · software-engineering · —
 - **Ericsson** — [Verification Intern](https://go.vansh.nyc/21e) · software-engineering · —
 - **Etched** — [Datapath Architecture Intern](https://jobs.ashbyhq.com/etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187/application?embed=true) · software-engineering · —
 - **Etched** — [Datapath Architecture Intern](https://go.vansh.nyc/1Xg) · software-engineering · —
@@ -213,8 +196,13 @@
 - **Ewing Marion Kauffman Foundation** — [Data & AI Analyst Intern](https://go.vansh.nyc/20P) · ai · —
 - **Excellus BCBS** — [AI Engineering College Intern](https://go.vansh.nyc/1Xf) · ai · —
 - **Excellus BCBS** — [College Intern - AI Engineering](https://lthc.wd1.myworkdayjobs.com/ExcellusBCBSCareers/job/Rochester/College-Intern---Spring-2027---AI-Engineering--Multiple-Openings-Available-_JR104463-2) · ai · —
+- **Figure** — [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736969006) · embedded · —
+- **Figure** — [Middleware Intern](https://job-boards.greenhouse.io/figureai/jobs/4736967006) · software-engineering · —
 - **Figure** — [Systems Integration Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736285006) · software-engineering · —
 - **Figure AI** — [Developer Productivity Intern](https://go.vansh.nyc/235) · software-engineering · —
+- **Figure AI** — [Embedded Software Engineering Intern](https://go.vansh.nyc/23e) · embedded · —
+- **Figure AI** — [Middleware Intern](https://go.vansh.nyc/23g) · software-engineering · —
+- **Figure AI** — [Test Automation Intern](https://go.vansh.nyc/23f) · software-engineering · —
 - **Foot Locker** — [GenAI & Automation Intern](https://go.vansh.nyc/20n) · software-engineering · —
 - **Foot Locker** — [GenAI & Automation Intern](https://careers.footlocker.com/jobs/76327?icims=1&lang=en-us) · software-engineering · —
 - **Foot Locker** — [GenAI & Automation Intern, Technology](https://go.vansh.nyc/22m) · software-engineering · —
@@ -224,20 +212,12 @@
 - **Foot Locker** — [Technology Intern, Merchandising](https://go.vansh.nyc/20o) · software-engineering · —
 - **Foot Locker** — [Technology Intern - Merchandising](https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us) · software-engineering · —
 - **FormFactor** — [Automation Software Engineer Intern](https://go.vansh.nyc/1Ye) · software-engineering · —
-- **Forward Networks** — [AI Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) · ai · —
-- **Forward Networks** — [AI Engineering Intern](https://go.vansh.nyc/1W0) · ai · —
-- **Forward Networks** — [Productivity Engineering Intern](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) · software-engineering · —
-- **Forward Networks** — [Productivity Engineering Intern](https://go.vansh.nyc/1Wj) · software-engineering · —
-- **Forward Networks** — [Software Engineer Intern - Java - Apps Team](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) · software-engineering · —
-- **Forward Networks** — [Software Engineer Intern, Java Apps Team](https://go.vansh.nyc/1W1) · software-engineering · —
 - **Frazer-Nash Consultancy** — [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) · data-science · —
 - **Freddie Mac** — [Software Engineering and Data Intern](https://go.vansh.nyc/1ZF) · software-engineering · —
 - **Freddie Mac** — [Software Engineering and Data Intern](https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineering-and-Data-Intern---Summer-2027_JR17892) · software-engineering · —
 - **GE Vernova** — [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-3) · product · —
 - **GE Vernova** — [Product Management Leadership Program Intern](https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Schenectady/Product-Management-Leadership-Program---Summer-Internship_R5061936-2) · product · —
 - **Galaxy** — [Risk Intern](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) · software-engineering · —
-- **Gd Ais** — [Software Engineer Intern, Crypto and Cross Domain Solutions](https://go.vansh.nyc/1W3) · software-engineering · —
-- **Genentech** — [2027 Fall Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharmaceutical-Technical-Development---Analytical-Development---Digital-Sciences_202612-131225) · software-engineering · —
 - **Genentech** — [2027 Summer Intern - Agentic AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832) · ai · —
 - **Genentech** — [2027 Summer Intern - AI Biology & Translation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999) · ai · —
 - **Genentech** — [2027 Summer Intern - AIBT](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT_202612-131320) · software-engineering · —
@@ -245,7 +225,9 @@
 - **Genentech** — [Agentic AI Intern - AI for Drug Discovery](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324) · ai · —
 - **Genentech** — [AI for Drug Discovery Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery_202612-131160) · ai · —
 - **Genentech** — [Clinical AI Intern - AI for Biology & Translation - AIBT](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-AI---AI-for-Biology---Translation--AIBT-_202612-131156) · ai · —
+- **Genentech** — [Computational Sciences Center of Excellence Intern - Analytics and Workflows](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Sciences-Center-of-Excellence--CsCOE----Analytics-and-Workflows--A-W-_202612-132040) · software-engineering · —
 - **Genentech** — [Computational Sciences Intern - Center of Excellence](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genentech-gRED-Computational-Sciences---Center-of-Excellence_202612-131742) · software-engineering · —
+- **Genentech** — [Data and Digital Catalysts Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Data-and-Digital-Catalysts_202612-132043) · software-engineering · —
 - **Genentech** — [Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185) · ai · —
 - **Genentech** — [Machine Learning Scientist Intern - AI for Drug Discovery - AIDD](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852) · machine-learning · —
 - **Genentech** — [Scientific Reasoning & Agents Intern](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027) · software-engineering · —
@@ -260,28 +242,24 @@
 - **General Dynamics Information Technology** — [Data Analytics Associate Internship](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233857) · software-engineering · —
 - **General Dynamics Information Technology** — [Software Development Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Chantilly/GDIT-Summer-Internship-Program---Summer-2027-Software-Development-Internship--_RQ233859) · software-engineering · —
 - **General Dynamics Mission Systems** — [Digital Engineering Intern](https://careers-gdms.icims.com/jobs/75273/job?mobile=true&needsRedirect=false) · software-engineering · —
-- **General Dynamics Mission Systems** — [Software Engineer Intern](https://go.vansh.nyc/1Wk) · software-engineering · —
 - **General Dynamics Mission Systems, Inc.** — [Cybersecurity Intern Engineer](https://go.vansh.nyc/233) · security · —
 - **General Dynamics Mission Systems, Inc.** — [Software Engineer Intern](https://go.vansh.nyc/21r) · software-engineering · —
 - **General Dynamics Mission Systems, Inc.** — [Software Test Engineering Intern](https://go.vansh.nyc/1Xb) · software-engineering · —
-- **General Motors** — [Summer Intern - Research and Development - Connected Experience and Agentic Systems Research](https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575) · research · —
 - **Genius Sports** — [Engineering Intern](https://boards.greenhouse.io/geniussports/jobs/7988854003) · software-engineering · —
 - **Genuine Parts Company** — [Technology Intern, Cybersecurity](https://go.vansh.nyc/1YS) · security · —
 - **Global Partners** — [Data Science Intern](https://go.vansh.nyc/20a) · data-science · —
 - **Global Partners** — [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) · data-science · —
 - **Global Partners** — [IT Retail Level 2 Support Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/IT-Retail-L2-Support-Intern_R0032295-1) · software-engineering · —
-- **Goaly** — [AI Research Scientist Intern](https://jobs.ashbyhq.com/goaly/4d3afb75-c653-4064-94c8-3c12b2259363/application?embed=true) · ai · —
-- **Goaly** — [Applied AI Engineer Intern](https://jobs.ashbyhq.com/goaly/6839db90-003c-4d0c-811a-f1bfebca53db/application?embed=true) · ai · —
-- **Goaly** — [Applied AI Engineer Intern](https://go.vansh.nyc/1We) · ai · —
 - **HUD** — [Research Engineer Intern](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true) · research · —
 - **HUD** — [Research Engineer Intern](https://go.vansh.nyc/22y) · research · —
 - **Haleon** — [Supply Chain & Logistics Industrial Placement Intern](https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Weybridge-St-Georges-Avenue/Supply-Chain---Logistics-Industrial-Placement_547606) · software-engineering · —
+- **Handshake** — [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true) · software-engineering · —
+- **Handshake** — [Software Engineer Intern](https://go.vansh.nyc/23r) · software-engineering · —
 - **Hewlett Packard Enterprise** — [Cloud Developer Intern](https://go.vansh.nyc/1XO) · cloud · —
 - **Hewlett Packard Enterprise** — [Quantum Computing Research Associate Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730) · quant · —
 - **Hitachi** — [Software Analyst Intern](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861) · software-engineering · —
 - **Humble Robotics** — [Autonomy Engineer Intern - Data](https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply) · software-engineering · —
 - **Humble Robotics** — [Autonomy Engineer Intern, Data](https://go.vansh.nyc/1Xa) · software-engineering · —
-- **Hypercubic** — [Founding Software Engineer Intern, Backend](https://go.vansh.nyc/1Wd) · software-engineering · —
 - **Hyundai Motor Company** — [ADAS Perception & Machine Learning Engineering Intern](https://go.vansh.nyc/1Xr) · machine-learning · —
 - **Hyundai Motor Company** — [ADAS Perception & Machine Learning Engineering Intern](https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors) · machine-learning · —
 - **Hyundai Motor Company** — [ADAS Perception & ML Engineering Intern](https://go.vansh.nyc/1Z4) · machine-learning · —
@@ -314,12 +292,9 @@
 - **Invenergy** — [Data Engineer Intern - Operations Engineering](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) · data-engineering · —
 - **Invenergy** — [Data Engineer Intern, Operations Engineering](https://go.vansh.nyc/1Zy) · data-engineering · —
 - **Investment Company Institute** — [Statistical Research Intern](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) · research · —
-- **Iridium** — [Data Engineering Intern](https://go.vansh.nyc/1W4) · data-engineering · —
-- **Javelin Global Commodities** — [Software Engineering Intern](https://apply.workable.com/javelin-global-commodities/j/E8A0DF125D/apply) · software-engineering · —
 - **John Deere** — [Data Science and Engineering Student Intern](https://go.vansh.nyc/1Xe) · data-science · —
 - **Johns Hopkins Applied Physics Laboratory** — [Electrical & Computer Engineer Intern, Miniature Device Technologies](https://go.vansh.nyc/1YK) · software-engineering · —
 - **Johns Hopkins Applied Physics Laboratory** — [Quantum Computing Research Intern](https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us) · quant · —
-- **Johns Hopkins Applied Physics Laboratory** — [Security Analyst Intern](https://go.vansh.nyc/1XR) · security · —
 - **Johns Hopkins Applied Physics Laboratory** — [Software Development Intern, Multi-Mission Planning Development](https://go.vansh.nyc/21d) · software-engineering · —
 - **Johns Hopkins Applied Physics Laboratory** — [Software Development Intern, Multi-Mission Planning Development](https://go.vansh.nyc/1Yr) · software-engineering · —
 - **Johnson Controls** — [Software Engineer Intern](https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196) · software-engineering · —
@@ -328,11 +303,7 @@
 - **KLA** — [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) · ai · —
 - **KLA** — [Software Engineer Intern](https://go.vansh.nyc/1YT) · software-engineering · —
 - **KLA** — [Software Engineer Intern, Tooling Analytics & Automation](https://go.vansh.nyc/20Q) · software-engineering · —
-- **KLA** — [Systems Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794) · software-engineering · —
-- **KLA** — [Systems Engineering Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1) · software-engineering · —
 - **Keyfactor** — [Software Development Intern, Analytics & AI](https://go.vansh.nyc/207) · ai · —
-- **Keysight Technologies** — [Machine Learning Engineer Intern](https://jobs.keysight.com/jobs/60402?icims=1&lang=en-us) · machine-learning · —
-- **Keysight Technologies** — [Process AI Automation Intern](https://go.vansh.nyc/1VW) · ai · —
 - **Keysight Technologies** — [Software Verification Engineering Intern](https://go.vansh.nyc/21G) · software-engineering · —
 - **Komatsu** — [Robotics Intern](https://go.vansh.nyc/1Y4) · software-engineering · —
 - **Kyowa Kirin** — [Data & AI Intern](https://careers-kyowa-kirin.icims.com/jobs/3801/job?mobile=true&needsRedirect=false) · ai · —
@@ -340,31 +311,25 @@
 - **Landmark Credit Union** — [Data Analytics Intern](https://jobs.dayforcehcm.com/en-US/landmarkcu/CANDIDATEPORTAL/jobs/19382) · software-engineering · —
 - **Lands' End** — [IT Security and AI Intern](https://go.vansh.nyc/21u) · ai · —
 - **Lands' End** — [Master's Level Intern - Data Science & AI](https://recruiting2.ultipro.com/lan1015lande/JobBoard/0f579f73-6154-4f97-bd67-af9997c0dc18/OpportunityDetail?opportunityId=2b0dc50a-5138-4ca6-81bc-cd73b9e9e97e) · ai · —
-- **Lanteris Space** — [Flight Software Engineering Intern](https://go.vansh.nyc/1Wb) · software-engineering · —
-- **Lanteris Space** — [Flight Software Intern, Integrated Computer Unit (ICU)](https://go.vansh.nyc/1Wa) · software-engineering · —
 - **Lawrence Berkeley National Laboratory** — [Environmental Data Management Student Assistant Intern](https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107993) · software-engineering · —
 - **Legend Biotech** — [Data Science Intern, Omics](https://go.vansh.nyc/1Xi) · data-science · —
 - **Legend Biotech** — [Master Data Management & Governance Intern](https://go.vansh.nyc/1Xn) · software-engineering · —
 - **Leidos** — [Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Software-Engineering-Intern_R-00198842) · software-engineering · —
-- **Leidos** — [Software Engineer Intern](https://leidos.wd5.myworkdayjobs.com/External/job/Lawton-OK/Software-Engineering-Intern_R-00198836) · software-engineering · —
-- **Leidos** — [Software Engineer Intern](https://go.vansh.nyc/1WF) · software-engineering · —
 - **Leidos** — [Software Engineering Intern](https://go.vansh.nyc/1YO) · software-engineering · —
-- **Lightmatter** — [Laser Development Intern](https://boards.greenhouse.io/lightmatter/jobs/5506048008) · software-engineering · —
 - **Lockheed Martin** — [AI Intern, IT Health Digital Solutions](https://go.vansh.nyc/1WM) · ai · —
 - **Lockheed Martin** — [Classified Cyber Security Intern](https://go.vansh.nyc/208) · security · —
 - **Lockheed Martin** — [Classified Cyber Security Intern](https://go.vansh.nyc/1Xx) · security · —
 - **Lockheed Martin** — [Data Engineer Intern](https://go.vansh.nyc/22J) · data-engineering · —
 - **Lockheed Martin** — [Data Engineer Intern](https://go.vansh.nyc/22C) · data-engineering · —
 - **Lockheed Martin** — [Software Engineer Intern, Simulation](https://go.vansh.nyc/1XB) · software-engineering · —
-- **Lucas James Talent Partners** — [Data Science Intern](https://go.vansh.nyc/1XP) · data-science · —
 - **Lucid Motors** — [ADAS Product Benchmarking & Analytics Intern](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) · software-engineering · —
 - **Lucid Motors** — [ADAS Product Benchmarking & Analytics Intern](https://go.vansh.nyc/1Xu) · software-engineering · —
 - **Lucid Motors** — [IT Applications Engineering Intern](https://go.vansh.nyc/22a) · software-engineering · —
-- **Lucid Motors** — [IT Salesforce Engineering Intern](https://go.vansh.nyc/1Wo) · software-engineering · —
 - **M&T Bank** — [Corporate Summer Internship Program - Mortgage Servicing Analytics Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326) · software-engineering · —
 - **M&T Bank** — [Mortgage Servicing Analytics Intern](https://go.vansh.nyc/21V) · software-engineering · —
-- **M.C. Dean** — [Software Engineer Intern](https://go.vansh.nyc/1Wr) · software-engineering · —
 - **M3 Insurance Solutions** — [Cybersecurity Intern](https://go.vansh.nyc/1Z8) · security · —
+- **Mackenzie Investments** — [AI Program Intern](https://go.vansh.nyc/23o) · ai · —
+- **Mackenzie Investments** — [AI Program Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false) · ai · —
 - **Mackenzie Investments** — [Data Engineer Intern - Pod Data Enablement](https://careersen-mackenzieinvestments.icims.com/jobs/6750/job?mobile=true&needsRedirect=false) · data-engineering · —
 - **Mackenzie Investments** — [Data Engineering Intern, Pod Data Enablement](https://go.vansh.nyc/1XD) · data-engineering · —
 - **Mackenzie Investments** — [Data Science Intern](https://go.vansh.nyc/1Xp) · data-science · —
@@ -374,9 +339,6 @@
 - **Mackenzie Investments** — [Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering](https://go.vansh.nyc/1Xq) · quant · —
 - **Mackenzie Investments** — [Quantitative Developer Intern - Investment Management - Fixed Income Platform Engineering](https://careersen-mackenzieinvestments.icims.com/jobs/6754/job?mobile=true&needsRedirect=false) · quant · —
 - **Mackenzie Investments** — [Summer Intern - Multiple Teams](https://careersen-mackenzieinvestments.icims.com/jobs/6759/job?mobile=true&needsRedirect=false) · software-engineering · —
-- **Marvell** — [Digital IC Design Intern Co-op - BS/MS](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) · design · —
-- **Marvell** — [Legal AI Enablement Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) · ai · —
-- **Marvell** — [Legal AI Enablement Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1) · ai · —
 - **Marvell** — [Switch Architecture Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422) · software-engineering · —
 - **Marvell** — [Switch Architecture Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1) · software-engineering · —
 - **Mastercard** — [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) · software-engineering · —
@@ -387,12 +349,10 @@
 - **Medical Associates** — [IT Cybersecurity Intern](https://go.vansh.nyc/1Zr) · security · —
 - **Medpace** — [Data Engineer Intern](https://go.vansh.nyc/1ZI) · data-engineering · —
 - **Medpace** — [Data Engineer Intern](https://careers.medpace.com/jobs/14444?icims=1&lang=en-us) · data-engineering · —
-- **Medpace** — [Information Security Intern](https://go.vansh.nyc/1VH) · security · —
 - **Menasha** — [Data Analytics Intern](https://menasha.wd12.myworkdayjobs.com/menashacorp/job/Neenah-Wisconsin/Data-Analytics-Intern_R16535) · software-engineering · —
 - **Menasha Corporation** — [Data Analyst Intern](https://go.vansh.nyc/1Zd) · software-engineering · —
 - **Menasha Corporation** — [Data Analytics Intern](https://go.vansh.nyc/1X4) · software-engineering · —
 - **Metropolitan Transportation Authority** — [Open Data Engineer Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false) · data-engineering · —
-- **Microchip Technology** — [Student Engineering Intern](https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/United-Kingdom---Whiteley/Student-Engineering-Intern--12-Month-Placement----Summer-2027-Start_R5084-26) · software-engineering · —
 - **Microsoft** — [Applied Scientist Intern - Conversational Agents](https://apply.careers.microsoft.com/careers/job/1970393557138158) · software-engineering · —
 - **Microsoft** — [Applied Scientist Intern - Robust Multi-Person Detection](https://apply.careers.microsoft.com/careers/job/1970393557138162) · software-engineering · —
 - **Microsoft** — [Applied Scientist Intern - Spoken-Language Text Generation](https://apply.careers.microsoft.com/careers/job/1970393557138179) · software-engineering · —
@@ -402,12 +362,8 @@
 - **Microsoft** — [Research Intern - OneDrive - SharePoint](https://apply.careers.microsoft.com/careers/job/1970393557136624) · research · —
 - **Microsoft** — [Security Research Intern, SPEAR Team](https://go.vansh.nyc/232) · security · —
 - **Mistral AI** — [Applied Scientist Intern](https://go.vansh.nyc/1ZT) · software-engineering · —
-- **Motorola Solutions** — [Audio Software Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) · software-engineering · —
-- **Motorola Solutions** — [Audio Software Engineering Intern](https://go.vansh.nyc/1WK) · software-engineering · —
 - **Motorola Solutions** — [Cyber Security Intern](https://go.vansh.nyc/1ZA) · security · —
 - **Motorola Solutions** — [Data Scientist Intern](https://go.vansh.nyc/1Zz) · data-science · —
-- **Motorola Solutions** — [Edge AI Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568) · ai · —
-- **Motorola Solutions** — [Edge AI Engineer Intern](https://go.vansh.nyc/1Wp) · ai · —
 - **Motorola Solutions** — [Embedded Software Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) · embedded · —
 - **Motorola Solutions** — [Embedded Software Intern](https://go.vansh.nyc/1WY) · embedded · —
 - **Motorola Solutions** — [SES Support Operations Analyst Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829) · software-engineering · —
@@ -423,7 +379,9 @@
 - **NVIDIA** — [Applied Physics ML Research Intern - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239) · machine-learning · —
 - **NVIDIA** — [Industrial Automation and Simulation Intern - Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) · product · —
 - **NVIDIA** — [Industrial Automation and Simulation Intern, Omniverse Product Management](https://go.vansh.nyc/22b) · product · —
+- **NVIDIA** — [PhD Research Intern - Agentic Cybersecurity](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--Agentic-Cybersecurity---Summer-2027_JR2031797) · security · —
 - **NVIDIA** — [Research Intern - AI Agent Evaluation and Generation](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956) · ai · —
+- **NVIDIA** — [Technical Marketing Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--OpenShell-for-Robotics-on-Jetson---Summer-2027_JR2031938) · software-engineering · —
 - **Nemours** — [Information Security Intern](https://go.vansh.nyc/21p) · security · —
 - **NetJets** — [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors) · software-engineering · —
 - **NetJets** — [Software Engineer Intern](https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426880100/?ats=successfactors) · software-engineering · —
@@ -439,12 +397,11 @@
 - **Northrop Grumman** — [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952) · software-engineering · —
 - **Northrop Grumman** — [Software Engineer Intern](https://go.vansh.nyc/1ZG) · software-engineering · —
 - **Northrop Grumman** — [Software Engineer Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870) · software-engineering · —
-- **OCLC** — [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003983) · software-engineering · —
-- **OCLC** — [Software Engineer Intern](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003995) · software-engineering · —
-- **Octaura** — [Security Engineering Intern](https://go.vansh.nyc/1VZ) · security · —
 - **Oregon State University** — [EECS Graduate Student Web Developer Intern](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215) · software-engineering · —
+- **PTC** — [Onshape Security Engineering Intern](https://go.vansh.nyc/23t) · security · —
 - **Paccar** — [Vehicle Software and Diagnostics Engineer Intern](https://go.vansh.nyc/1Z3) · software-engineering · —
 - **Pacific Northwest National Laboratory** — [NSIP Undergraduate Intern - Physical Detection Systems & Deployment](https://careers.pnnl.gov/jobs/16091?icims=1&lang=en-us) · software-engineering · —
+- **Panasonic Holdings** — [Data Analytics and AI Intern, Cloud Applications](https://go.vansh.nyc/23k) · ai · —
 - **Panasonic Holdings** — [Legal Technology & AI Intern](https://go.vansh.nyc/212) · ai · —
 - **Panasonic Holdings** — [Legal Technology & AI Intern](https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us) · ai · —
 - **Panasonic North America** — [Data Analytics Internal Audit Intern](https://go.vansh.nyc/20D) · software-engineering · —
@@ -454,12 +411,6 @@
 - **Passive Logic** — [Embedded System Engineer Intern, Wireless Product](https://go.vansh.nyc/1Zs) · embedded · —
 - **Passive Logic** — [Embedded Systems Engineer Intern, Wireless Product](https://go.vansh.nyc/1Yc) · embedded · —
 - **Pennsylvania State University** — [Undergraduate Research Assistant Intern](https://go.vansh.nyc/220) · research · —
-- **Persona AI** — [Data Collection Engineer Intern](https://jobs.ashbyhq.com/persona.ai/bc92ddf0-dbdf-4a4f-af0b-6f321005eff5/application?embed=true) · software-engineering · —
-- **Persona AI** — [Data Collection Engineer Intern](https://go.vansh.nyc/1VV) · software-engineering · —
-- **Persona AI** — [Perception Engineer Intern](https://jobs.ashbyhq.com/persona.ai/6ba25521-d9d2-481a-bb68-5385f1939f38/application?embed=true) · software-engineering · —
-- **Persona AI** — [Perception Engineer Intern](https://go.vansh.nyc/1VU) · software-engineering · —
-- **Persona AI** — [Reinforcement Learning Engineer Intern](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb/application?embed=true) · software-engineering · —
-- **Persona AI** — [Reinforcement Learning Engineer Intern](https://go.vansh.nyc/1VX) · software-engineering · —
 - **Philadelphia Gas Works** — [Data Science Intern, Engineering Services](https://go.vansh.nyc/1YI) · data-science · —
 - **Philadelphia Gas Works** — [Data Science Intern - Engineering Services](https://careers-pgworks.icims.com/jobs/2226/job?in_iframe=1&mobile=true&needsRedirect=false) · data-science · —
 - **Pinterest** — [Product Manager Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8443069) · product · —
@@ -471,25 +422,24 @@
 - **Port Authority NY NJ** — [Data Analysis & Performance Reporting Intern](https://go.vansh.nyc/1Z2) · software-engineering · —
 - **Port Authority NY NJ** — [Data Analytics and Business Intelligence Intern](https://go.vansh.nyc/236) · software-engineering · —
 - **Port Authority NY NJ** — [Data Analytics and Digital Products Intern](https://go.vansh.nyc/22U) · software-engineering · —
+- **Port Authority NY NJ** — [Data Analytics & Business Intelligence Intern](https://go.vansh.nyc/23l) · software-engineering · —
 - **Port Authority NY NJ** — [Engineering Technology Solutions Intern](https://go.vansh.nyc/1YZ) · software-engineering · —
 - **Port Authority NY NJ** — [Regional Planning Intern](https://go.vansh.nyc/1WX) · software-engineering · —
+- **Port Authority NY NJ** — [Strategic Analysis & Forecasting Intern](https://go.vansh.nyc/23m) · software-engineering · —
 - **Port Authority NY NJ** — [Summer Intern - Data Analysis & Performance Reporting](https://jobs.jobvite.com/panynj/job/oNWdBfwh?nl=1&nl=1&fr=false) · software-engineering · —
+- **Port Authority NY NJ** — [Summer Intern - Data Analytics & Business Intelligence](https://jobs.jobvite.com/panynj/job/o8gdBfwW?nl=1&nl=1&fr=false) · software-engineering · —
 - **Port Authority NY NJ** — [Summer Intern - Data Analytics & Digital Products](https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false) · software-engineering · —
 - **Port Authority NY NJ** — [Summer Intern - Regional Planning](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false) · software-engineering · —
-- **Post Holdings** — [Applied Analytics Intern](https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us) · software-engineering · —
-- **Post Holdings** — [Applied Analytics Intern](https://go.vansh.nyc/1Wy) · software-engineering · —
-- **Post Holdings** — [SAP Programming/ABAP Intern](https://go.vansh.nyc/1Xl) · software-engineering · —
+- **Port Authority NY NJ** — [Summer Intern - Strategic Analysis & Forecasting](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) · software-engineering · —
 - **ProCogia** — [Product Management Intern](https://procogia.com/about-us/careers/?gh_jid=5510009008) · product · —
 - **Proofpoint** — [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) · ai · —
 - **Proofpoint** — [AI Integration Intern](https://go.vansh.nyc/1Xt) · ai · —
-- **Propio** — [Data Analytics Intern](https://go.vansh.nyc/1ZV) · software-engineering · —
-- **Propio Language Services** — [Data Analytics Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4527158) · software-engineering · —
 - **QTS** — [Associate Product Owner Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-GA-Duluth/Summer-2027-Internship--Associate-Product-Owner_R2026-2713) · software-engineering · —
-- **QTS** — [Software Product Development Intern](https://qtsdatacenters.wd5.myworkdayjobs.com/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Product-Development-Team_R2026-2684) · software-engineering · —
-- **QTS** — [Software Product Development Intern](https://go.vansh.nyc/1VY) · software-engineering · —
 - **Quest Analytics** — [Data Engineer Intern - Summer 2027](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0/apply) · data-engineering · —
 - **RAVE Aerospace** — [Manufacturing Software Engineering Intern](https://go.vansh.nyc/21v) · software-engineering · —
 - **RFA Engineering** — [Software Engineer Intern](https://recruiting2.ultipro.com/RFA1000RFAE/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) · software-engineering · —
+- **RLI** — [Data Scientist Intern](https://wd1.myworkdaysite.com/recruiting/rlicorp/RLI_Corp_Careers/job/Peoria-IL/Data-Scientist-Intern---Peoria--IL--Summer-2027-_R1935) · data-science · —
+- **RLI** — [Data Scientist Intern](https://go.vansh.nyc/23j) · data-science · —
 - **RTX** — [Networking Research Engineer Intern](https://go.vansh.nyc/1Xh) · research · —
 - **RTX** — [Networking Research Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-Research-Engineer---Summer-2027-Intern_01892546) · research · —
 - **Ralliant** — [AI Product Quality & Innovation Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) · ai · —
@@ -497,29 +447,25 @@
 - **Ralliant** — [Quantum Sensing Engineer Intern - Summer 2027](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11316) · quant · —
 - **Ralliant** — [Silicon Photonics Engineer Intern](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317) · hardware · —
 - **Red Bull** — [Data Analytics & CRM Intern](https://go.vansh.nyc/230) · software-engineering · —
+- **Red Bull** — [Data Analytics & CRM Intern - Data Analytics & CRM](https://jobs.smartrecruiters.com/RedBull/744000167524309) · software-engineering · —
 - **Red Bull** — [Data Science Intern](https://jobs.smartrecruiters.com/RedBull/744000167090889) · data-science · —
-- **Redapt** — [Artificial Intelligence Intern - AI](https://job-boards.greenhouse.io/redapt/jobs/5507059008) · ai · —
-- **Redapt, Inc.** — [Artificial Intelligence (AI) Intern](https://go.vansh.nyc/1Wh) · ai · —
+- **Red Bull** — [RBII Team Analysis Intern](https://jobs.smartrecruiters.com/RedBull/744000167520410) · software-engineering · —
 - **Renesas Electronics** — [Design Verification Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000167507959) · design · —
 - **Renesas Electronics** — [Design Verification Intern](https://go.vansh.nyc/22T) · design · —
 - **Renesas Electronics** — [Embedded Electronics Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530) · embedded · —
-- **Renesas Electronics** — [Failure Analysis Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166304909) · software-engineering · —
-- **Renesas Electronics** — [Reliability Stress Lab Engineering Intern](https://jobs.smartrecruiters.com/RenesasElectronics/744000166307190) · software-engineering · —
 - **Rescale** — [Software Engineer Intern, Agent Platform](https://go.vansh.nyc/1Yq) · software-engineering · —
 - **Richmond National** — [Data Intern - IT Department](https://richmondnationalservices.applytojob.com/apply/J4Hlwr0SLW/IT-Data-Internship) · software-engineering · —
 - **Riverside Research** — [Cyber Scientist Intern](https://go.vansh.nyc/22I) · software-engineering · —
-- **Rivian** — [ADAS HW Systems Validation Intern](https://careers.rivian.com/jobs/39947?icims=1&lang=en-us) · software-engineering · —
 - **Rivian** — [Data Analytics Intern](https://careers.rivian.com/jobs/41266?icims=1&lang=en-us) · software-engineering · —
-- **Rivian** — [Research Park Intern - ML AI Motor Controls Algorithm](https://careers.rivian.com/jobs/40046?icims=1&lang=en-us) · machine-learning · —
 - **Robinhood** — [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src%3D&gh_jid=8475675) · software-engineering · —
 - **Roche** — [Digital Pathology Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718) · software-engineering · —
-- **Roche** — [RDS Sequencing Network Intern - Sequencing Software Chapter](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---RDS-Sequencing-Network---Sequencing-Software-Chapter_202611-129253) · software-engineering · —
 - **Rocket Lab** — [Flight Software Intern](https://go.vansh.nyc/1Yi) · software-engineering · —
 - **Rocket Lab Corporation** — [Flight Software Intern](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) · software-engineering · —
 - **Royal Bank of Canada** — [AI Engineer Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) · ai · —
 - **Royal Bank of Canada** — [AI Engineer Intern - HR](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) · ai · —
 - **Royal Bank of Canada** — [Business Intelligence Developer/Engineer Intern - Cdo](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089) · software-engineering · —
 - **Royal Bank of Canada** — [Business Intelligence Developer/Engineer Intern - Cdo](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089-1) · software-engineering · —
+- **Royal Bank of Canada** — [Capital Markets Intern - Quantitative Technology Services, Software Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/90-WESTERN-PKYBEDFORD/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months--Halifax_R-0000195037) · quant · —
 - **Royal Bank of Canada** — [Creditor Insurance Product Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819) · software-engineering · —
 - **Royal Bank of Canada** — [Data Analyst Co-op Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---ECCO--Data-Intern--4-Months-_R-0000194150-1) · software-engineering · —
 - **Royal Bank of Canada** — [Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Insurance--Summer-Data-Analyst--4-months-_R-0000195187) · software-engineering · —
@@ -540,6 +486,7 @@
 - **Royal Bank of Canada** — [Reference Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994) · software-engineering · —
 - **Royal Bank of Canada** — [Reference Data Analyst Intern - CDO](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/XMLNAME-2027-Summer---CDO--Reference-Data-Analyst-Intern--4-Months-_R-0000194994-1) · software-engineering · —
 - **Royal Bank of Canada** — [Student Intern - Product Delivery and Growth - Commercial Banking](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1) · software-engineering · —
+- **Royal Bank of Canada** — [Summer Markets Data Analyst Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326) · software-engineering · —
 - **Royal Bank of Canada** — [Technology Intern - Developer](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1) · software-engineering · —
 - **Royal Bank of Canada** — [Technology & Operations Intern](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764) · software-engineering · —
 - **Royal Bank of Canada** — [Technology & Operations Intern - Data Specialists](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-3) · software-engineering · —
@@ -556,15 +503,10 @@
 - **Salesforce** — [DevOps Engineer Intern, Security & Government](https://go.vansh.nyc/1X0) · security · —
 - **Salesforce** — [Finance Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1) · software-engineering · —
 - **Salesforce** — [Finance Intern - Finance Operations Associate](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2) · software-engineering · —
-- **Sallie Mae** — [College Intern - Product Management - Student Lending](https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743) · product · —
-- **Samsung Research America** — [Machine Learning Research Engineer Intern - AI Agent Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) · machine-learning · —
 - **Samsung Research America** — [Software Engineer Intern - Knox Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) · security · —
 - **Samsung Research America** — [Speech Research Intern - ASR Interpretability](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) · research · —
-- **Samsung Research America** — [Wireless Connectivity & AI Incubation Research Intern](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) · ai · —
+- **Samsung Research America** — [Summer Intern - Speech Research - Voice Isolation](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) · research · —
 - **Savannah River National Laboratory** — [Undergraduate Software Developer Intern, ASPIRE](https://go.vansh.nyc/21q) · software-engineering · —
-- **Schneider Electric** — [Electrical Engineer Intern](https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us) · software-engineering · —
-- **Schneider Electric** — [Firmware/Software Engineer Intern](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) · embedded · —
-- **Schneider Electric** — [Firmware/Software Engineer Intern](https://go.vansh.nyc/1VR) · embedded · —
 - **Schneider Electric** — [Security Analyst Intern](https://go.vansh.nyc/1YU) · security · —
 - **Schneider Electric** — [Software Engineer Intern](https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us) · software-engineering · —
 - **Schneider Electric** — [Software Engineer Intern](https://go.vansh.nyc/234) · software-engineering · —
@@ -573,7 +515,6 @@
 - **Scotiabank** — [Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) · software-engineering · —
 - **Scotiabank** — [Wealth Management Data Analytics Internship/Co-op](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors) · software-engineering · —
 - **Seagate Technology** — [Software Engineering Intern, Edge Engineering Client Software](https://go.vansh.nyc/1Xy) · software-engineering · —
-- **Seaman Corporation** — [Product Management & Pricing Intern](https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207) · product · —
 - **Semtech** — [Applications Engineer Intern - University Placement Year](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Applications-Engineer-Internship--University-Placement-Year-2027-_REQ3744) · software-engineering · —
 - **Semtech** — [Signal Integrity Validation Intern](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/GBR--Stansted/Signal-Integrity-Validation-Internship--University-Placement-Year-2027-_REQ3745) · software-engineering · —
 - **Sephora** — [AI Analyst Intern, Merchandising](https://go.vansh.nyc/22u) · ai · —
@@ -589,18 +530,13 @@
 - **Skydio** — [Camera Systems Engineering Intern](https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true) · software-engineering · —
 - **Skydio** — [Wireless Software Engineer Intern](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true) · software-engineering · —
 - **Skydio** — [Wireless Software Engineer Intern](https://go.vansh.nyc/1ZW) · software-engineering · —
-- **Skyworks** — [RISC-5 Processing Intern](https://go.vansh.nyc/1Wz) · software-engineering · —
-- **Skyworks** — [RISC-5 Processing Intern](https://careers.skyworksinc.com/job/San-Jose-RISC-V-Processing-Summer-Internship-(May-Aug-'27)-CA-95134/1457345000/?ats=successfactors) · software-engineering · —
-- **Skyworks** — [Systems Modeling Intern](https://careers.skyworksinc.com/job/San-Jose-Systems-Modeling-Summer-Internship-(May-Aug-'27)-CA-95134/1457345200/?ats=successfactors) · software-engineering · —
-- **Skyworks** — [Validation Automation Intern](https://go.vansh.nyc/1Xv) · software-engineering · —
-- **Smartsheet** — [Product Management Intern - Vsactual Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8471315) · product · —
-- **Smartsheet** — [Software Engineer Intern - Agent Engineering](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895) · software-engineering · —
+- **Smartsheet** — [Revenue Operations Analytics Intern](https://go.vansh.nyc/22w) · software-engineering · —
 - **Smartsheet** — [Software Engineer Intern - AI Experience Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) · ai · —
+- **Smartsheet** — [Software Engineer Intern - Create, Onboarding & Learning Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149) · software-engineering · —
+- **Smartsheet** — [Software Engineer Intern, Create, Onboarding & Learning Team](https://go.vansh.nyc/23s) · software-engineering · —
 - **Smartsheet** — [Software Engineer Intern - Resource Management Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930) · software-engineering · —
-- **Smartsheet Job Ads** — [Revenue Operations Analytics Intern](https://go.vansh.nyc/22w) · software-engineering · —
-- **Smartsheet Job Ads** — [Software Engineering Intern, Agent Engineering](https://go.vansh.nyc/1Wc) · software-engineering · —
-- **Smartsheet Job Ads** — [Software Engineering Intern, AI Experience Team](https://go.vansh.nyc/1Ym) · ai · —
-- **Smartsheet Job Ads** — [Software Engineering Intern, Resource Management Team](https://go.vansh.nyc/1X9) · software-engineering · —
+- **Smartsheet** — [Software Engineering Intern, AI Experience Team](https://go.vansh.nyc/1Ym) · ai · —
+- **Smartsheet** — [Software Engineering Intern, Resource Management Team](https://go.vansh.nyc/1X9) · software-engineering · —
 - **Snap** — [Machine Learning Engineer Intern](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) · machine-learning · —
 - **Snap** — [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) · software-engineering · —
 - **Southwest Power Pool** — [IT Corporate Applications Internship - Programmer/Developer](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=5b0ef600-f486-46f5-a3b7-63cc9cd62ea0) · software-engineering · —
@@ -616,9 +552,6 @@
 - **Staples** — [MarTech Software Engineer Intern](https://go.vansh.nyc/20s) · software-engineering · —
 - **State of North Carolina** — [Advancing GIS-Based Natural Resource Management for NC State Parks Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) · software-engineering · —
 - **State of North Carolina** — [From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction](https://go.vansh.nyc/1X1) · software-engineering · —
-- **Stifel** — [Data Analyst Intern](https://go.vansh.nyc/1Wg) · software-engineering · —
-- **Stifel** — [Data Analyst Intern](https://careers-stifel.icims.com/jobs/11510/job?mobile=true&needsRedirect=false) · software-engineering · —
-- **Stifel** — [Data Analyst Intern - Summer 2027](https://stifel.jibeapply.com/jobs/11510?icims=1&lang=en-us) · software-engineering · —
 - **Superhuman** — [Machine Learning Research Intern](https://go.vansh.nyc/22L) · machine-learning · —
 - **Synopsys** — [Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/20082) · ai · —
 - **Synopsys** — [AI Engineer Intern](https://synopsys.avature.net/careers/JobDetail/20050) · ai · —
@@ -630,8 +563,9 @@
 - **Synopsys** — [Hardware-Assisted Verification & Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/20029) · ai · —
 - **Synopsys** — [Hardware-Assisted Verification & Agentic AI Intern](https://go.vansh.nyc/1Xw) · ai · —
 - **Synopsys** — [R&D Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20028) · software-engineering · —
+- **Synopsys** — [S&D Design Intern - Computational Geometry](https://synopsys.avature.net/careers/JobDetail/20125) · design · —
+- **Synopsys** — [S&D Design Intern, Computational Geometry](https://go.vansh.nyc/23n) · design · —
 - **Synopsys** — [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20003) · software-engineering · —
-- **Systems Planning and Analysis** — [Full Stack AI Developer Intern](https://go.vansh.nyc/1VT) · ai · —
 - **T-Mobile** — [AI Engineer Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737) · ai · —
 - **T-Mobile** — [AI Engineer Intern](https://go.vansh.nyc/20b) · ai · —
 - **T-Mobile** — [AI Engineering Intern](https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419) · ai · —
@@ -649,7 +583,7 @@
 - **Tahoe Therapeutics** — [Machine Learning Research Intern](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply) · machine-learning · —
 - **Tampa International Forest Products** — [AI & Business Systems Development Intern](https://go.vansh.nyc/1ZJ) · ai · —
 - **Tarrant Regional Water District** — [Cyber Security Student Assistant Intern](https://go.vansh.nyc/1Z0) · security · —
-- **Teradyne** — [Software Engineering Intern](https://go.vansh.nyc/1Y5) · software-engineering · —
+- **TerraPower** — [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) · ai · —
 - **TerraPower** — [AI Developer Intern](https://go.vansh.nyc/22Y) · ai · —
 - **Terranova** — [Controls/Robotics Intern](https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true) · software-engineering · —
 - **Terranova** — [Embedded Systems Engineer Intern](https://go.vansh.nyc/1YW) · embedded · —
@@ -657,8 +591,11 @@
 - **Tesla** — [Content Integration Engineer Intern - Vehicle Firmware](https://www.tesla.com/careers/search/job/292993) · embedded · —
 - **Tesla** — [Data Analyst Intern](https://www.tesla.com/careers/search/job/291817) · software-engineering · —
 - **Tesla** — [Embedded Software Engineer Intern - High Voltage Systems](https://www.tesla.com/careers/search/job/283996) · embedded · —
+- **Tesla** — [Embedded Software Engineer Intern - Silicon Development](https://www.tesla.com/careers/search/job/289496) · embedded · —
+- **Tesla** — [Machine Learning Software Engineer Intern - Information Security](https://www.tesla.com/careers/search/job/293242) · machine-learning · —
 - **Tesla** — [Product Engineer Intern - Applications Engineering](https://www.tesla.com/careers/search/job/292724) · software-engineering · —
 - **Tesla** — [Software Engineer Intern](https://www.tesla.com/careers/search/job/291816) · software-engineering · —
+- **Tesla** — [Software Engineer Intern - Service Engineering Toolbox Team](https://www.tesla.com/careers/search/job/293239) · software-engineering · —
 - **Tesla** — [Software Engineer Intern - SI Infrastructure](https://www.tesla.com/careers/search/job/293013) · cloud · —
 - **The Church of Jesus Christ of Latter-day Saints** — [Data Scientist Intern](https://go.vansh.nyc/22N) · data-science · —
 - **The Clearing House** — [Chips Tech Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252) · software-engineering · —
@@ -678,9 +615,6 @@
 - **Tiffany & Co.** — [Digital Product Analytics Intern](https://go.vansh.nyc/1YM) · software-engineering · —
 - **Tiffany & Co.** — [Global Retail Client Experience Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64174) · software-engineering · —
 - **TikTok** — [AI Product Manager Intern](https://lifeattiktok.com/search/7717548092419442949) · ai · —
-- **TikTok** — [Data Analyst Intern](https://lifeattiktok.com/search/7717336838855198981) · software-engineering · —
-- **TikTok** — [Data Analyst Intern](https://lifeattiktok.com/search/7717337783493085493) · software-engineering · —
-- **TikTok** — [Data Analyst Intern](https://lifeattiktok.com/search/7714527106076543285) · software-engineering · —
 - **TikTok** — [Machine Learning Engineer Intern](https://lifeattiktok.com/search/7717553051272661253) · machine-learning · —
 - **TikTok** — [Machine Learning Engineer Intern, Global Monetization Product and Technology](https://go.vansh.nyc/1XH) · machine-learning · —
 - **TikTok** — [Machine Learning Engineer Intern - TikTok Privacy and Security](https://lifeattiktok.com/search/7717552744619428101) · machine-learning · —
@@ -692,6 +626,7 @@
 - **Toll Brothers** — [Software Engineering Intern](https://go.vansh.nyc/20h) · software-engineering · —
 - **Torch Technologies** — [Electrical Engineer Intern](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2286) · software-engineering · —
 - **Torch Technologies** — [Electrical Engineer Intern](https://starfish.wd501.myworkdayjobs.com/Careers/job/Huntsville-AL/Electrical-Engineering-Intern---Summer-2027---Returning-Interns-Only_R2285) · software-engineering · —
+- **Trimble** — [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) · product · —
 - **Twenty-Six Defense** — [Electrical Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) · software-engineering · —
 - **UMB** — [Data Product Management Intern](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1) · product · —
 - **UTA** — [Data Reporting and Analytics Intern](https://go.vansh.nyc/22S) · software-engineering · —
@@ -702,6 +637,8 @@
 - **Universal Health Services** — [Software Engineer Intern](https://jobs.uhsinc.com/jobs/399410?icims=1&lang=en-us) · software-engineering · —
 - **Universal Health Services** — [Software Engineer Intern](https://go.vansh.nyc/1X6) · software-engineering · —
 - **University of Arkansas** — [Cloud Data Integration and Infrastructure Analytics Intern](https://go.vansh.nyc/21X) · cloud · —
+- **University of Phoenix** — [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) · data-engineering · —
+- **University of Phoenix** — [Data Engineer Intern](https://go.vansh.nyc/23p) · data-engineering · —
 - **University of South Florida** — [Cybersecurity Analyst Student Assistant Intern](https://go.vansh.nyc/216) · security · —
 - **UntilLabs** — [Hardware Intern - Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46/apply) · hardware · —
 - **UntilLabs** — [Robotics & Software Intern](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) · software-engineering · —
@@ -717,15 +654,13 @@
 - **W.R. Berkley** — [Software Developer Intern, Java](https://go.vansh.nyc/21I) · software-engineering · —
 - **WGU** — [Software Product Intern](https://go.vansh.nyc/1YP) · software-engineering · —
 - **WITF** — [Data Analytics Intern](https://go.vansh.nyc/1Zq) · software-engineering · —
+- **WPS Health Solutions** — [Data & AI Governance Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) · ai · —
 - **WPS Health Solutions** — [Data Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) · software-engineering · —
 - **WPS Health Solutions** — [Data Analyst Intern](https://go.vansh.nyc/22g) · software-engineering · —
 - **WSP** — [Data Science Intern](https://go.vansh.nyc/213) · data-science · —
 - **Walmart** — [Corporate Intern: APD Automation Engineer](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Summer-2027-Corporate-Intern--APD-Automation-Engineer---Masters_R-2728213) · software-engineering · —
 - **Warp Sciences** — [Member of Technical Staff Intern, Post-Training](https://go.vansh.nyc/1ZP) · software-engineering · —
-- **Waymo** — [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) · cloud · —
 - **Waymo** — [2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation](https://careers.withwaymo.com/jobs?gh_jid=8471060) · software-engineering · —
-- **Waymo** — [Infrastructure Software Engineer Intern, Simulation](https://go.vansh.nyc/1W7) · cloud · —
-- **Westinghouse Electric Company** — [Summer Intern - Reporting & Analytics](https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors) · software-engineering · —
 - **Whisker** — [Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) · machine-learning · —
 - **Whisker** — [Machine Learning Engineer Intern](https://go.vansh.nyc/21j) · machine-learning · —
 - **Winklevoss Capital** — [Software Engineer Intern](https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true) · software-engineering · —
@@ -739,15 +674,8 @@
 - **Zebra Technologies** — [Product Management Intern - Advanced Data Capture](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) · product · —
 - **Zebra Technologies** — [Software Engineer Intern](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651) · software-engineering · —
 - **Zebra Technologies** — [Software Engineer Intern](https://go.vansh.nyc/1YG) · software-engineering · —
-- **Zotec Partners** — [Information Security Intern](https://go.vansh.nyc/1W2) · security · —
 - **Zurich Insurance** — [Senior AI Project Intern](https://www.careers.zurich.com/job/Virtual-Zurich-Resilience-Solutions-Senior-AI-Project-Intern-IL/1380092957/?ats=successfactors) · ai · —
-- **iCapital Network** — [AI Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) · ai · —
-- **iCapital Network** — [AI Intern](https://go.vansh.nyc/1Wf) · ai · —
-- **iCapital Network** — [Business Solutions Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) · software-engineering · —
-- **iCapital Network** — [Post-Investments Technology Intern](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) · software-engineering · —
-- **iCapital Network** — [Post-Investments Technology Intern](https://go.vansh.nyc/1VQ) · software-engineering · —
 - **nLIGHT** — [Electrical Engineering Intern](https://jobs.jobvite.com/nlight/job/oYfaBfwI?nl=1&nl=1&fr=false) · software-engineering · —
-- **nLIGHT** — [Software Engineer Intern](https://jobs.jobvite.com/nlight/job/ozLbBfwQ?nl=1&nl=1&fr=false) · software-engineering · —
 - **onsemi** — [Mask Design Automation Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474) · design · —
 - **onsemi** — [Semiconductor Device Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291) · software-engineering · —
 

@@ -5,9 +5,9 @@
     "name": "Amazon",
     "slug": "amazon"
   },
-  "role": "NLP Engineer Intern, Artificial General Intelligence",
+  "role": "NLP Engineer Intern - Artificial General Intelligence",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/22V",
+  "apply_url": "https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,11 +45,11 @@
   "dates": {
     "posted": "2026-12-16",
     "discovered": "2026-12-16",
-    "last_verified": "2026-12-16"
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

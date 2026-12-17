@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "id": "smartsheet-job-ads-revenue-operations-analytics-intern-2027",
+  "id": "smartsheet-software-engineering-intern-resource-management-team-2027",
   "company": {
-    "name": "Smartsheet Job Ads",
-    "slug": "smartsheet-job-ads"
+    "name": "Smartsheet",
+    "slug": "smartsheet"
   },
-  "role": "Revenue Operations Analytics Intern",
+  "role": "Software Engineering Intern, Resource Management Team",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/22w",
+  "apply_url": "https://go.vansh.nyc/1X9",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-14",
-    "discovered": "2026-12-16",
-    "last_verified": "2026-12-16"
+    "posted": "2026-12-10",
+    "discovered": "2026-12-17",
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [

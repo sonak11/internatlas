@@ -5,9 +5,9 @@
     "name": "Smartsheet",
     "slug": "smartsheet"
   },
-  "role": "Software Engineering Intern - Vsactual",
+  "role": "Software Engineering Intern, Vsactual",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+  "apply_url": "https://go.vansh.nyc/1UF",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-08",
     "discovered": "2026-12-08",
-    "last_verified": "2026-12-16"
+    "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
