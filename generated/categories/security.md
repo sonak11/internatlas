@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**381** tracked · **211** open now
+**383** tracked · **212** open now
 
 ## Current openings
 
@@ -98,6 +98,7 @@
 | [Intuit](generated/companies/intuit.md) | [Software Engineer Intern - Cybersecurity](https://jobs.intuit.com/job/mountain-view/summer-2027-software-engineering-intern-cybersecurity/27595/100620927616) | Mountain View, CA | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
 | [Jabil](generated/companies/jabil.md) | [Cybersecurity Incident Response (CIRT) Intern](https://go.vansh.nyc/1Ml) | St. Petersburg, FL +1 | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Jane Street](generated/companies/jane-street.md) | [Cybersecurity Analyst Intern](https://go.vansh.nyc/41) | New York, NY | Onsite | 2026-07-24 | Rolling | 🟢 Open | ✅ |
+| [JEA](generated/companies/jea.md) | [Information Security Intern](https://go.vansh.nyc/23F) | USA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Johns Hopkins Applied Physics Laboratory](generated/companies/johns-hopkins-applied-physics-laboratory.md) | [Military Systems Cybersecurity Engineer Intern](https://go.vansh.nyc/R7) | Laurel, MD | Onsite | 2026-10-18 | Rolling | 🟢 Open | ❔ |
 | [Johns Hopkins Applied Physics Laboratory](generated/companies/johns-hopkins-applied-physics-laboratory.md) | [Security Analyst Intern](https://go.vansh.nyc/1W5) | Laurel, MD | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Johnson Financial Group](generated/companies/johnson-financial-group.md) | [Information Technology / Security Rotational Intern](https://go.vansh.nyc/1Qz) | Racine, WI | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -145,7 +146,6 @@
 | [Navy Federal](generated/companies/navy-federal.md) | [Associate Information Security Analyst Intern](https://go.vansh.nyc/1us) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [Navy Federal](generated/companies/navy-federal.md) | [Associate Intern, Security Automation](https://go.vansh.nyc/N7) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [Navy Federal](generated/companies/navy-federal.md) | [Associate Product Security Engineer Intern](https://go.vansh.nyc/1ur) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
-| [Navy Federal](generated/companies/navy-federal.md) | [Associate Zero Trust Information Security Analyst Intern](https://go.vansh.nyc/1uq) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [Navy Federal](generated/companies/navy-federal.md) | [Security Workflow Engineer Intern](https://go.vansh.nyc/My) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [Navy Federal](generated/companies/navy-federal.md) | [Security Workflow Engineer Intern](https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [NHA](generated/companies/nha.md) | [IT Security Intern](https://go.vansh.nyc/1KB) | Grand Rapids, MI | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
@@ -202,6 +202,7 @@
 | [Tevora](generated/companies/tevora.md) | [Cybersecurity Intern, Solutions](https://go.vansh.nyc/12e) | Irvine, CA +1 | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [Tevora](generated/companies/tevora.md) | [Cybersecurity Intern, Threat](https://go.vansh.nyc/12f) | Irvine, CA +1 | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [The Clearing House](generated/companies/the-clearing-house.md) | [Infrastructure Intern, Windows & Unix Security Vulnerability Management](https://go.vansh.nyc/1Yl) | Winston-Salem, NC | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
+| [The New York Times](generated/companies/the-new-york-times.md) | [Cybersecurity Intern](https://go.vansh.nyc/23y) | New York, NY | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [TikTok](generated/companies/tiktok.md) | [Software Engineer Intern, Privacy and Security](https://go.vansh.nyc/6l) | San Jose, CA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ✅ |
 | [Towne Family of Companies](generated/companies/towne-family-of-companies.md) | [Information Security Intern](https://go.vansh.nyc/1Rc) | Suffolk, VA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Trace3](generated/companies/trace3.md) | [Security Intern](https://go.vansh.nyc/1yN) | Irvine, CA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
@@ -324,6 +325,7 @@
 | [Muon Space](generated/companies/muon-space.md) | [Security Engineering Intern](https://go.vansh.nyc/1xZ) | Mountain View, CA | Onsite | 2026-11-12 | Rolling | 🔴 Closed | ❔ |
 | [National Information Solutions Cooperative](generated/companies/national-information-solutions-cooperative.md) | [Information Security (Cybersecurity) Intern](https://go.vansh.nyc/Nb) | Mandan, ND | Onsite | 2026-09-10 | Rolling | 🔴 Closed | ❔ |
 | [National Information Solutions Cooperative](generated/companies/national-information-solutions-cooperative.md) | [Information Security (Cybersecurity) Intern](https://go.vansh.nyc/Na) | Lake St. Louis, MO | Onsite | 2026-09-10 | Rolling | 🔴 Closed | ❔ |
+| [Navy Federal](generated/companies/navy-federal.md) | [Associate Zero Trust Information Security Analyst Intern](https://go.vansh.nyc/1uq) | Vienna, VA | Onsite | 2026-09-09 | Rolling | 🔴 Closed | ❔ |
 | [NBCUniversal](generated/companies/nbcuniversal.md) | [Cybersecurity, Governance & Security Engineering Intern, Media Tech](https://go.vansh.nyc/1oC) | New York, NY | Onsite | 2026-11-09 | Rolling | 🔴 Closed | ❔ |
 | [Nemours](generated/companies/nemours.md) | [Information Security Intern](https://go.vansh.nyc/21p) | Jacksonville, FL | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 | [Netsmart](generated/companies/netsmart.md) | [Security Analyst Intern](https://go.vansh.nyc/SN) | Overland Park, KS | Onsite | 2026-10-26 | Rolling | 🔴 Closed | ❔ |
@@ -508,6 +510,7 @@
 - Intuit (1)
 - Jabil (1)
 - Jane Street (1)
+- JEA (1)
 - Johnson Financial Group (1)
 - Lawrence Livermore National Laboratory (LLNL) (1)
 - Lindsay (1)
@@ -554,6 +557,7 @@
 - State of Wisconsin Investment Board (1)
 - Tarrant Regional Water District (1)
 - The Clearing House (1)
+- The New York Times (1)
 - Towne Family of Companies (1)
 - Trace3 (1)
 - Troon (1)

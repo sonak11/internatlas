@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**548** tracked · **235** open now
+**549** tracked · **236** open now
 
 ## Current openings
 
@@ -139,6 +139,7 @@
 | [NCR Atleos](generated/companies/ncr-atleos.md) | [Data Science Intern](https://go.vansh.nyc/1hM) | Atlanta, GA +1 | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [New York Mets](generated/companies/new-york-mets.md) | [Data Science Intern](https://sterlingmets.wd5.myworkdayjobs.com/Mets/job/Citi-Field--Queens-New-York/Intern--Data-Science_R1508) | Queens, NY | Onsite | 2026-10-02 | Rolling | 🟢 Open | ❔ |
 | [New York Mets](generated/companies/new-york-mets.md) | [Data Science Intern](https://go.vansh.nyc/Em) | Queens, NY | Onsite | 2026-10-02 | Rolling | 🟢 Open | ❔ |
+| [NinjaHoldings](generated/companies/ninjaholdings.md) | [Data Science Intern](https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply) | Chicago, IL | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [NinjaHoldings](generated/companies/ninjaholdings.md) | [Data Science Intern](https://go.vansh.nyc/1Kf) | Chicago, IL | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❌ |
 | [Nissan](generated/companies/nissan.md) | [Data Science Intern](https://go.vansh.nyc/GJ) | Smyrna, TN | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
 | [Nissan](generated/companies/nissan.md) | [Data Science Intern](https://go.vansh.nyc/GI) | Franklin, TN | Onsite | 2026-10-12 | Rolling | 🟢 Open | ❔ |
@@ -632,6 +633,7 @@
 - Motorola Solutions (2)
 - National Life (2)
 - New York Mets (2)
+- NinjaHoldings (2)
 - Nissan (2)
 - Nissan Global (2)
 - Noblis (2)
@@ -743,7 +745,6 @@
 - Microsoft (1)
 - National Interstate Insurance (1)
 - NCR Atleos (1)
-- NinjaHoldings (1)
 - Northwaysports (1)
 - OneMain Financial (1)
 - Park National Bank (1)

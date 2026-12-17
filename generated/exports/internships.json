@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-17",
-  "count": 13615,
+  "count": 13635,
   "internships": [
     {
       "schema_version": "1.0",
@@ -48830,6 +48830,58 @@
       "dates": {
         "posted": "2026-07-27",
         "discovered": "2026-07-24",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "antunes-firmware-engineering-intern-2027",
+      "company": {
+        "name": "Antunes",
+        "slug": "antunes"
+      },
+      "role": "Firmware Engineering Intern",
+      "category": "embedded",
+      "apply_url": "https://go.vansh.nyc/23K",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Carol Stream",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-16",
+        "discovered": "2026-12-17",
         "last_verified": "2026-12-17"
       },
       "status": "open",
@@ -120663,6 +120715,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "camping-world-junior-ai-engineer-intern-2027",
+      "company": {
+        "name": "Camping World",
+        "slug": "camping-world"
+      },
+      "role": "Junior AI Engineer Intern",
+      "category": "ai",
+      "apply_url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "camping-world-junior-ai-engineering-intern-2027",
       "company": {
         "name": "Camping World",
@@ -120763,6 +120867,57 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "canada-rocket-company-avionics-intern-avionics-2027",
+      "company": {
+        "name": "Canada Rocket Company",
+        "slug": "canada-rocket-company"
+      },
+      "role": "Avionics Intern - Avionics",
+      "category": "software-engineering",
+      "apply_url": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -126398,7 +126553,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "cargurus-data-analytics-engineer-intern-2027-4decd3",
+      "id": "cargurus-data-analytics-engineer-intern-2027",
       "company": {
         "name": "CarGurus",
         "slug": "cargurus"
@@ -126439,65 +126594,13 @@
       },
       "dates": {
         "posted": "2026-09-30",
-        "discovered": "2026-11-24",
-        "last_verified": "2026-12-17"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "cargurus-data-analytics-engineer-intern-2027",
-      "company": {
-        "name": "CarGurus",
-        "slug": "cargurus"
-      },
-      "role": "Data Analytics Engineer Intern",
-      "category": "data-engineering",
-      "apply_url": "https://go.vansh.nyc/1xc",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Boston",
-          "state": "MA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-11-11",
         "discovered": "2026-11-12",
         "last_verified": "2026-12-17"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -138686,6 +138789,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "chiesi-farmaceutici-ai-analyst-intern-2027",
+      "company": {
+        "name": "Chiesi Farmaceutici",
+        "slug": "chiesi-farmaceutici"
+      },
+      "role": "AI Analyst Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/23J",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Cary",
+          "state": "NC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-16",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "chs-data-analyst-intern-2027",
       "company": {
         "name": "CHS",
@@ -148047,6 +148202,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clear-lakes-dental-franchise-software-engineer-intern-2027",
+      "company": {
+        "name": "Clear Lakes Dental Franchise",
+        "slug": "clear-lakes-dental-franchise"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/23B",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Little Canada",
+          "state": "MN",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -173869,6 +174076,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "dallas-mavericks-business-analytics-intern-2027",
+      "company": {
+        "name": "Dallas Mavericks",
+        "slug": "dallas-mavericks"
+      },
+      "role": "Business Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/23I",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Dallas",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-16",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -230041,6 +230300,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "g-research-architecture-and-innovation-software-engineer-intern-2027",
+      "company": {
+        "name": "G-Research",
+        "slug": "g-research"
+      },
+      "role": "Architecture and Innovation Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "London",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "g-research-data-science-intern-2027",
       "company": {
         "name": "G-Research",
@@ -232227,7 +232537,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -237434,7 +237744,7 @@
         "discovered": "2026-12-09",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -238281,9 +238591,9 @@
       "dates": {
         "posted": "2026-12-10",
         "discovered": "2026-12-11",
-        "last_verified": "2026-12-16"
+        "last_verified": "2026-12-17"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -288444,6 +288754,59 @@
     },
     {
       "schema_version": "1.0",
+      "id": "humana-supply-chain-business-intelligence-intern-2027",
+      "company": {
+        "name": "Humana",
+        "slug": "humana"
+      },
+      "role": "Supply Chain & Business Intelligence Intern",
+      "category": "software-engineering",
+      "apply_url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Ohio/Supply-Chain---Business-Intelligence-Intern---Summer-2027_R-437906",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Ohio",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "humana-technology-intern-2027",
       "company": {
         "name": "Humana",
@@ -291687,7 +292050,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "icapital-network-pre-investments-technology-intern-2027",
+      "id": "icapital-network-pre-investments-technology-intern-2027-a8cacd",
       "company": {
         "name": "iCapital Network",
         "slug": "icapital-network"
@@ -291727,13 +292090,65 @@
       },
       "dates": {
         "posted": "2026-12-03",
-        "discovered": "2026-12-04",
+        "discovered": "2026-12-17",
         "last_verified": "2026-12-17"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "icapital-network-pre-investments-technology-intern-2027",
+      "company": {
+        "name": "iCapital Network",
+        "slug": "icapital-network"
+      },
+      "role": "Pre-Investments Technology Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/23C",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2026-12-04",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -300544,7 +300959,7 @@
         "discovered": "2026-12-15",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -318334,6 +318749,56 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "jea-information-security-intern-2027",
+      "company": {
+        "name": "JEA",
+        "slug": "jea"
+      },
+      "role": "Information Security Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/23F",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-16",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -360595,7 +361060,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -360915,58 +361380,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "lutron-software-engineering-intern-2027-2efc57",
-      "company": {
-        "name": "Lutron",
-        "slug": "lutron"
-      },
-      "role": "Software Engineering Intern",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/1Dg",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Philadelphia",
-          "state": "PA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-11-19",
-        "discovered": "2026-11-20",
-        "last_verified": "2026-12-17"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "lutron-software-engineering-intern-2027-83540c",
       "company": {
         "name": "Lutron",
@@ -361078,13 +361491,13 @@
       },
       "role": "Software Engineering Intern",
       "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/1Df",
+      "apply_url": "https://go.vansh.nyc/1Dg",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "Coopersburg",
+          "city": "Philadelphia",
           "state": "PA",
           "country": "USA"
         }
@@ -396381,7 +396794,7 @@
         "discovered": "2026-09-11",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -396643,6 +397056,58 @@
       "dates": {
         "posted": "2026-12-08",
         "discovered": "2026-11-20",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:ats"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "mongodb-2027-legal-intern-dublin-2027",
+      "company": {
+        "name": "MongoDB",
+        "slug": "mongodb",
+        "career_page": "https://www.mongodb.com/careers"
+      },
+      "role": "2027 - Legal Intern, Dublin",
+      "category": "software-engineering",
+      "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Dublin",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
         "last_verified": "2026-12-17"
       },
       "status": "open",
@@ -401653,7 +402118,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -401757,7 +402222,7 @@
         "discovered": "2026-12-11",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -408415,7 +408880,7 @@
         "discovered": "2026-11-11",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -418250,6 +418715,60 @@
     },
     {
       "schema_version": "1.0",
+      "id": "ninjaholdings-data-science-intern-2027-7bf467",
+      "company": {
+        "name": "NinjaHoldings",
+        "slug": "ninjaholdings"
+      },
+      "role": "Data Science Intern",
+      "category": "data-science",
+      "apply_url": "https://ninjaholdings.breezy.hr/p/85be8c78a2ba/apply",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "ninjaholdings-data-science-intern-2027",
       "company": {
         "name": "NinjaHoldings",
@@ -418298,6 +418817,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "ninjaholdings-software-engineer-intern-2027-605012",
+      "company": {
+        "name": "NinjaHoldings",
+        "slug": "ninjaholdings"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://ninjaholdings.breezy.hr/p/23a015fea536/apply",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -450368,6 +450939,60 @@
     },
     {
       "schema_version": "1.0",
+      "id": "paccar-data-analyst-intern-2027-3a5b5b",
+      "company": {
+        "name": "Paccar",
+        "slug": "paccar"
+      },
+      "role": "Data Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "McKinney",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "paccar-data-analyst-intern-2027",
       "company": {
         "name": "Paccar",
@@ -450375,14 +451000,14 @@
       },
       "role": "Data Analyst Intern",
       "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/1oo",
+      "apply_url": "https://go.vansh.nyc/23E",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "Chillicothe",
-          "state": "OH",
+          "city": "McKinney",
+          "state": "TX",
           "country": "USA"
         }
       ],
@@ -450408,11 +451033,11 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-09",
+        "posted": "2026-12-17",
         "discovered": "2026-11-09",
-        "last_verified": "2026-11-14"
+        "last_verified": "2026-12-17"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -501779,7 +502404,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -501834,7 +502459,7 @@
         "discovered": "2026-09-29",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -574508,6 +575133,61 @@
     },
     {
       "schema_version": "1.0",
+      "id": "skyworks-analog-mixed-signal-integrated-circuit-design-intern-2027",
+      "company": {
+        "name": "Skyworks",
+        "slug": "skyworks"
+      },
+      "role": "Analog Mixed-Signal Integrated Circuit Design Intern",
+      "category": "design",
+      "apply_url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Hillsboro",
+          "state": "OR",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "skyworks-audio-ai-engineer-intern-2027",
       "company": {
         "name": "Skyworks",
@@ -585508,7 +586188,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03",
@@ -592944,6 +593624,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "state-street-product-intern-data-intelligence-2027",
+      "company": {
+        "name": "State Street",
+        "slug": "state-street"
+      },
+      "role": "Product Intern - Data Intelligence",
+      "category": "software-engineering",
+      "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "state-street-product-internship-data-intelligence-2027",
       "company": {
         "name": "State Street",
@@ -593673,9 +594405,9 @@
       "dates": {
         "posted": "2026-11-17",
         "discovered": "2026-11-28",
-        "last_verified": "2026-12-04"
+        "last_verified": "2026-12-17"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -596149,6 +596881,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "stripe-finance-strategy-intern-2027",
+      "company": {
+        "name": "Stripe",
+        "slug": "stripe",
+        "career_page": "https://stripe.com/jobs/university"
+      },
+      "role": "Finance & Strategy Intern",
+      "category": "software-engineering",
+      "apply_url": "https://stripe.com/jobs/search?gh_jid=8496305",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:ats"
       ]
     },
     {
@@ -608818,6 +609602,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "taleo-social-sourcing-software-development-intern-2027",
+      "company": {
+        "name": "Taleo Social Sourcing",
+        "slug": "taleo-social-sourcing"
+      },
+      "role": "Software Development Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/23L",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Omaha",
+          "state": "NE",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-16",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "talos-quantitative-analyst-intern-2027",
       "company": {
         "name": "Talos",
@@ -616539,7 +617375,7 @@
         "discovered": "2026-09-30",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -626239,7 +627075,7 @@
         "discovered": "2026-09-26",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -640258,6 +641094,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "the-home-depot-business-operations-management-intern-2027",
+      "company": {
+        "name": "The Home Depot",
+        "slug": "the-home-depot"
+      },
+      "role": "Business Operations & Management Intern",
+      "category": "software-engineering",
+      "apply_url": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Business-Operations---Management_Req191941",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Atlanta",
+          "state": "GA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "the-home-depot-co-op-intern-2026",
       "company": {
         "name": "The Home Depot",
@@ -641341,6 +642229,58 @@
         "last_verified": "2026-11-02"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "the-new-york-times-cybersecurity-intern-2027",
+      "company": {
+        "name": "The New York Times",
+        "slug": "the-new-york-times"
+      },
+      "role": "Cybersecurity Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/23y",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -678848,7 +679788,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -683047,7 +683987,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -695172,6 +696112,120 @@
     },
     {
       "schema_version": "1.0",
+      "id": "vertiv-ai-intern-2027-5dbabb",
+      "company": {
+        "name": "Vertiv",
+        "slug": "vertiv"
+      },
+      "role": "AI Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/23z",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Huntsville",
+          "state": "AL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "vertiv-ai-intern-2027-8af904",
+      "company": {
+        "name": "Vertiv",
+        "slug": "vertiv"
+      },
+      "role": "AI Intern",
+      "category": "ai",
+      "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Westerville",
+          "state": "OH",
+          "country": "USA"
+        },
+        {
+          "city": "Fort Lauderdale",
+          "state": "FL",
+          "country": "USA"
+        },
+        {
+          "city": "Huntsville",
+          "state": "AL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-17",
+        "discovered": "2026-12-17",
+        "last_verified": "2026-12-17"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "vertiv-ai-intern-2027-b02abc",
       "company": {
         "name": "Vertiv",
@@ -696946,7 +698000,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-17"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"

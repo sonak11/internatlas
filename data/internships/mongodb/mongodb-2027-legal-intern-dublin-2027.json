@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "lutron-software-engineering-intern-2027-2efc57",
+  "id": "mongodb-2027-legal-intern-dublin-2027",
   "company": {
-    "name": "Lutron",
-    "slug": "lutron"
+    "name": "MongoDB",
+    "slug": "mongodb",
+    "career_page": "https://www.mongodb.com/careers"
   },
-  "role": "Software Engineering Intern",
+  "role": "2027 - Legal Intern, Dublin",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Dg",
+  "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8313416",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Philadelphia",
-      "state": "PA",
+      "city": "Dublin",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-19",
-    "discovered": "2026-11-20",
+    "posted": "2026-12-17",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:ats"
   ]
 }

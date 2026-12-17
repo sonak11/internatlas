@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "cargurus-data-analytics-engineer-intern-2027-4decd3",
+  "id": "vertiv-ai-intern-2027-5dbabb",
   "company": {
-    "name": "CarGurus",
-    "slug": "cargurus"
+    "name": "Vertiv",
+    "slug": "vertiv"
   },
-  "role": "Data Analytics Engineer Intern",
-  "category": "data-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/ecjobb/jobs/8231510",
-  "season": "summer",
+  "role": "AI Intern",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/23z",
+  "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Boston",
-      "state": "MA",
+      "city": "Huntsville",
+      "state": "AL",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-30",
-    "discovered": "2026-11-24",
+    "posted": "2026-12-17",
+    "discovered": "2026-12-17",
     "last_verified": "2026-12-17"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
