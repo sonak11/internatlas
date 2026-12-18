@@ -15,6 +15,7 @@
 | Virtu Financial | [2027 Internship – Core Operations Engineer](https://job-boards.greenhouse.io/virtu/jobs/6329460002) | Singapore | Onsite | 2022-08-15 | Rolling | 🟢 Open | ❔ |
 | Virtu Financial | [2027 Internship – Software Engineer](https://job-boards.greenhouse.io/virtu/jobs/5513756002) | Singapore | Onsite | 2021-08-31 | Rolling | 🟢 Open | ❔ |
 | Virtu Financial | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | New York | Onsite | 2022-01-13 | Rolling | 🟢 Open | ❔ |
+| Virtu Financial | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) | New York | Onsite | 2022-10-13 | Rolling | 🟢 Open | ❔ |
 | Virtu Financial | [2027 Internship - FPGA Engineer](https://job-boards.greenhouse.io/virtu/jobs/8638124002) | Dublin | Onsite | 2026-08-12 | Rolling | 🔴 Closed | ❔ |
 | Virtu Financial | [2027 Internship - Quantitative Researcher (Master or PhD)](https://job-boards.greenhouse.io/virtu/jobs/8631180002) | Dublin | Onsite | 2026-07-14 | Rolling | 🔴 Closed | ❔ |
 | Virtu Financial | [2027 Internship - Quantitative Researcher (Undergrad)](https://job-boards.greenhouse.io/virtu/jobs/8142539002) | New York +1 | Onsite | 2025-09-12 | Rolling | 🔴 Closed | ❔ |

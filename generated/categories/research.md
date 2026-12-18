@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**385** tracked · **194** open now
+**387** tracked · **196** open now
 
 ## Current openings
 
@@ -50,6 +50,8 @@
 | [Dimensional Fund Advisors](generated/companies/dimensional-fund-advisors.md) | [Strategy Research Intern](https://dimensional.wd5.myworkdayjobs.com/dfa_careers/job/Austin/Internship-in-Strategy-Research--PhD-_2026-9120) | Austin, TX | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
 | [DoorDash](generated/companies/doordash.md) | [Operations Research Intern](https://job-boards.greenhouse.io/doordashusa/jobs/8273965) | Sunnyvale, CA | Onsite | 2026-10-19 | Rolling | 🟢 Open | ❔ |
 | [Eaton](generated/companies/eaton.md) | [C++ Developer Intern, Research & Development Engineering](https://go.vansh.nyc/b1) | Brossard | Onsite | 2026-10-16 | Rolling | 🟢 Open | ❔ |
+| [Eaton](generated/companies/eaton.md) | [Software Engineering Intern - Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687240420337) | Burlington | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| [Eaton](generated/companies/eaton.md) | [Software Engineering Intern, Research and Development Engineering](https://go.vansh.nyc/257) | Burlington | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [EFI Foundation](generated/companies/efi-foundation.md) | [Research Intern/Fellow](https://efifoundation.bamboohr.com/careers/43/) | Washington, DC | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Etched](generated/companies/etched.md) | [IA Research Engineer Intern, Kernels](https://go.vansh.nyc/1fS) | San Jose, CA | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
 | [Field AI](generated/companies/field-ai.md) | [Research Scientist Intern - Robot Learning & Manipulation](https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply) | Irvine, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
@@ -407,6 +409,7 @@
 - Google (7)
 - Tencent (7)
 - Microsoft (6)
+- Eaton (5)
 - Snap (5)
 - Toyota Research Institute (5)
 - Dow Jones (5)
@@ -414,7 +417,6 @@
 - Cloudflare (4)
 - Spotify (4)
 - Abundant (3)
-- Eaton (3)
 - Field AI (3)
 - Niantic Spatial (3)
 - The Allen Institute for AI (3)

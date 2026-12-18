@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "american-family-insurance-group-enterprise-data-intern-enablement-service-support-2027-0f6dca",
+  "id": "galderma-sales-capabilities-data-analyst-intern-2027",
   "company": {
-    "name": "American Family Insurance Group",
-    "slug": "american-family-insurance-group"
+    "name": "Galderma",
+    "slug": "galderma"
   },
-  "role": "Enterprise Data Intern, Enablement, Service & Support",
+  "role": "Sales Capabilities Data Analyst Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/CE",
+  "apply_url": "https://galderma.wd3.myworkdayjobs.com/External/job/Boston/Galderma-Summer-2027-Intern--Sales-Capabilities-Data-Analyst_JR022286-1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Madison",
-      "state": "WI",
+      "city": "Boston",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-15",
-    "discovered": "2026-10-26",
+    "posted": "2026-12-18",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

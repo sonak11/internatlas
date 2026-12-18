@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | Corning | [HPC DevOps Engineer Intern, Science & Technology](https://go.vansh.nyc/1lY) | Corning, NY | Onsite | 2026-11-07 | Rolling | 🟢 Open | ❔ |
 | Corning | [Image Analysis Intern](https://go.vansh.nyc/1Qg) | Corning, NY | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
+| Corning | [Software Engineer Intern](https://corningjobs.corning.com/job/Fairport-Software-Engineering-Intern-Summer-2027-NY-14450/1459988900/?ats=successfactors) | Fairport, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Corning | [Software Engineering Intern](https://go.vansh.nyc/24Z) | Fairport, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Corning | [Artificial Intelligence and Machine Learning Intern](https://corningjobs.corning.com/job/Wilmington-Artificial-Intelligence-and-Machine-Learning-Intern-Summer-2027-NC-28405/1425596800/?ats=successfactors) | Wilmington, NC | Onsite | 2026-09-01 | Rolling | 🔴 Closed | ❔ |
 | Corning | [Data Analytics Intern - Summer 2027](https://corningjobs.corning.com/job/Painted-Post-Data-Analytics-Intern-Summer-2027-NY-14870/1426622100/?ats=successfactors) | Painted Post, NY | Onsite | 2026-09-03 | Rolling | 🔴 Closed | ❔ |

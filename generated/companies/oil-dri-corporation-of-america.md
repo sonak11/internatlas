@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Oil-Dri Corporation of America | [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878) | Chicago, IL | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Oil-Dri Corporation of America | [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) | Chicago, IL | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 
 ## Related

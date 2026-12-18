@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "cargurus-data-platform-engineer-intern-2027-0d06d1",
+  "id": "kontoor-brands-data-analytics-intern-analytics-data-governance-2027",
   "company": {
-    "name": "CarGurus",
-    "slug": "cargurus"
+    "name": "Kontoor Brands",
+    "slug": "kontoor-brands"
   },
-  "role": "Data Platform Engineer Intern",
-  "category": "cloud",
-  "apply_url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230750",
+  "role": "Data & Analytics Intern, Analytics & Data Governance",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/25g",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Boston",
-      "state": "MA",
+      "city": "Greensboro",
+      "state": "NC",
       "country": "USA"
     }
   ],
@@ -25,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-30",
-    "discovered": "2026-11-24",
+    "posted": "2026-12-18",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

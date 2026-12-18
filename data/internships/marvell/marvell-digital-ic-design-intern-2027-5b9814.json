@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "cibc-software-engineer-intern-2027-5d4325",
+  "id": "marvell-digital-ic-design-intern-2027-5b9814",
   "company": {
-    "name": "CIBC",
-    "slug": "cibc"
+    "name": "Marvell",
+    "slug": "marvell"
   },
-  "role": "Software Engineer Intern",
-  "category": "software-engineering",
-  "apply_url": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
+  "role": "Digital IC Design Intern",
+  "category": "design",
+  "apply_url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chicago",
-      "state": "IL",
+      "city": "Santa Clara",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -40,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-04",
-    "discovered": "2026-12-04",
+    "posted": "2026-12-18",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

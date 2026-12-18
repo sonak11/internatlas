@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "constellation-energy-load-forecasting-analytics-intern-2027-a1e85f",
+  "id": "moog-design-engineer-intern-embedded-systems-2027-d69a2c",
   "company": {
-    "name": "Constellation Energy",
-    "slug": "constellation-energy"
+    "name": "Moog",
+    "slug": "moog"
   },
-  "role": "Load Forecasting & Analytics Intern",
-  "category": "software-engineering",
-  "apply_url": "https://jobs.constellationenergy.com/jobs/139493?icims=1&lang=en-us",
+  "role": "Design Engineer Intern - Embedded Systems",
+  "category": "embedded",
+  "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Baltimore",
-      "state": "MD",
+      "city": "Blacksburg",
+      "state": "VA",
       "country": "USA"
     }
   ],
@@ -26,8 +26,7 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [
-      "masters",
-      "phd"
+      "masters"
     ],
     "citizenship_required": false,
     "security_clearance_required": false,
@@ -43,8 +42,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-04",
-    "discovered": "2026-12-04",
+    "posted": "2026-12-18",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
   "status": "open",

@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Eulerity | [AI Intern, Office of CEO & Head of Product](https://go.vansh.nyc/aH) | New York, NY | Onsite | 2026-10-17 | Rolling | 🟢 Open | ❔ |
+| Eulerity | [AI-First Product Manager Intern](https://go.vansh.nyc/25m) | New York, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Eulerity | [Backend Developer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4709040006) | NYC | Onsite | 2026-09-01 | Rolling | 🟢 Open | ❔ |
 | Eulerity | [Finance Data Analyst Intern](https://go.vansh.nyc/21P) | New York, NY | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | Eulerity | [Web Development Engineer Intern](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | NYC | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |

@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "zoox-process-improvement-intern-summer-2027-2027-b10113",
+  "id": "virtu-financial-internship-site-reliability-engineer-2027",
   "company": {
-    "name": "Zoox",
-    "slug": "zoox",
-    "career_page": "https://zoox.com/careers"
+    "name": "Virtu Financial",
+    "slug": "virtu-financial",
+    "career_page": "https://www.virtu.com/careers"
   },
-  "role": "Process Improvement Intern [Summer 2027]",
-  "category": "software-engineering",
-  "apply_url": "https://jobs.lever.co/zoox/fbc2a7a6-b916-4f3f-b825-a4b3d5d60852",
+  "role": "Internship – Site Reliability Engineer",
+  "category": "quant",
+  "apply_url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Foster City",
-      "state": "CA",
+      "city": "New York",
       "country": "USA"
     }
   ],
@@ -41,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-07",
-    "discovered": "2026-12-10",
+    "posted": "2022-10-13",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
   "status": "open",

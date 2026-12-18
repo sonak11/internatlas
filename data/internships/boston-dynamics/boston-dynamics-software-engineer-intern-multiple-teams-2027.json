@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-bs-infrastructure-software-engineer-simul-2027",
+  "id": "boston-dynamics-software-engineer-intern-multiple-teams-2027",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "Boston Dynamics",
+    "slug": "boston-dynamics"
   },
-  "role": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
-  "category": "cloud",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+  "role": "Software Engineer Intern - Multiple Teams",
+  "category": "software-engineering",
+  "apply_url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mountain View",
-      "country": "USA"
-    },
-    {
-      "city": "Mountain View",
-      "state": "CA",
+      "city": "Waltham",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -45,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-09",
-    "discovered": "2026-12-10",
+    "posted": "2026-12-18",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }
