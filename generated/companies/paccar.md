@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Paccar | [Advanced Controls Intern, Automated Vehicle Diagnostics](https://go.vansh.nyc/1MU) | Mount Vernon, WA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
+| Paccar | [Data Analyst Intern](https://go.vansh.nyc/24K) | USA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Paccar | [Data Analyst Intern](https://jobs.paccar.com/job/McKinney-Data-Analyst-Intern-Summer-2027-TX-75069/1467373533/?ats=successfactors) | McKinney, TX | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Paccar | [Data Analyst Intern](https://go.vansh.nyc/23E) | McKinney, TX | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Paccar | [Data Engineer Intern](https://go.vansh.nyc/11R) | USA | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**296** tracked · **115** open now
+**297** tracked · **116** open now
 
 ## Current openings
 
@@ -47,6 +47,7 @@
 | [General Dynamics Mission Systems, Inc.](generated/companies/general-dynamics-mission-systems-inc.md) | [Data Engineering and Analytics Intern](https://go.vansh.nyc/1PP) | Scottsdale, AZ | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❌ |
 | [Global Partners](generated/companies/global-partners.md) | [Data Engineer Intern](https://go.vansh.nyc/24A) | Newton, MA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [GM Financial](generated/companies/gm-financial.md) | [Data Engineer Intern](https://go.vansh.nyc/24H) | Fort Worth, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| [GM Financial](generated/companies/gm-financial.md) | [Data Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) | Fort Worth, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Granite Construction](generated/companies/granite-construction.md) | [People Analytics Intern, Data Engineering](https://go.vansh.nyc/23a) | Watsonville, CA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Great American Insurance Company](generated/companies/great-american-insurance-company.md) | [Data Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919) | Cincinnati, OH | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [IAT Insurance Group](generated/companies/iat-insurance-group.md) | [Data Engineering & Visualization Intern](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Data-Engineering---Visualization-Internship_JR100441) | Raleigh, NC | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |
@@ -318,6 +319,7 @@
 - State Street (4)
 - Navy Federal (4)
 - Constellation Energy (3)
+- GM Financial (3)
 - Mackenzie Investments (3)
 - CHS (3)
 - First National Bank (3)
@@ -335,7 +337,6 @@
 - Auto-Owners Insurance (2)
 - Barracuda Networks (2)
 - Capital One (2)
-- GM Financial (2)
 - Great American Insurance Company (2)
 - IAT Insurance Group (2)
 - ID.me (2)

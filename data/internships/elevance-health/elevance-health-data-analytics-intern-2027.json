@@ -7,7 +7,7 @@
   },
   "role": "Data Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Data-Analytics-Undergraduate-Intern---Summer-2027_JR209076",
+  "apply_url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -15,21 +15,6 @@
     {
       "city": "Indianapolis",
       "state": "IN",
-      "country": "USA"
-    },
-    {
-      "city": "Richmond",
-      "state": "VA",
-      "country": "USA"
-    },
-    {
-      "city": "Chicago",
-      "state": "IL",
-      "country": "USA"
-    },
-    {
-      "city": "Atlanta",
-      "state": "GA",
       "country": "USA"
     }
   ],
@@ -55,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-02",
+    "posted": "2026-12-18",
     "discovered": "2026-10-03",
-    "last_verified": "2026-10-31"
+    "last_verified": "2026-12-18"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**384** tracked · **213** open now
+**385** tracked · **214** open now
 
 ## Current openings
 
@@ -77,6 +77,7 @@
 | [Genuine Parts Company](generated/companies/genuine-parts-company.md) | [Technology Intern, Cybersecurity](https://go.vansh.nyc/1YS) | USA | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
 | [German American Bank](generated/companies/german-american-bank.md) | [Information Security Intern](https://go.vansh.nyc/1Lt) | Whitehall, OH | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [German American Bank](generated/companies/german-american-bank.md) | [Information Security Intern](https://go.vansh.nyc/1Ls) | Jasper, IN +1 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
+| [GoFundMe](generated/companies/gofundme.md) | [Infrastructure Security Intern](https://go.vansh.nyc/24W) | San Francisco, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Green Bay Packaging](generated/companies/green-bay-packaging.md) | [Cybersecurity Intern](https://go.vansh.nyc/1xs) | Green Bay, WI | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [HCSC](generated/companies/hcsc.md) | [Cybersecurity Operations Intern](https://go.vansh.nyc/11Z) | Chicago, IL | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
 | [HeartFlow](generated/companies/heartflow.md) | [Information Security Analyst Intern](https://go.vansh.nyc/1U4) | San Francisco, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
@@ -497,6 +498,7 @@
 - Frost (1)
 - General Matter (1)
 - Genuine Parts Company (1)
+- GoFundMe (1)
 - Green Bay Packaging (1)
 - HeartFlow (1)
 - Highmark Health (1)
