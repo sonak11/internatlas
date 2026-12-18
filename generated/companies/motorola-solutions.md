@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Motorola Solutions | [Android Platform Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365) | Schaumburg, IL +1 | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| Motorola Solutions | [Android Platform Software Engineer Intern](https://go.vansh.nyc/24d) | Schaumburg, IL +1 | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Audio Software Engineering Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) | Plantation, FL | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Audio Software Engineering Intern](https://go.vansh.nyc/1WK) | Plantation, FL | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Cyber Security Intern](https://go.vansh.nyc/1ZA) | Chicago, IL | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |

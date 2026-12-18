@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**550** tracked · **237** open now
+**554** tracked · **241** open now
 
 ## Current openings
 
@@ -61,6 +61,8 @@
 | [Constellation Brands](generated/companies/constellation-brands.md) | [Data Science Intern](https://go.vansh.nyc/1DX) | Rochester, NY | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Corcept Therapeutics](generated/companies/corcept-therapeutics.md) | [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Corcept Therapeutics](generated/companies/corcept-therapeutics.md) | [Data Science & Engineering Intern, Market Planning & Operations](https://go.vansh.nyc/21A) | Redwood City, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
+| [Corsair](generated/companies/corsair.md) | [Data Scientist Intern](https://go.vansh.nyc/24a) | Milpitas, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| [Corsair](generated/companies/corsair.md) | [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061) | Milpitas, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [CVS Health](generated/companies/cvs-health.md) | [Data Science Intern, Innovation & Technology](https://go.vansh.nyc/fm) | New York, NY | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [CVS Health](generated/companies/cvs-health.md) | [Innovation & Technology Data Science Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Undergraduate-_R1081067) | NYC | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [CVS Health](generated/companies/cvs-health.md) | [Innovation & Technology Internship - Data Science](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038) | NYC | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -120,6 +122,8 @@
 | [Lyft](generated/companies/lyft.md) | [Data Science Intern - Algorithms](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | Toronto | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | [Mackenzie Investments](generated/companies/mackenzie-investments.md) | [Data Science Intern](https://go.vansh.nyc/1Xp) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Mackenzie Investments](generated/companies/mackenzie-investments.md) | [Data Science Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| [Marmon Holdings](generated/companies/marmon-holdings.md) | [Data Science and Business Analytics Intern](https://go.vansh.nyc/24g) | Manchester, NH | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| [Marmon Holdings](generated/companies/marmon-holdings.md) | [Data Scientist Intern](https://go.vansh.nyc/24i) | Hartselle, AL | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Martin Marietta](generated/companies/martin-marietta.md) | [Data Scientist Intern](https://go.vansh.nyc/1ze) | Raleigh, NC | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [Match Group](generated/companies/match-group.md) | [Data Scientist Intern](https://go.vansh.nyc/1kk) | San Francisco, CA | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [Mativ](generated/companies/mativ.md) | [Data Science and Business Analytics Intern](https://go.vansh.nyc/11Y) | Alpharetta, GA | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
@@ -616,6 +620,7 @@
 - C3.ai (2)
 - Capital Power (2)
 - Corcept Therapeutics (2)
+- Corsair (2)
 - DriveTime (2)
 - Ekimetrics (2)
 - First Solar (US) (2)
@@ -628,6 +633,7 @@
 - John Deere (2)
 - LexisNexis Risk Solutions (2)
 - Mackenzie Investments (2)
+- Marmon Holdings (2)
 - Meta (2)
 - MITRE (2)
 - Momentive (2)

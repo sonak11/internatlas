@@ -8,9 +8,9 @@ _Generated 2026-12-18_
 
 | Company | Listings |
 |---|---|
-| Tesla | 321 |
+| Tesla | 324 |
 | TikTok | 321 |
-| RTX | 255 |
+| RTX | 256 |
 | ByteDance | 130 |
 | Royal Bank of Canada | 126 |
 | NVIDIA | 122 |
@@ -33,42 +33,42 @@ _Generated 2026-12-18_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7873 | `██████████████` |
+| software-engineering | 7883 | `██████████████` |
 | ai | 1356 | `██` |
-| machine-learning | 622 | `█` |
-| data-science | 550 | `█` |
+| machine-learning | 623 | `█` |
+| data-science | 554 | `█` |
 | quant | 429 | `█` |
 | hardware | 428 | `█` |
 | embedded | 412 | `█` |
+| research | 385 | `█` |
 | security | 384 | `█` |
-| research | 384 | `█` |
 | product | 381 | `█` |
 | design | 333 | `█` |
-| data-engineering | 294 | `█` |
-| cloud | 237 | `█` |
+| data-engineering | 295 | `█` |
+| cloud | 238 | `█` |
 
 ## Newest listings
 
+- 2026-12-18 — **Barracuda Networks**: [Marketing Data Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false)
+- 2026-12-18 — **Corsair**: [Data Scientist Intern](https://go.vansh.nyc/24a)
+- 2026-12-18 — **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061)
 - 2026-12-18 — **Extant Aerospace**: [Cybersecurity Intern](https://go.vansh.nyc/248)
+- 2026-12-18 — **Lux Aeterna**: [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer)
+- 2026-12-18 — **Lux Aeterna**: [Software Engineer Intern - Ground & Operations](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations)
+- 2026-12-18 — **Netflix**: [Video Algorithms & Media Systems Intern](https://explore.jobs.netflix.net/careers/job/790320138886)
 - 2026-12-18 — **Planet Labs**: [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174)
+- 2026-12-18 — **Prosper Global**: [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false)
+- 2026-12-18 — **Prosper Global**: [Geospatial Analytics & Mapping Intern](https://go.vansh.nyc/249)
 - 2026-12-18 — **Roblox**: [Analytics Data Product Intern](https://go.vansh.nyc/247)
+- 2026-12-18 — **Tesla**: [Mobile Applications Intern - Automated Diagnostics](https://www.tesla.com/careers/search/job/292512)
+- 2026-12-18 — **Tesla**: [Software Engineer Intern - Cell Data Engineering](https://www.tesla.com/careers/search/job/293227)
+- 2026-12-18 — **Tesla**: [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401)
+- 2026-12-18 — **The State Bar of California**: [Tech Internship - Office of Chief Trial Counsel](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155)
 - 2026-12-17 — **3M**: [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747)
 - 2026-12-17 — **Amperesand**: [Reliability Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)
 - 2026-12-17 — **Analog Devices**: [RF Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1)
 - 2026-12-17 — **Bank of Montreal**: [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168)
 - 2026-12-17 — **Camping World**: [Junior AI Engineer Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290)
-- 2026-12-17 — **Canada Rocket Company**: [Avionics Intern - Avionics](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a)
-- 2026-12-17 — **Centene**: [Data Analytics Intern - Specialty Pharmacy, Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852)
-- 2026-12-17 — **Centene**: [Health Equity Data Analyst Intern - Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592)
-- 2026-12-17 — **Clario**: [Software Engineer Intern](https://go.vansh.nyc/23x)
-- 2026-12-17 — **Clear Lakes Dental Franchise**: [Software Engineer Intern](https://go.vansh.nyc/23B)
-- 2026-12-17 — **Dominion Energy**: [Data Platform Engineer Intern](https://go.vansh.nyc/245)
-- 2026-12-17 — **Equitable Holdings**: [Marketing Insights & Analytics Intern](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=260000JZ)
-- 2026-12-17 — **Extant Aerospace**: [Test Engineer Intern](https://extantaero.bamboohr.com/careers/206/)
-- 2026-12-17 — **G-Research**: [Architecture and Innovation Software Engineer Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Architecture-and-Innovation-Software-Engineering-Internship_R3891)
-- 2026-12-17 — **GreenLancer**: [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc)
-- 2026-12-17 — **Handshake**: [Software Engineer Intern](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true)
-- 2026-12-17 — **Handshake**: [Software Engineer Intern](https://go.vansh.nyc/23r)
 
 ## Recently closed
 
@@ -224,6 +224,7 @@ _Generated 2026-12-18_
 - Burlington Stores — Sustainability Intern
 - Businessolver — Software Engineer Intern
 - CAE — Business Intelligence and Applied AI Intern - Sustainable Procurement
+- Camping World — Junior AI Engineer Intern
 - Canadian Tire — Business Analyst Student Intern - Months
 - Canadian Tire — Software Development Student Intern
 - Cantor Fitzgerald — Technology Infrastructure & Automation Intern
@@ -244,10 +245,12 @@ _Generated 2026-12-18_
 - CARIAD — Engineer I Intern, VLA Data
 - CARIAD — Engineer Intern, VLA Triage & Infrastructure Optimization
 - Carpenter Technology — Business Continuity Data Analyst & Reporting Intern
+- Cartesian Systems — Research Assistant Micro-Intern - IAP - Alumni Host
 - Category Labs — Research Intern
 - Celestica — Supply Chain Management Data Analyst Intern
 - Cell Signaling Technology — Automation Intern
 - Centene — Data Analyst Intern
+- Centene — Data Analytics Intern - Specialty Pharmacy, Undergraduate
 - Centene — Data and Analytics Intern - Undergraduate
 - Centific — Robotics Intern
 - CesiumAstro — Embedded Software Engineer Intern
@@ -327,6 +330,7 @@ _Generated 2026-12-18_
 - Decagon — Engineering Intern
 - Decagon — Engineering Intern
 - Dewberry — GIS Analyst Intern
+- Dick's Sporting Goods — Product Management Intern - Corporate Internship
 - Dimensional Fund Advisors — Investment Engineering Intern - Undergraduate & Master's
 - Disney — Software Engineering Intern
 - DLH Corporation — AI & Technology Support Intern
@@ -415,6 +419,8 @@ _Generated 2026-12-18_
 - Garmin — Electrical Design Engineer Intern
 - Garmin — Embedded Software Engineer Intern, Audio Products
 - Garmin — IT DevOps Administrator Intern
+- Garmin — Software Engineer Intern
+- Garmin — Software Engineer Intern
 - Garmin — Software Engineer Intern
 - Garmin — Software Engineer Intern
 - Garmin — Software Engineer Intern
@@ -531,6 +537,7 @@ _Generated 2026-12-18_
 - Integration Innovation (i3) — Cybersecurity Intern
 - Integration Innovation (i3) — Data Management Intern
 - Integration Innovation (i3) — Data Management Intern
+- Intel — AI Data Science / Software Engineering PhD Intern
 - Intel — Data Science / Software Engineering PhD Intern
 - Inter Miami CF — Business Intelligence Intern, Software Development
 - Interco — Software Development Intern, React
@@ -675,6 +682,7 @@ _Generated 2026-12-18_
 - Marvell — Reliability Intern
 - Marvell — Signal and Power Integrity Intern
 - Marvell — Signal and Power Integrity Intern
+- Marvell — Test Engineer Intern
 - Marvell — Test Engineering Intern
 - Mathtech — Web Application Developer Intern
 - Mayo Clinic — AI/ML Intern, Radiation Oncology
@@ -978,6 +986,7 @@ _Generated 2026-12-18_
 - SAS — Cybersecurity Compliance and AI Automation Intern
 - SAS — Quantum Research & Development Intern
 - SAS — Time Series Foundation Model Intern
+- Scale AI — Software Engineer Intern - Summer 2027
 - Schneider Electric — Offer Management Intern
 - Schonfeld — Data Science Intern
 - Schonfeld — PhD Quantitative Research Intern
@@ -1223,7 +1232,6 @@ _Generated 2026-12-18_
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Rates & Distribution Intern
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
@@ -1251,6 +1259,7 @@ _Generated 2026-12-18_
 - Vertiv — Innovation Lab Engineering Intern 2
 - Vertiv — Power Management Intern - Summer 2027
 - Vertiv — Software Engineering Intern
+- Vertiv — Software Engineering Intern - Summer 2027
 - Vertiv — UI/UX Design Intern
 - Vertiv — UI/UX Design Intern
 - Veterans United — Software Engineer Intern
@@ -1290,6 +1299,7 @@ _Generated 2026-12-18_
 - Waymo — 2027 Summer Intern, PhD, Machine Learning, Simulation Realism
 - Waymo — 2027 Summer Intern, PhD, Planner Machine Learning
 - Waymo — Depot Automation Intern
+- Waymo — Machine Learning Engineer Intern - MS/PhD
 - Waymo — Research Intern - AV Planning
 - Wellmark — Security Analyst Intern
 - Wellmark — Software Engineer Intern - Technology Health Plan

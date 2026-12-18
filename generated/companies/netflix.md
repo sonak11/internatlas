@@ -12,6 +12,7 @@
 | Netflix | [Machine Learning/Artificial Intelligence Scientist Intern](https://explore.jobs.netflix.net/careers/job/790319819645) | LA +2 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Netflix | [Software Engineer Intern](https://go.vansh.nyc/BN) | Los Gatos, CA | Onsite | 2026-10-20 | Rolling | 🟢 Open | ❔ |
 | Netflix | [Software Engineer Intern](https://explore.jobs.netflix.net/careers/job/790318904468) | LA +1 | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
+| Netflix | [Video Algorithms & Media Systems Intern](https://explore.jobs.netflix.net/careers/job/790320138886) | LA +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Netflix | [Machine Learning/AI Infrastructure Engineering Intern - AI Platform](https://explore.jobs.netflix.net/careers/job/790317917022) | Los Gatos, CA | Onsite | 2026-08-26 | Rolling | 🔴 Closed | ❔ |
 | Netflix | [Video Algorithms Intern - Video Coding - Gaussian Splatting](https://explore.jobs.netflix.net/careers/job/790315673635) | LA +1 | Onsite | 2026-04-28 | Rolling | 🔴 Closed | ❔ |
 

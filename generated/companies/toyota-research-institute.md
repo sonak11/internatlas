@@ -18,6 +18,7 @@
 | Toyota Research Institute | [Robotics Intern - World Foundation Models](https://jobs.lever.co/tri/016bbb58-857a-4367-b1aa-0cdc9f818478/apply) | Los Altos, CA | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | Toyota Research Institute | [Robotics Intern, Agentic Robotics](https://go.vansh.nyc/1Bk) | Cambridge, MA | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
 | Toyota Research Institute | [Robotics Intern, Mobile Manipulation](https://go.vansh.nyc/1Mu) | Los Altos, CA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
+| Toyota Research Institute | [Robotics Intern, Research Transfer and Operations](https://go.vansh.nyc/24f) | Los Altos, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Toyota Research Institute | [Robotics Intern, Teleoperation and Spatial Computing](https://go.vansh.nyc/1oI) | Cambridge, MA | Onsite | 2026-11-09 | Rolling | 🟢 Open | ❔ |
 | Toyota Research Institute | [Robotics Intern, Trustworthy Learning under Uncertainty](https://go.vansh.nyc/Th) | Los Altos, CA | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | Toyota Research Institute | [Robotics Intern, World Models, Multimodal Sensing](https://go.vansh.nyc/1Au) | Cambridge, MA | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
