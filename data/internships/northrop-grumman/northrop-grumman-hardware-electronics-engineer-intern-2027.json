@@ -7,14 +7,14 @@
   },
   "role": "Hardware Electronics Engineer Intern",
   "category": "hardware",
-  "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Hardware-Electronics-Engineer-Intern---Rolling-Meadows-IL_R10252779-1",
+  "apply_url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-H-W-Electronics-Engineering-Intern---Buffalo-NY_R10264833",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Rolling Meadows",
-      "state": "IL",
+      "city": "Buffalo",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -42,11 +42,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-30",
+    "posted": "2026-12-18",
     "discovered": "2026-09-30",
-    "last_verified": "2026-10-05"
+    "last_verified": "2026-12-18"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

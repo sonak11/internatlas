@@ -13,6 +13,7 @@
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58295) | Westminster, CO | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296) | Westminster, CO | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Trimble | [Product Management Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58192-1) | Westminster, CO | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| Trimble | [Product Management Intern](https://go.vansh.nyc/24C) | Westminster, CO | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Trimble | [Software Engineering Intern](https://go.vansh.nyc/1Mr) | Portsmouth, NH | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | Trimble | [Software Engineering Intern](https://go.vansh.nyc/1Mb) | Lake Oswego, OR | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | Trimble | [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | Westminster, CO | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |

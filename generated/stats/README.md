@@ -10,7 +10,7 @@ _Generated 2026-12-18_
 |---|---|
 | Tesla | 324 |
 | TikTok | 321 |
-| RTX | 256 |
+| RTX | 255 |
 | ByteDance | 130 |
 | Royal Bank of Canada | 126 |
 | NVIDIA | 122 |
@@ -20,8 +20,8 @@ _Generated 2026-12-18_
 | Waymo | 94 |
 | American Express | 79 |
 | AMD | 78 |
+| Northrop Grumman | 75 |
 | Booz Allen | 74 |
-| Northrop Grumman | 72 |
 | Anduril | 69 |
 | T-Mobile | 66 |
 | Bank of Montreal | 62 |
@@ -33,42 +33,42 @@ _Generated 2026-12-18_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 7883 | `██████████████` |
-| ai | 1356 | `██` |
+| software-engineering | 7911 | `██████████████` |
+| ai | 1360 | `██` |
 | machine-learning | 623 | `█` |
-| data-science | 554 | `█` |
+| data-science | 558 | `█` |
 | quant | 429 | `█` |
 | hardware | 428 | `█` |
-| embedded | 412 | `█` |
+| embedded | 416 | `█` |
 | research | 385 | `█` |
 | security | 384 | `█` |
-| product | 381 | `█` |
+| product | 382 | `█` |
 | design | 333 | `█` |
-| data-engineering | 295 | `█` |
-| cloud | 238 | `█` |
+| data-engineering | 296 | `█` |
+| cloud | 239 | `█` |
 
 ## Newest listings
 
+- 2026-12-18 — **Arup**: [Geospatial Digital Consulting Intern](https://go.vansh.nyc/24z)
+- 2026-12-18 — **Arup**: [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2)
 - 2026-12-18 — **Barracuda Networks**: [Marketing Data Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/ozW7AfwW?nl=1&nl=1&fr=false)
+- 2026-12-18 — **Corsair**: [AI & Automation Intern](https://go.vansh.nyc/24x)
+- 2026-12-18 — **Corsair**: [AI & Automation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068)
+- 2026-12-18 — **Corsair**: [AI Innovation Intern](https://go.vansh.nyc/24q)
+- 2026-12-18 — **Corsair**: [AI Innovation Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043)
+- 2026-12-18 — **Corsair**: [Customer Care Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9058)
+- 2026-12-18 — **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063)
+- 2026-12-18 — **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062)
+- 2026-12-18 — **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079)
 - 2026-12-18 — **Corsair**: [Data Scientist Intern](https://go.vansh.nyc/24a)
 - 2026-12-18 — **Corsair**: [Data Scientist Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061)
-- 2026-12-18 — **Extant Aerospace**: [Cybersecurity Intern](https://go.vansh.nyc/248)
-- 2026-12-18 — **Lux Aeterna**: [Electrical Engineer Intern](https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer)
-- 2026-12-18 — **Lux Aeterna**: [Software Engineer Intern - Ground & Operations](https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations)
-- 2026-12-18 — **Netflix**: [Video Algorithms & Media Systems Intern](https://explore.jobs.netflix.net/careers/job/790320138886)
-- 2026-12-18 — **Planet Labs**: [Electrical Engineer Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458174)
-- 2026-12-18 — **Prosper Global**: [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false)
-- 2026-12-18 — **Prosper Global**: [Geospatial Analytics & Mapping Intern](https://go.vansh.nyc/249)
-- 2026-12-18 — **Roblox**: [Analytics Data Product Intern](https://go.vansh.nyc/247)
-- 2026-12-18 — **Tesla**: [Mobile Applications Intern - Automated Diagnostics](https://www.tesla.com/careers/search/job/292512)
-- 2026-12-18 — **Tesla**: [Software Engineer Intern - Cell Data Engineering](https://www.tesla.com/careers/search/job/293227)
-- 2026-12-18 — **Tesla**: [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401)
-- 2026-12-18 — **The State Bar of California**: [Tech Internship - Office of Chief Trial Counsel](https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155)
-- 2026-12-17 — **3M**: [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747)
-- 2026-12-17 — **Amperesand**: [Reliability Engineering Intern](https://job-boards.greenhouse.io/amperesand/jobs/4557421009)
-- 2026-12-17 — **Analog Devices**: [RF Design Engineer Intern](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1)
-- 2026-12-17 — **Bank of Montreal**: [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168)
-- 2026-12-17 — **Camping World**: [Junior AI Engineer Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290)
+- 2026-12-18 — **Corsair**: [E-commerce Data Analytics Intern](https://go.vansh.nyc/24o)
+- 2026-12-18 — **Corsair**: [E-commerce Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9038)
+- 2026-12-18 — **Corsair**: [HR Data Analytics Intern](https://go.vansh.nyc/24y)
+- 2026-12-18 — **Corsair**: [HR Data Analytics Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9059)
+- 2026-12-18 — **Corsair**: [Jr. Front-End Developer Intern](https://go.vansh.nyc/24p)
+- 2026-12-18 — **Corsair**: [Junior Front-End Developer Intern](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042)
+- 2026-12-18 — **Corsair**: [Site Reliability Engineering Intern](https://go.vansh.nyc/24s)
 
 ## Recently closed
 
@@ -151,6 +151,8 @@ _Generated 2026-12-18_
 - Artefact — AI Engineer Intern
 - Artefact — AI Engineering Intern
 - Arthur J. Gallagher & Co. — Actuarial Intern
+- ASML — AI & Computational Science Intern
+- ASML — Test Bench Automation Intern
 - Astera Labs — Applied AI Intern, Non-Silicon
 - Astranis — Software Defined Radio Hardware Intern - Winter 2027
 - AstraZeneca — Manufacturing Digital and AI Intern
@@ -187,6 +189,8 @@ _Generated 2026-12-18_
 - BlackRock — Quantitative Master's Intern - Investments - Quantitative Investing
 - BlackRock — Quantitative Master’s Internship - Technology - Analytics & Modeling
 - BlackRock — Quantitative Masters Intern - Technology - Analytics & Modeling
+- Blizzard Entertainment — Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering
+- Blizzard Entertainment — Data Platform Engineering Intern - Data Platform Engineering
 - Blue Cross Blue Shield of Massachusetts — Healthcare Data Analytics & Cost Reporting Intern
 - Booz Allen — 2027 Summer Games Data Scientist Intern
 - Booz Allen — Data Scientist Intern - 2027 Summer Games
@@ -221,9 +225,11 @@ _Generated 2026-12-18_
 - Bracco — Software Engineer Intern/Co-op - R&D Sustaining
 - Brave — Software Engineer Intern
 - Brevan Howard — Systematic Trading Intern - Systematic Trading
+- Bristol Myers Squibb — Data Science Intern - MS/PhD
 - Burlington Stores — Sustainability Intern
 - Businessolver — Software Engineer Intern
 - CAE — Business Intelligence and Applied AI Intern - Sustainable Procurement
+- Callaway Golf — Business Data Reporting and Analytics Intern
 - Camping World — Junior AI Engineer Intern
 - Canadian Tire — Business Analyst Student Intern - Months
 - Canadian Tire — Software Development Student Intern
@@ -241,6 +247,7 @@ _Generated 2026-12-18_
 - CareBridge — Engineering Graduate Intern
 - CareBridge — Engineering Intern
 - CareSource — Software Engineer Intern
+- CarGurus — Data Analytics Engineer Intern
 - CarGurus — Finance AI Solutions Intern
 - CARIAD — Engineer I Intern, VLA Data
 - CARIAD — Engineer Intern, VLA Triage & Infrastructure Optimization
@@ -252,6 +259,7 @@ _Generated 2026-12-18_
 - Centene — Data Analyst Intern
 - Centene — Data Analytics Intern - Specialty Pharmacy, Undergraduate
 - Centene — Data and Analytics Intern - Undergraduate
+- Centene — Health Equity Data Analyst Intern - Undergraduate
 - Centific — Robotics Intern
 - CesiumAstro — Embedded Software Engineer Intern
 - CesiumAstro — Embedded Software Engineer Intern
@@ -271,6 +279,8 @@ _Generated 2026-12-18_
 - CIBC — Payments Associate Intern - Master’s Student - Alternate Solutions Group
 - CIBC — Software Engineer Intern
 - CIBC — Software Engineer Intern
+- CIBC — Software Engineer Intern
+- CIBC — Software Engineer Intern
 - Ciena — ASIC Engineer Intern
 - Ciena — Automation Engineer – Global Technical Support Intern
 - Ciena — Hardware Design and Verification Intern - PCBA
@@ -279,8 +289,10 @@ _Generated 2026-12-18_
 - Cigna Group — Business Analytics Intern
 - Cintas — IT Intern, Security, Governance, Risk, & Compliance
 - Circleback — Software Engineer Intern
+- Cisco — Software Engineer Intern, Embedded Systems I
 - Citi — Summer Analyst Intern - Application Development
 - Citi — Technology Analyst Intern - Application Development
+- Citi — Technology Placement Analyst Intern - Application Development
 - Citi — Technology Summer Analyst Intern - Application Development
 - Citi — Technology Summer Analyst Intern - Production Support
 - Citizens Energy Group — IT Security Intern
@@ -307,17 +319,22 @@ _Generated 2026-12-18_
 - Coinbase — Software Engineer Intern
 - Commerce Bank — Data Science Intern
 - CommonAI C.I.C. — Software Engineer Intern
+- Composio — Forward Deployed Engineer Intern
+- Composio — Fullstack Engineer Intern - Product Team
 - Corning — Haptic Metrology & Stylus Tablet Development Intern
 - CoStar Group — Data Science Intern
 - Costello Medical — Health Economics Intern
 - Crocs — Business Intelligence Intern
+- CrowdStrike — IT Launch Intern
 - CrowdStrike — Product Engineer Intern - Falcon Guardian
 - CrowdStrike — Sales Data Analytics Intern
 - Cryptic Vector — Full Stack Developer Intern
 - Cryptic Vector — Full Stack Developer Intern
 - Cryptic Vector — Full Stack Developer Intern
 - CSAA Insurance Group — Advanced Analysis Intern
+- CVS Health — Innovation & Technology Data Science Intern
 - CVS Health — Innovation & Technology Internship - Product & Agile Delivery
+- CVS Health — Innovation & Technology Internship - Software Engineering: Data & Intelligence
 - CVS Health — Innovation & Technology Software Engineering: Platform & Applications Intern
 - CVS Health — Store Brands Corporate Internship
 - Dana — Electrical Design and Embedded Software Engineer Intern
@@ -329,6 +346,8 @@ _Generated 2026-12-18_
 - Datadog — IT Support Technician Intern
 - Decagon — Engineering Intern
 - Decagon — Engineering Intern
+- Definity Financial — Technology Business Administration Co-op Intern - IT Business Management
+- Dell Technologies — Hardware Engineering Intern - Infrastructure Solutions Group
 - Dewberry — GIS Analyst Intern
 - Dick's Sporting Goods — Product Management Intern - Corporate Internship
 - Dimensional Fund Advisors — Investment Engineering Intern - Undergraduate & Master's
@@ -445,6 +464,7 @@ _Generated 2026-12-18_
 - Genentech — Clinical Pharmacology Intern
 - Genentech — Software Engineer Intern - Robotics - Lab Automation
 - Genentech — Summer Intern - AI for Drug Discovery
+- General Dynamics Information Technology — AI and Estimation Intern
 - General Dynamics Information Technology — Artificial Intelligence/Machine Learning Associate Intern
 - General Dynamics Information Technology — Data Analytics Associate Internship
 - General Dynamics Information Technology — Defense Agencies Intern - AI/ML
@@ -455,7 +475,6 @@ _Generated 2026-12-18_
 - General Dynamics Mission Systems — Software Engineer Intern
 - General Motors — AI/ML Engineer Intern - Mapping
 - General Motors — AI/ML Engineer Intern - Mapping - Masters
-- General Motors — Product Management Intern - Vehicle Autonomy
 - Genesis Molecular AI — Software Engineer Intern
 - Genesis Molecular AI — Software Engineer Intern
 - Genius AI — Engineering Intern
@@ -467,6 +486,7 @@ _Generated 2026-12-18_
 - GlobalFoundries — Research Account Management & Field Application Engineering Support Intern
 - GM Financial — Cloud Engineer Intern
 - GM Financial — Operations Analyst Intern
+- GM Financial — Product Owner Intern
 - Goldman Sachs — Quantitative Strategist Intern - Asset and Wealth Management - Quantitative Strats
 - Goldman Sachs — Summer Analyst Intern - The Core Quantitative Strats
 - Google — Data Science PhD Intern
@@ -676,6 +696,7 @@ _Generated 2026-12-18_
 - Madison International Realty — Business Analytics Intern
 - MANN+HUMMEL — Product Management & Market Intelligence Intern
 - Marvell — Analog Design Intern Co-op - Master’s
+- Marvell — Data Center Silicon Hardware Engineering Intern Co-op - BS
 - Marvell — Digital IC Design Intern - BS
 - Marvell — Firmware Engineer Intern
 - Marvell — Reliability Intern
@@ -703,7 +724,9 @@ _Generated 2026-12-18_
 - Microsoft — Software Engineer: AI/ML & LLM Intern
 - Microsoft — Software Engineer Intern - Cloud & Distributed Backend
 - Milliman — AI Product Engineer Intern
+- Milliman — AI Product Engineer Intern
 - Milliman — AI Product Engineer Intern - CMH Health
+- Molina Healthcare — Electronic Data Interchange Intern
 - Mom's Meals — Salesforce Developer Intern
 - Mom's Meals — Software Quality Assurance (QA) Intern
 - Momentive — Data Science Intern - Enterprise Reporting & Analytics
@@ -932,6 +955,7 @@ _Generated 2026-12-18_
 - Rivian — Software Engineer Intern Co-op - Design Automation
 - Rivian — Software Engineer Intern Co-op - Embedded Software
 - Robert Bosch Venture Capital — Product Management AI-Tool Intern - 8 months/40hrs per week
+- Roche — Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution
 - Roche — Computational Science Intern
 - Roche — Product Definition Intern - Multiple Teams
 - Roche — RDS Sequencing Network Intern - Sequencing Software Chapter
@@ -941,6 +965,7 @@ _Generated 2026-12-18_
 - Rockwell Automation — AI Software Engineer Intern
 - Rodriguez Services — Full-Stack Software Engineer Intern
 - Roku — Software Engineer Intern - AI Engineering
+- Royal Bank of Canada — Creditor Insurance Product Analyst Intern
 - Royal Bank of Canada — Data Analyst Intern - Commercial Banking
 - Royal Bank of Canada — Product Manager Intern - Product Delivery and Growth - Commercial Banking
 - Royal Bank of Canada — Technology & Operations Intern
@@ -1005,6 +1030,7 @@ _Generated 2026-12-18_
 - Selective Insurance — IT Information Management Intern
 - Selective Insurance Company of America — IT Information Management Intern
 - Semtech — Analog Design Intern
+- Semtech — Digital IC Design Intern
 - Semtech — Firmware Intern
 - Semtech — Validation Engineering Intern
 - ServiceNow — AI Engineering Associate Software Engineer Intern
@@ -1068,6 +1094,7 @@ _Generated 2026-12-18_
 - Springs Window Fashions — Product Management Dashboard Analytics Intern
 - Springs Window Fashions — Textile Engineering Analytics & Software Intern
 - Springs Window Fashions — Textile Engineering Intern - Summer 2027
+- Squarepoint Capital — Intern Quant Researcher
 - Stand Together — Analytics Intern
 - Stand Together — Analytics Intern
 - Stand Together — Federal Tax Policy Intern
@@ -1079,6 +1106,8 @@ _Generated 2026-12-18_
 - State of North Carolina — Groundwater Quality Data & Visualization Intern
 - State of North Carolina — Recovery Court Data Support Intern
 - State Street — Agentic AI Engineering Intern
+- State Street — Enterprise Risk Management – Interest Rate Risk Intern
+- State Street — Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations
 - State Street — Liquidity Product Intern - Liquidity Product Team
 - StepStone Group — AI Intern
 - Stifel — Data Analyst Intern
@@ -1096,7 +1125,9 @@ _Generated 2026-12-18_
 - Sycamore — Member of Technical Staff Intern
 - Symbotic — Robot Manipulation Intern
 - Symbotic — Software Engineer Intern - Front-End
+- Synopsys — Agentic AI Intern
 - Synopsys — AI Engineer Intern
+- Synopsys — Computational Mechanics & Meshing Intern
 - Synopsys — DME Intern
 - Synopsys — R&D Intern - Hav
 - Synopsys — Research and Development Intern
@@ -1106,7 +1137,10 @@ _Generated 2026-12-18_
 - Systems Planning and Analysis — Data Engineer Intern
 - Systems Planning and Analysis — Data Engineering Intern
 - T-Mobile — Data Science Intern
+- T-Mobile — Fintech Platforms Software Engineer Intern
 - T-Mobile — Product Owner Intern
+- T-Mobile — Software Engineer Intern
+- T-Mobile — Software Engineer Intern
 - T-Mobile — Software Engineer Intern
 - T-Mobile — Software Engineer Intern
 - T-Mobile — Software Engineering AI & Data Intelligence Intern
@@ -1118,6 +1152,7 @@ _Generated 2026-12-18_
 - TE Connectivity — Software Engineer Intern
 - TELUS Digital — Product Analyst Intern
 - TELUS Digital — Software Engineer Intern - US - Summer 2027
+- TerraPower — AI Developer Intern
 - TerraPower — AI Developer Intern, HR Technology and Workforce Intelligence
 - TerraPower — AI Developer Intern - HR Technology & Workforce Intelligence
 - Tesla — AI Hardware Signal & Power Integrity Engineer Intern - AI Hardware
@@ -1175,11 +1210,13 @@ _Generated 2026-12-18_
 - Textron — Information Technology Intern - Information Technology
 - Textron — Software Engineer Intern
 - The Aerospace Corporation — Data Engineer Intern
+- The Aerospace Corporation — Machine Learning Engineering Intern
 - The Andersons — AI Development Intern - Information Services
 - The Andersons — Application Development Intern - Information Services
 - The Andersons — Data Analytics Intern - Information Services
 - The Federal Reserve System — Data Science Intern
 - The Hartford — Data Science Intern - Summer 2027
+- The Home Depot — Software Engineer Intern
 - The Marzetti Company — IT Analytics Intern
 - The Marzetti Company — IT Analytics Intern
 - The Marzetti Company — IT Analytics Intern
@@ -1232,6 +1269,7 @@ _Generated 2026-12-18_
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Rates & Distribution Intern
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
@@ -1249,14 +1287,16 @@ _Generated 2026-12-18_
 - Veeam Software — Customer Care AI Analyst Intern - Summer 2027
 - Veeam Software — Data & Analytics Engineering Intern
 - Veeam Software — Data & Analytics Engineering Intern
-- Veolia — Manufacturing Software Engineer Intern
 - Verizon Communications — Marketing Technology Engineering Intern
 - Verkada — Sales Development Representative, Internship
 - Vertiv — Data Analytics Intern
+- Vertiv — Design Engineer Intern - Graduate-Level - Summer 2027
 - Vertiv — Design Engineering Intern
 - Vertiv — Design Engineering Intern
 - Vertiv — Innovation Lab Engineer Intern 1
 - Vertiv — Innovation Lab Engineering Intern 2
+- Vertiv — Innovation Lab Intern
+- Vertiv — Planning Analytics Intern - Summer 2027
 - Vertiv — Power Management Intern - Summer 2027
 - Vertiv — Software Engineering Intern
 - Vertiv — Software Engineering Intern - Summer 2027
@@ -1282,6 +1322,7 @@ _Generated 2026-12-18_
 - Vital Lyfe — Software Engineering Intern
 - VITALL — Software QA Intern
 - Vizient — Contract Operations Intern - Analytics
+- Vizient — Data Management Intern
 - Vizient — Summer Intern - Digital Collaboration & Data Insights
 - Voya Financial — Summer Student Intern - Risk Analytics and Reporting
 - Walleye Capital — Equity Volatility Quant Researcher Intern

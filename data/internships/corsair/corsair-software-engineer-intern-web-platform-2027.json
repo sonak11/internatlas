@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "rtx-networking-research-engineer-intern-2027-b1194d",
+  "id": "corsair-software-engineer-intern-web-platform-2027",
   "company": {
-    "name": "RTX",
-    "slug": "rtx"
+    "name": "Corsair",
+    "slug": "corsair"
   },
-  "role": "Networking Research Engineer Intern",
-  "category": "research",
-  "apply_url": "https://go.vansh.nyc/1Xh",
+  "role": "Software Engineer Intern: Web Platform",
+  "category": "software-engineering",
+  "apply_url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Cambridge",
-      "state": "MA",
+      "city": "Milpitas",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -25,7 +25,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +43,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-10",
-    "discovered": "2026-12-11",
+    "posted": "2026-12-18",
+    "discovered": "2026-12-18",
     "last_verified": "2026-12-18"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
