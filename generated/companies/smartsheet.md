@@ -16,7 +16,6 @@
 | Smartsheet | [Software Engineer Intern, Create, Onboarding & Learning Team](https://go.vansh.nyc/23s) | Bellevue, WA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineering Intern - Knowledge Graph Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329) | Bellevue, WA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineering Intern - Subscriptions Team](https://job-boards.greenhouse.io/smartsheetur/jobs/8457811) | Bellevue, WA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
-| Smartsheet | [Software Engineering Intern - Table Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) | Bellevue, WA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineering Intern - Vsactual](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760) | Bellevue, WA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineering Intern, Agent Engineering](https://go.vansh.nyc/1Wc) | Bellevue, WA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineering Intern, AI Experience Team](https://go.vansh.nyc/1Ym) | Bellevue, WA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
@@ -25,6 +24,7 @@
 | Smartsheet | [Software Engineering Intern, Subscriptions Team](https://go.vansh.nyc/1Uj) | Bellevue, WA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineering Intern, Vsactual](https://go.vansh.nyc/1UF) | Bellevue, WA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Smartsheet | [Software Engineer Intern - Find Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665) | Bellevue, WA | Onsite | 2026-12-07 | Rolling | 🔴 Closed | ❔ |
+| Smartsheet | [Software Engineering Intern - Table Team](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526) | Bellevue, WA | Onsite | 2026-12-07 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1353** tracked · **630** open now
+**1356** tracked · **631** open now
 
 ## Current openings
 
@@ -408,6 +408,7 @@
 | [Pennsylvania State University](generated/companies/pennsylvania-state-university.md) | [Research Assistant Intern - Large Language Models and AI for Data Analysis](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Research-Assistant-Positions---LLMs-and-AI-for-Data-Analysis--Spring-2027-_REQ_0000084012-1) | University Park | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [Pinterest](generated/companies/pinterest.md) | [Software Engineer Intern, AI Enablement](https://go.vansh.nyc/1U7) | San Francisco, CA +1 | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [Plains All American Pipeline](generated/companies/plains-all-american-pipeline.md) | [Operations Management System Intern - Digital & AI Innovation](https://plains.wd1.myworkdayjobs.com/plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) | Houston, TX | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
+| [Planet Labs](generated/companies/planet-labs.md) | [Edge AI Intern](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | SF | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Planet Labs](generated/companies/planet-labs.md) | [Software Engineer Intern - Enterprise AI](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | SF | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | [PPL](generated/companies/ppl.md) | [AI Governance & Automation Intern](https://go.vansh.nyc/1Ow) | Louisville, KY +2 | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [PPL](generated/companies/ppl.md) | [AI Governance & Automation Intern](https://careers.pplweb.com/jobs/15403?icims=1&lang=en-us) | Louisville, KY +2 | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
@@ -417,6 +418,7 @@
 | [Proofpoint](generated/companies/proofpoint.md) | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Proofpoint](generated/companies/proofpoint.md) | [AI Integration Intern](https://go.vansh.nyc/1Xt) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Proofpoint](generated/companies/proofpoint.md) | [AI Platform Engineer Intern, Enterprise AI Enablement](https://go.vansh.nyc/1Vq) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| [Prophet](generated/companies/prophet.md) | [Software Engineer Intern, AI Foundry & Digital Growth](https://go.vansh.nyc/244) | New York, NY | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Propio Language Services](generated/companies/propio-language-services.md) | [AI Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542) | Overland Park, KS | Onsite | 2026-10-20 | Rolling | 🟢 Open | ❔ |
 | [Qualcomm](generated/companies/qualcomm.md) | [AI and DSP Applications Engineer Intern](https://go.vansh.nyc/fy) | Markham | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Qualcomm](generated/companies/qualcomm.md) | [Applied AI Engineer Intern](https://go.vansh.nyc/el) | Markham | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -449,6 +451,7 @@
 | [Rockwell Automation](generated/companies/rockwell-automation.md) | [AI Software Engineer Intern](https://go.vansh.nyc/JA) | Mayfield Heights, OH +1 | Onsite | 2026-09-25 | Rolling | 🟢 Open | ❔ |
 | [Roku](generated/companies/roku.md) | [AI Engineering Intern](https://www.weareroku.com/jobs/8345954?gh_jid=8345954) | Manchester | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
 | [Roku](generated/companies/roku.md) | [AI Engineering Intern](https://www.weareroku.com/jobs/8345947?gh_jid=8345947) | Cambridge | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
+| [Royal Bank of Canada](generated/companies/royal-bank-of-canada.md) | [AI & Data Scientist Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Toronto | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Royal Bank of Canada](generated/companies/royal-bank-of-canada.md) | [AI Engineer Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | Toronto | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Royal Bank of Canada](generated/companies/royal-bank-of-canada.md) | [AI Engineer Intern - HR](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) | Toronto | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Salesforce](generated/companies/salesforce.md) | [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) | NYC | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
@@ -544,9 +547,7 @@
 | [Tesla](generated/companies/tesla.md) | [AI Hardware Design Verification Engineer Intern - AI Hardware - Tesla AI](https://www.tesla.com/careers/search/job/285088) | Palo Alto, CA +1 | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware Physical Design Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/281233) | Palo Alto, CA +2 | Onsite | 2026-08-26 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [AI Hardware RTL Design Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/285089) | Palo Alto, CA +1 | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
-| [Tesla](generated/companies/tesla.md) | [Embedded Systems Software Engineer Intern - AI Platforms](https://www.tesla.com/careers/search/job/282331) | Palo Alto, CA | Onsite | 2026-09-03 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [RL Engineer Intern - RL Engineer - Tesla AI](https://www.tesla.com/careers/search/job/275494) | Palo Alto, CA | Onsite | 2026-07-01 | Rolling | 🟢 Open | ❔ |
-| [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - AI Tooling](https://www.tesla.com/careers/search/job/282291) | Palo Alto, CA | Onsite | 2026-09-03 | Rolling | 🟢 Open | ❔ |
 | [The Allen Institute for AI](generated/companies/the-allen-institute-for-ai.md) | [Research Intern - AI for Science](https://job-boards.greenhouse.io/thealleninstitute/jobs/8293615) | Seattle, WA | Onsite | 2026-10-19 | Rolling | 🟢 Open | ❔ |
 | [The Cary Company](generated/companies/the-cary-company.md) | [AI / Automation Intern](https://go.vansh.nyc/1ig) | Addison, IL | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [The Clearing House](generated/companies/the-clearing-house.md) | [Data & AI Intern](https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--Data---AI_JR100251) | Winston-Salem, NC +1 | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
@@ -1263,6 +1264,7 @@
 | [Tesla](generated/companies/tesla.md) | [Applied AI Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/279603) | Palo Alto, CA | Onsite | 2026-08-11 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [C++ Software Engineer Intern, Systems, AI](https://go.vansh.nyc/r) | Palo Alto, CA | Onsite | 2025-08-08 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Embedded Software Engineer Intern - AI Platforms - Embedded Software Engineer](https://www.tesla.com/careers/search/job/269819) | Palo Alto, CA | Onsite | 2026-05-06 | Rolling | 🔴 Closed | ❔ |
+| [Tesla](generated/companies/tesla.md) | [Embedded Systems Software Engineer Intern - AI Platforms](https://www.tesla.com/careers/search/job/282331) | Palo Alto, CA | Onsite | 2026-09-03 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Embedded Systems Software Engineer Intern - Embedded Systems Software Engineer - AI Platforms](https://www.tesla.com/careers/search/job/270778) | Palo Alto, CA | Onsite | 2026-06-07 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Silicon Validation Engineer Intern - AI Hardware](https://www.tesla.com/careers/search/job/284821) | Palo Alto, CA | Onsite | 2026-09-26 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Silicon Validation Engineer Intern - AI Hardware Silicon Validation Engineer - AI Hardware](https://www.tesla.com/careers/search/job/272912) | Palo Alto, CA | Onsite | 2026-06-07 | Rolling | 🔴 Closed | ❔ |
@@ -1270,6 +1272,7 @@
 | [Tesla](generated/companies/tesla.md) | [Software Compiler Engineer Intern, AI Inference](https://go.vansh.nyc/s) | Palo Alto, CA | Onsite | 2025-08-08 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - AI Data Infrastructure](https://www.tesla.com/careers/search/job/269829) | Palo Alto, CA | Onsite | 2026-06-07 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - AI Inference Co Design](https://www.tesla.com/careers/search/job/279600) | Palo Alto, CA | Onsite | 2026-08-12 | Rolling | 🔴 Closed | ❔ |
+| [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - AI Tooling](https://www.tesla.com/careers/search/job/282291) | Palo Alto, CA | Onsite | 2026-09-03 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - Core AI Compiler & Runtime](https://www.tesla.com/careers/search/job/281951) | Palo Alto, CA | Onsite | 2026-09-01 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - Software Engineer - AI Hardware Infrastructure](https://www.tesla.com/careers/search/job/260382) | Palo Alto, CA | Onsite | 2026-06-07 | Rolling | 🔴 Closed | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Software Engineer Intern - Software Engineer - AI Infrastructure](https://www.tesla.com/careers/search/job/278578) | Palo Alto, CA | Onsite | 2026-07-30 | Rolling | 🔴 Closed | ❔ |
@@ -1370,7 +1373,7 @@
 - Tesla (24)
 - American Express (19)
 - T-Mobile (18)
-- Royal Bank of Canada (16)
+- Royal Bank of Canada (17)
 - Qualcomm (14)
 - General Motors (13)
 - AMD (11)
@@ -1554,8 +1557,10 @@
 - OpusClip (2)
 - Pangram Labs (2)
 - Pennsylvania State University (2)
+- Planet Labs (2)
 - PPL (2)
 - Procter & Gamble (2)
+- Prophet (2)
 - RaceTrac (2)
 - Revantage Corporate Services (2)
 - Saronic (2)
@@ -1722,7 +1727,6 @@
 - Parspec (1)
 - Pinterest (1)
 - Plains All American Pipeline (1)
-- Planet Labs (1)
 - Prologis (1)
 - Propio Language Services (1)
 - Revelyst (1)
@@ -1898,7 +1902,6 @@
 - Postman (1)
 - Pretium (1)
 - Primient (1)
-- Prophet (1)
 - PSP Investments (1)
 - QSL (1)
 - Quadric (1)

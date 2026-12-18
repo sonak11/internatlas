@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**383** tracked · **212** open now
+**384** tracked · **213** open now
 
 ## Current openings
 
@@ -63,6 +63,7 @@
 | [Ericsson](generated/companies/ericsson.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Rb) | USA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
 | [Ericsson](generated/companies/ericsson.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Pp) | Plano, TX | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
 | [Ericsson](generated/companies/ericsson.md) | [Security Analyst Intern](https://go.vansh.nyc/1Q4) | Plano, TX | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❌ |
+| [Extant Aerospace](generated/companies/extant-aerospace.md) | [Cybersecurity Intern](https://go.vansh.nyc/248) | Melbourne, FL | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Fabri](generated/companies/fabri.md) | [DevOps, IT & Cybersecurity Intern](https://go.vansh.nyc/1Gk) | Billerica, MA | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❔ |
 | [FHLBank Chicago](generated/companies/fhlbank-chicago.md) | [Cybersecurity Intern](https://go.vansh.nyc/1cN) | Chicago, IL | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Figma](generated/companies/figma.md) | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | San Francisco | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
@@ -488,6 +489,7 @@
 - EMC Insurance (1)
 - Encore Global (1)
 - EP Wealth Advisors (1)
+- Extant Aerospace (1)
 - Fabri (1)
 - FHLBank Chicago (1)
 - Figma (1)

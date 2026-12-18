@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-ms-phd-machine-learning-engineer-2027",
+  "id": "toshiba-america-electronic-components-firmware-engineer-intern-2027-5ca9b7",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "Toshiba America Electronic Components",
+    "slug": "toshiba-america-electronic-components"
   },
-  "role": "2027 Summer Intern, MS/PhD, Machine Learning Engineer",
-  "category": "machine-learning",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8223735",
+  "role": "Firmware Engineer Intern",
+  "category": "embedded",
+  "apply_url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Francisco",
+      "city": "San Jose",
       "state": "CA",
-      "country": "USA"
-    },
-    {
-      "city": "SF",
       "country": "USA"
     }
   ],
@@ -30,10 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters",
-      "phd"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -48,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-22",
-    "discovered": "2026-09-22",
-    "last_verified": "2026-12-17"
+    "posted": "2026-12-17",
+    "discovered": "2026-12-18",
+    "last_verified": "2026-12-18"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

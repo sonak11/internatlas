@@ -7,7 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Garmin International | [IT DevOps Administrator Intern](https://go.vansh.nyc/1xf) | Olathe, KS | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
-| Garmin International | [Software Engineer Intern](https://go.vansh.nyc/1Pt) | Olathe, KS | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
+| Garmin International | [Software Engineer Intern](https://go.vansh.nyc/1Pt) | Olathe, KS | Onsite | 2026-12-02 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

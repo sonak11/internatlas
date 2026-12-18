@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**380** tracked · **190** open now
+**384** tracked · **194** open now
 
 ## Current openings
 
@@ -83,6 +83,7 @@
 | [KLA Corporation](generated/companies/kla-corporation.md) | [Research Scientist Intern - Plasma Light Source Characterization](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
 | [Mackenzie Investments](generated/companies/mackenzie-investments.md) | [Global Macro Research Analyst Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6756/job?mobile=true&needsRedirect=false) | Ontario | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Mantlebio](generated/companies/mantlebio.md) | [Computational Biology Research Engineer Intern](https://go.vansh.nyc/1qV) | San Francisco, CA | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
+| [McGill University](generated/companies/mcgill-university.md) | [Back-End Research Assistant Intern](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350) | Québec City | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Mercor](generated/companies/mercor.md) | [Research Engineer Intern, Benchmarking](https://go.vansh.nyc/WT) | San Francisco, CA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [Mercor](generated/companies/mercor.md) | [Research Engineer Intern, Environments, Data and Post-Training](https://go.vansh.nyc/WU) | San Francisco, CA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [Meta](generated/companies/meta.md) | [Research Scientist Intern, Advanced Materials for Soft Robotics (PhD)](https://www.metacareers.com/profile/job_details/25514049594874160) | Redmond, WA | Onsite | 2025-12-10 | Rolling | 🟢 Open | ❌ |
@@ -98,6 +99,9 @@
 | [Morph Labs](generated/companies/morph-labs.md) | [Research Intern](https://job-boards.greenhouse.io/morph/jobs/4463089009) | NYC | Onsite | 2026-10-21 | Rolling | 🟢 Open | ❔ |
 | [National Life](generated/companies/national-life.md) | [Market Research Intern](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4403863009) | Montpelier, VT +1 | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
 | [NeoCognition](generated/companies/neocognition.md) | [Research Intern](https://jobs.ashbyhq.com/neocognition/f6b58e72-94eb-4090-a84e-d96197ffeb76/application?embed=true) | Palo Alto, CA | Onsite | 2026-07-21 | Rolling | 🟢 Open | ❔ |
+| [Niantic Spatial](generated/companies/niantic-spatial.md) | [PhD Localization Research Intern](https://jobs.ashbyhq.com/niantic-spatial/cb1e91f1-71a3-40a6-ae1e-72421847e81a/application?embed=true) | London | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| [Niantic Spatial](generated/companies/niantic-spatial.md) | [PhD Reconstruction Research Intern](https://jobs.ashbyhq.com/niantic-spatial/cda87be0-0484-4b78-ac5e-679a429df98d/application?embed=true) | London | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| [Niantic Spatial](generated/companies/niantic-spatial.md) | [PhD Research Intern](https://jobs.ashbyhq.com/niantic-spatial/ac1a9c83-9794-4247-9502-a4b04c394b0f/application?embed=true) | London | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Nightwing](generated/companies/nightwing.md) | [Vulnerability Researcher Intern](https://go.vansh.nyc/1C8) | Palm Bay, FL | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❌ |
 | [Nissan Global](generated/companies/nissan-global.md) | [Research Application Intern](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214271) | Santa Clara, CA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [Nissan Global](generated/companies/nissan-global.md) | [Research Application Intern](https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Research-Application-Intern---Summer-2027---Santa-Clara--CA_R00214272) | Santa Clara, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
@@ -411,6 +415,7 @@
 - Abundant (3)
 - Eaton (3)
 - Field AI (3)
+- Niantic Spatial (3)
 - RTX (3)
 - The Allen Institute for AI (3)
 - Canva (3)
@@ -481,6 +486,7 @@
 - KLA Corporation (1)
 - Mackenzie Investments (1)
 - Mantlebio (1)
+- McGill University (1)
 - Morph Labs (1)
 - National Life (1)
 - NeoCognition (1)

@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Royal Bank of Canada | [AI & Data Scientist Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Toronto | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Royal Bank of Canada | [AI Engineer Intern](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607) | Toronto | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Royal Bank of Canada | [AI Engineer Intern - HR](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---HR--AI-Engineer-Intern--4-Months-_R-0000194607-1) | Toronto | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Royal Bank of Canada | [Business Intelligence Developer/Engineer Intern - Cdo](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CDO--Business-Intelligence-Developer-Engineer-Intern--4-Months-_R-0000194089) | Toronto | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |

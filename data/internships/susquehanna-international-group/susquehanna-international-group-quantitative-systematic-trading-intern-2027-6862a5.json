@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "id": "susquehanna-international-group-sig-quantitative-research-intern-phd-summer-2027-2027",
+  "id": "susquehanna-international-group-quantitative-systematic-trading-intern-2027-6862a5",
   "company": {
-    "name": "Susquehanna International Group (SIG)",
-    "slug": "susquehanna-international-group-sig"
+    "name": "Susquehanna International Group",
+    "slug": "susquehanna-international-group"
   },
-  "role": "Quantitative Research Intern - PhD: Summer 2027",
+  "role": "Quantitative Systematic Trading Intern",
   "category": "quant",
-  "apply_url": "https://careers-sig.icims.com/jobs/10817/job?mobile=true&needsRedirect=false",
+  "apply_url": "https://careers-sig.icims.com/jobs/10823/job?mobile=true&needsRedirect=false",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Ardmore",
+      "city": "Bala Cynwyd",
       "state": "PA",
       "country": "USA"
     }
@@ -26,7 +26,7 @@
   "eligibility": {
     "graduation_years": [],
     "degree_levels": [
-      "phd"
+      "masters"
     ],
     "citizenship_required": false,
     "security_clearance_required": false,
@@ -42,9 +42,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-04-21",
-    "discovered": "2026-07-17",
-    "last_verified": "2026-12-17"
+    "posted": "2026-11-05",
+    "discovered": "2026-12-18",
+    "last_verified": "2026-12-18"
   },
   "status": "open",
   "tags": [
