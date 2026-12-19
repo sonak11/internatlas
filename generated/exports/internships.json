@@ -291348,7 +291348,7 @@
         "discovered": "2026-12-17",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -322355,7 +322355,7 @@
         "discovered": "2026-10-31",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -398990,7 +398990,7 @@
         "discovered": "2026-10-15",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -434093,7 +434093,7 @@
         "discovered": "2026-11-20",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -434455,9 +434455,9 @@
       "dates": {
         "posted": "2026-09-14",
         "discovered": "2026-09-14",
-        "last_verified": "2026-12-04"
+        "last_verified": "2026-12-19"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -451582,7 +451582,7 @@
         "discovered": "2026-12-08",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -489571,7 +489571,7 @@
         "discovered": "2026-12-15",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -564611,7 +564611,7 @@
         "discovered": "2026-10-27",
         "last_verified": "2026-12-19"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"

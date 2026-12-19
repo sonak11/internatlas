@@ -1054,7 +1054,7 @@
 | [HMH](../companies/hmh.md) | 0/3 | ai, software-engineering |
 | [HNTB](../companies/hntb.md) | 4/9 | ai, software-engineering |
 | [HP IQ](../companies/hp-iq.md) | 3/10 | cloud, design, hardware, security, software-engineering |
-| [HP Inc.](../companies/hp-inc.md) | 17/22 | security, software-engineering |
+| [HP Inc.](../companies/hp-inc.md) | 16/22 | security, software-engineering |
 | [HPR](../companies/hpr.md) | 1/2 | hardware, software-engineering |
 | [HPR (Hyannis Port Research)](../companies/hpr-hyannis-port-research.md) | 1/2 | hardware, software-engineering |
 | [HPS Investment Partners](../companies/hps-investment-partners.md) | 0/1 | software-engineering |
@@ -1227,7 +1227,7 @@
 | [Invitation-charter](../companies/invitation-charter.md) | 0/3 | data-science, software-engineering |
 | [Iridium](../companies/iridium.md) | 1/1 | data-engineering |
 | [Iridium Communications](../companies/iridium-communications.md) | 1/3 | product, software-engineering |
-| [Itron](../companies/itron.md) | 1/15 | ai, data-science, embedded, software-engineering |
+| [Itron](../companies/itron.md) | 0/15 | ai, data-science, embedded, software-engineering |
 | [Ivalua](../companies/ivalua.md) | 0/1 | software-engineering |
 | [Ixana](../companies/ixana.md) | 2/2 | embedded |
 | [Ixian Robotics](../companies/ixian-robotics.md) | 0/1 | software-engineering |
@@ -1485,7 +1485,7 @@
 | [Michelin](../companies/michelin.md) | 0/1 | data-engineering |
 | [Microchip Technology](../companies/microchip-technology.md) | 2/15 | design, embedded, hardware, software-engineering |
 | [Micron Technology](../companies/micron-technology.md) | 13/47 | ai, data-science, design, embedded, hardware, machine-learning, research, software-engineering |
-| [Microsoft](../companies/microsoft.md) | 43/63 | ai, cloud, data-science, design, embedded, hardware, machine-learning, product, quant, research, security, software-engineering |
+| [Microsoft](../companies/microsoft.md) | 42/63 | ai, cloud, data-science, design, embedded, hardware, machine-learning, product, quant, research, security, software-engineering |
 | [Midland States Bank](../companies/midland-states-bank.md) | 3/6 | ai, security, software-engineering |
 | [Midmark](../companies/midmark.md) | 0/1 | embedded |
 | [Midrex Technologies](../companies/midrex-technologies.md) | 1/1 | security |
@@ -1636,7 +1636,7 @@
 | [Nutanix](../companies/nutanix.md) | 0/2 | software-engineering |
 | [OATEY](../companies/oatey.md) | 0/1 | product |
 | [OCC](../companies/occ.md) | 1/13 | ai, design, quant, security, software-engineering |
-| [OCLC](../companies/oclc.md) | 10/13 | security, software-engineering |
+| [OCLC](../companies/oclc.md) | 9/13 | security, software-engineering |
 | [OLG](../companies/olg.md) | 0/7 | data-engineering, software-engineering |
 | [OLIX](../companies/olix.md) | 0/1 | software-engineering |
 | [ONE Finance](../companies/one-finance.md) | 0/3 | ai, software-engineering |
@@ -1810,7 +1810,7 @@
 | [Proofpoint](../companies/proofpoint.md) | 9/11 | ai, security, software-engineering |
 | [Prophet](../companies/prophet.md) | 1/2 | ai |
 | [Propio](../companies/propio.md) | 1/3 | product, software-engineering |
-| [Propio Language Services](../companies/propio-language-services.md) | 3/3 | ai, software-engineering |
+| [Propio Language Services](../companies/propio-language-services.md) | 2/3 | ai, software-engineering |
 | [Prospect Equities](../companies/prospect-equities.md) | 2/2 | software-engineering |
 | [Prosper Global](../companies/prosper-global.md) | 2/2 | software-engineering |
 | [Protagonist](../companies/protagonist.md) | 1/1 | software-engineering |
@@ -2031,7 +2031,7 @@
 | [Sargent & Lundy](../companies/sargent-lundy.md) | 0/3 | ai, software-engineering |
 | [Saronic](../companies/saronic.md) | 2/5 | ai, software-engineering |
 | [Savannah River National Laboratory](../companies/savannah-river-national-laboratory.md) | 1/1 | software-engineering |
-| [Saviynt](../companies/saviynt.md) | 1/1 | research |
+| [Saviynt](../companies/saviynt.md) | 0/1 | research |
 | [Scale AI](../companies/scale-ai.md) | 3/8 | ai, machine-learning, software-engineering |
 | [Schneider Electric](../companies/schneider-electric.md) | 8/12 | ai, embedded, product, security, software-engineering |
 | [Schnucks](../companies/schnucks.md) | 1/1 | ai |

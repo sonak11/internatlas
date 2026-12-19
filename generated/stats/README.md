@@ -453,6 +453,7 @@ _Generated 2026-12-19_
 - Highmark Health — Software Engineer Graduate Intern
 - Hitachi — AI Intern Supply Chain
 - Hootsuite — Product Management Co-op Intern - Product Management
+- HP Inc. — Software and Engineering Intern - Imaging and Print
 - HP IQ — Electrical Engineer Intern - Hardware
 - Hudson River Trading — Internship Program Manager
 - Human Computer Lab — Controls Engineer Intern
@@ -523,6 +524,7 @@ _Generated 2026-12-19_
 - ISO New England — Operations Process Automation Developer Intern
 - Itron — Data Analytics and Automation Intern - Finance
 - Itron — Data Analytics and Automation Intern - Finance
+- Itron — Systems Engineer Intern
 - Jabil — IT Programmer Analyst Intern Co-op
 - JMP Statistical Discovery — JMP Core User Interface Team R&D Intern - Master's/PhD
 - Jobs at UHS — Information Security Analyst Intern
@@ -628,6 +630,7 @@ _Generated 2026-12-19_
 - Metropolitan Transportation Authority — Ridership Analysis and Modeling Emerging Talent Intern
 - Microchip Technology — Electronics Technician Intern - Electronics
 - Microsoft — Full-Stack Product Engineer Intern - Web + Services
+- Microsoft — Researcher Intern - Coreai
 - Microsoft — Software Engineer: AI/ML & LLM Intern
 - Microsoft — Software Engineer Intern - Cloud & Distributed Backend
 - Milliman — AI Product Engineer Intern
@@ -693,6 +696,7 @@ _Generated 2026-12-19_
 - nLIGHT — Software Engineer Intern
 - Nokia — Embedded C/C++ Software Developer Co-op Intern
 - North Atlantic Industries — Electrical Design Engineer Intern
+- North Atlantic Industries — Electrical Engineer Power Intern
 - North Atlantic Industries — Test Engineer Intern
 - Northrop Grumman — AI and Data Analyst Intern
 - Northrop Grumman — Computer Systems Analyst Intern
@@ -715,6 +719,7 @@ _Generated 2026-12-19_
 - NVIDIA — Software Engineer Intern - Simulation Technology
 - NVIDIA — VLSI Timing Methodology Intern
 - OCLC — Security Engineer Intern
+- OCLC — Software Engineer Intern
 - OCLC — Software Engineer Intern
 - OCLC — Software Engineer Intern
 - OLG — Data & Analytics Student Intern
@@ -781,6 +786,7 @@ _Generated 2026-12-19_
 - Proofpoint — AI Engineer Intern
 - Proofpoint — AI GTM Engineer Intern - Marketing Intelligence
 - Propio — Data Analytics Intern
+- Propio Language Services — Data Analytics Intern
 - PTC — Performance Engineer Intern
 - QSL — Software Development and Artificial Intelligence Intern
 - QTS — Software Engineering & DevOps Intern
@@ -878,6 +884,7 @@ _Generated 2026-12-19_
 - Saronic — Forward Deployed Engineer Intern - Summer 2027
 - SAS — Cybersecurity Compliance and AI Automation Intern
 - SAS — Quantum Research & Development Intern
+- Saviynt — Research Scientist Intern
 - Scale AI — Software Engineer Intern - Summer 2027
 - Schneider Electric — Offer Management Intern
 - Schonfeld — Data Science Intern
