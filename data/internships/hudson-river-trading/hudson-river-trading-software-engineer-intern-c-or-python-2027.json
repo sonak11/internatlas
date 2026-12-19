@@ -5,9 +5,9 @@
     "name": "Hudson River Trading",
     "slug": "hudson-river-trading"
   },
-  "role": "Software Engineer Intern - C++ or Python",
+  "role": "Software Engineer Intern, C++ or Python",
   "category": "software-engineering",
-  "apply_url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052083",
+  "apply_url": "https://go.vansh.nyc/25Z",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -23,7 +23,8 @@
       "country": "USA"
     },
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -56,6 +57,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

@@ -15,8 +15,8 @@ _Generated 2026-12-19_
 | ByteDance | 130 |
 | Royal Bank of Canada | 127 |
 | NVIDIA | 122 |
+| Qualcomm | 104 |
 | Marvell | 103 |
-| Qualcomm | 102 |
 | Waymo | 94 |
 | American Express | 79 |
 | AMD | 78 |
@@ -33,8 +33,8 @@ _Generated 2026-12-19_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8010 | `██████████████` |
-| ai | 1374 | `██` |
+| software-engineering | 8019 | `██████████████` |
+| ai | 1376 | `██` |
 | machine-learning | 623 | `█` |
 | data-science | 559 | `█` |
 | hardware | 433 | `█` |
@@ -720,6 +720,7 @@ _Generated 2026-12-19_
 - NVIDIA — Software Engineer Intern - Simulation Technology
 - NVIDIA — VLSI Timing Methodology Intern
 - OCLC — Security Engineer Intern
+- OCLC — Software Engineer Intern
 - OCLC — Software Engineer Intern
 - OCLC — Software Engineer Intern
 - OCLC — Software Engineer Intern

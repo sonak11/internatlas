@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1374** tracked · **638** open now
+**1376** tracked · **640** open now
 
 ## Current openings
 
@@ -12,6 +12,7 @@
 | [ABB](generated/companies/abb.md) | [AI Engineering Intern - Business Systems](https://abb.wd3.myworkdayjobs.com/external_career_page/job/USA-NC-Cary/AI-Engineering--Business-Systems-Intern--Summer-2027_JR00048714) | Cary, NC | Onsite | 2026-10-06 | Rolling | 🟢 Open | ❔ |
 | [AbbVie](generated/companies/abbvie.md) | [Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) | North Chicago, IL | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [AbbVie](generated/companies/abbvie.md) | [Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://go.vansh.nyc/1Vc) | North Chicago, IL | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| [Acuity](generated/companies/acuity.md) | [Data and AI Intern](https://go.vansh.nyc/266) | Atlanta, GA | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |
 | [Acuity](generated/companies/acuity.md) | [Finance AI Engineering Intern](https://go.vansh.nyc/DX) | Atlanta, GA | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
 | [Acuity](generated/companies/acuity.md) | [Finance AI Engineering Intern](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Engineering-Intern-Onsite-GA-30309/1434878900/?ats=successfactors) | Atlanta, GA | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
 | [Acuity](generated/companies/acuity.md) | [Finance AI Product Management Intern](https://careers.acuityinc.com/job/Atlanta-Finance-AI-Product-Management-Intern-Onsite-GA-30309/1434874300/?ats=successfactors) | Atlanta, GA | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
@@ -428,6 +429,7 @@
 | [Proofpoint](generated/companies/proofpoint.md) | [AI Integration Intern](https://go.vansh.nyc/1Xt) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Proofpoint](generated/companies/proofpoint.md) | [AI Platform Engineer Intern, Enterprise AI Enablement](https://go.vansh.nyc/1Vq) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Prophet](generated/companies/prophet.md) | [Software Engineer Intern, AI Foundry & Digital Growth](https://go.vansh.nyc/244) | New York, NY | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| [Propio](generated/companies/propio.md) | [AI Engineering Intern](https://go.vansh.nyc/268) | Overland Park, KS | Onsite | 2026-10-20 | Rolling | 🟢 Open | ❔ |
 | [Propio Language Services](generated/companies/propio-language-services.md) | [AI Engineering Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4587542) | Overland Park, KS | Onsite | 2026-10-20 | Rolling | 🟢 Open | ❔ |
 | [Qualcomm](generated/companies/qualcomm.md) | [AI and DSP Applications Engineer Intern](https://go.vansh.nyc/fy) | Markham | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Qualcomm](generated/companies/qualcomm.md) | [Applied AI Engineer Intern](https://go.vansh.nyc/el) | Markham | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -1449,6 +1451,7 @@
 - PricewaterhouseCoopers (PwC) (5)
 - Veeam Software (5)
 - Visa (5)
+- Acuity (4)
 - Adobe (4)
 - Assurant (4)
 - Constellation Brands (4)
@@ -1474,7 +1477,6 @@
 - Philips (4)
 - Toshiba Commerce Solutions (4)
 - Wex (4)
-- Acuity (3)
 - Amazon (3)
 - AMETEK (3)
 - Apache Industrial (3)
@@ -1754,6 +1756,7 @@
 - Pinterest (1)
 - Plains All American Pipeline (1)
 - Prologis (1)
+- Propio (1)
 - Propio Language Services (1)
 - Revelyst (1)
 - SambaNova (1)

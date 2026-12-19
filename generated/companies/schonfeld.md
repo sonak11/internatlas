@@ -7,6 +7,7 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Schonfeld | [Business Analytics Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) | NYC | Onsite | 2026-09-04 | Rolling | 🟢 Open | ❔ |
+| Schonfeld | [Business Analytics Intern](https://go.vansh.nyc/261) | New York, NY | Onsite | 2026-09-04 | Rolling | 🟢 Open | ❔ |
 | Schonfeld | [Cybersecurity Operations Intern](https://go.vansh.nyc/1Aj) | New York, NY | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | Schonfeld | [Quantitative Research Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich, CT | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Schonfeld | [Quantitative Research Intern](https://go.vansh.nyc/23X) | Greenwich, CT | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
