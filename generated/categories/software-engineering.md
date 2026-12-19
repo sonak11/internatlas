@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 💻 Software Engineering Internships
 
-**8008** tracked · **3206** open now
+**8010** tracked · **3208** open now
 
 ## Current openings
 
@@ -788,6 +788,7 @@
 | [Copart](generated/companies/copart.md) | [Technology Product Analyst Intern](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR110789) | Dallas, TX | Onsite | 2026-08-25 | Rolling | 🟢 Open | ❔ |
 | [Copart](generated/companies/copart.md) | [Vulnerability Management Engineering Intern](https://go.vansh.nyc/SC) | Dallas, TX | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | [Copeland](generated/companies/copeland.md) | [Information Technology Intern](https://go.vansh.nyc/1Ri) | Sidney, OH +1 | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
+| [Corbion](generated/companies/corbion.md) | [Data Lab Intern](https://go.vansh.nyc/25Y) | Lenexa, KS | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Corcept Therapeutics](generated/companies/corcept-therapeutics.md) | [Biostatistics Intern](https://go.vansh.nyc/22v) | Redwood City, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Corgan](generated/companies/corgan.md) | [Software Development Intern](https://go.vansh.nyc/12K) | Dallas, TX | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [Corgan](generated/companies/corgan.md) | [Software Development Intern](https://campus-us-corgan.icims.com/jobs/4109/job?mobile=true&needsRedirect=false) | Dallas, TX | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
@@ -2726,6 +2727,7 @@
 | [Teledyne](generated/companies/teledyne.md) | [Software Engineer Intern - NHRC](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/NHRC-Software-Engineering-Internship--Summer-2027-_REQ36193) | Huntsville, AL | Onsite | 2026-08-13 | Rolling | 🟢 Open | ❔ |
 | [Teledyne](generated/companies/teledyne.md) | [Systems Engineering Intern - Summer 2027](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1) | Huntsville, AL | Onsite | 2026-09-16 | Rolling | 🟢 Open | ❔ |
 | [Teledyne Technologies Incorporated](generated/companies/teledyne-technologies-incorporated.md) | [Software Engineer Intern](https://go.vansh.nyc/6O) | Huntsville, AL | Onsite | 2026-08-21 | Rolling | 🟢 Open | ❌ |
+| [Teleflex](generated/companies/teleflex.md) | [Software Engineering Intern](https://go.vansh.nyc/25V) | Morrisville, NC | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [TELUS Digital](generated/companies/telus-digital.md) | [Software Engineering Intern Co-op](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true) | Vancouver | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Tenstorrent](generated/companies/tenstorrent.md) | [RISC-5 CPU Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256699007) | Boston, MA +3 | Onsite | 2026-10-07 | Rolling | 🟢 Open | ❔ |
 | [Tenstorrent](generated/companies/tenstorrent.md) | [Systems Intern, Multiple Teams](https://go.vansh.nyc/1np) | Toronto +1 | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
@@ -9287,6 +9289,7 @@
 - Contoro Robotics (1)
 - Convoke (1)
 - Copeland (1)
+- Corbion (1)
 - Corcept Therapeutics (1)
 - Cowboy Space (1)
 - Creatify Lab (1)
@@ -9516,6 +9519,7 @@
 - Tecsys (1)
 - Teknor Apex Company (1)
 - Teledyne Technologies Incorporated (1)
+- Teleflex (1)
 - Tepa Companies (1)
 - The Design Rules Company (1)
 - the South Dakota State Government (1)

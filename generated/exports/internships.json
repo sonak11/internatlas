@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-19",
-  "count": 13879,
+  "count": 13884,
   "internships": [
     {
       "schema_version": "1.0",
@@ -55097,6 +55097,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "applied-visions-software-design-solutions-embedded-systems-engineering-intern-2027",
+      "company": {
+        "name": "Applied Visions & Software Design Solutions",
+        "slug": "applied-visions-software-design-solutions"
+      },
+      "role": "Embedded Systems Engineering Intern",
+      "category": "embedded",
+      "apply_url": "https://go.vansh.nyc/25U",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Pittsburgh",
+          "state": "PA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": true,
+        "security_clearance_required": false,
+        "visa_sponsorship": "no"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-19",
+        "last_verified": "2026-12-19"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "apptronik-software-engineer-intern-ml-systems-2026",
       "company": {
         "name": "Apptronik",
@@ -69757,6 +69809,58 @@
       "dates": {
         "posted": "2026-12-14",
         "discovered": "2026-12-15",
+        "last_verified": "2026-12-19"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "atlas-oil-ai-projects-intern-2027",
+      "company": {
+        "name": "Atlas Oil",
+        "slug": "atlas-oil"
+      },
+      "role": "AI Projects Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/25X",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Houston",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-19",
         "last_verified": "2026-12-19"
       },
       "status": "open",
@@ -165276,6 +165380,58 @@
       "dates": {
         "posted": "2026-11-03",
         "discovered": "2026-12-04",
+        "last_verified": "2026-12-19"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "corbion-data-lab-intern-2027",
+      "company": {
+        "name": "Corbion",
+        "slug": "corbion"
+      },
+      "role": "Data Lab Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/25Y",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Lenexa",
+          "state": "KS",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-19",
         "last_verified": "2026-12-19"
       },
       "status": "open",
@@ -480438,6 +480594,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "pkfod-cybersecurity-intern-2027",
+      "company": {
+        "name": "PKFOD",
+        "slug": "pkfod"
+      },
+      "role": "Cybersecurity Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/25W",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "no"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-19",
+        "last_verified": "2026-12-19"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "plains-cybersecurity-and-risk-intern-2027",
       "company": {
         "name": "Plains",
@@ -625263,6 +625471,58 @@
       "dates": {
         "posted": "2026-08-21",
         "discovered": "2026-08-21",
+        "last_verified": "2026-12-19"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "teleflex-software-engineering-intern-2027",
+      "company": {
+        "name": "Teleflex",
+        "slug": "teleflex"
+      },
+      "role": "Software Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/25V",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Morrisville",
+          "state": "NC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-19",
         "last_verified": "2026-12-19"
       },
       "status": "open",

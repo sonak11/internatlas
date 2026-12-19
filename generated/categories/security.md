@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**388** tracked · **217** open now
+**389** tracked · **218** open now
 
 ## Current openings
 
@@ -173,6 +173,7 @@
 | [PayPal](generated/companies/paypal.md) | [Cybersecurity Intern](https://go.vansh.nyc/1iu) | San Jose, CA +3 | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❌ |
 | [PCL Construction](generated/companies/pcl-construction.md) | [Cybersecurity Intern](https://go.vansh.nyc/1In) | Edmonton | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [PennState University](generated/companies/pennstate-university.md) | [Cyber Security Engineer Intern](https://go.vansh.nyc/ON) | University Park, PA | Onsite | 2026-08-27 | Rolling | 🟢 Open | ❌ |
+| [PKFOD](generated/companies/pkfod.md) | [Cybersecurity Intern](https://go.vansh.nyc/25W) | New York, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❌ |
 | [Plains](generated/companies/plains.md) | [Cybersecurity and Risk Intern](https://go.vansh.nyc/22K) | Houston, TX | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [ProArch](generated/companies/proarch.md) | [Cybersecurity Intern, Security Consulting](https://go.vansh.nyc/1TK) | Rochester, NY | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [ProArch](generated/companies/proarch.md) | [Cybersecurity Intern, Security Consulting](https://go.vansh.nyc/1TF) | Atlanta, GA | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
@@ -546,6 +547,7 @@
 - PayPal (1)
 - PCL Construction (1)
 - PennState University (1)
+- PKFOD (1)
 - Plains (1)
 - Proofpoint (1)
 - Proterra (1)

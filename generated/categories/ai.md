@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1373** tracked · **637** open now
+**1374** tracked · **638** open now
 
 ## Current openings
 
@@ -60,6 +60,7 @@
 | [Astreya](generated/companies/astreya.md) | [AI Infrastructure DC Design Intern](https://go.vansh.nyc/91) | Remote | Remote | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Astreya](generated/companies/astreya.md) | [AI Infrastructure DC Design Intern](https://go.vansh.nyc/90) | Remote | Remote | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Atlas Copco Group](generated/companies/atlas-copco-group.md) | [Applications Engineer Intern, AI](https://go.vansh.nyc/1XY) | Houston, TX | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
+| [Atlas Oil](generated/companies/atlas-oil.md) | [AI Projects Intern](https://go.vansh.nyc/25X) | Houston, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Atlassian](generated/companies/atlassian.md) | [AI Research Intern](https://campus-americas.icims.com/jobs/26269/ai-research-intern-%28phd%29%2c-2027-summer-u.s./job) | SF | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | [Autonomique](generated/companies/autonomique.md) | [Robotics/Physical AI Manipulation Intern](https://go.vansh.nyc/1VD) | Menlo Park, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Axiom Consultants](generated/companies/axiom-consultants.md) | [AI Developer Intern](https://go.vansh.nyc/1mp) | Rockville, MD | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
@@ -1659,6 +1660,7 @@
 - Aptiv (1)
 - Argmax (1)
 - Atlas Copco Group (1)
+- Atlas Oil (1)
 - Atlassian (1)
 - Autonomique (1)
 - Axiom Consultants (1)

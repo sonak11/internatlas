@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**418** tracked · **186** open now
+**419** tracked · **187** open now
 
 ## Current openings
 
@@ -29,6 +29,7 @@
 | [Anduril](generated/companies/anduril.md) | [Firmware Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5265158007) | Costa Mesa, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Antunes](generated/companies/antunes.md) | [Firmware Engineering Intern](https://go.vansh.nyc/23K) | Carol Stream, IL | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Apex](generated/companies/apex.md) | [Software Engineer Intern - Embedded Systems](https://jobs.ashbyhq.com/apex-technology-inc/4203604c-2330-4c89-8432-37af718a6bda/application?embed=true) | LA | Onsite | 2026-09-03 | Rolling | 🟢 Open | ❔ |
+| [Applied Visions & Software Design Solutions](generated/companies/applied-visions-software-design-solutions.md) | [Embedded Systems Engineering Intern](https://go.vansh.nyc/25U) | Pittsburgh, PA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❌ |
 | [Aptiv](generated/companies/aptiv.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/Ge) | Walnut Creek, CA | Onsite | 2026-10-09 | Rolling | 🟢 Open | ❔ |
 | [ASML](generated/companies/asml.md) | [Firmware Engineer Intern](https://go.vansh.nyc/1NN) | San Jose, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Astera Labs](generated/companies/astera-labs.md) | [Firmware Engineer Intern Co-op](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739956005) | San Jose, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
@@ -525,6 +526,7 @@
 - Altera (1)
 - Antunes (1)
 - Apex (1)
+- Applied Visions & Software Design Solutions (1)
 - Aptiv (1)
 - ASML (1)
 - Badger Meter (1)

@@ -184,6 +184,7 @@
 | [Applied Intuition](../companies/applied-intuition.md) | 0/2 | research |
 | [Applied Materials](../companies/applied-materials.md) | 9/22 | data-science, machine-learning, quant, software-engineering |
 | [Applied Research Associates](../companies/applied-research-associates.md) | 2/2 | software-engineering |
+| [Applied Visions & Software Design Solutions](../companies/applied-visions-software-design-solutions.md) | 1/1 | embedded |
 | [Apptronik](../companies/apptronik.md) | 0/1 | machine-learning |
 | [Aptima](../companies/aptima.md) | 3/3 | ai, software-engineering |
 | [Aptima Inc. (All Jobs)](../companies/aptima-inc-all-jobs.md) | 2/2 | ai, software-engineering |
@@ -243,6 +244,7 @@
 | [AtkinsRéalis](../companies/atkinsr-alis.md) | 1/3 | data-science, software-engineering |
 | [Atlantic Health System](../companies/atlantic-health-system.md) | 0/2 | software-engineering |
 | [Atlas Copco Group](../companies/atlas-copco-group.md) | 3/3 | ai, software-engineering |
+| [Atlas Oil](../companies/atlas-oil.md) | 1/1 | ai |
 | [Atlassian](../companies/atlassian.md) | 8/13 | ai, data-engineering, data-science, machine-learning, product, research, security, software-engineering |
 | [Atomic Semi](../companies/atomic-semi.md) | 1/6 | cloud, design, embedded, software-engineering |
 | [Atoms](../companies/atoms.md) | 8/16 | ai, machine-learning, software-engineering |
@@ -603,6 +605,7 @@
 | [Cooper Standard](../companies/cooper-standard.md) | 2/2 | ai |
 | [Copart](../companies/copart.md) | 11/18 | ai, data-engineering, software-engineering |
 | [Copeland](../companies/copeland.md) | 1/1 | software-engineering |
+| [Corbion](../companies/corbion.md) | 1/1 | software-engineering |
 | [Corcept Therapeutics](../companies/corcept-therapeutics.md) | 3/3 | data-science, software-engineering |
 | [Core & Main](../companies/core-main.md) | 0/1 | machine-learning |
 | [Corewell Health](../companies/corewell-health.md) | 0/4 | ai, software-engineering |
@@ -1687,6 +1690,7 @@
 | [PETRONAS Canada](../companies/petronas-canada.md) | 0/3 | cloud, software-engineering |
 | [PGIM](../companies/pgim.md) | 0/2 | software-engineering |
 | [PIMCO](../companies/pimco.md) | 5/11 | quant, software-engineering |
+| [PKFOD](../companies/pkfod.md) | 1/1 | security |
 | [PNC Financial Services](../companies/pnc-financial-services.md) | 2/2 | software-engineering |
 | [PODS](../companies/pods.md) | 2/2 | data-science, software-engineering |
 | [POET](../companies/poet.md) | 0/5 | data-engineering, software-engineering |
@@ -2263,6 +2267,7 @@
 | [Teknor Apex Company](../companies/teknor-apex-company.md) | 1/1 | software-engineering |
 | [Teledyne](../companies/teledyne.md) | 4/5 | software-engineering |
 | [Teledyne Technologies Incorporated](../companies/teledyne-technologies-incorporated.md) | 1/1 | software-engineering |
+| [Teleflex](../companies/teleflex.md) | 1/1 | software-engineering |
 | [Tencent](../companies/tencent.md) | 6/16 | ai, data-science, machine-learning, research, software-engineering |
 | [Tenet Healthcare](../companies/tenet-healthcare.md) | 1/1 | data-engineering |
 | [Tenet3](../companies/tenet3.md) | 0/2 | software-engineering |

@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-19
 
-## 🆕 New this week (715)
+## 🆕 New this week (720)
 
 - **3M** — [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) · product · —
 - **7-Eleven** — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · software-engineering · —
@@ -70,6 +70,7 @@
 - **Apex Clean Energy** — [Performance Engineering Summer Associate Intern](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964129) · software-engineering · —
 - **Apex Technology, Inc.** — [Software Engineering Intern, FPGA](https://go.vansh.nyc/25o) · hardware · —
 - **Applied Materials** — [AI/Machine Learning Engineering Intern](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961) · machine-learning · —
+- **Applied Visions & Software Design Solutions** — [Embedded Systems Engineering Intern](https://go.vansh.nyc/25U) · embedded · —
 - **Arthrex** — [3D Application Developer Intern](https://go.vansh.nyc/22D) · software-engineering · —
 - **Arthrex** — [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) · software-engineering · —
 - **Arup** — [Geospatial Digital Consulting Intern](https://go.vansh.nyc/24z) · software-engineering · —
@@ -77,6 +78,7 @@
 - **Ascend Learning** — [Software Engineer Intern](https://go.vansh.nyc/1ZS) · software-engineering · —
 - **Ascend Learning** — [Software Engineer Intern](https://ascendlearning.jobs.hr.cloud.sap/job/Leawood-Intern-Software-Engineering-KS-66211/1433027500/?ats=successfactors) · software-engineering · —
 - **Atlas Copco Group** — [Data Analytics Intern](https://go.vansh.nyc/20t) · software-engineering · —
+- **Atlas Oil** — [AI Projects Intern](https://go.vansh.nyc/25X) · ai · —
 - **Avis Budget Group** — [Ecommerce Intern](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1) · software-engineering · —
 - **B. Braun Group** — [Software Engineering Intern, Active Devices Pump](https://go.vansh.nyc/22E) · software-engineering · —
 - **Bank of Montreal** — [Global Markets Analyst Intern - Quantitative](https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168) · quant · —
@@ -173,6 +175,7 @@
 - **Continental Properties** — [Data Governance Intern](https://recruiting2.ultipro.com/CON1051CONPC/JobBoard/4c5261a3-56a0-4867-9d86-1673f2d804c2/OpportunityDetail?opportunityId=57549b93-6ad0-4a7f-bd84-047cb1613699) · software-engineering · —
 - **Copart** — [AI Engineer Intern](https://go.vansh.nyc/237) · ai · —
 - **Copart** — [Software Engineer Intern, ERP](https://go.vansh.nyc/24L) · software-engineering · —
+- **Corbion** — [Data Lab Intern](https://go.vansh.nyc/25Y) · software-engineering · —
 - **Corcept Therapeutics** — [Biostatistics Intern](https://go.vansh.nyc/22v) · software-engineering · —
 - **Corcept Therapeutics** — [Data Science & Engineering Intern - Market Planning & Operations](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) · data-science · —
 - **Corcept Therapeutics** — [Data Science & Engineering Intern, Market Planning & Operations](https://go.vansh.nyc/21A) · data-science · —
@@ -453,6 +456,7 @@
 - **Oil-Dri Corporation of America** — [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878) · software-engineering · —
 - **Oil-Dri Corporation of America** — [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) · software-engineering · —
 - **Oregon State University** — [EECS Graduate Student Web Developer Intern](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215) · software-engineering · —
+- **PKFOD** — [Cybersecurity Intern](https://go.vansh.nyc/25W) · security · —
 - **PODS** — [Marketing Analytics/Business Intelligence Intern](https://recruiting.ultipro.com/POD1000PODSE/JobBoard/9d07ea8d-f781-41bb-9e04-740ffea710c1/OpportunityDetail?opportunityId=47170823-3853-4c9d-85f1-cd0ec2ff5f5a) · software-engineering · —
 - **PTC** — [Onshape Security Engineering Intern](https://go.vansh.nyc/23t) · security · —
 - **Paccar** — [Data Analyst Intern](https://go.vansh.nyc/24K) · software-engineering · —
@@ -634,6 +638,7 @@
 - **Tanium** — [AI Data Scientist Intern](https://job-boards.greenhouse.io/tanium/jobs/8176472) · ai · —
 - **Tarrant Regional Water District** — [Cyber Security Student Assistant Intern](https://go.vansh.nyc/1Z0) · security · —
 - **Teknor Apex Company** — [Customer Service Intern](https://recruiting.ultipro.com/TEK1000TAC/JobBoard/e469dd97-cdcf-4a0b-affc-cdf255040c75/OpportunityDetail?opportunityId=51631550-1015-420c-a009-8941f4f7761b) · software-engineering · —
+- **Teleflex** — [Software Engineering Intern](https://go.vansh.nyc/25V) · software-engineering · —
 - **Tepa Companies** — [Environmental Data Analyst Intern](https://go.vansh.nyc/255) · software-engineering · —
 - **TerraPower** — [AI Developer Intern](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) · ai · —
 - **TerraPower** — [AI Developer Intern](https://go.vansh.nyc/22Y) · ai · —

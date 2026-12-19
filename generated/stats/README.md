@@ -33,15 +33,15 @@ _Generated 2026-12-19_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8008 | `██████████████` |
-| ai | 1373 | `██` |
+| software-engineering | 8010 | `██████████████` |
+| ai | 1374 | `██` |
 | machine-learning | 623 | `█` |
 | data-science | 559 | `█` |
 | hardware | 433 | `█` |
 | quant | 430 | `█` |
-| embedded | 418 | `█` |
+| embedded | 419 | `█` |
 | research | 390 | `█` |
-| security | 388 | `█` |
+| security | 389 | `█` |
 | product | 386 | `█` |
 | design | 338 | `█` |
 | data-engineering | 296 | `█` |
