@@ -5,10 +5,10 @@
     "name": "Tesla",
     "slug": "tesla"
   },
-  "role": "Data Engineer Intern - Fleet Data - Self-Driving",
+  "role": "Data Engineer Intern - Fleet Data, Self-Driving",
   "category": "data-engineering",
-  "apply_url": "https://www.tesla.com/careers/search/job/281612",
-  "season": "spring",
+  "apply_url": "https://www.tesla.com/careers/search/job/293527",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
@@ -40,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-10",
+    "posted": "2026-12-19",
     "discovered": "2026-09-10",
-    "last_verified": "2026-10-28"
+    "last_verified": "2026-12-19"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

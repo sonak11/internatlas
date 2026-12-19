@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-19
 
-## 🆕 New this week (711)
+## 🆕 New this week (715)
 
 - **3M** — [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) · product · —
 - **7-Eleven** — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · software-engineering · —
@@ -236,6 +236,7 @@
 - **Evolv Technologies** — [Front-End Software Engineering Intern](https://go.vansh.nyc/25n) · software-engineering · —
 - **Evolve Technology** — [Front-End Software Engineer Intern](https://apply.workable.com/evolv-technology/j/164E81E772/apply) · software-engineering · —
 - **Ewing Marion Kauffman Foundation** — [Data & AI Analyst Intern](https://go.vansh.nyc/20P) · ai · —
+- **Exowatt** — [Physical Systems & AI Intern - Austin](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply) · ai · —
 - **Extant Aerospace** — [Cybersecurity Intern](https://go.vansh.nyc/248) · security · —
 - **Extant Aerospace** — [Test Engineer Intern](https://extantaero.bamboohr.com/careers/206/) · software-engineering · —
 - **Figure** — [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736969006) · embedded · —
@@ -329,6 +330,8 @@
 - **Invenergy** — [Applied AI Intern, Enterprise Analytics & AI](https://go.vansh.nyc/1ZE) · ai · —
 - **Invenergy** — [Data Engineer Intern - Operations Engineering](https://invenergyllc.wd1.myworkdayjobs.com/en-US/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1) · data-engineering · —
 - **Invenergy** — [Data Engineer Intern, Operations Engineering](https://go.vansh.nyc/1Zy) · data-engineering · —
+- **Invesco** — [Early Career Engineering Intern](https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1) · software-engineering · —
+- **Invesco** — [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZearlycareers/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341) · software-engineering · —
 - **Investment Company Institute** — [Statistical Research Intern](https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6) · research · —
 - **Investure** — [Software Engineer Intern](https://investure.bamboohr.com/careers/87/) · software-engineering · —
 - **Investure** — [Software Engineer Intern](https://go.vansh.nyc/24V) · software-engineering · —
@@ -640,6 +643,7 @@
 - **Tesla** — [Computer Vision Engineer Intern - Cell Qualification](https://www.tesla.com/careers/search/job/293236) · software-engineering · —
 - **Tesla** — [Content Integration Engineer Intern - Vehicle Firmware](https://www.tesla.com/careers/search/job/292993) · embedded · —
 - **Tesla** — [Data Analyst Intern](https://www.tesla.com/careers/search/job/291817) · software-engineering · —
+- **Tesla** — [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527) · data-engineering · —
 - **Tesla** — [Embedded Software Engineer Intern - High Voltage Systems](https://www.tesla.com/careers/search/job/283996) · embedded · —
 - **Tesla** — [Embedded Software Engineer Intern - Silicon Development](https://www.tesla.com/careers/search/job/289496) · embedded · —
 - **Tesla** — [Machine Learning Software Engineer Intern - Information Security](https://www.tesla.com/careers/search/job/293242) · machine-learning · —

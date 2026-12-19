@@ -33,8 +33,8 @@ _Generated 2026-12-19_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8005 | `██████████████` |
-| ai | 1372 | `██` |
+| software-engineering | 8008 | `██████████████` |
+| ai | 1373 | `██` |
 | machine-learning | 623 | `█` |
 | data-science | 559 | `█` |
 | hardware | 433 | `█` |
@@ -50,9 +50,11 @@ _Generated 2026-12-19_
 ## Newest listings
 
 - 2026-12-19 — **Disney**: [Site Reliability Engineering Intern](https://go.vansh.nyc/25T)
+- 2026-12-19 — **Exowatt**: [Physical Systems & AI Intern - Austin](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply)
 - 2026-12-19 — **Redwood Research**: [Empirical Research Intern](https://go.vansh.nyc/25Q)
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003)
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern, Research Informatics](https://go.vansh.nyc/25R)
+- 2026-12-19 — **Tesla**: [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527)
 - 2026-12-18 — **7-Eleven**: [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1)
 - 2026-12-18 — **AECOM**: [Project Support Intern](https://jobs.smartrecruiters.com/AECOM2/744000167898229)
 - 2026-12-18 — **Aggreko**: [Software Engineer Intern](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790)
@@ -67,8 +69,6 @@ _Generated 2026-12-19_
 - 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program)
 - 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program)
 - 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program)
-- 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program)
-- 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program)
 
 ## Recently closed
 
@@ -453,6 +453,7 @@ _Generated 2026-12-19_
 - Highmark Health — Software Engineer Graduate Intern
 - Hitachi — AI Intern Supply Chain
 - Hootsuite — Product Management Co-op Intern - Product Management
+- HP Inc. — Software and Engineering Intern - Imaging and Print
 - HP Inc. — Software and Engineering Intern - Imaging and Print
 - HP IQ — Electrical Engineer Intern - Hardware
 - Hudson River Trading — Internship Program Manager
@@ -1106,11 +1107,11 @@ _Generated 2026-12-19_
 - Tower Research Capital — Quantitative Research Intern - Central Execution Research
 - Tower Research Capital — Venture Capital Intern
 - Trainline — Engineer Intern
+- Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - TRC Companies — Software Engineer Intern
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
 - Uline — Marketing Intern
