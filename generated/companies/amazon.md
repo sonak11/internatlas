@@ -37,6 +37,30 @@
 | Amazon | [Hardware Development Engineer Intern](https://go.vansh.nyc/1PY) | North Reading, MA +2 | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027) | North Reading, MA +2 | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Hardware Development Engineer Intern Co-op - Robotics](https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027) | North Reading, MA +1 | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25C) | Tempe, AZ | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) | San Luis Obispo, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25v) | San Diego, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25E) | San Luis Obispo, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program) | San Diego, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program) | Tempe, AZ | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program) | NYC | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program) | Arlington County +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program) | Santa Cruz, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program) | Portland, OR | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program) | Sunnyvale, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program) | Vancouver | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program) | Seattle, WA +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) | Detroit, MI | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25G) | Santa Cruz, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25x) | Detroit, MI | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25F) | New York, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25A) | Sunnyvale, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25D) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25z) | Arlington, VA +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25w) | Vancouver | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25y) | Portland, OR | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25B) | Seattle, WA +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Machine Learning Systems Software Development Engineer Intern - Annapurna Labs](https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027) | Toronto | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Machine Learning Systems Software Development Engineer Intern, Annapurna Labs](https://go.vansh.nyc/MP) | Toronto | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | Amazon | [NLP Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) | Boston, MA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
@@ -71,6 +95,7 @@
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621265/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622153/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T3) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/25H) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa) | Redmond, WA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622146/software-engineering-intern) | SF | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621262/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
@@ -103,8 +128,6 @@
 | Amazon | [Database Engineer Intern](https://amazon.jobs/en/jobs/10590290/database-engineer-intern-summer-2027) | Seattle, WA +1 | Onsite | 2026-10-27 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10584121/hardware-development-engineer-intern-winter-2027) | Bellevue, WA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Hardware Development Engineer Intern](https://go.vansh.nyc/gD) | Bellevue, WA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
-| Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/gC) | Detroit, MI | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
-| Amazon | [Junior Software Development Engineer Intern - Jr. Developer Program](https://amazon.jobs/en/jobs/10586548/jr-software-development-engineer-detroit-mi-jr-developer-program) | Detroit, MI | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Quantum Applied Science Intern - Center for Quantum Computing](https://amazon.jobs/en/jobs/10419240/2026-fall-quantum-applied-science-internship-center-for-quantum-computing) | Pasadena, CA +1 | Onsite | 2026-06-03 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Quantum Applied Science Intern - Quantum Technologies team](https://amazon.jobs/en/jobs/10556930/2027-quantum-applied-science-internship-quantum-technologies-team) | Boston, MA +3 | Onsite | 2026-09-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Robotics - Software Development Engineer Intern/Co-op](https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1) | Sunnyvale, CA +7 | Onsite | 2026-05-09 | Rolling | 🔴 Closed | ❔ |

@@ -22,6 +22,7 @@
 | Lockheed Martin | [Software Engineer Intern, Cyber](https://go.vansh.nyc/25k) | Hanover, MD | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❌ |
 | Lockheed Martin | [Software Engineer Intern, OOP](https://go.vansh.nyc/1Yb) | Huntsville, AL | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❌ |
 | Lockheed Martin | [Software Engineer Intern, Simulation](https://go.vansh.nyc/1XB) | Orlando, FL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❌ |
+| Lockheed Martin | [Technical College Student Intern](https://go.vansh.nyc/25t) | Jupiter, FL | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

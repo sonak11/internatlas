@@ -7,14 +7,14 @@
   },
   "role": "Junior Software Development Engineer Intern - Jr. Developer Program",
   "category": "software-engineering",
-  "apply_url": "https://amazon.jobs/en/jobs/10586548/jr-software-development-engineer-detroit-mi-jr-developer-program",
-  "season": "winter",
+  "apply_url": "https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Detroit",
-      "state": "MI",
+      "city": "Austin",
+      "state": "TX",
       "country": "USA"
     }
   ],
@@ -42,11 +42,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-23",
+    "posted": "2026-12-18",
     "discovered": "2026-10-25",
-    "last_verified": "2026-11-12"
+    "last_verified": "2026-12-19"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

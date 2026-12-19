@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**386** tracked · **215** open now
+**388** tracked · **217** open now
 
 ## Current openings
 
@@ -16,6 +16,7 @@
 | [Aerospace Corporation](generated/companies/aerospace-corporation.md) | [Cyber Security Intern](https://go.vansh.nyc/MY) | USA | Onsite | 2026-08-31 | Rolling | 🟢 Open | ❌ |
 | [Allison Transmission](generated/companies/allison-transmission.md) | [IT Security Analyst Intern](https://go.vansh.nyc/Hl) | Indianapolis, IN | Onsite | 2026-10-09 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Security Engineer Intern](https://go.vansh.nyc/1yo) | Seattle, WA | Onsite | 2026-09-22 | Rolling | 🟢 Open | ❔ |
+| [Ambiq](generated/companies/ambiq.md) | [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Ambiq](generated/companies/ambiq.md) | [MCU Software Security Intern](https://go.vansh.nyc/25b) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❌ |
 | [Amentum](generated/companies/amentum.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Nw) | Houston, TX | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [American Equity Investment Life Insurance Company](generated/companies/american-equity-investment-life-insurance-company.md) | [IT Intern - Information Security](https://go.vansh.nyc/1tq) | Des Moines, IA | Onsite | 2026-09-17 | Rolling | 🟢 Open | ❔ |
@@ -38,6 +39,7 @@
 | [BMO](generated/companies/bmo.md) | [Junior Cybersecurity Intern](https://go.vansh.nyc/1NZ) | Toronto | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Booz Allen](generated/companies/booz-allen.md) | [Enterprise Cybersecurity Data and Business Intelligence Analyst Intern](https://go.vansh.nyc/fl) | McLean, VA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Bracco](generated/companies/bracco.md) | [Product Security Engineering Intern](https://go.vansh.nyc/VO) | Eden Prairie, MN | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
+| [Braze](generated/companies/braze.md) | [Application Security Intern](https://go.vansh.nyc/25p) | New York, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [ByteDance](generated/companies/bytedance.md) | [Network Security Software Engineer Intern, Security Engineering](https://go.vansh.nyc/14v) | San Jose, CA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 | [C.H. Robinson](generated/companies/c-h-robinson.md) | [Cyber Security Intern](https://go.vansh.nyc/gV) | Eden Prairie, MN | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [CACI](generated/companies/caci.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Cd) | USA +1 | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
@@ -417,6 +419,7 @@
 - Visa (3)
 - ServiceNow (3)
 - Aerospace Corporation (2)
+- Ambiq (2)
 - American Equity Investment Life Insurance Company (2)
 - Blue Cross and Blue Shield of Kansas (2)
 - CACI (2)
@@ -460,7 +463,6 @@
 - ADT (1)
 - Allison Transmission (1)
 - Amazon (1)
-- Ambiq (1)
 - Amentum (1)
 - American Family Insurance Group (1)
 - Americo: We’re in this for life! (1)
@@ -478,6 +480,7 @@
 - BMO (1)
 - Booz Allen (1)
 - Bracco (1)
+- Braze (1)
 - C.H. Robinson (1)
 - Calamos Investments (1)
 - Capital Blue Cross (1)

@@ -7,14 +7,14 @@
   },
   "role": "Junior Software Development Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/gC",
-  "season": "winter",
+  "apply_url": "https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Detroit",
-      "state": "MI",
+      "city": "Tempe",
+      "state": "AZ",
       "country": "USA"
     }
   ],
@@ -42,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-23",
+    "posted": "2026-12-18",
     "discovered": "2026-10-23",
-    "last_verified": "2026-11-12"
+    "last_verified": "2026-12-19"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

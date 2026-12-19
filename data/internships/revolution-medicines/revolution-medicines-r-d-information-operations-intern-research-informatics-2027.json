@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "revolution-medicines-r-d-information-operations-intern-research-informatics-2027",
+  "company": {
+    "name": "Revolution Medicines",
+    "slug": "revolution-medicines"
+  },
+  "role": "R&D Information Operations Intern, Research Informatics",
+  "category": "research",
+  "apply_url": "https://go.vansh.nyc/25R",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Redwood City",
+      "state": "CA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-19",
+    "discovered": "2026-12-19",
+    "last_verified": "2026-12-19"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:vanshb03"
+  ]
+}

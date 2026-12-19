@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "infleqtion-software-engineer-intern-2027-e09120",
+  "id": "apex-clean-energy-performance-engineering-associate-intern-2027",
   "company": {
-    "name": "Infleqtion",
-    "slug": "infleqtion"
+    "name": "Apex Clean Energy",
+    "slug": "apex-clean-energy"
   },
-  "role": "Software Engineer Intern",
+  "role": "Performance Engineering Associate Intern",
   "category": "software-engineering",
-  "apply_url": "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply",
+  "apply_url": "https://go.vansh.nyc/25s",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Boulder",
-      "state": "CO",
+      "city": "Charlottesville",
+      "state": "VA",
       "country": "USA"
     }
   ],
@@ -41,12 +41,12 @@
   },
   "dates": {
     "posted": "2026-12-18",
-    "discovered": "2026-12-18",
-    "last_verified": "2026-12-18"
+    "discovered": "2026-12-19",
+    "last_verified": "2026-12-19"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

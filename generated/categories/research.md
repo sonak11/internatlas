@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**387** tracked · **196** open now
+**390** tracked · **199** open now
 
 ## Current openings
 
@@ -132,7 +132,10 @@
 | [PhysicsX](generated/companies/physicsx.md) | [Research Scientist Intern](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5082903101) | London | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Point72](generated/companies/point72.md) | [Fundamental Researcher Intern, Canvas](https://go.vansh.nyc/9l) | New York, NY | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Quadrillion](generated/companies/quadrillion.md) | [Research Intern](https://jobs.ashbyhq.com/quadrillion-labs/579cef88-1dbf-45b5-a938-7ddc23505765/application?embed=true) | NYC | Onsite | 2026-07-21 | Rolling | 🟢 Open | ❔ |
+| [Redwood Research](generated/companies/redwood-research.md) | [Empirical Research Intern](https://go.vansh.nyc/25Q) | Berkeley, CA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Resources for the Future](generated/companies/resources-for-the-future.md) | [Summer Research Intern - Building a Climate-Related Financial Risk Dashboard](https://secure7.saashr.com/ta/6213629.careers?ShowJob=654819014&lang=en-US) | Washington, DC | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| [Revolution Medicines](generated/companies/revolution-medicines.md) | [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003) | Redwood City, CA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
+| [Revolution Medicines](generated/companies/revolution-medicines.md) | [R&D Information Operations Intern, Research Informatics](https://go.vansh.nyc/25R) | Redwood City, CA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Rhoda AI](generated/companies/rhoda-ai.md) | [Research Intern](https://go.vansh.nyc/1vV) | Mountain View, CA | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [RTX](generated/companies/rtx.md) | [Cyber Research Intern](https://go.vansh.nyc/1cR) | Cedar Rapids, IA | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❌ |
 | [RTX](generated/companies/rtx.md) | [Networking Research Engineer Intern](https://go.vansh.nyc/1Xh) | Cambridge, MA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
@@ -440,6 +443,7 @@
 - OneEthos (2)
 - Peraton (2)
 - PhysicsX (2)
+- Revolution Medicines (2)
 - RTX (2)
 - Salesforce (2)
 - Samsung Research America (2)
@@ -499,6 +503,7 @@
 - PennState University (1)
 - Point72 (1)
 - Quadrillion (1)
+- Redwood Research (1)
 - Resources for the Future (1)
 - Rhoda AI (1)
 - Samsung Semiconductor (1)
