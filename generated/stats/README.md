@@ -608,6 +608,7 @@ _Generated 2026-12-20_
 - Method — Product Management Intern
 - Method — Product Management Resident Intern
 - Metropolitan Transportation Authority — EAM Value Realization Emerging Talent Intern
+- Metropolitan Transportation Authority — Open Data Engineer Intern
 - Metropolitan Transportation Authority — Ridership Analysis and Modeling Emerging Talent Intern
 - Microchip Technology — Electronics Technician Intern - Electronics
 - Microsoft — Full-Stack Product Engineer Intern - Web + Services
@@ -1071,7 +1072,6 @@ _Generated 2026-12-20_
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
 - Uline — Marketing Intern
