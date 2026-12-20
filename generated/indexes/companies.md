@@ -554,6 +554,7 @@
 | [CoServ](../companies/coserv.md) | 3/3 | software-engineering |
 | [CoStar Group](../companies/costar-group.md) | 1/16 | data-science, embedded, security, software-engineering |
 | [CoVar](../companies/covar.md) | 0/2 | machine-learning |
+| [Code Metal](../companies/code-metal.md) | 1/1 | research |
 | [CodeRabbit](../companies/coderabbit.md) | 0/1 | software-engineering |
 | [Cogna](../companies/cogna.md) | 0/1 | software-engineering |
 | [Cognex](../companies/cognex.md) | 0/2 | software-engineering |
@@ -828,7 +829,7 @@
 | [Ericsson](../companies/ericsson.md) | 9/9 | ai, security, software-engineering |
 | [Eridu AI](../companies/eridu-ai.md) | 0/1 | software-engineering |
 | [Erie Insurance Group](../companies/erie-insurance-group.md) | 0/1 | software-engineering |
-| [Ernst & Young](../companies/ernst-young.md) | 14/14 | ai, data-engineering, product, quant, software-engineering |
+| [Ernst & Young](../companies/ernst-young.md) | 15/15 | ai, data-engineering, product, quant, software-engineering |
 | [Esri](../companies/esri.md) | 7/7 | software-engineering |
 | [Etched](../companies/etched.md) | 7/22 | cloud, design, embedded, research, software-engineering |
 | [Ether.fi](../companies/ether-fi.md) | 0/1 | software-engineering |
@@ -2387,7 +2388,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 8/11 | software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |
 | [UCAR - The University Corporation for Atmospheric Research](../companies/ucar-the-university-corporation-for-atmospheric-research.md) | 1/1 | research |

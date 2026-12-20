@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**390** tracked · **197** open now
+**391** tracked · **198** open now
 
 ## Current openings
 
@@ -42,6 +42,7 @@
 | [Center for AI Safety (CAIS)](generated/companies/center-for-ai-safety-cais.md) | [Research Engineer Intern](https://go.vansh.nyc/1mP) | San Francisco, CA | Onsite | 2026-10-05 | Rolling | 🟢 Open | ❔ |
 | [Center for Strategic and International Studies](generated/companies/center-for-strategic-and-international-studies.md) | [Research Intern - Economics Program](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4314577009) | Washington, DC | Onsite | 2026-07-14 | Rolling | 🟢 Open | ❔ |
 | [Chicago White Sox](generated/companies/chicago-white-sox.md) | [Research & Development Intern](https://go.vansh.nyc/1Sx) | Chicago, IL | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
+| [Code Metal](generated/companies/code-metal.md) | [Research Intern, Formal Methods](https://go.vansh.nyc/26d) | Boston, MA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Databricks](generated/companies/databricks.md) | [PhD GenAI Research Scientist Intern](https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002) | San Francisco | Onsite | 2023-11-07 | Rolling | 🟢 Open | ❔ |
 | [Datadog](generated/companies/datadog.md) | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916) | New York | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Datadog](generated/companies/datadog.md) | [Research Science Intern (PhD)](https://careers.datadoghq.com/detail/8203657/?gh_jid=8203657) | New York | Onsite | 2026-09-15 | Rolling | 🟢 Open | ❔ |
@@ -476,6 +477,7 @@
 - Center for AI Safety (CAIS) (1)
 - Center for Strategic and International Studies (1)
 - Chicago White Sox (1)
+- Code Metal (1)
 - Databricks (1)
 - Deutsche Bank (1)
 - Dexmate (1)
