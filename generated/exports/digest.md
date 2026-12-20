@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-20
 
-## 🆕 New this week (700)
+## 🆕 New this week (706)
 
 - **3M** — [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) · product · —
 - **7-Eleven** — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · software-engineering · —
@@ -147,6 +147,10 @@
 - **Cencora** — [IT Software Development Intern](https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039) · software-engineering · —
 - **Centene** — [Data Analytics Intern - Specialty Pharmacy, Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Data-Analytics-Intern--Specialty-Pharmacy--Undergraduate-_1667852) · software-engineering · —
 - **Centene** — [Health Equity Data Analyst Intern - Undergraduate](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1672592) · software-engineering · —
+- **Chicago Transit Authority** — [Project and Data Analytics Intern](https://go.vansh.nyc/26o) · software-engineering · —
+- **Chicago Transit Authority** — [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m) · software-engineering · —
+- **Chicago Transit Authority** — [Safety Data Analyst Intern](https://go.vansh.nyc/26n) · software-engineering · —
+- **Chicago Transit Authority** — [Transit Data Analyst Intern](https://go.vansh.nyc/26l) · software-engineering · —
 - **Chiesi Farmaceutici** — [AI Analyst Intern](https://go.vansh.nyc/23J) · ai · —
 - **Cisco** — [Software Engineer Full Stack / Backend 1 Intern](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) · software-engineering · —
 - **Cisco** — [Software Engineer Full Stack / Backend 1 Intern](https://careers.cisco.com/global/en/job/2025924) · software-engineering · —
@@ -552,6 +556,7 @@
 - **SIDEARM Sports** — [Partner Intelligence Intern](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) · software-engineering · —
 - **SPS Commerce** — [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) · software-engineering · —
 - **STARKEY DE MÉXICO S.A. DE C.V.** — [Software Engineer Intern](https://go.vansh.nyc/20u) · software-engineering · —
+- **Saint-Gobain** — [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p) · software-engineering · —
 - **Salesforce** — [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) · ai · —
 - **Salesforce** — [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300) · ai · —
 - **Salesforce** — [AI Builder Intern](https://go.vansh.nyc/209) · ai · —
@@ -594,6 +599,7 @@
 - **Smartsheet** — [Software Engineer Intern, Create, Onboarding & Learning Team](https://go.vansh.nyc/23s) · software-engineering · —
 - **Snap** — [Machine Learning Engineer Intern](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI) · machine-learning · —
 - **Snap** — [Software Engineer Intern - Summer 2027](https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI) · software-engineering · —
+- **Spectrum Brands** — [AI & Automation Development Intern](https://go.vansh.nyc/26k) · ai · —
 - **Staples** — [Marketing Technology Software Engineer Intern](https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/77119) · software-engineering · —
 - **Staples** — [MarTech Software Engineer Intern](https://go.vansh.nyc/20s) · software-engineering · —
 - **State Street** — [Product Intern - Data Intelligence](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496) · software-engineering · —
