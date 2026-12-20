@@ -1,20 +1,18 @@
 {
   "schema_version": "1.0",
-  "id": "infleqtion-qgg-intern-2027-5473d2",
+  "id": "unanet-ai-data-strategy-intern-2027",
   "company": {
-    "name": "Infleqtion",
-    "slug": "infleqtion"
+    "name": "Unanet",
+    "slug": "unanet"
   },
-  "role": "QGG Intern",
-  "category": "software-engineering",
-  "apply_url": "https://apply.workable.com/infleqtion/j/7AB448C2A1/apply",
+  "role": "AI Data Strategy Intern",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/26h",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Louisville",
-      "state": "KY",
       "country": "USA"
     }
   ],
@@ -41,12 +39,13 @@
   },
   "dates": {
     "posted": "2026-12-18",
-    "discovered": "2026-12-18",
+    "discovered": "2026-12-20",
     "last_verified": "2026-12-20"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

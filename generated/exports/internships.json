@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-20",
-  "count": 13897,
+  "count": 13895,
   "internships": [
     {
       "schema_version": "1.0",
@@ -1029,9 +1029,9 @@
       "dates": {
         "posted": "2026-07-07",
         "discovered": "2026-07-17",
-        "last_verified": "2026-10-23"
+        "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -61047,6 +61047,10 @@
           "city": "Vancouver",
           "state": "BC",
           "country": "USA"
+        },
+        {
+          "city": "Vancouver",
+          "country": "BC"
         }
       ],
       "compensation": {
@@ -147047,7 +147051,7 @@
         "discovered": "2026-12-19",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -147099,7 +147103,7 @@
         "discovered": "2026-12-19",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -237221,9 +237225,9 @@
       "dates": {
         "posted": "2026-10-28",
         "discovered": "2026-10-30",
-        "last_verified": "2026-12-16"
+        "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -300134,7 +300138,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -306969,7 +306973,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "infleqtion-embedded-systems-intern-distributed-online-decoders-2027-a50dfe",
+      "id": "infleqtion-embedded-systems-intern-distributed-online-decoders-2027",
       "company": {
         "name": "Infleqtion",
         "slug": "infleqtion"
@@ -307023,71 +307027,6 @@
       },
       "dates": {
         "posted": "2026-12-18",
-        "discovered": "2026-12-18",
-        "last_verified": "2026-12-20"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "infleqtion-embedded-systems-intern-distributed-online-decoders-2027",
-      "company": {
-        "name": "Infleqtion",
-        "slug": "infleqtion"
-      },
-      "role": "Embedded Systems Intern - Distributed Online Decoders",
-      "category": "embedded",
-      "apply_url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Madison",
-          "state": "WI",
-          "country": "USA"
-        },
-        {
-          "city": "Chicago",
-          "state": "IL",
-          "country": "USA"
-        },
-        {
-          "city": "Louisville",
-          "state": "CO",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters",
-          "phd"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-15",
         "discovered": "2026-12-15",
         "last_verified": "2026-12-20"
       },
@@ -307099,7 +307038,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "infleqtion-embedded-systems-intern-hardware-acceleration-for-qec-2027-9229be",
+      "id": "infleqtion-embedded-systems-intern-hardware-acceleration-for-qec-2027",
       "company": {
         "name": "Infleqtion",
         "slug": "infleqtion"
@@ -307153,137 +307092,7 @@
       },
       "dates": {
         "posted": "2026-12-18",
-        "discovered": "2026-12-18",
-        "last_verified": "2026-12-20"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "infleqtion-embedded-systems-intern-hardware-acceleration-for-qec-2027",
-      "company": {
-        "name": "Infleqtion",
-        "slug": "infleqtion"
-      },
-      "role": "Embedded Systems Intern - Hardware Acceleration for QEC",
-      "category": "embedded",
-      "apply_url": "https://apply.workable.com/coldquanta/j/588EF5FDD7/apply",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Madison",
-          "state": "WI",
-          "country": "USA"
-        },
-        {
-          "city": "Chicago",
-          "state": "IL",
-          "country": "USA"
-        },
-        {
-          "city": "Louisville",
-          "state": "CO",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters",
-          "phd"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-15",
         "discovered": "2026-12-15",
-        "last_verified": "2026-12-20"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "infleqtion-embedded-systems-intern-time-sensitive-networks-2027-1c45eb",
-      "company": {
-        "name": "Infleqtion",
-        "slug": "infleqtion"
-      },
-      "role": "Embedded Systems Intern - Time-Sensitive Networks",
-      "category": "embedded",
-      "apply_url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Madison",
-          "state": "WI",
-          "country": "USA"
-        },
-        {
-          "city": "Chicago",
-          "state": "IL",
-          "country": "USA"
-        },
-        {
-          "city": "Louisville",
-          "state": "CO",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters",
-          "phd"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-18",
-        "discovered": "2026-12-18",
         "last_verified": "2026-12-20"
       },
       "status": "open",
@@ -307363,7 +307172,7 @@
       },
       "role": "Embedded Systems Intern - Time-Sensitive Networks",
       "category": "embedded",
-      "apply_url": "https://apply.workable.com/coldquanta/j/08C5925B21/apply",
+      "apply_url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -307409,7 +307218,7 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-12-15",
+        "posted": "2026-12-18",
         "discovered": "2026-12-15",
         "last_verified": "2026-12-20"
       },
@@ -307421,7 +307230,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "infleqtion-qgg-intern-2027-5473d2",
+      "id": "infleqtion-qgg-intern-2027",
       "company": {
         "name": "Infleqtion",
         "slug": "infleqtion"
@@ -307462,58 +307271,6 @@
       },
       "dates": {
         "posted": "2026-12-18",
-        "discovered": "2026-12-18",
-        "last_verified": "2026-12-20"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "infleqtion-qgg-intern-2027",
-      "company": {
-        "name": "Infleqtion",
-        "slug": "infleqtion"
-      },
-      "role": "QGG Intern",
-      "category": "software-engineering",
-      "apply_url": "https://apply.workable.com/coldquanta/j/7AB448C2A1/apply",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Louisville",
-          "state": "KY",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-15",
         "discovered": "2026-12-15",
         "last_verified": "2026-12-20"
       },
@@ -307569,7 +307326,7 @@
         "discovered": "2026-12-15",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -307985,7 +307742,7 @@
         "discovered": "2026-12-15",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -393791,7 +393548,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -560789,9 +560546,9 @@
       "dates": {
         "posted": "2026-11-25",
         "discovered": "2026-11-26",
-        "last_verified": "2026-12-17"
+        "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -560849,9 +560606,9 @@
       "dates": {
         "posted": "2026-11-25",
         "discovered": "2026-11-26",
-        "last_verified": "2026-12-17"
+        "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -629391,9 +629148,9 @@
       "dates": {
         "posted": "2026-12-16",
         "discovered": "2026-12-17",
-        "last_verified": "2026-12-18"
+        "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -693550,7 +693307,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -696550,6 +696307,108 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "unanet-ai-builder-intern-2027",
+      "company": {
+        "name": "Unanet",
+        "slug": "unanet"
+      },
+      "role": "AI Builder Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/26g",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-20",
+        "last_verified": "2026-12-20"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03",
+        "remote-available"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "unanet-ai-data-strategy-intern-2027",
+      "company": {
+        "name": "Unanet",
+        "slug": "unanet"
+      },
+      "role": "AI Data Strategy Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/26h",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-20",
+        "last_verified": "2026-12-20"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03",
+        "remote-available"
       ]
     },
     {

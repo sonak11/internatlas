@@ -33,13 +33,13 @@ _Generated 2026-12-20_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8020 | `██████████████` |
-| ai | 1376 | `██` |
+| software-engineering | 8019 | `██████████████` |
+| ai | 1378 | `██` |
 | machine-learning | 623 | `█` |
 | data-science | 559 | `█` |
 | hardware | 433 | `█` |
 | quant | 430 | `█` |
-| embedded | 419 | `█` |
+| embedded | 416 | `█` |
 | research | 391 | `█` |
 | security | 389 | `█` |
 | product | 386 | `█` |
@@ -246,6 +246,8 @@ _Generated 2026-12-20_
 - Cigna Group — Business Analytics Intern
 - Cintas — IT Intern, Security, Governance, Risk, & Compliance
 - Circleback — Software Engineer Intern
+- Cisco — Software Engineer Full Stack / Backend 1 Intern
+- Cisco — Software Engineer Full Stack / Backend 1 Intern
 - Cisco — Software Engineer Intern, Embedded Systems I
 - Citi — Summer Analyst Intern - Application Development
 - Citi — Technology Analyst Intern - Application Development
@@ -371,7 +373,6 @@ _Generated 2026-12-20_
 - Fussball Club Cincinnati LLC (“FC Cincinnati”) — Data Analyst Intern
 - Fussball Club Cincinnati LLC (“FC Cincinnati”) — Data Analyst Intern
 - G2 — AI Engineering Intern
-- Garda Capital Partners — Software Engineer Intern - C#
 - Garmin — Cyber Security Engineer Intern
 - Garmin — Embedded Software Engineer Intern, Audio Products
 - Garmin — IT DevOps Administrator Intern
@@ -453,6 +454,7 @@ _Generated 2026-12-20_
 - iA — Software Data Engineer Intern
 - iA — Software Development Engineer Intern
 - ICD — Cyber Security Intern
+- Idaho National Laboratory — Computational Science and AI/SI Intern
 - Idaho National Laboratory — Digital Engineering Intern
 - Idaho National Laboratory — Digital Twin Development Intern
 - Idaho National Laboratory — NSUF Agentic Workflow Development Intern
@@ -468,12 +470,14 @@ _Generated 2026-12-20_
 - Impulse Space — Information Security Intern
 - InfiniteQuant — Quantitative Developer Intern
 - Infleqtion — Embedded Systems Intern, Time-Sensitive Networks
+- Infleqtion — Quantum Physicist Intern
 - Infleqtion — Quantum Software Intern
 - Infleqtion — Quantum Software Intern - Quantum Software
 - Infleqtion — Software Engineer Intern
 - Infleqtion — Software Engineer Intern
 - Infleqtion — Software Engineer Intern
 - Infleqtion — Software Engineer Intern
+- Infleqtion — Test Automation Engineer Intern
 - Innovative Defense Technologies — AI Software Engineer Intern
 - Innovative Defense Technologies — IT Security Engineer Intern
 - Innovative Defense Technologies — Tactical Software Engineer Intern
@@ -608,7 +612,6 @@ _Generated 2026-12-20_
 - Method — Product Management Intern
 - Method — Product Management Resident Intern
 - Metropolitan Transportation Authority — EAM Value Realization Emerging Talent Intern
-- Metropolitan Transportation Authority — Open Data Engineer Intern
 - Metropolitan Transportation Authority — Ridership Analysis and Modeling Emerging Talent Intern
 - Microchip Technology — Electronics Technician Intern - Electronics
 - Microsoft — Full-Stack Product Engineer Intern - Web + Services
@@ -833,8 +836,6 @@ _Generated 2026-12-20_
 - SAIC — SOC AI Cybersecurity Intern
 - Sallie Mae — Analytics Intern
 - Sallie Mae — Software Engineer Intern
-- SambaNova Systems — DFT Engineer Intern
-- SambaNova Systems — Physical Design Engineer Intern
 - Samsara — Account Development Representative Intern - Atlanta
 - Samsara — Account Development Representative Intern - Atlanta
 - Samsara — Account Development Representative Intern - Atlanta
@@ -966,7 +967,6 @@ _Generated 2026-12-20_
 - TE Connectivity — Software Engineer Intern
 - TELUS Digital — Product Analyst Intern
 - TELUS Digital — Software Engineer Intern - US - Summer 2027
-- TerraPower — AI Developer Intern
 - TerraPower — AI Developer Intern, HR Technology and Workforce Intelligence
 - TerraPower — AI Developer Intern - HR Technology & Workforce Intelligence
 - Tesla — AI Hardware Signal & Power Integrity Engineer Intern - AI Hardware
@@ -1072,6 +1072,7 @@ _Generated 2026-12-20_
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
 - Uline — Marketing Intern

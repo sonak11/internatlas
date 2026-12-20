@@ -17,6 +17,10 @@
       "city": "Vancouver",
       "state": "BC",
       "country": "USA"
+    },
+    {
+      "city": "Vancouver",
+      "country": "BC"
     }
   ],
   "compensation": {

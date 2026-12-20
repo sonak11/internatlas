@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-20
 
-## 🆕 New this week (702)
+## 🆕 New this week (700)
 
 - **3M** — [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) · product · —
 - **7-Eleven** — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · software-engineering · —
@@ -300,14 +300,10 @@
 - **Idaho National Laboratory** — [Automated Spectrum Test System Development (ASPECT 2.0) Intern](https://go.vansh.nyc/25j) · software-engineering · —
 - **Illinois Housing Development Authority** — [Software Engineer Intern](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) · software-engineering · —
 - **Infleqtion** — [Embedded Systems Intern - Distributed Online Decoders](https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply) · embedded · —
-- **Infleqtion** — [Embedded Systems Intern - Distributed Online Decoders](https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply) · embedded · —
 - **Infleqtion** — [Embedded Systems Intern - Hardware Acceleration for QEC](https://apply.workable.com/infleqtion/j/588EF5FDD7/apply) · embedded · —
-- **Infleqtion** — [Embedded Systems Intern - Hardware Acceleration for QEC](https://apply.workable.com/coldquanta/j/588EF5FDD7/apply) · embedded · —
-- **Infleqtion** — [Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/infleqtion/j/08C5925B21/apply) · embedded · —
 - **Infleqtion** — [Embedded Systems Intern, Time-Sensitive Networks](https://go.vansh.nyc/214) · embedded · —
-- **Infleqtion** — [Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/coldquanta/j/08C5925B21/apply) · embedded · —
+- **Infleqtion** — [Embedded Systems Intern - Time-Sensitive Networks](https://apply.workable.com/infleqtion/j/08C5925B21/apply) · embedded · —
 - **Infleqtion** — [QGG Intern](https://apply.workable.com/infleqtion/j/7AB448C2A1/apply) · software-engineering · —
-- **Infleqtion** — [QGG Intern](https://apply.workable.com/coldquanta/j/7AB448C2A1/apply) · software-engineering · —
 - **Infleqtion** — [Quantum Physicist Intern](https://apply.workable.com/coldquanta/j/084601DB2C/apply) · quant · —
 - **Infleqtion** — [Software Engineer Intern](https://apply.workable.com/infleqtion/j/762CA7A812/apply) · software-engineering · —
 - **Infleqtion** — [Software Engineer Intern](https://apply.workable.com/coldquanta/j/C9C9A6A200/apply) · software-engineering · —
@@ -673,6 +669,8 @@
 - **Trimble** — [Software Product Manager Intern](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) · product · —
 - **Twenty-Six Defense** — [Electrical Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753) · software-engineering · —
 - **UTA** — [Data Reporting and Analytics Intern](https://go.vansh.nyc/22S) · software-engineering · —
+- **Unanet** — [AI Builder Intern](https://go.vansh.nyc/26g) · ai · —
+- **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h) · ai · —
 - **United Imaging** — [AI Engineer Intern](https://go.vansh.nyc/1Zg) · ai · —
 - **University of Arkansas** — [Cloud Data Integration and Infrastructure Analytics Intern](https://go.vansh.nyc/21X) · cloud · —
 - **University of Phoenix** — [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) · data-engineering · —
