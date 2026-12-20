@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-20",
-  "count": 13902,
+  "count": 13904,
   "internships": [
     {
       "schema_version": "1.0",
@@ -1412,7 +1412,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "7-eleven-data-engineer-intern-2027-61ec8c",
+      "id": "7-eleven-data-engineer-intern-2027",
       "company": {
         "name": "7-Eleven",
         "slug": "7-eleven"
@@ -1456,64 +1456,12 @@
       "dates": {
         "posted": "2026-11-09",
         "discovered": "2026-11-10",
-        "last_verified": "2026-11-11"
+        "last_verified": "2026-12-20"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "7-eleven-data-engineer-intern-2027",
-      "company": {
-        "name": "7-Eleven",
-        "slug": "7-eleven"
-      },
-      "role": "Data Engineer Intern",
-      "category": "data-engineering",
-      "apply_url": "https://go.vansh.nyc/1pp",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Irving",
-          "state": "TX",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-11-09",
-        "discovered": "2026-11-10",
-        "last_verified": "2026-11-11"
-      },
-      "status": "closed",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
       ]
     },
     {
@@ -141561,6 +141509,58 @@
       "role": "Transit Data Analyst Intern",
       "category": "software-engineering",
       "apply_url": "https://go.vansh.nyc/26l",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-19",
+        "discovered": "2026-12-20",
+        "last_verified": "2026-12-20"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "chicago-transit-authority-transportation-planning-analytics-intern-2027",
+      "company": {
+        "name": "Chicago Transit Authority",
+        "slug": "chicago-transit-authority"
+      },
+      "role": "Transportation Planning Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/26r",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -306689,6 +306689,56 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "indiana-department-of-correction-governor-s-intern-office-of-data-and-analytics-2027",
+      "company": {
+        "name": "Indiana Department of Correction",
+        "slug": "indiana-department-of-correction"
+      },
+      "role": "Governor's Intern, Office of Data and Analytics",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/26s",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-19",
+        "discovered": "2026-12-20",
+        "last_verified": "2026-12-20"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -482256,7 +482306,7 @@
         "discovered": "2026-12-08",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -600419,6 +600469,56 @@
     },
     {
       "schema_version": "1.0",
+      "id": "spx-technologies-it-intern-2027",
+      "company": {
+        "name": "SPX Technologies",
+        "slug": "spx-technologies"
+      },
+      "role": "IT Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/26t",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-19",
+        "discovered": "2026-12-20",
+        "last_verified": "2026-12-20"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "squarepoint-capital-intern-quant-researcher-2026",
       "company": {
         "name": "Squarepoint Capital",
@@ -693669,7 +693769,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-20"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"

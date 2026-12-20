@@ -33,7 +33,7 @@ _Generated 2026-12-20_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8025 | `██████████████` |
+| software-engineering | 8028 | `██████████████` |
 | ai | 1379 | `██` |
 | machine-learning | 623 | `█` |
 | data-science | 559 | `█` |
@@ -44,7 +44,7 @@ _Generated 2026-12-20_
 | security | 389 | `█` |
 | product | 386 | `█` |
 | design | 338 | `█` |
-| data-engineering | 296 | `█` |
+| data-engineering | 295 | `█` |
 | cloud | 237 | `█` |
 
 ## Newest listings
@@ -53,22 +53,22 @@ _Generated 2026-12-20_
 - 2026-12-19 — **Chicago Transit Authority**: [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m)
 - 2026-12-19 — **Chicago Transit Authority**: [Safety Data Analyst Intern](https://go.vansh.nyc/26n)
 - 2026-12-19 — **Chicago Transit Authority**: [Transit Data Analyst Intern](https://go.vansh.nyc/26l)
+- 2026-12-19 — **Chicago Transit Authority**: [Transportation Planning Analytics Intern](https://go.vansh.nyc/26r)
 - 2026-12-19 — **Code Metal**: [Research Intern, Formal Methods](https://go.vansh.nyc/26d)
 - 2026-12-19 — **Disney**: [Site Reliability Engineering Intern](https://go.vansh.nyc/25T)
 - 2026-12-19 — **Exowatt**: [Physical Systems & AI Intern - Austin](https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply)
+- 2026-12-19 — **Indiana Department of Correction**: [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s)
 - 2026-12-19 — **Redwood Research**: [Empirical Research Intern](https://go.vansh.nyc/25Q)
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003)
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern, Research Informatics](https://go.vansh.nyc/25R)
 - 2026-12-19 — **Saint-Gobain**: [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p)
 - 2026-12-19 — **Spectrum Brands**: [AI & Automation Development Intern](https://go.vansh.nyc/26k)
+- 2026-12-19 — **SPX Technologies**: [IT Intern](https://go.vansh.nyc/26t)
 - 2026-12-19 — **Tesla**: [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527)
 - 2026-12-18 — **7-Eleven**: [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1)
 - 2026-12-18 — **AECOM**: [Project Support Intern](https://jobs.smartrecruiters.com/AECOM2/744000167898229)
 - 2026-12-18 — **Aggreko**: [Software Engineer Intern](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790)
 - 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern](https://go.vansh.nyc/25C)
-- 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program)
-- 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern](https://go.vansh.nyc/25v)
-- 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern](https://go.vansh.nyc/25E)
 
 ## Recently closed
 
@@ -750,6 +750,7 @@ _Generated 2026-12-20_
 - Piper Sandler — Data Engineering Intern
 - Planet — Software Engineer Intern, Enterprise AI
 - Playfly Sports — Research & Insights Intern
+- PNC Financial Services — Data, Modeling, and Analytics Intern - Modeling
 - Podium Automation — Software Engineer Intern
 - Podium Automation — Software Engineer Intern - Summer 2027
 - Point72 — Quantitative Developer Intern
@@ -1072,6 +1073,7 @@ _Generated 2026-12-20_
 - TWG Global — AI Engineer Intern - Summer 2027
 - TWG Global — Data Science Intern - MAQR
 - TWG Global — Data Science Intern - SOLT
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
 - Uline — Marketing Intern

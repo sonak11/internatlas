@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-20
 
-## 🆕 New this week (706)
+## 🆕 New this week (709)
 
 - **3M** — [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) · product · —
 - **7-Eleven** — [Robotics Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Robotics-Engineering-Intern_R26_5977) · software-engineering · —
@@ -151,6 +151,7 @@
 - **Chicago Transit Authority** — [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m) · software-engineering · —
 - **Chicago Transit Authority** — [Safety Data Analyst Intern](https://go.vansh.nyc/26n) · software-engineering · —
 - **Chicago Transit Authority** — [Transit Data Analyst Intern](https://go.vansh.nyc/26l) · software-engineering · —
+- **Chicago Transit Authority** — [Transportation Planning Analytics Intern](https://go.vansh.nyc/26r) · software-engineering · —
 - **Chiesi Farmaceutici** — [AI Analyst Intern](https://go.vansh.nyc/23J) · ai · —
 - **Cisco** — [Software Engineer Full Stack / Backend 1 Intern](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Intern----United-States_2025924) · software-engineering · —
 - **Cisco** — [Software Engineer Full Stack / Backend 1 Intern](https://careers.cisco.com/global/en/job/2025924) · software-engineering · —
@@ -303,6 +304,7 @@
 - **IGM Financial** — [AI Intern](https://go.vansh.nyc/253) · ai · —
 - **Idaho National Laboratory** — [Automated Spectrum Test System Development (ASPECT 2.0) Intern](https://go.vansh.nyc/25j) · software-engineering · —
 - **Illinois Housing Development Authority** — [Software Engineer Intern](https://workforcenow.adp.com/job?cid=ee890b7a-c9a4-4880-b61b-79abf60f096e&jobId=9200948422178_23) · software-engineering · —
+- **Indiana Department of Correction** — [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s) · software-engineering · —
 - **Infleqtion** — [Embedded Systems Intern - Distributed Online Decoders](https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply) · embedded · —
 - **Infleqtion** — [Embedded Systems Intern - Hardware Acceleration for QEC](https://apply.workable.com/infleqtion/j/588EF5FDD7/apply) · embedded · —
 - **Infleqtion** — [Embedded Systems Intern, Time-Sensitive Networks](https://go.vansh.nyc/214) · embedded · —
@@ -555,6 +557,7 @@
 - **Rubrik Job Board** — [Software Engineering Intern](https://go.vansh.nyc/25c) · software-engineering · —
 - **SIDEARM Sports** — [Partner Intelligence Intern](https://learfield.wd5.myworkdayjobs.com/SIDEARM/job/Dallas-TX/Partner-Intelligence-Intern_R101680) · software-engineering · —
 - **SPS Commerce** — [Software Engineer Intern](https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621) · software-engineering · —
+- **SPX Technologies** — [IT Intern](https://go.vansh.nyc/26t) · software-engineering · —
 - **STARKEY DE MÉXICO S.A. DE C.V.** — [Software Engineer Intern](https://go.vansh.nyc/20u) · software-engineering · —
 - **Saint-Gobain** — [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p) · software-engineering · —
 - **Salesforce** — [AI Builder Intern](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1) · ai · —
