@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**391** tracked · **198** open now
+**392** tracked · **199** open now
 
 ## Current openings
 
@@ -144,6 +144,7 @@
 | [Samsung Research America](generated/companies/samsung-research-america.md) | [Speech Research Intern - ASR Interpretability](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) | Mountain View, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Samsung Research America](generated/companies/samsung-research-america.md) | [Summer Intern - Speech Research - Voice Isolation](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) | Mountain View, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [Architecture Research Engineer Intern, MoE Placement for Serving at Scale](https://go.vansh.nyc/1Cm) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
+| [Sandia National Laboratories](generated/companies/sandia-national-laboratories.md) | [Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite](https://go.vansh.nyc/26B) | Albuquerque, NM | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❌ |
 | [Shure](generated/companies/shure.md) | [Audio Applied Research Science Intern](https://careersus-shure.icims.com/jobs/4968/job?mobile=true&needsRedirect=false) | Niles, IL | Onsite | 2026-09-03 | Rolling | 🟢 Open | ❔ |
 | [Siemens](generated/companies/siemens.md) | [Graduate Research and Software Development Intern - Ops-Sw](https://siemens.avature.net/en_US/externaljobs/JobDetail/533027) | Livonia, MI | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Smule](generated/companies/smule.md) | [Applied Research Scientist Intern](https://go.vansh.nyc/1Em) | Salt Lake City, UT | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -509,6 +510,7 @@
 - Resources for the Future (1)
 - Rhoda AI (1)
 - Samsung Semiconductor (1)
+- Sandia National Laboratories (1)
 - Siemens (1)
 - StackAV (1)
 - State of North Carolina (1)

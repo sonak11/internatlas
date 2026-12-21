@@ -10,10 +10,10 @@ _Generated 2026-12-21_
 |---|---|
 | Tesla | 328 |
 | TikTok | 321 |
-| RTX | 255 |
+| RTX | 254 |
 | Amazon | 138 |
 | ByteDance | 130 |
-| Royal Bank of Canada | 127 |
+| Royal Bank of Canada | 126 |
 | NVIDIA | 122 |
 | Qualcomm | 104 |
 | Marvell | 103 |
@@ -40,7 +40,7 @@ _Generated 2026-12-21_
 | hardware | 433 | `█` |
 | quant | 430 | `█` |
 | embedded | 416 | `█` |
-| research | 391 | `█` |
+| research | 392 | `█` |
 | security | 390 | `█` |
 | product | 386 | `█` |
 | design | 338 | `█` |
@@ -49,11 +49,13 @@ _Generated 2026-12-21_
 
 ## Newest listings
 
+- 2026-12-21 — **Sandia National Laboratories**: [Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite](https://go.vansh.nyc/26B)
 - 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x)
 - 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Infrastructure Security Software Engineering Intern](https://go.vansh.nyc/26y)
 - 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26z)
 - 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v)
 - 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Software Engineering Intern](https://go.vansh.nyc/26w)
+- 2026-12-21 — **SPAICE Technology**: [Computer Vision Intern](https://jobs.ashbyhq.com/spaice-tech/e3f67cc8-c383-478a-89dc-bd535605cd9b/application?embed=true)
 - 2026-12-20 — **AbbVie**: [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)
 - 2026-12-20 — **AbbVie**: [Undergraduate Business Technology Solutions Intern, Data & Software Engineering](https://go.vansh.nyc/26u)
 - 2026-12-19 — **Chicago Transit Authority**: [Project and Data Analytics Intern](https://go.vansh.nyc/26o)
@@ -67,13 +69,12 @@ _Generated 2026-12-21_
 - 2026-12-19 — **Indiana Department of Correction**: [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s)
 - 2026-12-19 — **Redwood Research**: [Empirical Research Intern](https://go.vansh.nyc/25Q)
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003)
-- 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern, Research Informatics](https://go.vansh.nyc/25R)
-- 2026-12-19 — **Saint-Gobain**: [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p)
 
 ## Recently closed
 
 - 7-Eleven — Customer Insights Intern
 - ABB — Power BI Intern
+- ABB — Product Management Intern
 - Abridge — Member of Technical Staff Intern
 - Absci — AI Research Intern - Antibody Design
 - ACLU Kentucky — Undergraduate Software Engineer Intern - Technology and Analytics Department-Educate Pod
@@ -180,6 +181,7 @@ _Generated 2026-12-21_
 - Booz Allen — Electronic Warfare FPGA Engineer Intern
 - Booz Allen — Quantum Computing Research Intern
 - Booz Allen — Quantum Computing Research Intern - University
+- Booz Allen — Quantum Research Intern - Summer 2027
 - Booz Allen — Software Developer Intern - University
 - Booz Allen — Software Developer Intern - University - Summer Games
 - Booz Allen — Systems Engineer Intern
@@ -215,6 +217,7 @@ _Generated 2026-12-21_
 - Carpenter Technology — Business Continuity Data Analyst & Reporting Intern
 - Cartesian Systems — Research Assistant Micro-Intern - IAP - Alumni Host
 - Category Labs — Research Intern
+- Caterpillar — Corporate Intern - Autonomy & Intelligent Systems Engineering
 - Celestica — Supply Chain Management Data Analyst Intern
 - Cell Signaling Technology — Automation Intern
 - Centene — Data Analytics Intern - Specialty Pharmacy, Undergraduate
@@ -443,6 +446,8 @@ _Generated 2026-12-21_
 - HP Inc. — Software and Engineering Intern - Imaging and Print
 - HP Inc. — Software and Engineering Intern - Imaging and Print
 - HP IQ — Electrical Engineer Intern - Hardware
+- HP IQ — Product Design Engineering Intern
+- HP IQ — Software Engineer Intern - Product & Developer Productivity - Summer 2027
 - Hudson River Trading — Internship Program Manager
 - Human Computer Lab — Controls Engineer Intern
 - Human Computer Lab — Electrical Engineer Intern
@@ -589,6 +594,7 @@ _Generated 2026-12-21_
 - M3USA — AI Engineering Intern
 - Mackenzie Investments — AI Program Intern
 - Madison International Realty — Business Analytics Intern
+- ManTech — C++ Developer Intern
 - Marvell — Data Center Silicon Hardware Engineering Intern Co-op - BS
 - Marvell — Digital IC Design Intern - BS
 - Marvell — Firmware Engineer Intern
@@ -671,7 +677,10 @@ _Generated 2026-12-21_
 - North Atlantic Industries — Test Engineer Intern
 - Northrop Grumman — AI and Data Analyst Intern
 - Northrop Grumman — Computer Systems Analyst Intern
+- Northrop Grumman — Embedded Software Engineer Intern
+- Northrop Grumman — Hardware Electronics Engineer Intern
 - Northrop Grumman — Hardware Electronics Engineering Intern
+- Northrop Grumman — Software Digital Engineering Intern
 - Northrop Grumman — Software Engineer Intern
 - Northrop Grumman — Software Engineer Intern
 - Northrop Grumman — Software Engineer Intern
@@ -752,6 +761,7 @@ _Generated 2026-12-21_
 - Podium Automation — Software Engineer Intern
 - Podium Automation — Software Engineer Intern - Summer 2027
 - Point72 — Quantitative Developer Intern
+- PPL — AI Governance & Automation Intern
 - PPL — Information Technology Intern
 - PricewaterhouseCoopers — Data Engineering Intern, State and Local Tax (SALT)
 - PricewaterhouseCoopers (PwC) — State and Local Tax Intern - Salt - Data Engineering
@@ -809,6 +819,8 @@ _Generated 2026-12-21_
 - Rivian — Software Engineer Intern Co-op - Embedded Software
 - Rivian and Volkswagen Group Technologies — Mechanical Lab Engineering Intern
 - Robert Bosch Venture Capital — Product Management AI-Tool Intern - 8 months/40hrs per week
+- Robinhood — Software Engineer Intern - Android - Summer 2027
+- Robinhood — Software Engineering Intern, Android (Summer 2027)
 - Roche — Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution
 - Roche — Computational Science Intern
 - Roche — Product Definition Intern - Multiple Teams
@@ -820,6 +832,7 @@ _Generated 2026-12-21_
 - Royal Bank of Canada — Data Analyst Intern - Commercial Banking
 - Royal Bank of Canada — Product Manager Intern - Product Delivery and Growth - Commercial Banking
 - Royal Bank of Canada — Technology & Operations Intern
+- Royal Bank of Canada — Wealth Management Technology/Developer Intern
 - RTX — Advanced Effector Guidance Systems Electrical Engineer Intern
 - RTX — Electrical Engineer Intern
 - RTX — Electrical Engineer Intern
@@ -832,6 +845,8 @@ _Generated 2026-12-21_
 - Rubrik — Product Management Intern - Managed Service Provider
 - S&P Global — Machine Learning Engineer Intern
 - SAIC — SOC AI Cybersecurity Intern
+- Salesforce — AI Builder Intern
+- Salesforce — AI Builder Intern
 - Sallie Mae — Analytics Intern
 - Sallie Mae — Software Engineer Intern
 - Samsara — Account Development Representative Intern - Atlanta
@@ -932,7 +947,12 @@ _Generated 2026-12-21_
 - Stifel — Data Analyst Intern - Summer 2027
 - Stratolaunch — Business Intelligence & Systems Analyst Intern
 - Stratolaunch — Business Intelligence & Systems Analyst Intern
+- Stripe — Data Analyst, Intern
+- Stripe — Data Analyst, Intern
+- Stripe — Data Analyst Intern
 - Stripe — Integration Reliability Engineer Intern, Technical Operations
+- Stripe — PhD Data Scientist, Intern
+- Stripe — PhD Data Scientist, Intern
 - STV — Data Analyst Intern
 - Sunday Robotics — Robotics Systems Engineer Intern
 - Sundt — Support Group Intern, Data Engineering
@@ -943,8 +963,10 @@ _Generated 2026-12-21_
 - Synopsys — AI Engineer Intern
 - Synopsys — Computational Mechanics & Meshing Intern
 - Synopsys — DME Intern
+- Synopsys — R&D Intern - AI-Driven FPGA
 - Synopsys — R&D Intern - Hav
 - Synopsys — Research and Development Intern
+- Synopsys — S&D Design Intern - Computational Geometry
 - Synopsys — Technical Engineering Intern
 - Synopsys — Technical Engineering Intern
 - Synopsys — Technical Engineering Intern
@@ -1027,6 +1049,7 @@ _Generated 2026-12-21_
 - The Andersons — Data Analytics Intern - Information Services
 - The Federal Reserve System — Data Science Intern
 - The Hartford — Data Science Intern - Summer 2027
+- The Home Depot — AI Machine Learning Developer Intern
 - The Home Depot — Business Operations & Management Intern
 - The Home Depot — Software Engineer Intern
 - The Nuclear Company — Data Science Intern
@@ -1067,7 +1090,6 @@ _Generated 2026-12-21_
 - Tower Research Capital — Venture Capital Intern
 - Trainline — Engineer Intern
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
 - Uline — Marketing Intern
