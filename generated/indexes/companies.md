@@ -47,7 +47,7 @@
 | [AVEVA](../companies/aveva.md) | 2/3 | software-engineering |
 | [AXA](../companies/axa.md) | 1/2 | software-engineering |
 | [AXQ Capital](../companies/axq-capital.md) | 1/1 | quant |
-| [AbbVie](../companies/abbvie.md) | 4/12 | ai, cloud, security, software-engineering |
+| [AbbVie](../companies/abbvie.md) | 6/13 | ai, cloud, security, software-engineering |
 | [Abbott](../companies/abbott.md) | 3/3 | software-engineering |
 | [Abridge](../companies/abridge.md) | 0/3 | software-engineering |
 | [Absci](../companies/absci.md) | 0/1 | ai |
@@ -2098,7 +2098,7 @@
 | [SiMa.ai](../companies/sima-ai.md) | 1/1 | design |
 | [SiTime](../companies/sitime.md) | 1/1 | hardware |
 | [Siemens](../companies/siemens.md) | 2/6 | research, software-engineering |
-| [Siemens Digital Industries Software](../companies/siemens-digital-industries-software.md) | 8/8 | software-engineering |
+| [Siemens Digital Industries Software](../companies/siemens-digital-industries-software.md) | 13/13 | ai, security, software-engineering |
 | [Sierra](../companies/sierra.md) | 2/3 | software-engineering |
 | [Sierra Nevada Corporation](../companies/sierra-nevada-corporation.md) | 1/17 | cloud, data-science, embedded, security, software-engineering |
 | [Sierra Space](../companies/sierra-space.md) | 2/6 | software-engineering |

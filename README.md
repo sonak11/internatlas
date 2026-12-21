@@ -8,7 +8,7 @@
 
 No dead links, no generic careers pages. Just current openings, newest first, with the date each one was posted.
 
-![summer 2027](https://img.shields.io/badge/summer%202027-10572-blue?style=for-the-badge) ![open now](https://img.shields.io/badge/open%20now-5159-brightgreen?style=for-the-badge) ![companies](https://img.shields.io/badge/companies-2663-purple?style=for-the-badge) ![visa sponsors](https://img.shields.io/badge/visa%20sponsors-32-orange?style=for-the-badge) ![remote roles](https://img.shields.io/badge/remote%20roles-211-teal?style=for-the-badge) ![sync](https://img.shields.io/badge/sync-hourly-success?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--20%206:16%20PM%20EST-lightgrey?style=for-the-badge)
+![summer 2027](https://img.shields.io/badge/summer%202027-10578-blue?style=for-the-badge) ![open now](https://img.shields.io/badge/open%20now-5166-brightgreen?style=for-the-badge) ![companies](https://img.shields.io/badge/companies-2663-purple?style=for-the-badge) ![visa sponsors](https://img.shields.io/badge/visa%20sponsors-32-orange?style=for-the-badge) ![remote roles](https://img.shields.io/badge/remote%20roles-211-teal?style=for-the-badge) ![sync](https://img.shields.io/badge/sync-hourly-success?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2026--12--20%2011:58%20PM%20EST-lightgrey?style=for-the-badge)
 
 [**📋 Browse listings**](#-summer-2027-internships) · [**🗓 Other terms**](#-other-open-terms) · [**➕ Add one**](CONTRIBUTING.md) · [**🔗 Sources**](SOURCES.md)
 
@@ -27,21 +27,26 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 
 ## ☀️ Summer 2027 internships
 
-**10572 open right now**, grouped by category with the newest postings first. Every **Role** link goes straight to the live application page; the **Posted** column shows when it went up (`*` = the date we first saw it, when the source didn't publish one).
+**10578 open right now**, grouped by category with the newest postings first. Every **Role** link goes straight to the live application page; the **Posted** column shows when it went up (`*` = the date we first saw it, when the source didn't publish one).
 
-### 💻 Software Engineering (6077 · 2783 open)
+### 💻 Software Engineering (6081 · 2788 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26z) | Maryland Heights, MO | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v) | Mason, OH | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program Software Engineering Intern](https://go.vansh.nyc/26w) | Costa Mesa, CA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [AbbVie](generated/companies/abbvie.md) | [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036) | North Chicago, IL | Onsite | 2026-12-20 | Rolling | 🟢 Open | ❔ |
+| [AbbVie](generated/companies/abbvie.md) | [Undergraduate Business Technology Solutions Intern, Data & Software Engineering](https://go.vansh.nyc/26u) | North Chicago, IL | Onsite | 2026-12-20 | Rolling | 🟢 Open | ❔ |
 | [Chicago Transit Authority](generated/companies/chicago-transit-authority.md) | [Project and Data Analytics Intern](https://go.vansh.nyc/26o) | Chicago, IL | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Chicago Transit Authority](generated/companies/chicago-transit-authority.md) | [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m) | Chicago, IL | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Chicago Transit Authority](generated/companies/chicago-transit-authority.md) | [Safety Data Analyst Intern](https://go.vansh.nyc/26n) | Chicago, IL | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Chicago Transit Authority](generated/companies/chicago-transit-authority.md) | [Transit Data Analyst Intern](https://go.vansh.nyc/26l) | Chicago, IL | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Chicago Transit Authority](generated/companies/chicago-transit-authority.md) | [Transportation Planning Analytics Intern](https://go.vansh.nyc/26r) | Chicago, IL | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Disney](generated/companies/disney.md) | [Site Reliability Engineering Intern](https://go.vansh.nyc/25T) | Orlando, FL | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
-| [Indiana Department of Correction](generated/companies/indiana-department-of-correction.md) | [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s) | USA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
+| [Indiana Department of Correction](generated/companies/indiana-department-of-correction.md) | [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s) | Indianapolis, IN | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Saint-Gobain](generated/companies/saint-gobain.md) | [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p) | New York, NY | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
-| [SPX Technologies](generated/companies/spx-technologies.md) | [IT Intern](https://go.vansh.nyc/26t) | USA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
+| [SPX Technologies](generated/companies/spx-technologies.md) | [IT Intern](https://go.vansh.nyc/26t) | Brentwood, MO | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [7-Eleven](generated/companies/7-eleven.md) | [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) | Irving, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Aggreko](generated/companies/aggreko.md) | [Software Engineer Intern](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790) | Glasgow | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25C) | Tempe, AZ | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
@@ -4607,7 +4612,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Flint](generated/companies/flint.md) | [Engineering Intern](https://go.vansh.nyc/JI) | San Francisco, CA | Onsite | 2026-09-26 | Rolling | 🔴 Closed | ❔ |
 | [Flint](generated/companies/flint.md) | [Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/flint/39f9e665-7037-4dff-b77a-ff7039df2bfc/application?embed=true) | SF | Onsite | 2026-09-26 | Rolling | 🔴 Closed | ❔ |
 | [AbbVie](generated/companies/abbvie.md) | [Business Technology Solutions Intern - Data & Software Engineering](https://jobs.smartrecruiters.com/AbbVie/3743990015684476) | Irvine, CA | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
-| [AbbVie](generated/companies/abbvie.md) | [Business Technology Solutions Intern - Data & Software Engineering](https://go.vansh.nyc/1tw) | North Chicago, IL | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
 | [American Century Investments](generated/companies/american-century-investments.md) | [Enterprise Data Intern](https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments/job/Kansas-City-Missouri/Enterprise-Data-Intern_R0005751) | Southlake, TX +1 | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
 | [American Century Investments](generated/companies/american-century-investments.md) | [Software Developer Intern](https://americancentury.wd5.myworkdayjobs.com/AmericanCenturyInvestments/job/Kansas-City-Missouri/Software-Developer-Intern_R0005749-1) | Kansas City, MO | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
 | [Aurora Innovation](generated/companies/aurora-innovation.md) | [Core Autonomy Software Intern - C++](https://jobs.ashbyhq.com/aurora-operations-inc/c823b343-ba1f-4ff3-84ce-965ee9952c12/application?embed=true) | Pittsburgh, PA +1 | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
@@ -6603,10 +6607,11 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Instacart](generated/companies/instacart.md) | [Machine Learning PhD Intern, Economics (Fall)](https://instacart.careers/job/?gh_jid=7532267) | Remote | Remote | 2026-01-13 | Rolling | 🔴 Closed | ❔ |
 | [Instacart](generated/companies/instacart.md) | [Machine Learning Engineer, PhD Intern (Fall)](https://instacart.careers/job/?gh_jid=5917202) | Remote | Remote | 2024-04-18 | Rolling | 🔴 Closed | ❔ |
 
-### 🤖 AI (1016 · 538 open)
+### 🤖 AI (1017 · 539 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x) | Mason, OH | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Spectrum Brands](generated/companies/spectrum-brands.md) | [AI & Automation Development Intern](https://go.vansh.nyc/26k) | USA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Atlas Oil](generated/companies/atlas-oil.md) | [AI Projects Intern](https://go.vansh.nyc/25X) | Houston, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Corsair](generated/companies/corsair.md) | [AI & Automation Intern](https://go.vansh.nyc/24x) | Milpitas, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
@@ -9343,10 +9348,11 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Etched](generated/companies/etched.md) | [Firmware Intern](https://jobs.ashbyhq.com/Etched/8134a9bf-9624-48dd-98be-0bf1c3cb1f55) | San Jose, CA | Onsite | 2026-05-22 | Rolling | 🔴 Closed | ❔ |
 | [Apex Technology, Inc.](generated/companies/apex-technology-inc.md) | [Software Engineering Intern, Embedded Systems](https://jobs.ashbyhq.com/apex-technology-inc/5ec2dfa9-724d-4ce4-ab97-5067ec747f11) | Los Angeles | Onsite | 2026-05-11 | Rolling | 🔴 Closed | ❔ |
 
-### 🔐 Security (328 · 194 open)
+### 🔐 Security (329 · 195 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program Infrastructure Security Software Engineering Intern](https://go.vansh.nyc/26y) | Huntsville, AL | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Ambiq](generated/companies/ambiq.md) | [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Ambiq](generated/companies/ambiq.md) | [MCU Software Security Intern](https://go.vansh.nyc/25b) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❌ |
 | [Braze](generated/companies/braze.md) | [Application Security Intern](https://go.vansh.nyc/25p) | New York, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
@@ -14031,8 +14037,8 @@ Pulled automatically every hour: company ATS boards (Greenhouse, Lever, Ashby) f
 | Source | Listings | Type |
 |---|---:|---|
 | Company ATS boards (Greenhouse · Lever · Ashby) | 533 | Direct API |
-| [SimplifyJobs / Summer Internships](https://github.com/SimplifyJobs/Summer2026-Internships) | 8700 | Community feed |
-| [vanshb03 / Summer 2027 Internships](https://github.com/vanshb03/Summer2027-Internships) | 4671 | Community feed |
+| [SimplifyJobs / Summer Internships](https://github.com/SimplifyJobs/Summer2026-Internships) | 8701 | Community feed |
+| [vanshb03 / Summer 2027 Internships](https://github.com/vanshb03/Summer2027-Internships) | 4676 | Community feed |
 
 ## 🤝 Add a listing
 

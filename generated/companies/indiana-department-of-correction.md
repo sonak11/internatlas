@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Indiana Department of Correction | [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s) | USA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
+| Indiana Department of Correction | [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s) | Indianapolis, IN | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

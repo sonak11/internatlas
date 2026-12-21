@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| SPX Technologies | [IT Intern](https://go.vansh.nyc/26t) | USA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
+| SPX Technologies | [IT Intern](https://go.vansh.nyc/26t) | Brentwood, MO | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

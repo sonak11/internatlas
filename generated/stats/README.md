@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Statistics
 
-_Generated 2026-12-20_
+_Generated 2026-12-21_
 
 ## Top hiring companies
 
@@ -33,15 +33,15 @@ _Generated 2026-12-20_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8028 | `██████████████` |
-| ai | 1379 | `██` |
+| software-engineering | 8032 | `██████████████` |
+| ai | 1380 | `██` |
 | machine-learning | 623 | `█` |
 | data-science | 559 | `█` |
 | hardware | 433 | `█` |
 | quant | 430 | `█` |
 | embedded | 416 | `█` |
 | research | 391 | `█` |
-| security | 389 | `█` |
+| security | 390 | `█` |
 | product | 386 | `█` |
 | design | 338 | `█` |
 | data-engineering | 295 | `█` |
@@ -49,6 +49,13 @@ _Generated 2026-12-20_
 
 ## Newest listings
 
+- 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x)
+- 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Infrastructure Security Software Engineering Intern](https://go.vansh.nyc/26y)
+- 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26z)
+- 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v)
+- 2026-12-21 — **Siemens Digital Industries Software**: [Strategic Student Program Software Engineering Intern](https://go.vansh.nyc/26w)
+- 2026-12-20 — **AbbVie**: [Business Technology Solutions Intern - Data & Software Engineering, Undergraduate](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)
+- 2026-12-20 — **AbbVie**: [Undergraduate Business Technology Solutions Intern, Data & Software Engineering](https://go.vansh.nyc/26u)
 - 2026-12-19 — **Chicago Transit Authority**: [Project and Data Analytics Intern](https://go.vansh.nyc/26o)
 - 2026-12-19 — **Chicago Transit Authority**: [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m)
 - 2026-12-19 — **Chicago Transit Authority**: [Safety Data Analyst Intern](https://go.vansh.nyc/26n)
@@ -62,13 +69,6 @@ _Generated 2026-12-20_
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern - Research Informatics](https://www.revmed.com/careers-list/?gh_jid=8238215003)
 - 2026-12-19 — **Revolution Medicines**: [R&D Information Operations Intern, Research Informatics](https://go.vansh.nyc/25R)
 - 2026-12-19 — **Saint-Gobain**: [Manufacturing Data & Business Intelligence Intern](https://go.vansh.nyc/26p)
-- 2026-12-19 — **Spectrum Brands**: [AI & Automation Development Intern](https://go.vansh.nyc/26k)
-- 2026-12-19 — **SPX Technologies**: [IT Intern](https://go.vansh.nyc/26t)
-- 2026-12-19 — **Tesla**: [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527)
-- 2026-12-18 — **7-Eleven**: [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1)
-- 2026-12-18 — **AECOM**: [Project Support Intern](https://jobs.smartrecruiters.com/AECOM2/744000167898229)
-- 2026-12-18 — **Aggreko**: [Software Engineer Intern](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790)
-- 2026-12-18 — **Amazon**: [Junior Software Development Engineer Intern](https://go.vansh.nyc/25C)
 
 ## Recently closed
 
@@ -455,7 +455,6 @@ _Generated 2026-12-20_
 - iA — Software Development Engineer Intern
 - ICD — Cyber Security Intern
 - Idaho National Laboratory — Computational Science and AI/SI Intern
-- Idaho National Laboratory — Digital Engineering Intern
 - Idaho National Laboratory — Digital Twin Development Intern
 - Idaho National Laboratory — NSUF Agentic Workflow Development Intern
 - IDEMIA — Engineering Intern
@@ -559,7 +558,6 @@ _Generated 2026-12-20_
 - L.L.Bean — Marketing Analytics Intern
 - L3Harris Technologies — Image Processing Engineer Intern
 - L3Harris Technologies — Software/Cloud Engineer Intern
-- LabCorp — Financial Analytics & Technology Intern - Financial Analytics Team
 - LabCorp — IT Product Owner Intern
 - LabCorp — Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics
 - Leidos — Aviation Software Engineer Intern
@@ -780,7 +778,6 @@ _Generated 2026-12-20_
 - Rambus — CAD Engineer Intern
 - Rambus — Product Engineer Intern
 - Ramp — Software Engineering Intern, iOS
-- Raymond James Financial — Enterprise Data Office Summer Associate Intern
 - Realm — Software Engineer Intern
 - Realm — Software Engineer Intern
 - Redapt — Artificial Intelligence Intern - AI
@@ -1070,9 +1067,6 @@ _Generated 2026-12-20_
 - Tower Research Capital — Venture Capital Intern
 - Trainline — Engineer Intern
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
-- TWG Global — AI Engineer Intern - Summer 2027
-- TWG Global — Data Science Intern - MAQR
-- TWG Global — Data Science Intern - SOLT
 - Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
@@ -1089,7 +1083,6 @@ _Generated 2026-12-20_
 - Veeam Software — Data & Analytics Engineering Intern
 - Veeam Software — Data & Analytics Engineering Intern
 - Veolia — Manufacturing Software Engineer Intern
-- Verizon Communications — Marketing Technology Engineering Intern
 - Verkada — Sales Development Representative, Internship
 - Vertiv — Data Analytics Intern
 - Vertiv — Design Engineer Intern - Graduate-Level - Summer 2027
@@ -1123,7 +1116,6 @@ _Generated 2026-12-20_
 - Vizient — Data Management Intern
 - Voya Financial — Summer Student Intern - Risk Analytics and Reporting
 - Walmart — MBA Product Manager Intern - MBA
-- Walmart — Software Engineer 2 Intern
 - Waymo — 2027 Summer Intern, BS/MS, Software Engineer, RO Performance team, Release Evaluation (Simulation)
 - Waymo — 2027 Summer Intern, MS/PhD, Perception, Machine Learning
 - Waymo — 2027 Summer Intern, MS/PhD, Software Engineer, Simulation Evaluation ML Model
