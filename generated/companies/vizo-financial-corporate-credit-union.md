@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Vizo Financial Corporate Credit Union | [Software Development Intern](https://go.vansh.nyc/1Zt) | Middletown, PA +1 | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
+| Vizo Financial Corporate Credit Union | [Software Development Intern](https://go.vansh.nyc/1Zt) | Middletown, PA +1 | Onsite | 2026-12-12 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

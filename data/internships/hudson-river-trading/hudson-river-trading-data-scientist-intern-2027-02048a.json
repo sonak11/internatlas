@@ -21,7 +21,8 @@
       "country": "USA"
     },
     {
-      "city": "London",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],

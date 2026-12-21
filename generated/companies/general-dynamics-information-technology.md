@@ -15,6 +15,8 @@
 | General Dynamics Information Technology | [Cloud Developer Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Cloud-Developer-Intern_RQ233797-3) | Falls Church, VA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | General Dynamics Information Technology | [Cloud Services Intern](https://go.vansh.nyc/1ZB) | Chantilly, VA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❌ |
 | General Dynamics Information Technology | [Data Analytics Associate Intern](https://go.vansh.nyc/1XM) | Chantilly, VA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| General Dynamics Information Technology | [Data Analytics Associate Intern](https://go.vansh.nyc/26K) | Falls Church, VA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| General Dynamics Information Technology | [Data Analytics Associate Intern](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/GDIT-Summer-Internship-Program---Summer-2027-Data-Analytics-Associate-Internship_RQ233985-1) | Falls Church, VA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | General Dynamics Information Technology | [JMSC-P Boundary Enclave Administrator Intern](https://go.vansh.nyc/1y7) | Schofield, HI | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❌ |
 | General Dynamics Information Technology | [Security Technical Intern](https://go.vansh.nyc/1Ta) | Windsor Mill, MD | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❌ |
 | General Dynamics Information Technology | [Technical Writer / Data Analytics Analyst Intern](https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ233170) | Bossier City, LA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |

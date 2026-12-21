@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-bs-ms-machine-learning-engineer-2027",
+  "id": "applied-research-associates-computational-science-intern-2027",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "Applied Research Associates",
+    "slug": "applied-research-associates"
   },
-  "role": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
-  "category": "machine-learning",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+  "role": "Computational Science Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/26F",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mountain View",
-      "country": "USA"
-    },
-    {
-      "city": "Mountain View",
-      "state": "CA",
+      "city": "Alexandria",
+      "state": "VA",
       "country": "USA"
     }
   ],
@@ -30,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-08",
-    "discovered": "2026-12-09",
+    "posted": "2026-12-21",
+    "discovered": "2026-12-21",
     "last_verified": "2026-12-21"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:vanshb03"
   ]
 }

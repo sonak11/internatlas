@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "fab2-fab-software-engineering-intern-2027-be51f0",
+  "id": "baxter-international-embedded-software-intern-r-d-2027",
   "company": {
-    "name": "fab2",
-    "slug": "fab2"
+    "name": "Baxter International",
+    "slug": "baxter-international"
   },
-  "role": "Fab Software Engineering Intern",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1lq",
+  "role": "Embedded Software Intern - R&D",
+  "category": "embedded",
+  "apply_url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Austin",
-      "state": "TX",
-      "country": "USA"
-    },
-    {
-      "city": "San Francisco",
-      "state": "CA",
+      "city": "Raleigh",
+      "state": "NC",
       "country": "USA"
     }
   ],
@@ -45,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-05",
-    "discovered": "2026-11-07",
+    "posted": "2026-12-21",
+    "discovered": "2026-12-21",
     "last_verified": "2026-12-21"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

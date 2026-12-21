@@ -19,6 +19,7 @@
 | Motorola Solutions | [Electrical Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1) | Plantation, FL | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Embedded Software Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553) | Schaumburg, IL | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Embedded Software Intern](https://go.vansh.nyc/1WY) | Schaumburg, IL | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| Motorola Solutions | [Front End Software Engineer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Glasgow-UK-ZUK118/Intern-Front-End-Software-Engineer_R70544) | Glasgow | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Mission Critical Networks Software Engineer Intern](https://go.vansh.nyc/1Hn) | Schaumburg, IL +1 | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❌ |
 | Motorola Solutions | [SES Support Operations Analyst Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Rugby-UK-ZUK107/SES-Support-Operations-Analyst----Intern-Placement-12-Months---Summer-27_R70829) | Rugby | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | Motorola Solutions | [Software Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446) | Utah | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |

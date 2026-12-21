@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "state-street-data-engineering-product-intern-2027-3077a9",
+  "id": "henry-ford-health-product-operations-intern-government-products-2027",
   "company": {
-    "name": "State Street",
-    "slug": "state-street"
+    "name": "Henry Ford Health",
+    "slug": "henry-ford-health"
   },
-  "role": "Data Engineering & Product Intern",
-  "category": "data-engineering",
-  "apply_url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
-  "season": "winter",
+  "role": "Product Operations Intern - Government Products",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017564436",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Quincy",
-      "state": "MA",
+      "city": "Troy",
+      "state": "MI",
       "country": "USA"
     }
   ],
@@ -25,10 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters",
-      "phd"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -43,13 +40,14 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-18",
-    "discovered": "2026-11-28",
+    "posted": "2026-12-21",
+    "discovered": "2026-12-21",
     "last_verified": "2026-12-21"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:simplify",
+    "remote-available"
   ]
 }

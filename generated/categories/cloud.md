@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ☁️ Cloud Internships
 
-**237** tracked · **130** open now
+**241** tracked · **134** open now
 
 ## Current openings
 
@@ -81,6 +81,10 @@
 | [Mill](generated/companies/mill.md) | [Data Infrastructure Intern](https://go.vansh.nyc/1Ry) | San Bruno, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❌ |
 | [Mill](generated/companies/mill.md) | [Data Infrastructure Intern - Spring 2027](https://job-boards.greenhouse.io/mill/jobs/4760480005) | San Bruno, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [MITRE](generated/companies/mitre.md) | [Critical Infrastructure Protection Intern](https://go.vansh.nyc/10s) | McLean, VA | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
+| [Motional](generated/companies/motional.md) | [Engineer Intern - Infrastructure, Data Foundry](https://motional.com/open-positions/?gh_jid=8238599003) | Pittsburgh, PA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Motional](generated/companies/motional.md) | [Engineer Intern, Infrastructure, Data Foundry](https://go.vansh.nyc/26E) | Pittsburgh, PA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Motional](generated/companies/motional.md) | [Engineer Intern, Infrastructure, Onboard Operating System](https://go.vansh.nyc/26O) | Boston, MA +1 | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Motional](generated/companies/motional.md) | [Research Engineer Intern - PhD, Infrastructure](https://motional.com/open-positions/?gh_jid=8240747003) | Boston, MA +1 | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Nelnet](generated/companies/nelnet.md) | [Platform Engineer Intern](https://go.vansh.nyc/1iO) | Mississauga | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [NetApp](generated/companies/netapp.md) | [Software Engineer Intern - Cloud](https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors) | Morrisville, NC +1 | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [NetApp](generated/companies/netapp.md) | [Software Engineer Intern, Cloud](https://go.vansh.nyc/1zr) | San Jose, CA | Onsite | 2026-11-14 | Rolling | 🟢 Open | ❔ |
@@ -254,6 +258,7 @@
 - Aptiv (7)
 - Palantir Technologies (7)
 - Autodesk (6)
+- Motional (4)
 - Atomic Semi (3)
 - Lawrence Livermore National Laboratory (LLNL) (3)
 - LLNL (3)

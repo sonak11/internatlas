@@ -6,6 +6,8 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Port Authority NY NJ | [Business & Data Analytics Intern](https://jobs.jobvite.com/panynj/job/on9dBfw4?nl=1&nl=1&fr=false) | NYC | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| Port Authority NY NJ | [Business & Data Analytics Intern](https://go.vansh.nyc/26U) | New York, NY | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | Port Authority NY NJ | [Data Analysis & Performance Reporting Intern](https://go.vansh.nyc/1Z2) | Jersey City, NJ | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | Port Authority NY NJ | [Data Analytics & Business Intelligence Intern](https://go.vansh.nyc/23l) | New York, NY | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Port Authority NY NJ | [Data Analytics and Business Intelligence Intern](https://go.vansh.nyc/236) | New York, NY | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |

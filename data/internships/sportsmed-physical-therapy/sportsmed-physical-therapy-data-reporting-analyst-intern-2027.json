@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "fab2-automation-software-engineering-intern-2027-89d70c",
+  "id": "sportsmed-physical-therapy-data-reporting-analyst-intern-2027",
   "company": {
-    "name": "fab2",
-    "slug": "fab2"
+    "name": "SportsMed Physical Therapy",
+    "slug": "sportsmed-physical-therapy"
   },
-  "role": "Automation Software Engineering Intern",
+  "role": "Data & Reporting Analyst Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1ls",
+  "apply_url": "https://go.vansh.nyc/26Q",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Austin",
-      "state": "TX",
-      "country": "USA"
-    },
-    {
-      "city": "San Francisco",
-      "state": "CA",
+      "city": "Glen Rock",
+      "state": "NJ",
       "country": "USA"
     }
   ],
@@ -45,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-05",
-    "discovered": "2026-11-07",
+    "posted": "2026-12-21",
+    "discovered": "2026-12-21",
     "last_verified": "2026-12-21"
   },
   "status": "open",
