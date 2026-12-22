@@ -20,6 +20,7 @@
 | Port Authority NY NJ | [Summer Intern - Data Analytics & Digital Products](https://jobs.jobvite.com/panynj/job/ok3dBfwV?nl=1&nl=1&fr=false) | NYC | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Port Authority NY NJ | [Summer Intern - Regional Planning](https://jobs.jobvite.com/panynj/job/o34cBfwE?nl=1&nl=1&fr=false) | NYC | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Port Authority NY NJ | [Summer Intern - Strategic Analysis & Forecasting](https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false) | NYC | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
+| Port Authority NY NJ | [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) | NYC | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

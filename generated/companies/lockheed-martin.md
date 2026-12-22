@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Lockheed Martin | [AI Factory Apps Intern](https://go.vansh.nyc/27C) | USA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [AI Intern, IT Health Digital Solutions](https://go.vansh.nyc/1WM) | Fort Worth, TX +5 | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/208) | Grand Prairie, TX | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/1Xx) | Orlando, FL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |

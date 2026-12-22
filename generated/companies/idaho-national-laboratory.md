@@ -9,6 +9,7 @@
 | Idaho National Laboratory | [Automated Spectrum Test System Development (ASPECT 2.0) Intern](https://go.vansh.nyc/25j) | Idaho Falls, ID | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Idaho National Laboratory | [Computer Security Research Intern](https://go.vansh.nyc/1jX) | Idaho Falls, ID | Onsite | 2026-09-22 | Rolling | 🟢 Open | ❔ |
 | Idaho National Laboratory | [Cyber Security Research Intern](https://go.vansh.nyc/1jY) | Idaho Falls, ID | Onsite | 2026-09-22 | Rolling | 🟢 Open | ❔ |
+| Idaho National Laboratory | [Embedded Software Engineering Intern](https://go.vansh.nyc/27x) | Idaho Falls, ID | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Idaho National Laboratory | [Large Language Models (LLM) Testing and Analysis Intern](https://go.vansh.nyc/1X5) | Idaho Falls, ID | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | Idaho National Laboratory | [Software Engineering Intern, Java/API Development for Neutronics Code](https://go.vansh.nyc/1D6) | Idaho Falls, ID | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | Idaho National Laboratory | [Computational Science and AI/SI Intern](https://go.vansh.nyc/1Rs) | Idaho Falls, ID | Onsite | 2026-12-03 | Rolling | 🔴 Closed | ❔ |
@@ -24,4 +25,4 @@
 
 ## Related
 
-Browse more roles in: [🤖 AI](../categories/ai.md), [☁️ Cloud](../categories/cloud.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)
+Browse more roles in: [🤖 AI](../categories/ai.md), [☁️ Cloud](../categories/cloud.md), [⚙️ Embedded](../categories/embedded.md), [🔐 Security](../categories/security.md), [💻 Software Engineering](../categories/software-engineering.md)

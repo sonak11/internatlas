@@ -7,8 +7,8 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Atlas Copco Group | [Applications Engineer Intern, AI](https://go.vansh.nyc/1XY) | Houston, TX | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
-| Atlas Copco Group | [Business Intelligence Intern](https://go.vansh.nyc/1XZ) | Rock Hill, SC | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | Atlas Copco Group | [Data Analytics Intern](https://go.vansh.nyc/20t) | Rock Hill, SC | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
+| Atlas Copco Group | [Business Intelligence Intern](https://go.vansh.nyc/1XZ) | Rock Hill, SC | Onsite | 2026-12-11 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

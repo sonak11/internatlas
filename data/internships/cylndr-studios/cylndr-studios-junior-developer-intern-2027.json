@@ -1,20 +1,24 @@
 {
   "schema_version": "1.0",
-  "id": "terrapower-digital-twin-developer-intern-2027-b0e53b",
+  "id": "cylndr-studios-junior-developer-intern-2027",
   "company": {
-    "name": "TerraPower",
-    "slug": "terrapower"
+    "name": "CYLNDR Studios",
+    "slug": "cylndr-studios"
   },
-  "role": "Digital Twin Developer Intern",
+  "role": "Junior Developer Intern",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009",
+  "apply_url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Bellevue",
-      "state": "WA",
+      "city": "Durham",
+      "state": "NC",
+      "country": "USA"
+    },
+    {
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -40,8 +44,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-04",
-    "discovered": "2026-12-05",
+    "posted": "2026-12-22",
+    "discovered": "2026-12-22",
     "last_verified": "2026-12-22"
   },
   "status": "open",

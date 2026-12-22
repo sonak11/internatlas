@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
-  "id": "aerovironment-embedded-software-engineer-intern-2027-d84ae9",
+  "id": "aerovironment-autonomy-robotics-engineer-intern-2027-daf344",
   "company": {
     "name": "AeroVironment",
     "slug": "aerovironment"
   },
-  "role": "Embedded Software Engineer Intern",
-  "category": "embedded",
-  "apply_url": "https://go.vansh.nyc/Ly",
+  "role": "Autonomy & Robotics Engineer Intern",
+  "category": "software-engineering",
+  "apply_url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8556",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Dayton",
-      "state": "OH",
+      "city": "Germantown",
+      "state": "MD",
       "country": "USA"
     },
     {
-      "city": "Annapolis Junction",
-      "state": "MD",
+      "city": "Dayton",
+      "state": "OH",
       "country": "USA"
     },
     {
@@ -38,9 +38,8 @@
       "country": "USA"
     },
     {
-      "city": "Arlington",
-      "state": "VA",
-      "country": "USA"
+      "city": "Arlington County",
+      "country": "Arlington"
     },
     {
       "city": "Melbourne",
@@ -53,23 +52,13 @@
       "country": "USA"
     },
     {
-      "city": "Centreville",
-      "state": "VA",
-      "country": "USA"
-    },
-    {
-      "city": "Lawrence",
-      "state": "KS",
-      "country": "USA"
-    },
-    {
       "city": "Minneapolis",
       "state": "MN",
       "country": "USA"
     },
     {
-      "city": "San Luis Obispo",
-      "state": "CA",
+      "city": "Herndon",
+      "state": "VA",
       "country": "USA"
     },
     {
@@ -100,7 +89,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -115,13 +106,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-01",
-    "discovered": "2026-10-26",
+    "posted": "2026-10-08",
+    "discovered": "2026-12-22",
     "last_verified": "2026-12-22"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

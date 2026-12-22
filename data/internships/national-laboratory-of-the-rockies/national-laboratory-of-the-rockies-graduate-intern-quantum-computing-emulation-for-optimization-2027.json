@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "national-laboratory-of-the-rockies-graduate-intern-quantum-computing-emulation-for-optimization-2027",
+  "company": {
+    "name": "National Laboratory of the Rockies",
+    "slug": "national-laboratory-of-the-rockies"
+  },
+  "role": "Graduate Intern: Quantum Computing Emulation for Optimization",
+  "category": "quant",
+  "apply_url": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Graduate-Intern--Spring----Quantum-Computing-Emulation-for-Optimization_R14727",
+  "season": "spring",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Golden",
+      "state": "CO",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-22",
+    "discovered": "2026-12-22",
+    "last_verified": "2026-12-22"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}
