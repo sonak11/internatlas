@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "count": 14023,
+  "count": 14032,
   "internships": [
     {
       "schema_version": "1.0",
@@ -102970,6 +102970,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "bosch-software-engineer-intern-agentic-ai-platform-2027",
+      "company": {
+        "name": "Bosch",
+        "slug": "bosch"
+      },
+      "role": "Software Engineer Intern, Agentic AI Platform",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/27t",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "bosch-home-comfort-a-1-integration-intern-2026",
       "company": {
         "name": "Bosch Home Comfort",
@@ -119132,57 +119184,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "caci-software-development-engineer-intern-2027-6adbd1",
-      "company": {
-        "name": "CACI",
-        "slug": "caci"
-      },
-      "role": "Software Development Engineer Intern",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/21W",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-15",
-        "discovered": "2026-12-16",
-        "last_verified": "2026-12-22"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03",
-        "remote-available"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "caci-software-development-engineer-intern-2027-d89c84",
       "company": {
         "name": "CACI",
@@ -119239,13 +119240,17 @@
         "name": "CACI",
         "slug": "caci"
       },
-      "role": "Software Development/Engineer Intern",
+      "role": "Software Development Engineer Intern",
       "category": "software-engineering",
-      "apply_url": "https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Software-Development-Engineer-Intern---Summer-2027_334752",
+      "apply_url": "https://go.vansh.nyc/21W",
       "season": "summer",
       "year": 2027,
-      "work_mode": "remote",
-      "locations": [],
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
       "compensation": {
         "currency": "USD",
         "housing_stipend": false,
@@ -119275,7 +119280,8 @@
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03",
+        "remote-available"
       ]
     },
     {
@@ -139176,6 +139182,111 @@
     },
     {
       "schema_version": "1.0",
+      "id": "centrica-commercial-analyst-intern-2027",
+      "company": {
+        "name": "Centrica",
+        "slug": "centrica"
+      },
+      "role": "Commercial Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "centrica-technology-intern-2027",
+      "company": {
+        "name": "Centrica",
+        "slug": "centrica"
+      },
+      "role": "Technology Intern",
+      "category": "software-engineering",
+      "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Reading",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "centurylink-ai-automation-builders-intern-2027",
       "company": {
         "name": "CenturyLink",
@@ -143630,7 +143741,7 @@
         "discovered": "2026-09-04",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -195746,13 +195857,13 @@
     },
     {
       "schema_version": "1.0",
-      "id": "dropbox-global-collections-analyst-intern-2027",
+      "id": "dropbox-global-collections-analyst-intern-summer-2027-2027",
       "company": {
         "name": "Dropbox",
         "slug": "dropbox",
         "career_page": "https://www.dropbox.com/jobs"
       },
-      "role": "Global Collections Analyst Intern",
+      "role": "Global Collections Analyst Intern (Summer 2027)",
       "category": "software-engineering",
       "apply_url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
       "season": "summer",
@@ -195782,7 +195893,7 @@
       },
       "dates": {
         "posted": "2026-12-10",
-        "discovered": "2026-12-11",
+        "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
       "status": "open",
@@ -293767,7 +293878,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -311751,7 +311862,7 @@
         "discovered": "2026-11-01",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -337962,7 +338073,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -347244,7 +347355,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "kla-research-intern-high-voltage-conditioning-testing-2027",
+      "id": "kla-research-intern-high-voltage-conditioning-testing-2027-477591",
       "company": {
         "name": "KLA",
         "slug": "kla"
@@ -347252,6 +347363,60 @@
       "role": "Research Intern - High-Voltage Conditioning & Testing",
       "category": "research",
       "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Milpitas",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-01",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "kla-research-intern-high-voltage-conditioning-testing-2027",
+      "company": {
+        "name": "KLA",
+        "slug": "kla"
+      },
+      "role": "Research Intern - High-Voltage Conditioning & Testing",
+      "category": "research",
+      "apply_url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -349926,6 +350091,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "kodiak-robotics-software-intern-2027",
+      "company": {
+        "name": "Kodiak Robotics",
+        "slug": "kodiak-robotics"
+      },
+      "role": "Software Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/27p",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -367112,7 +367329,7 @@
         "discovered": "2026-10-08",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -375964,7 +376181,7 @@
         "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -376016,7 +376233,7 @@
         "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -380861,7 +381078,7 @@
         "discovered": "2026-09-04",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -452499,7 +452716,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "nvidia-treasury-accounting-ai-solution-engineer-intern-2027",
+      "id": "nvidia-treasury-accounting-ai-solution-engineer-intern-2027-ebf3b7",
       "company": {
         "name": "NVIDIA",
         "slug": "nvidia"
@@ -452552,6 +452769,60 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "nvidia-treasury-accounting-ai-solution-engineer-intern-2027",
+      "company": {
+        "name": "NVIDIA",
+        "slug": "nvidia"
+      },
+      "role": "Treasury Accounting AI Solution Engineer Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/27s",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-21",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -463108,7 +463379,7 @@
         "discovered": "2026-08-31",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -485633,6 +485904,160 @@
     },
     {
       "schema_version": "1.0",
+      "id": "pnc-financial-services-technology-undergraduate-intern-2027-cda796",
+      "company": {
+        "name": "PNC Financial Services",
+        "slug": "pnc-financial-services"
+      },
+      "role": "Technology Undergraduate Intern",
+      "category": "software-engineering",
+      "apply_url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Undergraduate-Intern_R244977-1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Cleveland",
+          "state": "OH",
+          "country": "USA"
+        },
+        {
+          "city": "Birmingham",
+          "state": "AL",
+          "country": "USA"
+        },
+        {
+          "city": "Dallas",
+          "state": "TX",
+          "country": "USA"
+        },
+        {
+          "city": "Pittsburgh",
+          "state": "PA",
+          "country": "USA"
+        },
+        {
+          "city": "Phoenix",
+          "state": "AZ",
+          "country": "USA"
+        },
+        {
+          "city": "Denver",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "pnc-financial-services-technology-undergraduate-intern-2027",
+      "company": {
+        "name": "PNC Financial Services",
+        "slug": "pnc-financial-services"
+      },
+      "role": "Technology Undergraduate Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/27r",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Cleveland",
+          "state": "OH",
+          "country": "USA"
+        },
+        {
+          "city": "Birmingham",
+          "state": "AL",
+          "country": "USA"
+        },
+        {
+          "city": "Dallas",
+          "state": "TX",
+          "country": "USA"
+        },
+        {
+          "city": "Pittsburgh",
+          "state": "PA",
+          "country": "USA"
+        },
+        {
+          "city": "Phoenix",
+          "state": "AZ",
+          "country": "USA"
+        },
+        {
+          "city": "Denver",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "podium-product-intern-2027",
       "company": {
         "name": "Podium",
@@ -485990,7 +486415,7 @@
         "discovered": "2026-12-18",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -487998,7 +488423,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "post-holdings-applied-analytics-intern-2027-d928fd",
+      "id": "post-holdings-applied-analytics-intern-2027",
       "company": {
         "name": "Post Holdings",
         "slug": "post-holdings"
@@ -488046,58 +488471,6 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "post-holdings-applied-analytics-intern-2027",
-      "company": {
-        "name": "Post Holdings",
-        "slug": "post-holdings"
-      },
-      "role": "Applied Analytics Intern",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/1Wy",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "St. Louis",
-          "state": "MO",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-09",
-        "discovered": "2026-12-10",
-        "last_verified": "2026-12-22"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
       ]
     },
     {
@@ -488360,7 +488733,7 @@
         "discovered": "2026-12-11",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -517416,7 +517789,7 @@
         "discovered": "2026-12-10",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -517971,7 +518344,7 @@
         "discovered": "2026-12-10",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -525015,7 +525388,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -569800,6 +570173,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "savannah-river-national-laboratory-global-security-software-engineer-undergraduate-intern-2027",
+      "company": {
+        "name": "Savannah River National Laboratory",
+        "slug": "savannah-river-national-laboratory"
+      },
+      "role": "Global Security Software Engineer Undergraduate Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/27v",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Aiken",
+          "state": "SC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "savannah-river-national-laboratory-undergraduate-software-developer-intern-aspire-2027",
       "company": {
         "name": "Savannah River National Laboratory",
@@ -574620,7 +575045,7 @@
         "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -623618,7 +624043,7 @@
         "discovered": "2026-12-15",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -623990,7 +624415,7 @@
         "discovered": "2026-12-15",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -628180,6 +628605,58 @@
       "dates": {
         "posted": "2026-03-17",
         "discovered": "2026-12-15",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "takeda-business-excellence-intern-2027",
+      "company": {
+        "name": "Takeda",
+        "slug": "takeda"
+      },
+      "role": "Business Excellence Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/27u",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Round Lake",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-21",
+        "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
       "status": "open",
@@ -667470,7 +667947,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -698123,7 +698600,7 @@
         "discovered": "2026-09-11",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -699912,7 +700389,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -728661,6 +729138,58 @@
       "dates": {
         "posted": "2026-09-11",
         "discovered": "2026-10-23",
+        "last_verified": "2026-12-22"
+      },
+      "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "wawa-business-insights-and-analytics-intern-2027",
+      "company": {
+        "name": "Wawa",
+        "slug": "wawa"
+      },
+      "role": "Business Insights and Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Media",
+          "state": "PA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-28",
+        "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
       "status": "open",

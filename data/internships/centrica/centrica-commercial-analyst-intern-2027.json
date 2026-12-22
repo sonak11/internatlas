@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "id": "caci-software-development-engineer-intern-2027-6adbd1",
+  "id": "centrica-commercial-analyst-intern-2027",
   "company": {
-    "name": "CACI",
-    "slug": "caci"
+    "name": "Centrica",
+    "slug": "centrica"
   },
-  "role": "Software Development Engineer Intern",
+  "role": "Commercial Analyst Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/21W",
+  "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Commercial-Analyst-Summer-Intern_R0093720",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "country": "USA"
+      "country": "UK"
     }
   ],
   "compensation": {
@@ -23,7 +23,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -38,14 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-15",
-    "discovered": "2026-12-16",
+    "posted": "2026-12-22",
+    "discovered": "2026-12-22",
     "last_verified": "2026-12-22"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03",
-    "remote-available"
+    "src:simplify"
   ]
 }

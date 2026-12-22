@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**399** tracked · **203** open now
+**400** tracked · **204** open now
 
 ## Current openings
 
@@ -82,6 +82,7 @@
 | [Jane Street](generated/companies/jane-street.md) | [Tools and Compilers Research and Development Intern](https://go.vansh.nyc/48) | New York, NY | Onsite | 2026-07-24 | Rolling | 🟢 Open | ✅ |
 | [Kentucky Farm Bureau](generated/companies/kentucky-farm-bureau.md) | [Business Research Assistant Intern](https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false) | Louisville, KY | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [KLA](generated/companies/kla.md) | [Research Intern - High-Voltage Conditioning & Testing](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516) | Milpitas, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| [KLA](generated/companies/kla.md) | [Research Intern - High-Voltage Conditioning & Testing](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1) | Milpitas, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [KLA](generated/companies/kla.md) | [Research Scientist Intern - Plasma Light Source Characterization](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
 | [KLA](generated/companies/kla.md) | [Research Scientist Intern - Plasma Light Source Characterization](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-2) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
 | [KLA Corporation](generated/companies/kla-corporation.md) | [Research Scientist Intern - Plasma Light Source Characterization](https://kla.wd1.myworkdayjobs.com/annarbor/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-1) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
@@ -425,12 +426,12 @@
 - Snap (5)
 - Toyota Research Institute (5)
 - Dow Jones (5)
+- KLA (4)
 - AQR Capital Management (4)
 - Cloudflare (4)
 - Spotify (4)
 - Abundant (3)
 - Field AI (3)
-- KLA (3)
 - Niantic Spatial (3)
 - The Allen Institute for AI (3)
 - Canva (3)

@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "post-holdings-applied-analytics-intern-2027-d928fd",
+  "id": "centrica-technology-intern-2027",
   "company": {
-    "name": "Post Holdings",
-    "slug": "post-holdings"
+    "name": "Centrica",
+    "slug": "centrica"
   },
-  "role": "Applied Analytics Intern",
+  "role": "Technology Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us",
+  "apply_url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "St. Louis",
-      "state": "MO",
-      "country": "USA"
+      "city": "Reading",
+      "country": "UK"
     }
   ],
   "compensation": {
@@ -25,7 +24,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,8 +41,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-09",
-    "discovered": "2026-12-10",
+    "posted": "2026-12-22",
+    "discovered": "2026-12-22",
     "last_verified": "2026-12-22"
   },
   "status": "open",

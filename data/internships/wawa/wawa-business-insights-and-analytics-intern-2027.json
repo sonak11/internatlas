@@ -1,18 +1,23 @@
 {
   "schema_version": "1.0",
-  "id": "dropbox-global-collections-analyst-intern-2027",
+  "id": "wawa-business-insights-and-analytics-intern-2027",
   "company": {
-    "name": "Dropbox",
-    "slug": "dropbox",
-    "career_page": "https://www.dropbox.com/jobs"
+    "name": "Wawa",
+    "slug": "wawa"
   },
-  "role": "Global Collections Analyst Intern",
+  "role": "Business Insights and Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
+  "apply_url": "https://wawa.wd1.myworkdayjobs.com/careers/job/WAWA---Wawa-Inc---Corporate-Office/Finance-Internship_JR122357",
   "season": "summer",
   "year": 2027,
-  "work_mode": "remote",
-  "locations": [],
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Media",
+      "state": "PA",
+      "country": "USA"
+    }
+  ],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -35,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-10",
-    "discovered": "2026-12-11",
+    "posted": "2026-11-28",
+    "discovered": "2026-12-22",
     "last_verified": "2026-12-22"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }
