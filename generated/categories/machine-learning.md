@@ -36,6 +36,7 @@
 | [Bedrock Robotics](generated/companies/bedrock-robotics.md) | [Behavior Machine Learning Engineer Intern - World Models](https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1/application?embed=true) | SF | Onsite | 2026-09-10 | Rolling | 🟢 Open | ❔ |
 | [Bedrock Robotics](generated/companies/bedrock-robotics.md) | [Behavior Machine Learning Engineer Intern, World Models](https://go.vansh.nyc/1eF) | San Francisco, CA | Onsite | 2026-09-10 | Rolling | 🟢 Open | ❔ |
 | [Bedrock Robotics](generated/companies/bedrock-robotics.md) | [Behavior ML Engineer Intern, Learned Manipulation Policies](https://go.vansh.nyc/1eQ) | San Francisco, CA | Onsite | 2026-10-02 | Rolling | 🟢 Open | ❔ |
+| [Bosch](generated/companies/bosch.md) | [Foundation Models Intern, AI/ML](https://go.vansh.nyc/27h) | Sunnyvale, CA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | [Bose](generated/companies/bose.md) | [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29455) | Framingham, MA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | [Bose](generated/companies/bose.md) | [Audio Machine Learning Research Intern - Summer 2027](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Audio-Machine-Learning-Research-Intern---Summer-2027_R29446) | Framingham, MA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Bose](generated/companies/bose.md) | [DSP/ML Research Engineer Intern](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/DSP-ML-Research-Engineer-Intern---Summer-2027_R29371) | Framingham, MA | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
@@ -220,7 +221,6 @@
 | [Rivian](generated/companies/rivian.md) | [Software Engineer Intern Co-op - Machine Learning Research - Perception](https://careers.rivian.com/jobs/33801?icims=1) | Palo Alto, CA | Onsite | 2026-10-15 | Rolling | 🟢 Open | ❔ |
 | [RoboForce](generated/companies/roboforce.md) | [Machine Learning Engineer Intern - AI & Robotics](https://job-boards.greenhouse.io/roboforce/jobs/5470001008) | Milpitas, CA | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [RTX](generated/companies/rtx.md) | [Networking and Machine Learning Research Intern](https://go.vansh.nyc/24e) | Cambridge, MA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
-| [RTX](generated/companies/rtx.md) | [Networking and Machine Learning Research Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566) | Cambridge, MA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [SambaNova](generated/companies/sambanova.md) | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Jr) | Austin, TX +1 | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | [SambaNova](generated/companies/sambanova.md) | [ML Infrastructure Engineer Intern](https://go.vansh.nyc/1Jp) | Austin, TX +1 | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | [Samsung Research America](generated/companies/samsung-research-america.md) | [Machine Learning Research Engineer Intern - AI Agent Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) | Mountain View, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
@@ -657,7 +657,6 @@
 - Jump Trading (5)
 - Netflix (5)
 - PayPal (5)
-- RTX (5)
 - Autodesk (5)
 - Atoms (4)
 - Bose (4)
@@ -669,6 +668,7 @@
 - Nissan Global (4)
 - Peripheral (4)
 - Q2 (4)
+- RTX (4)
 - Skydio (4)
 - Stripe (4)
 - The Nuclear Company (4)
@@ -756,6 +756,7 @@
 - Atlassian (1)
 - Bask (1)
 - Bask Health (1)
+- Bosch (1)
 - Bristol Myers Squibb (1)
 - Camping World (1)
 - Capital de Recherche Tower (1)

@@ -10,7 +10,7 @@ _Generated 2026-12-22_
 |---|---|
 | Tesla | 330 |
 | TikTok | 321 |
-| RTX | 254 |
+| RTX | 253 |
 | Amazon | 138 |
 | ByteDance | 130 |
 | Royal Bank of Canada | 130 |
@@ -23,7 +23,7 @@ _Generated 2026-12-22_
 | Booz Allen | 76 |
 | Northrop Grumman | 75 |
 | Anduril | 69 |
-| T-Mobile | 67 |
+| T-Mobile | 68 |
 | Microsoft | 64 |
 | Bank of Montreal | 62 |
 | General Motors | 62 |
@@ -33,14 +33,14 @@ _Generated 2026-12-22_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8093 | `██████████████` |
-| ai | 1395 | `██` |
+| software-engineering | 8097 | `██████████████` |
+| ai | 1398 | `██` |
 | machine-learning | 627 | `█` |
 | data-science | 562 | `█` |
 | hardware | 434 | `█` |
 | quant | 432 | `█` |
 | embedded | 422 | `█` |
-| research | 397 | `█` |
+| research | 399 | `█` |
 | security | 391 | `█` |
 | product | 388 | `█` |
 | design | 338 | `█` |
@@ -49,11 +49,16 @@ _Generated 2026-12-22_
 
 ## Newest listings
 
+- 2026-12-22 — **BEUMER Group**: [AI Development Intern](https://go.vansh.nyc/27o)
+- 2026-12-22 — **Bosch**: [Foundation Models Intern, AI/ML](https://go.vansh.nyc/27h)
 - 2026-12-22 — **Riddell**: [AI and Automation Intern](https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081)
 - 2026-12-22 — **Riddell**: [AI and Automation Intern](https://go.vansh.nyc/27f)
 - 2026-12-22 — **Rolls-Royce Motorcars**: [Digitalization Software Developer Intern](https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors)
+- 2026-12-22 — **Rolls-Royce Motorcars**: [Digitalization Software Developer Intern](https://go.vansh.nyc/27j)
+- 2026-12-22 — **Rolls-Royce Motorcars**: [IT Innovation & Research Intern](https://go.vansh.nyc/27l)
 - 2026-12-22 — **Rolls-Royce Motorcars**: [IT Innovation & Research Intern - Summer 2027](https://jobs.bmwgroup.com/job/Greenville-IT-Innovation-&-Research-Intern-(Summer-2027)-Sout/1463127333/?ats=successfactors)
 - 2026-12-22 — **Rolls-Royce Motorcars**: [Production Digitalization Intern - Data / Computer Science](https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors)
+- 2026-12-22 — **Rolls-Royce Motorcars**: [Production Digitalization Intern, Data/Computer Science](https://go.vansh.nyc/27k)
 - 2026-12-22 — **Seagate Technology**: [AFM Software and Data Analytics Development Intern](https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors)
 - 2026-12-22 — **Seagate Technology**: [Device Physics Intern](https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors)
 - 2026-12-22 — **Seagate Technology**: [Embedded Software Engineer Intern](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors)
@@ -64,11 +69,6 @@ _Generated 2026-12-22_
 - 2026-12-22 — **Seagate Technology**: [IT Intern](https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors)
 - 2026-12-22 — **Seagate Technology**: [Micromagnetic Modeler Intern - Advanced Data Storage, PhD](https://seagatecareers.com/job/Bloomington-Summer-Intern-Advanced-Data-Storage-Micromagnetic-Modeler-(PhD)-MN/1460321900/?ats=successfactors)
 - 2026-12-22 — **Seagate Technology**: [NFT Optimization in Comsol Intern](https://seagatecareers.com/job/Bloomington-NFT-Optimization-in-Comsol-Internship-Summer-2027-MN/1456870800/?ats=successfactors)
-- 2026-12-22 — **Seagate Technology**: [Physical Intelligence Engineer Intern](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453520200/?ats=successfactors)
-- 2026-12-22 — **Seagate Technology**: [Physical Intelligence Engineering Intern](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors)
-- 2026-12-22 — **Seagate Technology**: [Reader Characterization Intern](https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors)
-- 2026-12-22 — **Seagate Technology**: [Recording Subsystem Modeling and Optimization Intern](https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors)
-- 2026-12-22 — **Seagate Technology**: [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors)
 
 ## Recently closed
 
@@ -258,6 +258,7 @@ _Generated 2026-12-22_
 - Cigna Group — Business Analytics Intern
 - Cintas — IT Intern, Security, Governance, Risk, & Compliance
 - Circleback — Software Engineer Intern
+- Cisco — Software Consulting Engineer I Intern
 - Cisco — Software Engineer Full Stack / Backend 1 Intern
 - Cisco — Software Engineer Full Stack / Backend 1 Intern
 - Cisco — Software Engineer Intern, Embedded Systems I
@@ -462,6 +463,7 @@ _Generated 2026-12-22_
 - Highmark Health — Healthcare Interoperability Data Engineer & Analyst Intern
 - Highmark Health — Product Management and Development Intern
 - Highmark Health — Software Engineer Graduate Intern
+- Hilb Group — Benefits Analytics Intern
 - Hitachi — AI Intern Supply Chain
 - Hootsuite — Product Management Co-op Intern - Product Management
 - HP Inc. — Software and Engineering Intern - Imaging and Print
@@ -660,6 +662,7 @@ _Generated 2026-12-22_
 - Mom's Meals — Software Quality Assurance (QA) Intern
 - Momentive — Data Science Intern - Enterprise Reporting & Analytics
 - Momentive — Product Management Intern - Specialty Additives
+- Monarch Quantum — Technology Track Intern
 - MongoDB — 2027 - Software Engineer Intern, Dublin - 6 Month Internship
 - MongoDB — Software Engineer Intern
 - Monolithic Power Systems — AI Developer Intern
@@ -674,6 +677,8 @@ _Generated 2026-12-22_
 - Mouser — Software Development Engineer Intern
 - Mouser — Software Engineer Intern
 - Mouser — Systems Engineer Intern
+- MSA Safety — Electrical Engineering Intern/Co-op
+- MSA Safety — Electrical Engineering Technology Intern Co-op
 - MSA Safety — Electrochemistry Intern
 - Multiply Labs — Robotics Software Engineer Intern
 - Muon Space — GNC Software Engineer Intern
@@ -824,6 +829,7 @@ _Generated 2026-12-22_
 - Realm — Software Engineer Intern
 - Redapt — Artificial Intelligence Intern - AI
 - Redapt, Inc. — Artificial Intelligence (AI) Intern
+- Regeneron Pharmaceuticals — Workplace Strategy & Planning Analytics Intern
 - Reliable Robotics — Avionics Intern
 - Renesas Electronics — Analog Design Intern
 - Renesas Electronics — Design Verification Intern
@@ -1033,6 +1039,8 @@ _Generated 2026-12-22_
 - TE Connectivity — Software Engineer Intern
 - TELUS Digital — Product Analyst Intern
 - TELUS Digital — Software Engineer Intern - US - Summer 2027
+- Tencent — Multimodal Algorithm Researcher Intern - Omni-Modal
+- Tencent — Multimodal Algorithm Researcher Intern - Omni-Modal
 - Terranova — AI Intern
 - TerraPower — AI Developer Intern, HR Technology and Workforce Intelligence
 - TerraPower — AI Developer Intern - HR Technology & Workforce Intelligence
@@ -1141,7 +1149,6 @@ _Generated 2026-12-22_
 - Trainline — Engineer Intern
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - UL Solutions — SAR Laboratory Intern
 - Uline — Marketing Intern

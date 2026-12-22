@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "count": 14014,
+  "count": 14023,
   "internships": [
     {
       "schema_version": "1.0",
@@ -89563,6 +89563,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "beumer-group-ai-development-intern-2027-00259c",
+      "company": {
+        "name": "BEUMER Group",
+        "slug": "beumer-group"
+      },
+      "role": "AI Development Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/27o",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Somerset",
+          "state": "NJ",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "beumer-group-ai-development-intern-2027",
       "company": {
         "name": "BEUMER Group",
@@ -102701,6 +102753,58 @@
         "last_verified": "2026-11-20"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "bosch-foundation-models-intern-ai-ml-2027",
+      "company": {
+        "name": "Bosch",
+        "slug": "bosch"
+      },
+      "role": "Foundation Models Intern, AI/ML",
+      "category": "machine-learning",
+      "apply_url": "https://go.vansh.nyc/27h",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -148110,7 +148214,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -204218,9 +204322,9 @@
       "dates": {
         "posted": "2026-10-16",
         "discovered": "2026-10-16",
-        "last_verified": "2026-11-25"
+        "last_verified": "2026-12-22"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -204272,6 +204376,61 @@
         "last_verified": "2026-11-11"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "element-biosciences-ai-intern-2027",
+      "company": {
+        "name": "Element Biosciences",
+        "slug": "element-biosciences"
+      },
+      "role": "AI Intern",
+      "category": "ai",
+      "apply_url": "https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Diego",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-18",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -288591,7 +288750,7 @@
         "discovered": "2026-10-16",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -308463,10 +308622,10 @@
     },
     {
       "schema_version": "1.0",
-      "id": "indiana-department-of-correction-governor-s-intern-office-of-data-and-analytics-2027",
+      "id": "indiana-department-of-health-governor-s-intern-office-of-data-and-analytics-2027",
       "company": {
-        "name": "Indiana Department of Correction",
-        "slug": "indiana-department-of-correction"
+        "name": "Indiana Department of Health",
+        "slug": "indiana-department-of-health"
       },
       "role": "Governor's Intern, Office of Data and Analytics",
       "category": "software-engineering",
@@ -308504,7 +308663,7 @@
       },
       "dates": {
         "posted": "2026-12-19",
-        "discovered": "2026-12-20",
+        "discovered": "2026-12-22",
         "last_verified": "2026-12-22"
       },
       "status": "open",
@@ -347081,6 +347240,60 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "kla-research-intern-high-voltage-conditioning-testing-2027",
+      "company": {
+        "name": "KLA",
+        "slug": "kla"
+      },
+      "role": "Research Intern - High-Voltage Conditioning & Testing",
+      "category": "research",
+      "apply_url": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Research-Scientist-Intern_2643516",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Milpitas",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-01",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -408120,7 +408333,7 @@
         "discovered": "2026-12-18",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -414208,7 +414421,7 @@
         "discovered": "2026-11-19",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -414260,7 +414473,7 @@
         "discovered": "2026-11-12",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -515221,7 +515434,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -537199,7 +537412,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "rolls-royce-motorcars-digitalization-software-developer-intern-2027",
+      "id": "rolls-royce-motorcars-digitalization-software-developer-intern-2027-02b628",
       "company": {
         "name": "Rolls-Royce Motorcars",
         "slug": "rolls-royce-motorcars"
@@ -537247,6 +537460,110 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "rolls-royce-motorcars-digitalization-software-developer-intern-2027",
+      "company": {
+        "name": "Rolls-Royce Motorcars",
+        "slug": "rolls-royce-motorcars"
+      },
+      "role": "Digitalization Software Developer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/27j",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Woodruff",
+          "state": "SC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "rolls-royce-motorcars-it-innovation-research-intern-2027",
+      "company": {
+        "name": "Rolls-Royce Motorcars",
+        "slug": "rolls-royce-motorcars"
+      },
+      "role": "IT Innovation & Research Intern",
+      "category": "research",
+      "apply_url": "https://go.vansh.nyc/27l",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Greenville",
+          "state": "SC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -537303,7 +537620,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "rolls-royce-motorcars-production-digitalization-intern-data-computer-science-2027",
+      "id": "rolls-royce-motorcars-production-digitalization-intern-data-computer-science-2027-ee16aa",
       "company": {
         "name": "Rolls-Royce Motorcars",
         "slug": "rolls-royce-motorcars"
@@ -537351,6 +537668,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "rolls-royce-motorcars-production-digitalization-intern-data-computer-science-2027",
+      "company": {
+        "name": "Rolls-Royce Motorcars",
+        "slug": "rolls-royce-motorcars"
+      },
+      "role": "Production Digitalization Intern, Data/Computer Science",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/27k",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Woodruff",
+          "state": "SC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -549852,58 +550221,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "rtx-networking-and-machine-learning-research-intern-2027-f0d523",
-      "company": {
-        "name": "RTX",
-        "slug": "rtx"
-      },
-      "role": "Networking and Machine Learning Research Intern",
-      "category": "machine-learning",
-      "apply_url": "https://go.vansh.nyc/24e",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Cambridge",
-          "state": "MA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-17",
-        "discovered": "2026-12-18",
-        "last_verified": "2026-12-22"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "rtx-networking-and-machine-learning-research-intern-2027",
       "company": {
         "name": "RTX",
@@ -549911,7 +550228,7 @@
       },
       "role": "Networking and Machine Learning Research Intern",
       "category": "machine-learning",
-      "apply_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Networking-and-Machine-Learning-Research-Intern--Onsite-_01892566",
+      "apply_url": "https://go.vansh.nyc/24e",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -549953,7 +550270,7 @@
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -624327,6 +624644,68 @@
     },
     {
       "schema_version": "1.0",
+      "id": "t-mobile-csoc-intern-2027",
+      "company": {
+        "name": "T-Mobile",
+        "slug": "t-mobile"
+      },
+      "role": "CSOC Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/27m",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Bellevue",
+          "state": "WA",
+          "country": "USA"
+        },
+        {
+          "city": "Overland Park",
+          "state": "KS",
+          "country": "USA"
+        },
+        {
+          "city": "Frisco",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-19",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "t-mobile-data-engineer-intern-2027",
       "company": {
         "name": "T-Mobile",
@@ -632541,7 +632920,7 @@
         "discovered": "2026-10-21",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -632596,7 +632975,7 @@
         "discovered": "2026-08-19",
         "last_verified": "2026-12-22"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -685340,7 +685719,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tmrw-sports-technical-intern-ai-business-solutions-2027",
+      "id": "tmrw-sports-technical-intern-ai-business-solutions-2027-08cd7a",
       "company": {
         "name": "TMRW Sports",
         "slug": "tmrw-sports"
@@ -685388,6 +685767,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "tmrw-sports-technical-intern-ai-business-solutions-2027",
+      "company": {
+        "name": "TMRW Sports",
+        "slug": "tmrw-sports"
+      },
+      "role": "Technical Intern, AI & Business Solutions",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/27n",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Palm Beach Gardens",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-11-19",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -699481,7 +699912,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-22"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -714745,6 +715176,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "verkada-supply-chain-internship-taiwan-2027",
+      "company": {
+        "name": "Verkada",
+        "slug": "verkada",
+        "career_page": "https://www.verkada.com/careers"
+      },
+      "role": "Supply Chain Internship - Taiwan",
+      "category": "software-engineering",
+      "apply_url": "https://job-boards.greenhouse.io/verkada/jobs/5331169007",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Taipei",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-22",
+        "last_verified": "2026-12-22"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:ats"
       ]
     },
     {

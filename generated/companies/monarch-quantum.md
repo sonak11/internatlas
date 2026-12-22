@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Monarch Quantum | [Technology Track Intern](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply) | Boston, MA +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Monarch Quantum | [Technology Track Intern](https://apply.workable.com/monarch-quantum/j/354B8E0ED9/apply) | Boston, MA +1 | Onsite | 2026-12-18 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

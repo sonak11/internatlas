@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "indiana-department-of-correction-governor-s-intern-office-of-data-and-analytics-2027",
+  "id": "beumer-group-ai-development-intern-2027-00259c",
   "company": {
-    "name": "Indiana Department of Correction",
-    "slug": "indiana-department-of-correction"
+    "name": "BEUMER Group",
+    "slug": "beumer-group"
   },
-  "role": "Governor's Intern, Office of Data and Analytics",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/26s",
-  "season": "summer",
+  "role": "AI Development Intern",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/27o",
+  "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Indianapolis",
-      "state": "IN",
+      "city": "Somerset",
+      "state": "NJ",
       "country": "USA"
     }
   ],
@@ -40,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-19",
-    "discovered": "2026-12-20",
+    "posted": "2026-12-22",
+    "discovered": "2026-12-22",
     "last_verified": "2026-12-22"
   },
   "status": "open",
