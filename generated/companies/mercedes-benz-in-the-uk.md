@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Mercedes-Benz in the UK | [Software Developer Intern](https://go.vansh.nyc/24J) | San Jose, CA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| Mercedes-Benz in the UK | [Software Developer Intern](https://go.vansh.nyc/24J) | San Jose, CA | Onsite | 2026-12-17 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

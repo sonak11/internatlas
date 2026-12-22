@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🧠 Machine Learning Internships
 
-**624** tracked · **362** open now
+**627** tracked · **364** open now
 
 ## Current openings
 
@@ -72,6 +72,7 @@
 | [DoorDash](generated/companies/doordash.md) | [Machine Learning Intern - PhD](https://job-boards.greenhouse.io/doordashusa/jobs/8233953) | Seattle, WA +4 | Onsite | 2026-09-25 | Rolling | 🟢 Open | ❔ |
 | [Droyd Robotics](generated/companies/droyd-robotics.md) | [Machine Learning Intern](https://jobs.ashbyhq.com/droyd/fd533fd8-65a7-41eb-bdf0-e75f02e739e9/application) | SF | Onsite | 2026-07-04 | Rolling | 🟢 Open | ❔ |
 | [DRW](generated/companies/drw.md) | [AI/ML Research Intern](https://go.vansh.nyc/5o) | Montréal | Onsite | 2026-07-31 | Rolling | 🟢 Open | ❔ |
+| [Echo Neurotechnologies](generated/companies/echo-neurotechnologies.md) | [Machine Learning Intern](https://go.vansh.nyc/27b) | San Francisco, CA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Elucid](generated/companies/elucid.md) | [Machine Learning PhD Intern](https://elucid.applytojob.com/apply/A4aXsoyfPV/Machine-Learning-PhD-Intern-Spring-2027) | Boston, MA | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [Enovation Controls](generated/companies/enovation-controls.md) | [Embedded Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257) | Tulsa, OK | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [Enovation Controls](generated/companies/enovation-controls.md) | [Embedded Machine Learning Engineer Intern](https://go.vansh.nyc/1lN) | Tulsa, OK | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
@@ -225,6 +226,8 @@
 | [Samsung Research America](generated/companies/samsung-research-america.md) | [Machine Learning Research Engineer Intern - AI Agent Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) | Mountain View, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Scale AI](generated/companies/scale-ai.md) | [Machine Learning Research Intern](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | SF +2 | Onsite | 2026-10-19 | Rolling | 🟢 Open | ❔ |
 | [Scale AI](generated/companies/scale-ai.md) | [Machine Learning Research Intern](https://go.vansh.nyc/br) | New York, NY +1 | Onsite | 2026-10-19 | Rolling | 🟢 Open | ❔ |
+| [Seagate Technology](generated/companies/seagate-technology.md) | [Generative AI & Machine Learning Engineer Intern](https://seagatecareers.com/job/Bloomington-Generative-AI-&-Machine-Learning-Engineering-Intern-(Summer-2027)-MN/1449487200/?ats=successfactors) | USA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
+| [Seagate Technology](generated/companies/seagate-technology.md) | [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) | Shakopee, MN | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | [Seven Research](generated/companies/seven-research.md) | [Deep Learning Researcher Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/4895007008) | NYC | Onsite | 2026-07-01 | Rolling | 🟢 Open | ❔ |
 | [Seven Research](generated/companies/seven-research.md) | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | NYC | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
 | [Seven Research](generated/companies/seven-research.md) | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Tc) | New York, NY | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
@@ -366,7 +369,6 @@
 | [Waymo](generated/companies/waymo.md) | [Machine Learning Engineer Intern](https://go.vansh.nyc/1Vb) | Mountain View, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Whisker](generated/companies/whisker.md) | [Machine Learning Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206) | Auburn Hills, MI | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Whisker](generated/companies/whisker.md) | [Machine Learning Engineer Intern](https://go.vansh.nyc/21j) | Auburn Hills, MI | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
-| [Workday](generated/companies/workday.md) | [Machine Learning Engineer Intern](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806) | Toronto +1 | Onsite | 2026-10-09 | Rolling | 🟢 Open | ❔ |
 | [Woven by Toyota](generated/companies/woven-by-toyota.md) | [Machine Learning Platform Engineer Intern](https://go.vansh.nyc/21t) | Palo Alto, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [X Development](generated/companies/x-development.md) | [PhD Residency Intern - Physical ML & Hardware-in-the-Loop - Future of Compute](https://x.company/careers/8616839002?gh_jid=8616839002) | Mountain View, CA | Onsite | 2026-07-02 | Rolling | 🟢 Open | ❔ |
 | [Zebra Technologies](generated/companies/zebra-technologies.md) | [Machine Learning Engineer Intern, WLAN Engineer, Mobile Computing](https://go.vansh.nyc/1RQ) | Holtsville, NY | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
@@ -628,6 +630,7 @@
 | [Wex](generated/companies/wex.md) | [Artificial Intelligence Intern - AI/ML/NLP Engineer](https://wexinc.wd5.myworkdayjobs.com/en-US/WEXInc/job/US---Remote/PhD-Intern--AI-ML-NLP-Engineer_R22834) | Boston, MA +5 | Onsite | 2026-08-24 | Rolling | 🔴 Closed | ❔ |
 | [Wing](generated/companies/wing.md) | [Machine Learning Engineering Intern](https://go.vansh.nyc/1tH) | Palo Alto, CA | Onsite | 2026-10-13 | Rolling | 🔴 Closed | ❔ |
 | [Workday](generated/companies/workday.md) | [Machine Learning Engineer Intern](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Machine-Learning-Engineer-Intern_JR-0110812) | Pleasanton, CA | Onsite | 2026-10-09 | Rolling | 🔴 Closed | ❔ |
+| [Workday](generated/companies/workday.md) | [Machine Learning Engineer Intern](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806) | Toronto +1 | Onsite | 2026-10-09 | Rolling | 🔴 Closed | ❔ |
 | [Workiva](generated/companies/workiva.md) | [Machine Learning Engineering Intern](https://go.vansh.nyc/W7) | USA | Onsite | 2026-10-27 | Rolling | 🔴 Closed | ❔ |
 | [Zebra Technologies](generated/companies/zebra-technologies.md) | [Machine Learning Engineer Intern - WLAN Engineer - Mobile Computing](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933) | Holtsville, NY | Onsite | 2026-12-03 | Rolling | 🔴 Closed | ❔ |
 | [Zynga](generated/companies/zynga.md) | [Machine Learning Engineer Intern](https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004) | Toronto | Onsite | 2026-12-01 | Rolling | 🔴 Closed | ❔ |
@@ -682,6 +685,7 @@
 - Lyft (3)
 - Modal (3)
 - Rippling (3)
+- Seagate Technology (3)
 - Seven Research (3)
 - Brain Co. (3)
 - Corning (3)
@@ -713,7 +717,6 @@
 - TMEIC Corporation Americas (2)
 - W.W. Grainger (2)
 - Whisker (2)
-- Workday (2)
 - Zebra Technologies (2)
 - Amgen (2)
 - Aurora Innovation (2)
@@ -742,6 +745,7 @@
 - The New York Times (2)
 - Trimble (2)
 - VSP Vision (2)
+- Workday (2)
 - Zynga (2)
 - AfterQuery (1)
 - Allen Control Systems (1)
@@ -758,6 +762,7 @@
 - Constellation Space (1)
 - Diffuse Bio (1)
 - Droyd Robotics (1)
+- Echo Neurotechnologies (1)
 - Elucid (1)
 - Flagship Pioneering (1)
 - FormFactor (1)
@@ -850,7 +855,6 @@
 - Relay (1)
 - S&P Global (1)
 - Scout Space (1)
-- Seagate Technology (1)
 - SpreeAI (1)
 - SRC, Inc (1)
 - StackAdapt (1)

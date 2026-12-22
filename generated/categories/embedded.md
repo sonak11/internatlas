@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**419** tracked · **186** open now
+**422** tracked · **190** open now
 
 ## Current openings
 
@@ -41,7 +41,9 @@
 | [Badger Meter](generated/companies/badger-meter.md) | [Firmware Test Engineer Intern](https://go.vansh.nyc/1hi) | Milwaukee, WI | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
 | [Base Power](generated/companies/base-power.md) | [Firmware Engineer Intern](https://jobs.ashbyhq.com/base-power/a8ee9a66-e90b-42c2-a4a2-28d997c3e8c7/application?embed=true) | Austin, TX | Onsite | 2026-05-27 | Rolling | 🟢 Open | ❔ |
 | [Baxter International](generated/companies/baxter-international.md) | [Embedded Software Intern - R&D](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1) | Raleigh, NC | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Baxter International](generated/companies/baxter-international.md) | [Embedded Software Intern, R&D](https://go.vansh.nyc/278) | Raleigh, NC | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Baxter International](generated/companies/baxter-international.md) | [Research and Development Intern - Embedded Software](https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1) | Round Lake, IL | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Baxter International](generated/companies/baxter-international.md) | [Research and Development Intern, Embedded Software](https://go.vansh.nyc/279) | Round Lake, IL | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Castelion](generated/companies/castelion.md) | [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) | Torrance, CA | Onsite | 2026-09-07 | Rolling | 🟢 Open | ❔ |
 | [Castelion](generated/companies/castelion.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/1gh) | Torrance, CA | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
 | [Cisco](generated/companies/cisco.md) | [Software Engineer Embedded Systems I Intern](https://go.vansh.nyc/1sE) | San Jose, CA +2 | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -139,6 +141,7 @@
 | [Schneider Electric](generated/companies/schneider-electric.md) | [Firmware/Software Engineer Intern](https://go.vansh.nyc/1VR) | Cedar Rapids, IA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Scout AI](generated/companies/scout-ai.md) | [Embedded Software Engineer Intern](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Scout AI](generated/companies/scout-ai.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/1Vt) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| [Seagate Technology](generated/companies/seagate-technology.md) | [Embedded Software Engineer Intern](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) | Shakopee, MN +1 | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | [Semtech](generated/companies/semtech.md) | [Firmware Intern](https://go.vansh.nyc/Jr) | Ottawa | Onsite | 2026-09-24 | Rolling | 🟢 Open | ❔ |
 | [SharkNinja](generated/companies/sharkninja.md) | [Firmware Engineer Intern - Advanced Development](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006) | Needham, MA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [SharkNinja](generated/companies/sharkninja.md) | [Firmware Engineering Intern, Advanced Development](https://go.vansh.nyc/1HJ) | Needham, MA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
@@ -182,6 +185,7 @@
 | [Toshiba America Electronic Components](generated/companies/toshiba-america-electronic-components.md) | [Firmware Engineer Intern](https://taec.applytojob.com/apply/EDCu7Y3KW7/5064-Firmware-Engineer-Intern) | San Jose, CA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Toshiba America Electronic Components](generated/companies/toshiba-america-electronic-components.md) | [Firmware Engineer Intern](https://go.vansh.nyc/1Kk) | San Jose, CA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Trimble](generated/companies/trimble.md) | [Firmware Engineering Intern](https://go.vansh.nyc/1Mn) | Dayton, OH | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
+| [Twenty-Six Defense](generated/companies/twenty-six-defense.md) | [Embedded Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) | Roanoke, VA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Valmont](generated/companies/valmont.md) | [Embedded Systems Engineer Intern](https://go.vansh.nyc/1br) | Valley, NE | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
 | [Verkada](generated/companies/verkada.md) | [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/verkada/jobs/5211595007) | San Mateo, CA +1 | Onsite | 2026-08-25 | Rolling | 🟢 Open | ❔ |
 | [Verkada](generated/companies/verkada.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/Ot) | San Mateo, CA | Onsite | 2026-08-25 | Rolling | 🟢 Open | ❔ |
@@ -356,7 +360,6 @@
 | [Scout Space](generated/companies/scout-space.md) | [Embedded Firmware Engineering Intern](https://go.vansh.nyc/1CU) | Reston, VA +1 | Onsite | 2026-11-19 | Rolling | 🔴 Closed | ❌ |
 | [Seagate Technology](generated/companies/seagate-technology.md) | [Embedded Firmware Intern, Research Group](https://go.vansh.nyc/1zu) | Longmont, CO | Onsite | 2026-11-14 | Rolling | 🔴 Closed | ❔ |
 | [Seagate Technology](generated/companies/seagate-technology.md) | [Embedded Firmware Intern, Research Group](https://go.vansh.nyc/1zt) | Shakopee, MN | Onsite | 2026-11-14 | Rolling | 🔴 Closed | ❔ |
-| [Seagate Technology](generated/companies/seagate-technology.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/Ss) | Longmont, CO | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | [Semtech](generated/companies/semtech.md) | [Firmware Intern](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Firmware-Design-Intern_REQ3617) | Ottawa | Onsite | 2026-09-24 | Rolling | 🔴 Closed | ❔ |
 | [Shield](generated/companies/shield.md) | [Embedded Firmware Intern](https://go.vansh.nyc/1bJ) | Dallas, TX | Onsite | 2026-11-02 | Rolling | 🔴 Closed | ❔ |
 | [Shield AI](generated/companies/shield-ai.md) | [Embedded Firmware Intern](https://jobs.ashbyhq.com/f7d8749a-72d6-407c-bf98-292ea630c73a/621d736b-5ae1-4d62-8f05-088753318d29/application?embed=true) | Dallas, TX | Onsite | 2026-11-02 | Rolling | 🔴 Closed | ❔ |
@@ -447,6 +450,7 @@
 - Rockwell Automation (5)
 - Zipline (5)
 - Advanced Energy (4)
+- Baxter International (4)
 - Figure (4)
 - Honeywell Aerospace (4)
 - Infleqtion (4)
@@ -468,17 +472,16 @@
 - Moog (3)
 - Renesas Electronics (3)
 - Rivian (3)
+- Seagate Technology (3)
 - Toshiba America Electronic Components (3)
 - CoStar Group (3)
 - Etched (3)
 - Geotab (3)
 - Lightmatter (3)
 - Nokia (3)
-- Seagate Technology (3)
 - Shield AI (3)
 - Sierra Nevada Corporation (3)
 - ViaSat (3)
-- Baxter International (2)
 - Castelion (2)
 - fab2 (2)
 - Gecko Robotics (2)
@@ -550,6 +553,7 @@
 - TASI Measurement (1)
 - TETRAMEM (1)
 - Trimble (1)
+- Twenty-Six Defense (1)
 - Valmont (1)
 - Vertiv (1)
 - Xscape Photonics (1)

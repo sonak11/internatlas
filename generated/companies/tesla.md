@@ -90,6 +90,7 @@
 | Tesla | [Software Engineer Intern](https://www.tesla.com/careers/search/job/291816) | London | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Tesla | [Software Engineer Intern - Cell Data Engineering](https://www.tesla.com/careers/search/job/293227) | Palo Alto, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Tesla | [Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering](https://www.tesla.com/careers/search/job/291577) | Palo Alto, CA +2 | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| Tesla | [Software Engineer Intern - Integration Tools](https://www.tesla.com/careers/search/job/293543) | Palo Alto, CA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Tesla | [Software Engineer Intern - Linux Update Systems](https://www.tesla.com/careers/search/job/293388) | Palo Alto, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Tesla | [Software Engineer Intern - Module Infrastructure, Terafab](https://www.tesla.com/careers/search/job/293401) | Austin, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | Tesla | [Software Engineer Intern - Robotaxi](https://www.tesla.com/careers/search/job/291830) | Austin, TX | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |

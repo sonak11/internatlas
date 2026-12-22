@@ -12,6 +12,7 @@
 | Airbnb | [Communications Intern, France](https://careers.airbnb.com/positions/8376005?gh_jid=8376005) | Paris | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | Airbnb | [Data Science Intern - Guest & Host](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | SF +1 | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | Airbnb | [Legal Intern, General Counsel](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) | United States | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| Airbnb | [Legal Intern, Policy](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) | United States | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | Airbnb | [Legal Intern, Privacy](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) | United States | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Airbnb | [Legal Intern, Tax](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) | United States | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Airbnb | [Marketing & CRM Intern, Experiences](https://careers.airbnb.com/positions/8376124?gh_jid=8376124) | Paris | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |

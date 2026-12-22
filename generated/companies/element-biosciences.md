@@ -7,6 +7,8 @@
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
 | Element Biosciences | [Software Automation Test Intern](https://go.vansh.nyc/25l) | San Diego, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| Element Biosciences | [Software Development Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) | San Diego, CA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| Element Biosciences | [Software Development Intern](https://go.vansh.nyc/271) | San Diego, CA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 
