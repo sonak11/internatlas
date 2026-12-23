@@ -88,6 +88,7 @@
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622150/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621264/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/Eh) | Seattle, WA +3 | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/27U) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/1Yy) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T7) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621263/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |

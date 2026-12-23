@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Leidos | [AI/Automation Development Intern, Assessment & Authorization](https://go.vansh.nyc/27Q) | USA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Leidos | [Cybersecurity Intern](https://go.vansh.nyc/1AO) | Fort Belvoir, VA | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❌ |
 | Leidos | [Network Site Design Intern](https://go.vansh.nyc/ea) | Remote | Remote | 2026-10-21 | Rolling | 🟢 Open | ❔ |
 | Leidos | [Site Reliability Engineering Metrics Analyst Intern](https://go.vansh.nyc/1Vr) | USA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |

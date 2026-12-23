@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**393** tracked · **221** open now
+**394** tracked · **222** open now
 
 ## Current openings
 
@@ -112,6 +112,7 @@
 | [Juniper Networks](generated/companies/juniper-networks.md) | [Networking & Cybersecurity Intern](https://go.vansh.nyc/1HT) | Westford, MA | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | [Kiewit](generated/companies/kiewit.md) | [Cloud Security Intern, Technology Group](https://go.vansh.nyc/1KC) | La Vista, NE | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | [Kiewit](generated/companies/kiewit.md) | [Cloud Security Intern, Technology Group](https://go.vansh.nyc/1Il) | Omaha, NE | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
+| [Kontoor Brands](generated/companies/kontoor-brands.md) | [Information Security Intern](https://go.vansh.nyc/280) | Greensboro, NC | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [KPMG](generated/companies/kpmg.md) | [Cyber Security Intern](https://go.vansh.nyc/1TW) | Montreal +4 | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [KPMG](generated/companies/kpmg.md) | [Cyber Security Intern, Risk Services](https://go.vansh.nyc/1TV) | Montreal | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [KPMG](generated/companies/kpmg.md) | [Cybersecurity Incident Response Intern](https://go.vansh.nyc/1TZ) | Montreal +1 | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
@@ -528,6 +529,7 @@
 - Jane Street (1)
 - JEA (1)
 - Johnson Financial Group (1)
+- Kontoor Brands (1)
 - Lawrence Livermore National Laboratory (LLNL) (1)
 - Lindsay (1)
 - LinkedIn (1)

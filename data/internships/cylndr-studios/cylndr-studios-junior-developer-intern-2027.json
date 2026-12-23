@@ -7,18 +7,14 @@
   },
   "role": "Junior Developer Intern",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+  "apply_url": "https://go.vansh.nyc/27H",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Durham",
-      "state": "NC",
-      "country": "USA"
-    },
-    {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -46,11 +42,11 @@
   "dates": {
     "posted": "2026-12-22",
     "discovered": "2026-12-22",
-    "last_verified": "2026-12-22"
+    "last_verified": "2026-12-23"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
