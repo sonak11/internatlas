@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "arthrex-3d-application-developer-intern-2027-c4e5dc",
+  "id": "robert-bosch-llc-software-engineering-intern-agentic-ai-platform-2027",
   "company": {
-    "name": "Arthrex",
-    "slug": "arthrex"
+    "name": "Robert Bosch LLC",
+    "slug": "robert-bosch-llc"
   },
-  "role": "3D Application Developer Intern",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/22D",
+  "role": "Software Engineering Intern, Agentic AI Platform",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/284",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Naples",
-      "state": "FL",
+      "city": "Sunnyvale",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -40,8 +40,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-16",
-    "discovered": "2026-12-16",
+    "posted": "2026-12-22",
+    "discovered": "2026-12-23",
     "last_verified": "2026-12-23"
   },
   "status": "open",

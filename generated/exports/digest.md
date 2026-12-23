@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-23
 
-## 🆕 New this week (629)
+## 🆕 New this week (633)
 
 - **3M** — [MBA Product Management Intern - Transportation & Electronics Business Group, TEBG](https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747) · product · —
 - **7-Eleven** — [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) · software-engineering · —
@@ -71,7 +71,6 @@
 - **Applied Research Associates** — [Data Science Intern](https://go.vansh.nyc/26D) · data-science · —
 - **Applied Visions & Software Design Solutions** — [Embedded Systems Engineering Intern](https://go.vansh.nyc/25U) · embedded · —
 - **Arthrex** — [3D Application Developer Intern](https://go.vansh.nyc/22D) · software-engineering · —
-- **Arthrex** — [3D Application Developer Intern](https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors) · software-engineering · —
 - **Arup** — [Geospatial Digital Consulting Intern](https://go.vansh.nyc/24z) · software-engineering · —
 - **Arup** — [Geospatial Digital Consulting Intern](https://arupjobs.taleo.net/careersection/ex/jobdetail.ftl?job=NEW0002B2) · software-engineering · —
 - **Atlas Oil** — [AI Projects Intern](https://go.vansh.nyc/25X) · ai · —
@@ -112,6 +111,7 @@
 - **Camping World** — [Junior AI Engineer Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290) · ai · —
 - **Canada Rocket Company** — [Avionics Intern - Avionics](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) · software-engineering · —
 - **Cantor Fitzgerald** — [UK Technology Intern - FMX](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250937) · software-engineering · —
+- **Capstone Research Corporation** — [Software Engineer Intern](https://go.vansh.nyc/283) · software-engineering · —
 - **CareSource** — [AI Healthcare Operations Intern](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126) · ai · —
 - **Carlsberg Britvic** — [Supply Chain Intern](https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Supply-Chain-Industrial-Placement/1467701733/?ats=successfactors) · software-engineering · —
 - **Caterpillar** — [Product Management Intern](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Peterborough-United-Kingdom/Product-Management---12-Month-Placement-Scheme_R0000388673) · product · —
@@ -243,6 +243,7 @@
 - **General Motors** — [Summer Intern - Research and Development, Display Optical Simulation](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Developement---Display-Optical-Simulation_JR-202621740) · research · —
 - **Global Partners** — [Data Engineer Intern](https://go.vansh.nyc/24A) · data-engineering · —
 - **GoFundMe** — [Infrastructure Security Intern](https://go.vansh.nyc/24W) · security · —
+- **Government of Nova Scotia** — [Agricultural Data Solutions Intern](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) · software-engineering · —
 - **Great American Insurance Company** — [Technical Analyst Intern - Summer 2027](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015) · software-engineering · —
 - **GreenLancer** — [Software Engineer Intern - Summer 2027 Internship](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) · software-engineering · —
 - **HUD** — [Research Engineer Intern](https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true) · research · —
@@ -381,6 +382,8 @@
 - **Northrop Grumman** — [Software Digital Engineering Intern](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805) · software-engineering · —
 - **Northrop Grumman** — [Software Digital Engineering Intern](https://go.vansh.nyc/24F) · software-engineering · —
 - **Northwell Health** — [Software Engineer Intern, Urology](https://go.vansh.nyc/27X) · software-engineering · —
+- **Nowadays** — [Product Engineer Intern](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true) · software-engineering · —
+- **Nowadays** — [Product Engineer Intern](https://go.vansh.nyc/282) · software-engineering · —
 - **Nuro** — [2027 Summer Intern, MS/PhD, Scenario Reconstruction](https://nuro.ai/careersitem?gh_jid=8470431) · software-engineering · —
 - **Oil-Dri Corporation of America** — [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/jobboards/jobs/12878) · software-engineering · —
 - **Oil-Dri Corporation of America** — [Application Delivery Intern](https://jobs.dayforcehcm.com/en-US/odc/CANDIDATEPORTAL/jobs/12876) · software-engineering · —
@@ -443,6 +446,7 @@
 - **Riddell** — [AI and Automation Intern](https://go.vansh.nyc/27f) · ai · —
 - **Rio Tinto** — [Data Engineer Intern](https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056) · data-engineering · —
 - **Riverside Research** — [Cyber Scientist Intern](https://go.vansh.nyc/22I) · software-engineering · —
+- **Robert Bosch LLC** — [Software Engineering Intern, Agentic AI Platform](https://go.vansh.nyc/284) · ai · —
 - **Roblox** — [[2027] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) · software-engineering · —
 - **Roblox** — [Analytics Data Product Intern](https://go.vansh.nyc/247) · software-engineering · —
 - **Roche** — [Digital Pathology Intern](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern--Digital-Pathology_202611-130718) · software-engineering · —

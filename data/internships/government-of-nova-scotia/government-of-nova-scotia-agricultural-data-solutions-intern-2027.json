@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "government-of-nova-scotia-agricultural-data-solutions-intern-2027",
+  "company": {
+    "name": "Government of Nova Scotia",
+    "slug": "government-of-nova-scotia"
+  },
+  "role": "Agricultural Data Solutions Intern",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors",
+  "season": "winter",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Bible Hill",
+      "country": "NS"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-23",
+    "discovered": "2026-12-23",
+    "last_verified": "2026-12-23"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}
