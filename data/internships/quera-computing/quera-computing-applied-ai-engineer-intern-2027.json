@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-ms-phd-waymo-planner-technology-machine-l-2027",
+  "id": "quera-computing-applied-ai-engineer-intern-2027",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "QuEra Computing",
+    "slug": "quera-computing"
   },
-  "role": "2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer",
-  "category": "machine-learning",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8458009",
+  "role": "Applied AI Engineer Intern",
+  "category": "ai",
+  "apply_url": "https://go.vansh.nyc/289",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mountain View",
-      "country": "USA"
-    },
-    {
-      "city": "Mountain View",
-      "state": "CA",
+      "city": "Boston",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -30,10 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters",
-      "phd"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -48,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-07",
-    "discovered": "2026-12-08",
+    "posted": "2026-12-23",
+    "discovered": "2026-12-23",
     "last_verified": "2026-12-23"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:vanshb03"
   ]
 }

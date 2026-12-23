@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Kepler Communications Inc. | [Embedded Software Engineering Intern](https://go.vansh.nyc/27O) | Toronto | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
+| Kepler Communications Inc. | [Embedded Software Engineering Intern](https://go.vansh.nyc/27O) | Toronto | Onsite | 2026-12-22 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

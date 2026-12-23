@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "caci-software-engineer-intern-2027-1c70bc",
+  "id": "neurocrine-biosciences-omnichannel-analytics-intern-2027",
   "company": {
-    "name": "CACI",
-    "slug": "caci"
+    "name": "Neurocrine Biosciences",
+    "slug": "neurocrine-biosciences"
   },
-  "role": "Software Engineer Intern",
+  "role": "Omnichannel Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1o1",
+  "apply_url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Omaha",
-      "state": "NE",
+      "city": "San Diego",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-29",
-    "discovered": "2026-11-09",
+    "posted": "2026-12-23",
+    "discovered": "2026-12-23",
     "last_verified": "2026-12-23"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
