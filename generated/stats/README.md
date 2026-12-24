@@ -33,15 +33,15 @@ _Generated 2026-12-24_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8180 | `██████████████` |
-| ai | 1428 | `███` |
-| machine-learning | 630 | `█` |
+| software-engineering | 8191 | `██████████████` |
+| ai | 1430 | `███` |
+| machine-learning | 631 | `█` |
 | data-science | 566 | `█` |
 | quant | 434 | `█` |
 | hardware | 434 | `█` |
 | embedded | 428 | `█` |
 | research | 407 | `█` |
-| security | 396 | `█` |
+| security | 400 | `█` |
 | product | 391 | `█` |
 | design | 339 | `█` |
 | data-engineering | 304 | `█` |
@@ -53,22 +53,22 @@ _Generated 2026-12-24_
 - 2026-12-24 — **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply)
 - 2026-12-24 — **Consumers Credit Union**: [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec)
 - 2026-12-24 — **Consumers Credit Union**: [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22)
+- 2026-12-24 — **Cummins**: [Information Technology Intern](https://go.vansh.nyc/28R)
+- 2026-12-24 — **Evolve Technology**: [Applied Scientist Intern, CV and Sensor Fusion](https://go.vansh.nyc/28Q)
+- 2026-12-24 — **Evolve Technology**: [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply)
+- 2026-12-24 — **Genentech**: [Summer Intern - Functional Genomics, Automation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071)
+- 2026-12-24 — **Guardant Health**: [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1)
 - 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1)
+- 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1)
 - 2026-12-24 — **Guardant Health**: [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)
 - 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1)
+- 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1)
 - 2026-12-24 — **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1)
 - 2026-12-24 — **Guardant Health**: [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1)
-- 2026-12-23 — **Adobe**: [GTM AI Engineer Intern](https://go.vansh.nyc/28D)
-- 2026-12-23 — **Adobe**: [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509)
-- 2026-12-23 — **Adobe**: [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510)
-- 2026-12-23 — **BDO Canada**: [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558)
-- 2026-12-23 — **Chubb**: [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746)
-- 2026-12-23 — **Cincinnati Financial**: [Data Science Intern](https://go.vansh.nyc/28H)
-- 2026-12-23 — **Cincinnati Financial**: [Data Science Intern](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063)
-- 2026-12-23 — **Connor, Clark & Lunn Financial Group**: [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009)
-- 2026-12-23 — **CTP**: [Analytics Intern](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern)
-- 2026-12-23 — **Delta Dental**: [Application Development Intern](https://go.vansh.nyc/28K)
-- 2026-12-23 — **Delta Dental**: [Application Development Intern - Application Development](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586)
+- 2026-12-24 — **S&P Global**: [Client Analytics and Insights Intern - Client Analytics and Insights, Totem](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1)
+- 2026-12-24 — **Summit Credit Union**: [Data Analyst Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351)
+- 2026-12-24 — **Summit Credit Union**: [Data Analyst Intern](https://go.vansh.nyc/28P)
+- 2026-12-24 — **Summit Credit Union**: [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6)
 
 ## Recently closed
 
@@ -404,6 +404,7 @@ _Generated 2026-12-24_
 - Genentech — 2027 Summer Intern - Multimodal AI - Lab Automation
 - Genentech — Agentic AI Intern - AI for Drug Discovery
 - Genentech — AI for Drug Discovery Intern
+- Genentech — Clinical AI Intern - AI for Biology & Translation - AIBT
 - Genentech — Summer Intern - AI for Drug Discovery
 - Genentech — Technical Development Intern - Pharma - Engineering and Computer Science Focus
 - General Dynamics Information Technology — AI and Estimation Intern
@@ -738,6 +739,8 @@ _Generated 2026-12-24_
 - Pinterest — Strategy & Operations Intern 2027 (USA)
 - Planet — Software Engineer Intern, Enterprise AI
 - PNC Financial Services — Data, Modeling, and Analytics Intern - Modeling
+- PNC Financial Services — Product Innovation Intern
+- PNC Financial Services — Technology Undergraduate Intern
 - Podium Automation — Software Engineer Intern
 - Podium Automation — Software Engineer Intern - Summer 2027
 - PODS — Marketing Analytics/Business Intelligence Intern
@@ -752,6 +755,8 @@ _Generated 2026-12-24_
 - Propio Language Services — Data Analytics Intern
 - Prospect Equities — Backend / Frontend Developer Intern
 - Prospect Equities — Backend / Frontend Developer Intern
+- Prosper Global — Geospatial Analytics & Mapping Intern
+- Prosper Global — Geospatial Analytics & Mapping Intern
 - PTC — Performance Engineer Intern
 - QTS — Software Product Development Intern
 - Qualcomm — AI and DSP Applications Engineer Intern
@@ -760,6 +765,7 @@ _Generated 2026-12-24_
 - Qualcomm — Camera Systems Intern
 - Quantiq — Software Developer Intern
 - Quantiq — Software Developer Intern
+- QuEra Computing — Applied AI Engineer Intern
 - Quest Analytics — Data Engineer Intern
 - Quest Analytics — Data Engineer Intern - Summer 2027
 - Radix Trading — Quantitative Technologist Intern, C++
@@ -1054,9 +1060,9 @@ _Generated 2026-12-24_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - Uline — Marketing Intern
+- United Parcel Service — Business Analytics Intern - Americas Region
 - United Parcel Service — Industrial Engineering Intern
 - United Parcel Service — Industrial Engineering Intern - Americas Region
 - University of Phoenix — Application Engineer Intern

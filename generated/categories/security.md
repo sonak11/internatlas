@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**396** tracked · **221** open now
+**400** tracked · **225** open now
 
 ## Current openings
 
@@ -111,6 +111,7 @@
 | [Kiewit](generated/companies/kiewit.md) | [Cloud Security Intern, Technology Group](https://go.vansh.nyc/1KC) | La Vista, NE | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
 | [Kiewit](generated/companies/kiewit.md) | [Cloud Security Intern, Technology Group](https://go.vansh.nyc/1Il) | Omaha, NE | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Koniag Cyber](generated/companies/koniag-cyber.md) | [Cybersecurity Intern](https://go.vansh.nyc/28b) | Minneapolis, MN | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
+| [Koniag Cyber Solutions](generated/companies/koniag-cyber-solutions.md) | [Cybersecurity Intern](https://go.vansh.nyc/28S) | Grand Rapids, MI | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Kontoor Brands](generated/companies/kontoor-brands.md) | [Information Security Intern](https://go.vansh.nyc/280) | Greensboro, NC | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [KPMG](generated/companies/kpmg.md) | [Cyber Security Intern](https://go.vansh.nyc/1TW) | Montreal +4 | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [KPMG](generated/companies/kpmg.md) | [Cyber Security Intern, Risk Services](https://go.vansh.nyc/1TV) | Montreal | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
@@ -227,6 +228,9 @@
 | [Wavestone](generated/companies/wavestone.md) | [Undergraduate Cybersecurity Intern](https://go.vansh.nyc/28y) | Pittsburgh, PA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❌ |
 | [Wells Fargo](generated/companies/wells-fargo.md) | [Technology Intern, Cybersecurity](https://go.vansh.nyc/1R1) | Charlotte, NC | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | [Welltower](generated/companies/welltower.md) | [Cyber Security Intern](https://go.vansh.nyc/1uw) | Frisco, TX | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
+| [West Monroe](generated/companies/west-monroe.md) | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28V) | Chicago, IL | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [West Monroe](generated/companies/west-monroe.md) | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28U) | Los Angeles, CA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [West Monroe](generated/companies/west-monroe.md) | [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T) | New York, NY | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [White Cap Supply Holdings](generated/companies/white-cap-supply-holdings.md) | [Information Security Intern, Corporate](https://go.vansh.nyc/1Ew) | USA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Zotec Partners](generated/companies/zotec-partners.md) | [Information Security Intern](https://go.vansh.nyc/1W2) | Carmel, IN | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [1Password](generated/companies/1password.md) | [Developer Intern, Data Security](https://go.vansh.nyc/eY) | USA +1 | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
@@ -425,6 +429,7 @@
 - Oceaneering (3)
 - Robinhood (3)
 - Visa (3)
+- West Monroe (3)
 - ServiceNow (3)
 - Aerospace Corporation (2)
 - Ambiq (2)
@@ -530,6 +535,7 @@
 - JEA (1)
 - Johnson Financial Group (1)
 - Koniag Cyber (1)
+- Koniag Cyber Solutions (1)
 - Kontoor Brands (1)
 - Lawrence Livermore National Laboratory (LLNL) (1)
 - Lindsay (1)

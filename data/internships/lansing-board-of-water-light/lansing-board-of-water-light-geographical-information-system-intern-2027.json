@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "lansing-board-of-water-light-geographical-information-system-intern-2027",
+  "company": {
+    "name": "Lansing Board of Water & Light",
+    "slug": "lansing-board-of-water-light"
+  },
+  "role": "Geographical Information System Intern",
+  "category": "software-engineering",
+  "apply_url": "https://lbwl.wd12.myworkdayjobs.com/BWLCareers/job/Lansing-MI/Intern--GIS_JR100506",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Lansing",
+      "state": "MI",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-10-07",
+    "discovered": "2026-12-24",
+    "last_verified": "2026-12-24"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}
