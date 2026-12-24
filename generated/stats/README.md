@@ -33,9 +33,9 @@ _Generated 2026-12-24_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8176 | `██████████████` |
-| ai | 1426 | `███` |
-| machine-learning | 629 | `█` |
+| software-engineering | 8180 | `██████████████` |
+| ai | 1428 | `███` |
+| machine-learning | 630 | `█` |
 | data-science | 566 | `█` |
 | quant | 434 | `█` |
 | hardware | 434 | `█` |
@@ -53,6 +53,11 @@ _Generated 2026-12-24_
 - 2026-12-24 — **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply)
 - 2026-12-24 — **Consumers Credit Union**: [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec)
 - 2026-12-24 — **Consumers Credit Union**: [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22)
+- 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1)
+- 2026-12-24 — **Guardant Health**: [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)
+- 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1)
+- 2026-12-24 — **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1)
+- 2026-12-24 — **Guardant Health**: [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1)
 - 2026-12-23 — **Adobe**: [GTM AI Engineer Intern](https://go.vansh.nyc/28D)
 - 2026-12-23 — **Adobe**: [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509)
 - 2026-12-23 — **Adobe**: [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510)
@@ -64,11 +69,6 @@ _Generated 2026-12-24_
 - 2026-12-23 — **CTP**: [Analytics Intern](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern)
 - 2026-12-23 — **Delta Dental**: [Application Development Intern](https://go.vansh.nyc/28K)
 - 2026-12-23 — **Delta Dental**: [Application Development Intern - Application Development](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586)
-- 2026-12-23 — **Engelhart**: [Power & Gas Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8511545)
-- 2026-12-23 — **Engelhart**: [Quantitative Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8267059)
-- 2026-12-23 — **Evolv Technologies**: [ML Engineer Intern, Edge AI & Model Optimization](https://go.vansh.nyc/28B)
-- 2026-12-23 — **Evolve Technology**: [Electrical Engineer Intern](https://apply.workable.com/evolv-technology/j/0419C27B80/apply)
-- 2026-12-23 — **Evolve Technology**: [Machine Learning Engineer Intern - Edge AI & Model Optimization](https://apply.workable.com/evolv-technology/j/46D1F60503/apply)
 
 ## Recently closed
 
@@ -101,6 +101,7 @@ _Generated 2026-12-24_
 - Altice USA — Product Management B2B Broadband Services Intern
 - Altice USA — Product Management Customer Management App Intern
 - Amazon — Applied Scientist Intern
+- Amazon — Associate Delivery Consultant Intern - AWS Professional Services
 - Amazon — Software Development Engineer Intern - Artificial General Intelligence
 - Amentum — Digital & Logic Design Engineer Intern
 - Ameren — Crisis Management Meteorology Intern
@@ -258,6 +259,7 @@ _Generated 2026-12-24_
 - Citi — Technology Summer Analyst Intern - Application Development
 - Citi — Technology Summer Analyst Intern - Production Support
 - City of Philadelphia — H.O.M.E Optimization Intern
+- City of Philadelphia — Mixed Income Housing Intern
 - Civil Design — GIS/Data Science Intern
 - Civil Design — GIS/Data Science Intern
 - Civil Design — GIS/Data Science Intern
@@ -399,6 +401,8 @@ _Generated 2026-12-24_
 - Gd Ais — Software Engineer Intern, Crypto and Cross Domain Solutions
 - GEICO — TDP Software and AI Intern
 - Genentech — 2027 Fall Intern - Multiple Teams
+- Genentech — 2027 Summer Intern - Multimodal AI - Lab Automation
+- Genentech — Agentic AI Intern - AI for Drug Discovery
 - Genentech — AI for Drug Discovery Intern
 - Genentech — Summer Intern - AI for Drug Discovery
 - Genentech — Technical Development Intern - Pharma - Engineering and Computer Science Focus
@@ -610,6 +614,7 @@ _Generated 2026-12-24_
 - MongoDB — 2027 - Software Engineer Intern, Dublin - 6 Month Internship
 - MongoDB — Software Engineer Intern
 - Monolithic Power Systems — AI Developer Intern
+- Moog — Computer Science Intern - Data Analytics
 - Moog — Electrical Engineer Intern - FPGA Design
 - Mosaic — Artificial Intelligence Co-op Intern
 - Motorola — Software Engineer Intern - Summer 2027
@@ -930,6 +935,7 @@ _Generated 2026-12-24_
 - Symbotic — Software Engineer Intern - Front-End
 - Synopsys — Agentic AI Intern
 - Synopsys — AI Engineer Intern
+- Synopsys — AI Engineering Intern
 - Synopsys — AI for Power and Ground Design Intern
 - Synopsys — Hardware-Assisted Verification & Agentic AI Intern
 - Synopsys — R&D Intern - AI-Driven FPGA
@@ -1111,6 +1117,7 @@ _Generated 2026-12-24_
 - Western & Southern Financial Group — Cloud Infrastructure Intern
 - Western & Southern Financial Group — Software Developer Intern, Agency Systems
 - Western & Southern Financial Group — Software Engineer Intern
+- Westinghouse Electric Company — Summer Intern - Reporting & Analytics
 - Wing — Machine Learning Engineering Intern
 - Withum — Technology Innovation Intern
 - Workday — Data Scientist Intern
