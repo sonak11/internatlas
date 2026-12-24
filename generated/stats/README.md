@@ -12,8 +12,8 @@ _Generated 2026-12-24_
 | TikTok | 321 |
 | RTX | 253 |
 | Amazon | 139 |
+| ByteDance | 131 |
 | Royal Bank of Canada | 131 |
-| ByteDance | 130 |
 | NVIDIA | 125 |
 | Qualcomm | 104 |
 | Marvell | 103 |
@@ -33,42 +33,42 @@ _Generated 2026-12-24_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8171 | `██████████████` |
-| ai | 1422 | `███` |
+| software-engineering | 8176 | `██████████████` |
+| ai | 1426 | `███` |
 | machine-learning | 629 | `█` |
-| data-science | 565 | `█` |
+| data-science | 566 | `█` |
 | quant | 434 | `█` |
 | hardware | 434 | `█` |
 | embedded | 428 | `█` |
 | research | 407 | `█` |
 | security | 396 | `█` |
-| product | 390 | `█` |
+| product | 391 | `█` |
 | design | 339 | `█` |
 | data-engineering | 304 | `█` |
 | cloud | 241 | `█` |
 
 ## Newest listings
 
+- 2026-12-24 — **ByteDance**: [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L)
+- 2026-12-24 — **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply)
+- 2026-12-24 — **Consumers Credit Union**: [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec)
+- 2026-12-24 — **Consumers Credit Union**: [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22)
 - 2026-12-23 — **Adobe**: [GTM AI Engineer Intern](https://go.vansh.nyc/28D)
 - 2026-12-23 — **Adobe**: [GTM AI Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509)
 - 2026-12-23 — **Adobe**: [GTM AI Product Management Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510)
 - 2026-12-23 — **BDO Canada**: [Technical Consulting Co-op Intern - Multiple Teams](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558)
 - 2026-12-23 — **Chubb**: [Summer Intern - Analytics](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746)
+- 2026-12-23 — **Cincinnati Financial**: [Data Science Intern](https://go.vansh.nyc/28H)
 - 2026-12-23 — **Cincinnati Financial**: [Data Science Intern](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063)
 - 2026-12-23 — **Connor, Clark & Lunn Financial Group**: [Investment Data Architecture Intern](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009)
 - 2026-12-23 — **CTP**: [Analytics Intern](https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern)
+- 2026-12-23 — **Delta Dental**: [Application Development Intern](https://go.vansh.nyc/28K)
+- 2026-12-23 — **Delta Dental**: [Application Development Intern - Application Development](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586)
 - 2026-12-23 — **Engelhart**: [Power & Gas Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8511545)
 - 2026-12-23 — **Engelhart**: [Quantitative Research Intern](https://job-boards.greenhouse.io/engelhart/jobs/8267059)
 - 2026-12-23 — **Evolv Technologies**: [ML Engineer Intern, Edge AI & Model Optimization](https://go.vansh.nyc/28B)
 - 2026-12-23 — **Evolve Technology**: [Electrical Engineer Intern](https://apply.workable.com/evolv-technology/j/0419C27B80/apply)
 - 2026-12-23 — **Evolve Technology**: [Machine Learning Engineer Intern - Edge AI & Model Optimization](https://apply.workable.com/evolv-technology/j/46D1F60503/apply)
-- 2026-12-23 — **Genentech**: [Intern - Multiple Teams](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern----Pharma-Technical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079)
-- 2026-12-23 — **General Dynamics Information Technology**: [Technical Intern](https://go.vansh.nyc/281)
-- 2026-12-23 — **Government of Nova Scotia**: [Agricultural Data Solutions Intern](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors)
-- 2026-12-23 — **HCompany**: [Research Intern](https://jobs.ashbyhq.com/hcompany/117be4d8-f8d9-4483-915d-55482f2280f1/application?embed=true)
-- 2026-12-23 — **HCompany**: [Research Intern - PhD, Reinforcement Learning Team](https://jobs.ashbyhq.com/hcompany/68f79328-6531-4b87-aafa-bb0b860b344f/application?embed=true)
-- 2026-12-23 — **INNIO**: [Product Management Intern](https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false)
-- 2026-12-23 — **INTERA**: [Environmental Science Intern - Data Management & Technology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754187)
 
 ## Recently closed
 
@@ -913,6 +913,8 @@ _Generated 2026-12-24_
 - Stifel — Data Analyst Intern
 - Stifel — Data Analyst Intern
 - Stifel — Data Analyst Intern - Summer 2027
+- Stoke Space — Software Intern
+- Stoke Space — Software Intern
 - Stratolaunch — Business Intelligence & Systems Analyst Intern
 - Stratolaunch — Business Intelligence & Systems Analyst Intern
 - Stripe — Data Analyst, Intern
@@ -934,6 +936,7 @@ _Generated 2026-12-24_
 - Synopsys — R&D Intern - Hav
 - Synopsys — Research and Development Intern
 - Synopsys — S&D Design Intern - Computational Geometry
+- Synopsys — Simulation and Analysis Design Intern
 - Synopsys — Technical Engineering Intern
 - Synopsys — Technical Engineering Intern
 - Synopsys — Technical Engineering Intern
@@ -1045,6 +1048,7 @@ _Generated 2026-12-24_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - Uline — Marketing Intern
 - United Parcel Service — Industrial Engineering Intern

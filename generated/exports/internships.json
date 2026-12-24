@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-24",
-  "count": 14160,
+  "count": 14171,
   "internships": [
     {
       "schema_version": "1.0",
@@ -117593,6 +117593,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "bytedance-software-engineer-project-intern-ai-agent-security-2027",
+      "company": {
+        "name": "ByteDance",
+        "slug": "bytedance"
+      },
+      "role": "Software Engineer Project Intern, AI Agent Security",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/28L",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-24",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "bytedance-software-engineer-project-intern-developer-infrastructure-2027",
       "company": {
         "name": "ByteDance",
@@ -147262,6 +147314,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "cincinnati-financial-data-science-intern-2027-bb3255",
+      "company": {
+        "name": "Cincinnati Financial",
+        "slug": "cincinnati-financial"
+      },
+      "role": "Data Science Intern",
+      "category": "data-science",
+      "apply_url": "https://go.vansh.nyc/28H",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Fairfield",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "cincinnati-financial-data-science-intern-2027",
       "company": {
         "name": "Cincinnati Financial",
@@ -153847,6 +153951,59 @@
         "last_verified": "2026-09-23"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "clo-virtual-fashion-r-d-intern-2027",
+      "company": {
+        "name": "CLO Virtual Fashion",
+        "slug": "clo-virtual-fashion"
+      },
+      "role": "R&D Intern",
+      "category": "software-engineering",
+      "apply_url": "https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-24",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -166209,6 +166366,110 @@
       "dates": {
         "posted": "2026-07-15",
         "discovered": "2026-07-17",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "consumers-credit-union-enterprise-data-solutions-intern-2027",
+      "company": {
+        "name": "Consumers Credit Union",
+        "slug": "consumers-credit-union"
+      },
+      "role": "Enterprise Data Solutions Intern",
+      "category": "software-engineering",
+      "apply_url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Lake Forest",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-24",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "consumers-credit-union-product-management-intern-2027",
+      "company": {
+        "name": "Consumers Credit Union",
+        "slug": "consumers-credit-union"
+      },
+      "role": "Product Management Intern",
+      "category": "product",
+      "apply_url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Lake Forest",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-24",
+        "discovered": "2026-12-24",
         "last_verified": "2026-12-24"
       },
       "status": "open",
@@ -186491,7 +186752,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "delta-dental-application-development-intern-2027",
+      "id": "delta-dental-application-development-intern-2027-34c21a",
       "company": {
         "name": "Delta Dental",
         "slug": "delta-dental"
@@ -186532,6 +186793,58 @@
       },
       "dates": {
         "posted": "2026-10-27",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "delta-dental-application-development-intern-2027",
+      "company": {
+        "name": "Delta Dental",
+        "slug": "delta-dental"
+      },
+      "role": "Application Development Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/28K",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Okemos",
+          "state": "MI",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
         "discovered": "2026-10-27",
         "last_verified": "2026-12-24"
       },
@@ -186539,6 +186852,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "delta-dental-application-development-intern-application-development-2027",
+      "company": {
+        "name": "Delta Dental",
+        "slug": "delta-dental"
+      },
+      "role": "Application Development Intern - Application Development",
+      "category": "software-engineering",
+      "apply_url": "https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Okemos",
+          "state": "MI",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -459882,7 +460247,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "oceanx-data-ai-intern-2027",
+      "id": "oceanx-data-ai-intern-2027-ebb21c",
       "company": {
         "name": "OceanX",
         "slug": "oceanx"
@@ -459929,6 +460294,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "oceanx-data-ai-intern-2027",
+      "company": {
+        "name": "OceanX",
+        "slug": "oceanx"
+      },
+      "role": "Data & AI Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/28G",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -594683,6 +595100,109 @@
     },
     {
       "schema_version": "1.0",
+      "id": "silna-health-ai-deployment-analyst-intern-2027-796557",
+      "company": {
+        "name": "Silna Health",
+        "slug": "silna-health"
+      },
+      "role": "AI Deployment Analyst Intern",
+      "category": "ai",
+      "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "NYC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "silna-health-ai-deployment-analyst-intern-2027",
+      "company": {
+        "name": "Silna Health",
+        "slug": "silna-health"
+      },
+      "role": "AI Deployment Analyst Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/28J",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "silna-health-applied-ai-engineer-intern-2027-af1f51",
       "company": {
         "name": "Silna Health",
@@ -619643,7 +620163,7 @@
         "discovered": "2026-11-07",
         "last_verified": "2026-12-24"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -619697,7 +620217,7 @@
         "discovered": "2026-09-01",
         "last_verified": "2026-12-24"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -628292,7 +628812,7 @@
         "discovered": "2026-12-17",
         "last_verified": "2026-12-24"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -706698,7 +707218,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-24"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -716574,6 +717094,58 @@
         "last_verified": "2026-11-15"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "vallourec-business-development-data-analytics-intern-2027",
+      "company": {
+        "name": "Vallourec",
+        "slug": "vallourec"
+      },
+      "role": "Business Development Data & Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/28I",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Houston",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-24"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"

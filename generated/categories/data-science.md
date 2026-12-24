@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**565** tracked · **239** open now
+**566** tracked · **240** open now
 
 ## Current openings
 
@@ -56,6 +56,7 @@
 | [Capital Power](generated/companies/capital-power.md) | [Data Science Intern](https://go.vansh.nyc/1y1) | Edmonton | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [Capital Technology Group](generated/companies/capital-technology-group.md) | [Data Engineering and Data Science Intern](https://go.vansh.nyc/1Hu) | Silver Spring, MD | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | [Carnival Corporation](generated/companies/carnival-corporation.md) | [Revenue Data Science Intern](https://go.vansh.nyc/1Ah) | Miami, FL | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
+| [Cincinnati Financial](generated/companies/cincinnati-financial.md) | [Data Science Intern](https://go.vansh.nyc/28H) | Fairfield, OH | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Cincinnati Financial](generated/companies/cincinnati-financial.md) | [Data Science Intern](https://cinfin.taleo.net/careersection/ex/jobdetail.ftl?job=2601063) | Fairfield, OH | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Citadel](generated/companies/citadel.md) | [Sector Data Scientist Intern](https://www.citadel.com/careers/details/sector-data-scientist-2027-intern-us/) | NYC | Onsite | 2026-08-10 | Rolling | 🟢 Open | ❔ |
 | [Constellation Brands](generated/companies/constellation-brands.md) | [Data Science Intern](https://go.vansh.nyc/1DX) | Rochester, NY | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -633,6 +634,7 @@
 - Bloom Energy (2)
 - C3.ai (2)
 - Capital Power (2)
+- Cincinnati Financial (2)
 - Corcept Therapeutics (2)
 - DriveTime (2)
 - Ekimetrics (2)
@@ -738,7 +740,6 @@
 - Capcom (1)
 - Capital Technology Group (1)
 - Carnival Corporation (1)
-- Cincinnati Financial (1)
 - Citadel (1)
 - Constellation Brands (1)
 - Databricks (1)

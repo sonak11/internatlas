@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1422** tracked · **663** open now
+**1426** tracked · **667** open now
 
 ## Current openings
 
@@ -120,6 +120,7 @@
 | [ByteDance](generated/companies/bytedance.md) | [Software Engineer Intern - AI Platform](https://jobs.bytedance.com/en/position/7668212952030841093/detail) | San Jose, CA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ❔ |
 | [ByteDance](generated/companies/bytedance.md) | [Software Engineer Intern, AI Platform](https://joinbytedance.com/search/7668212952030841093) | San Jose, CA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ❌ |
 | [ByteDance](generated/companies/bytedance.md) | [Software Engineer Intern, AI Platform](https://go.vansh.nyc/5Q) | San Jose, CA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ❔ |
+| [ByteDance](generated/companies/bytedance.md) | [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L) | San Jose, CA | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❔ |
 | [ByteDance](generated/companies/bytedance.md) | [Student Researcher Intern - Seed Model - AI Foundation Model Infrastructure](https://jobs.bytedance.com/en/position/7623552847531493685/detail) | Seattle, WA | Onsite | 2026-06-04 | Rolling | 🟢 Open | ❔ |
 | [ByteDance](generated/companies/bytedance.md) | [Student Researcher Intern, Seed Model - AI Foundation Model Infrastructure](https://go.vansh.nyc/14s) | Seattle, WA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 | [ByteDance](generated/companies/bytedance.md) | [Student Researcher Intern, Seed Model - AI Foundation Model Infrastructure](https://go.vansh.nyc/140) | San Jose, CA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
@@ -417,6 +418,7 @@
 | [NVIDIA](generated/companies/nvidia.md) | [Treasury Accounting AI Solution Engineer Intern](https://go.vansh.nyc/27s) | Santa Clara, CA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [NVIDIA](generated/companies/nvidia.md) | [VLSI CAD Timing Intern - Applied AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/VLSI-CAD-Timing-Intern--Applied-AI---Summer-2027_JR2026799) | Santa Clara, CA +1 | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
 | [OceanX](generated/companies/oceanx.md) | [Data & AI Intern](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) | NYC | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [OceanX](generated/companies/oceanx.md) | [Data & AI Intern](https://go.vansh.nyc/28G) | New York, NY | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [onsemi](generated/companies/onsemi.md) | [AI & Data Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506526) | San Jose, CA | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |
 | [onsemi](generated/companies/onsemi.md) | [AI & Data Engineering Intern](https://go.vansh.nyc/1nY) | San Jose, CA | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |
 | [onsemi](generated/companies/onsemi.md) | [Manufacturing AI Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506642) | Hopewell Junction, NY | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
@@ -520,6 +522,8 @@
 | [ShyftLabs](generated/companies/shyftlabs.md) | [AI Engineer Intern](https://go.vansh.nyc/3I) | Toronto | Onsite | 2026-07-24 | Rolling | 🟢 Open | ❔ |
 | [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x) | Mason, OH | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Sierra Nevada Corporation](generated/companies/sierra-nevada-corporation.md) | [AI Intern](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) | Lone Tree, CO | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
+| [Silna Health](generated/companies/silna-health.md) | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) | NYC | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [Silna Health](generated/companies/silna-health.md) | [AI Deployment Analyst Intern](https://go.vansh.nyc/28J) | New York, NY | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Silna Health](generated/companies/silna-health.md) | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true) | NYC | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Silna Health](generated/companies/silna-health.md) | [Applied AI Engineer Intern](https://go.vansh.nyc/21x) | New York, NY | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Simbe Robotics](generated/companies/simbe-robotics.md) | [Computer Vision / Applied AI Intern](https://jobs.lever.co/SimbeRobotics/d8e862ca-212d-4a88-af74-de400b0c6bf8/apply) | Burlingame, CA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
@@ -1433,7 +1437,7 @@
 
 ## Hiring companies
 
-- ByteDance (35)
+- ByteDance (36)
 - TikTok (31)
 - NVIDIA (30)
 - Tesla (24)
@@ -1517,6 +1521,7 @@
 - Ralliant (4)
 - Rivian (4)
 - SharkNinja (4)
+- Silna Health (4)
 - Deloitte (4)
 - Electronic Arts (4)
 - First Citizens BancShares (4)
@@ -1626,6 +1631,7 @@
 - Motorola Solutions (2)
 - Neurocrine Biosciences (2)
 - Newell Brands (2)
+- OceanX (2)
 - OpusClip (2)
 - Pangram Labs (2)
 - Pennsylvania State University (2)
@@ -1641,7 +1647,6 @@
 - Saronic (2)
 - Scout AI (2)
 - ShyftLabs (2)
-- Silna Health (2)
 - Simbe Robotics (2)
 - Springs Window Fashions (2)
 - The Clearing House (2)
@@ -1808,7 +1813,6 @@
 - Moody's (1)
 - NetApp (1)
 - Nokia (1)
-- OceanX (1)
 - Palantir Technologies (1)
 - Parspec (1)
 - PCL Construction (1)
