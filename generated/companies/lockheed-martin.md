@@ -11,6 +11,7 @@
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/208) | Grand Prairie, TX | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Classified Cyber Security Intern](https://go.vansh.nyc/1Xx) | Orlando, FL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [College Student Technical Intern](https://go.vansh.nyc/26C) | Manassas, VA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❌ |
+| Lockheed Martin | [Cyber Software Engineer Intern](https://go.vansh.nyc/28v) | Herndon, VA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❌ |
 | Lockheed Martin | [Data Engineer Intern](https://go.vansh.nyc/22J) | USA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [Data Engineer Intern](https://go.vansh.nyc/22C) | Colorado Springs, CO | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | Lockheed Martin | [FPGA Engineer Intern, Security Focus](https://go.vansh.nyc/1Ke) | Owego, NY | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❌ |

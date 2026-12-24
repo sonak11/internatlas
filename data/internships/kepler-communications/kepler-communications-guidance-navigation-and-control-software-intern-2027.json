@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "kepler-communications-guidance-navigation-and-control-software-intern-2027",
+  "company": {
+    "name": "Kepler Communications",
+    "slug": "kepler-communications"
+  },
+  "role": "Guidance, Navigation and Control Software Intern",
+  "category": "software-engineering",
+  "apply_url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Toronto",
+      "country": "ON"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-23",
+    "discovered": "2026-12-24",
+    "last_verified": "2026-12-24"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

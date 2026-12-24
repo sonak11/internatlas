@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**395** tracked · **220** open now
+**396** tracked · **221** open now
 
 ## Current openings
 
@@ -224,6 +224,7 @@
 | [Verkada](generated/companies/verkada.md) | [Security Software Engineer Intern](https://job-boards.greenhouse.io/verkada/jobs/5213881007) | San Mateo, CA +1 | Onsite | 2026-08-25 | Rolling | 🟢 Open | ❔ |
 | [Visa](generated/companies/visa.md) | [Associate Cybersecurity Engineer Intern](https://go.vansh.nyc/1Sj) | Ashburn, VA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❌ |
 | [W J Deutsch & Sons](generated/companies/w-j-deutsch-sons.md) | [Cybersecurity Intern](https://go.vansh.nyc/1SV) | Stamford, CT | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
+| [Wavestone](generated/companies/wavestone.md) | [Undergraduate Cybersecurity Intern](https://go.vansh.nyc/28y) | Pittsburgh, PA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❌ |
 | [Wells Fargo](generated/companies/wells-fargo.md) | [Technology Intern, Cybersecurity](https://go.vansh.nyc/1R1) | Charlotte, NC | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | [Welltower](generated/companies/welltower.md) | [Cyber Security Intern](https://go.vansh.nyc/1uw) | Frisco, TX | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [White Cap Supply Holdings](generated/companies/white-cap-supply-holdings.md) | [Information Security Intern, Corporate](https://go.vansh.nyc/1Ew) | USA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -587,6 +588,7 @@
 - University of South Florida (1)
 - Verkada (1)
 - W J Deutsch & Sons (1)
+- Wavestone (1)
 - Wells Fargo (1)
 - Welltower (1)
 - White Cap Supply Holdings (1)
