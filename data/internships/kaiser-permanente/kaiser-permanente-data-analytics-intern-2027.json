@@ -1,19 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "tapestry-software-engineer-intern-backend-2027-df0858",
+  "id": "kaiser-permanente-data-analytics-intern-2027",
   "company": {
-    "name": "Tapestry",
-    "slug": "tapestry"
+    "name": "Kaiser Permanente",
+    "slug": "kaiser-permanente"
   },
-  "role": "Software Engineer Intern - Backend",
+  "role": "Data Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-  "season": "winter",
+  "apply_url": "https://go.vansh.nyc/290",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "Tustin",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -24,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -41,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-22",
-    "discovered": "2026-12-23",
+    "posted": "2026-12-24",
+    "discovered": "2026-12-24",
     "last_verified": "2026-12-24"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

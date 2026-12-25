@@ -7,14 +7,21 @@
   },
   "role": "Quantitative Researcher Intern",
   "category": "quant",
-  "apply_url": "https://go.vansh.nyc/1f",
-  "season": "summer",
+  "apply_url": "https://boards.greenhouse.io/point72/jobs/8999284002",
+  "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "London",
+      "country": "UK"
+    },
+    {
+      "city": "Paris",
+      "country": "France"
+    },
+    {
+      "city": "Hong Kong",
       "country": "USA"
     }
   ],
@@ -25,7 +32,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +50,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-04-19",
+    "posted": "2026-12-24",
     "discovered": "2026-07-17",
     "last_verified": "2026-12-24"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

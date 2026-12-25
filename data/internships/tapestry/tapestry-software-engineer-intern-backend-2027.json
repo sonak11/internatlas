@@ -5,16 +5,15 @@
     "name": "Tapestry",
     "slug": "tapestry"
   },
-  "role": "Software Engineer Intern, Backend",
+  "role": "Software Engineer Intern - Backend",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/27I",
+  "apply_url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
   "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -49,6 +48,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -12,6 +12,7 @@
 | Point72 | [Macro Data Analyst Intern](https://boards.greenhouse.io/point72/jobs/8985097002) | London | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | Point72 | [Quantitative Developer Intern](https://go.vansh.nyc/1e) | New York, NY | Onsite | 2026-04-19 | Rolling | 🟢 Open | ❔ |
 | Point72 | [Quantitative Researcher Intern](https://go.vansh.nyc/1f) | New York, NY | Onsite | 2026-04-19 | Rolling | 🟢 Open | ❔ |
+| Point72 | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002) | London +2 | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❔ |
 | Point72 | [Software Engineer Intern](https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002) | New York, NY | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | Point72 | [Software Engineer Intern](https://go.vansh.nyc/9m) | New York, NY | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | Point72 | [Software Engineer Intern](https://boards.greenhouse.io/point72/jobs/8885733002) | NYC | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |

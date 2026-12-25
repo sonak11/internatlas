@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**400** tracked · **225** open now
+**401** tracked · **226** open now
 
 ## Current openings
 
@@ -67,6 +67,7 @@
 | [Ericsson](generated/companies/ericsson.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Pp) | Plano, TX | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
 | [Ericsson](generated/companies/ericsson.md) | [Security Analyst Intern](https://go.vansh.nyc/1Q4) | Plano, TX | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❌ |
 | [Extant Aerospace](generated/companies/extant-aerospace.md) | [Cybersecurity Intern](https://go.vansh.nyc/248) | Melbourne, FL | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
+| [Fannie Mae](generated/companies/fannie-mae.md) | [Cybersecurity Program Intern, Enterprise](https://go.vansh.nyc/297) | Reston, VA | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❌ |
 | [FHLBank Chicago](generated/companies/fhlbank-chicago.md) | [Cybersecurity Intern](https://go.vansh.nyc/1cN) | Chicago, IL | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Figma](generated/companies/figma.md) | [PhD Intern, Security Engineer (2027)](https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004) | San Francisco | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [First PREMIER Bank](generated/companies/first-premier-bank.md) | [Information Security Intern](https://go.vansh.nyc/1Gg) | Sioux Falls, SD | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -510,6 +511,7 @@
 - Encore Global (1)
 - EP Wealth Advisors (1)
 - Extant Aerospace (1)
+- Fannie Mae (1)
 - FHLBank Chicago (1)
 - Figma (1)
 - First PREMIER Bank (1)
