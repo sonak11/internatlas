@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**307** tracked · **124** open now
+**308** tracked · **125** open now
 
 ## Current openings
 
@@ -113,6 +113,7 @@
 | [Techo-Bloc](generated/companies/techo-bloc.md) | [Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168741929) | Saint-Hubert | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Techo-Bloc](generated/companies/techo-bloc.md) | [Data Engineering Intern](https://jobs.smartrecruiters.com/techo-bloc/744000168556881) | Saint-Hubert | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | [Tenet Healthcare](generated/companies/tenet-healthcare.md) | [Data Engineer Intern](https://go.vansh.nyc/1jn) | Dallas, TX | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
+| [Tenet Healthcare](generated/companies/tenet-healthcare.md) | [Data Engineer Intern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291) | Dallas, TX | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Data Engineer Intern - Fleet Data, Self-Driving](https://www.tesla.com/careers/search/job/293527) | Palo Alto, CA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Data Engineer Intern, Applications Engineering](https://go.vansh.nyc/1af) | Fremont, CA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Data Engineer Intern, Data Engineering & Business Intelligence](https://go.vansh.nyc/1ae) | Fremont, CA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
@@ -368,6 +369,7 @@
 - Shamrock Foods Company (2)
 - State of Wisconsin Investment Board (2)
 - Takeda (2)
+- Tenet Healthcare (2)
 - The Aerospace Corporation (2)
 - University of Phoenix (2)
 - Weave (2)
@@ -428,7 +430,6 @@
 - Samsung (1)
 - SemiAnalysis (1)
 - Southern Farm Bureau Life Insurance (1)
-- Tenet Healthcare (1)
 - United Educators (1)
 - Wurl (1)
 - 7-Eleven (1)

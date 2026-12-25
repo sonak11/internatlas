@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-25",
-  "count": 14338,
+  "count": 14410,
   "internships": [
     {
       "schema_version": "1.0",
@@ -75892,6 +75892,110 @@
     },
     {
       "schema_version": "1.0",
+      "id": "autodesk-cloud-developer-intern-time-tracking-2027-115c27",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Cloud Developer Intern, Time Tracking",
+      "category": "cloud",
+      "apply_url": "https://go.vansh.nyc/29F",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-cloud-developer-intern-time-tracking-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Cloud Developer Intern - Time Tracking",
+      "category": "cloud",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154510155",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "QC"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "autodesk-machine-learning-developer-intern-2026",
       "company": {
         "name": "Autodesk",
@@ -75994,6 +76098,59 @@
         "last_verified": "2026-10-05"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-phd-research-intern-ai-research-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "PhD Research Intern - AI Research",
+      "category": "ai",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153850250",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "SF",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -76379,6 +76536,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "autodesk-product-management-intern-manufacturing-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Product Management Intern - Manufacturing",
+      "category": "product",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154162149",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "autodesk-product-manager-intern-manufacturing-2027",
       "company": {
         "name": "Autodesk",
@@ -76637,6 +76845,59 @@
     },
     {
       "schema_version": "1.0",
+      "id": "autodesk-researcher-intern-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Researcher Intern",
+      "category": "research",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "NYC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "autodesk-researcher-intern-machine-learning-for-construction-2027",
       "company": {
         "name": "Autodesk",
@@ -76738,6 +76999,57 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-software-developer-intern-2027-96c20f",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Software Developer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29H",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -76853,14 +77165,14 @@
       },
       "role": "Software Developer Intern",
       "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/1wN",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153772173",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "Montreal",
-          "country": "Canada"
+          "city": "Toronto",
+          "country": "ON"
         }
       ],
       "compensation": {
@@ -76870,7 +77182,9 @@
       },
       "eligibility": {
         "graduation_years": [],
-        "degree_levels": [],
+        "degree_levels": [
+          "masters"
+        ],
         "citizenship_required": false,
         "security_clearance_required": false,
         "visa_sponsorship": "unknown"
@@ -76885,14 +77199,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-12",
+        "posted": "2026-12-25",
         "discovered": "2026-08-11",
-        "last_verified": "2026-11-13"
+        "last_verified": "2026-12-25"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -77043,6 +77357,108 @@
         "last_verified": "2026-08-04"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-software-developer-intern-time-tracking-2027-705650",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Software Developer Intern, Time Tracking",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29G",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-software-developer-intern-time-tracking-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Software Developer Intern - Time Tracking",
+      "category": "software-engineering",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "QC"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -77415,6 +77831,59 @@
     },
     {
       "schema_version": "1.0",
+      "id": "autodesk-software-engineer-intern-c-net-time-tracking-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Software Engineer Intern - C++/.Net, Time Tracking",
+      "category": "software-engineering",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045299",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Sheffield",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "autodesk-software-engineer-intern-javascript-2027",
       "company": {
         "name": "Autodesk",
@@ -77459,6 +77928,108 @@
         "last_verified": "2026-10-30"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-software-engineer-intern-javascript-time-tracking-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Software Engineer Intern - JavaScript, Time Tracking",
+      "category": "software-engineering",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443154045294",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Sheffield",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "autodesk-software-engineer-intern-time-tracking-2027",
+      "company": {
+        "name": "Autodesk",
+        "slug": "autodesk"
+      },
+      "role": "Software Engineer Intern - Time Tracking",
+      "category": "software-engineering",
+      "apply_url": "https://autodesk.eightfold.ai/careers/job/1443153846546",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Birmingham",
+          "country": "UK"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -90407,6 +90978,109 @@
     },
     {
       "schema_version": "1.0",
+      "id": "betanxt-product-engineering-intern-2027",
+      "company": {
+        "name": "BetaNXT",
+        "slug": "betanxt"
+      },
+      "role": "Product Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Cary",
+          "state": "NC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "betanxt-product-management-intern-2027",
+      "company": {
+        "name": "BetaNXT",
+        "slug": "betanxt"
+      },
+      "role": "Product Management Intern",
+      "category": "product",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "NYC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "beumer-group-ai-development-intern-2027-00259c",
       "company": {
         "name": "BEUMER Group",
@@ -97175,6 +97849,58 @@
         "last_verified": "2026-09-03"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "boardwalk-pipelines-innovation-product-management-intern-2027",
+      "company": {
+        "name": "Boardwalk Pipelines",
+        "slug": "boardwalk-pipelines"
+      },
+      "role": "Innovation & Product Management Intern",
+      "category": "product",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Houston",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-14",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -142593,6 +143319,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "chartway-federal-credit-union-core-developer-intern-2027",
+      "company": {
+        "name": "Chartway Federal Credit Union",
+        "slug": "chartway-federal-credit-union"
+      },
+      "role": "Core Developer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29X",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Virginia Beach",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-24",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "chatham-financial-software-engineer-intern-2027-df272b",
       "company": {
         "name": "Chatham Financial",
@@ -187014,6 +187792,266 @@
     },
     {
       "schema_version": "1.0",
+      "id": "deloitte-analyst-intern-analytic-insights-2027-69e7b4",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Analyst Intern, Analytic Insights",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29T",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-analyst-intern-analytic-insights-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Analyst Intern - Analytic Insights",
+      "category": "software-engineering",
+      "apply_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/1457358100/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-analyst-intern-financial-engineering-modeling-2027-b408c6",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Analyst Intern, Financial Engineering & Modeling",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29S",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-analyst-intern-financial-engineering-modeling-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Analyst Intern - Financial Engineering & Modeling",
+      "category": "software-engineering",
+      "apply_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/1458576700/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-analyst-intern-regulatory-compliance-data-technology-enablem-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement",
+      "category": "software-engineering",
+      "apply_url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "deloitte-analyst-intern-software-engineering-innovation-coe-2027",
       "company": {
         "name": "Deloitte",
@@ -187271,6 +188309,320 @@
         "last_verified": "2026-09-03"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-praticien-en-ing-nierie-intern-eai-d-ing-nierie-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Praticien en ingénierie Intern - Eai&D, Ingénierie",
+      "category": "software-engineering",
+      "apply_url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Technologie-et-Transformation-EAI&D-Ing%C3%A9nierie-Stage-2027-QC-H3B-4T9/1460588000/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "QC"
+        },
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-tech-transformation-co-op-intern-engineering-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Tech & Transformation Co-op/Intern - Engineering",
+      "category": "software-engineering",
+      "apply_url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?ats=successfactors",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "QC"
+        },
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-tech-transformation-intern-ai-data-data-modernization-migrat-2027-6b097c",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Tech & Transformation Intern, AI & Data, Data Modernization & Migration",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/29W",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-tech-transformation-intern-ai-data-data-modernization-migrat-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Tech & Transformation Intern - AI & Data-Data Modernization & Migration",
+      "category": "ai",
+      "apply_url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "QC"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-technology-and-transformation-intern-ai-and-data-data-modern-2027-a6558b",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Technology and Transformation Intern, AI and Data, Data Modernization and Migration",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/29U",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "Canada"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "deloitte-technology-and-transformation-intern-ai-and-data-data-modern-2027",
+      "company": {
+        "name": "Deloitte",
+        "slug": "deloitte"
+      },
+      "role": "Technology and Transformation Intern - AI and Data, Data Modernization and Migration",
+      "category": "ai",
+      "apply_url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Montreal",
+          "country": "QC"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -191095,6 +192447,57 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "district-municipality-of-muskoka-summer-student-911-verification-intern-verification-2027",
+      "company": {
+        "name": "District Municipality of Muskoka",
+        "slug": "district-municipality-of-muskoka"
+      },
+      "role": "Summer Student - 911 Verification Intern - Verification",
+      "category": "software-engineering",
+      "apply_url": "https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Bracebridge",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -234520,6 +235923,271 @@
     },
     {
       "schema_version": "1.0",
+      "id": "first-solar-data-science-intern-device-characterization-2027",
+      "company": {
+        "name": "First Solar",
+        "slug": "first-solar"
+      },
+      "role": "Data Science Intern - Device Characterization",
+      "category": "data-science",
+      "apply_url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Perrysburg",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "first-solar-development-engineer-intern-2027-b77671",
+      "company": {
+        "name": "First Solar",
+        "slug": "first-solar"
+      },
+      "role": "Development Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026088",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Perrysburg",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "first-solar-development-engineer-intern-2027",
+      "company": {
+        "name": "First Solar",
+        "slug": "first-solar"
+      },
+      "role": "Development Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026072",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Perrysburg",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "first-solar-product-strategy-ai-intern-2027",
+      "company": {
+        "name": "First Solar",
+        "slug": "first-solar"
+      },
+      "role": "Product Strategy & AI Intern",
+      "category": "ai",
+      "apply_url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Perrysburg",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "first-solar-software-engineer-intern-2027",
+      "company": {
+        "name": "First Solar",
+        "slug": "first-solar"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Perrysburg",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "first-solar-us-data-analytics-intern-2027",
       "company": {
         "name": "First Solar (US)",
@@ -234718,6 +236386,58 @@
       "dates": {
         "posted": "2026-10-05",
         "discovered": "2026-10-26",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "first-solar-us-product-strategy-ai-intern-2027",
+      "company": {
+        "name": "First Solar (US)",
+        "slug": "first-solar-us"
+      },
+      "role": "Product Strategy & AI Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/29R",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Perrysburg",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
       "status": "open",
@@ -238581,6 +240301,60 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "fossil-group-people-analytics-intern-2027",
+      "company": {
+        "name": "Fossil Group",
+        "slug": "fossil-group"
+      },
+      "role": "People Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/fossil/CANDIDATEPORTAL/jobs/7301",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Richardson",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-10-15",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -288301,6 +290075,110 @@
     },
     {
       "schema_version": "1.0",
+      "id": "hidden-level-embedded-software-engineer-intern-2027",
+      "company": {
+        "name": "Hidden Level",
+        "slug": "hidden-level"
+      },
+      "role": "Embedded Software Engineer Intern",
+      "category": "embedded",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Syracuse",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "hidden-level-full-stack-software-engineer-intern-summer-2027-2027",
+      "company": {
+        "name": "Hidden Level",
+        "slug": "hidden-level"
+      },
+      "role": "Full Stack Software Engineer Intern - Summer 2027",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Syracuse",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "highgate-data-services-intern-2027",
       "company": {
         "name": "Highgate",
@@ -314533,6 +316411,58 @@
         "last_verified": "2026-09-03"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "img-academy-research-and-insights-intern-summer-2027-2027",
+      "company": {
+        "name": "IMG Academy",
+        "slug": "img-academy"
+      },
+      "role": "Research and Insights Intern - Summer 2027",
+      "category": "research",
+      "apply_url": "https://jobs.dayforcehcm.com/en-US/imgacademy/imgacademycorporatecareers/jobs/10799",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Bradenton",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-04",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -373516,6 +375446,56 @@
     },
     {
       "schema_version": "1.0",
+      "id": "lockheed-martin-ai-software-engineer-intern-enterprise-business-services-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "AI Software Engineer Intern, Enterprise Business Services",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/29N",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "lockheed-martin-classified-cyber-security-intern-2027-ee6156",
       "company": {
         "name": "Lockheed Martin",
@@ -373672,6 +375652,60 @@
     },
     {
       "schema_version": "1.0",
+      "id": "lockheed-martin-computer-vision-summer-intern-space-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Computer Vision Summer Intern - Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Littleton",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "lockheed-martin-cyber-software-engineer-intern-2027",
       "company": {
         "name": "Lockheed Martin",
@@ -373714,6 +375748,162 @@
       "dates": {
         "posted": "2026-12-22",
         "discovered": "2026-12-24",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-cyber-software-engineer-intern-space-2027-b39dc6",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Cyber Software Engineer Intern - Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477645419",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Herndon",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-cyber-software-engineer-intern-space-2027-fae200",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Cyber Software Engineer Intern - Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477642584",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Herndon",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-cyber-software-engineer-intern-space-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Cyber Software Engineer Intern, Space",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29L",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Herndon",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
       "status": "open",
@@ -373817,6 +376007,162 @@
       "dates": {
         "posted": "2026-12-15",
         "discovered": "2026-12-16",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-electrical-engineer-intern-electronics-rms-manufacturing-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Electrical Engineer Intern - Electronics, RMS Manufacturing",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478561980",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-engineering-intern-rms-core-2027-e0c484",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Engineering Intern - RMS Core",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Mt Laurel Township",
+          "state": "NJ",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-engineering-intern-rms-core-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Engineering Intern, RMS Core",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29O",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Mt Laurel",
+          "state": "NJ",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
       "status": "open",
@@ -374352,6 +376698,162 @@
     },
     {
       "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-rms-core-2027-8b384c",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - RMS Core",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478761923",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-rms-core-2027-a438a7",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - RMS Core",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478758564",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-rms-core-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern, RMS Core",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29J",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "lockheed-martin-software-engineer-intern-simulation-2027",
       "company": {
         "name": "Lockheed Martin",
@@ -374394,6 +376896,422 @@
       "dates": {
         "posted": "2026-12-11",
         "discovered": "2026-12-11",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-simulation-rms-core-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - Simulation, RMS Core",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Orlando",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-space-2027-4295b1",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Huntsville",
+          "state": "AL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-space-2027-ab818c",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477783263",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Huntsville",
+          "state": "AL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-space-2027-bbd90e",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477854794",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Littleton",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-space-2027-fab63c",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern, Space",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29P",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Huntsville",
+          "state": "AL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-space-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern, Space",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29K",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Littleton",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-technical-space-2027-b3c0f1",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern - Technical, Space",
+      "category": "software-engineering",
+      "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477645556",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Herndon",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "lockheed-martin-software-engineer-intern-technical-space-2027",
+      "company": {
+        "name": "Lockheed Martin",
+        "slug": "lockheed-martin"
+      },
+      "role": "Software Engineer Intern, Technical Space",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29M",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Herndon",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
       "status": "open",
@@ -374710,6 +377628,57 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "los-angeles-capital-global-trading-intern-2027",
+      "company": {
+        "name": "Los Angeles Capital",
+        "slug": "los-angeles-capital"
+      },
+      "role": "Global Trading Intern",
+      "category": "quant",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "state": "LA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -385176,6 +388145,112 @@
         "last_verified": "2026-10-05"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "mapei-analytics-specialist-intern-2027-d6499e",
+      "company": {
+        "name": "Mapei",
+        "slug": "mapei"
+      },
+      "role": "Analytics Specialist Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29I",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Deerfield Beach",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "mapei-analytics-specialist-intern-2027",
+      "company": {
+        "name": "Mapei",
+        "slug": "mapei"
+      },
+      "role": "Analytics Specialist Intern",
+      "category": "software-engineering",
+      "apply_url": "https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Deerfield Beach",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -419421,7 +422496,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "moss-associates-data-analytics-intern-2027",
+      "id": "moss-associates-data-analytics-intern-2027-300310",
       "company": {
         "name": "Moss & Associates",
         "slug": "moss-associates"
@@ -419462,13 +422537,65 @@
       },
       "dates": {
         "posted": "2026-12-23",
-        "discovered": "2026-12-24",
+        "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "moss-associates-data-analytics-intern-2027",
+      "company": {
+        "name": "Moss & Associates",
+        "slug": "moss-associates"
+      },
+      "role": "Data Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29Y",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Fort Lauderdale",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-23",
+        "discovered": "2026-12-24",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -438396,6 +441523,110 @@
     },
     {
       "schema_version": "1.0",
+      "id": "new-york-life-insurance-company-ibm-i-developer-intern-2027-834984",
+      "company": {
+        "name": "New York Life Insurance Company",
+        "slug": "new-york-life-insurance-company"
+      },
+      "role": "IBM i Developer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://newyorklife.eightfold.ai/careers/job/45406361",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Tampa",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "new-york-life-insurance-company-ibm-i-developer-intern-2027",
+      "company": {
+        "name": "New York Life Insurance Company",
+        "slug": "new-york-life-insurance-company"
+      },
+      "role": "IBM i Developer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29E",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Tampa",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "new-york-mets-data-science-intern-2027-41636f",
       "company": {
         "name": "New York Mets",
@@ -451882,6 +455113,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "northrop-grumman-federal-credit-union-data-analyst-intern-2027",
+      "company": {
+        "name": "Northrop Grumman Federal Credit Union",
+        "slug": "northrop-grumman-federal-credit-union"
+      },
+      "role": "Data Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Gardena",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "northwaysports-data-science-intern-2027",
       "company": {
         "name": "Northwaysports",
@@ -464418,6 +467701,121 @@
     },
     {
       "schema_version": "1.0",
+      "id": "oceaneering-c-robotics-algorithm-developer-intern-2027",
+      "company": {
+        "name": "Oceaneering",
+        "slug": "oceaneering"
+      },
+      "role": "C++ Robotics Algorithm Developer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Austin",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "oceaneering-c-software-intern-2027",
+      "company": {
+        "name": "Oceaneering",
+        "slug": "oceaneering"
+      },
+      "role": "C++ Software Intern",
+      "category": "software-engineering",
+      "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Austin",
+          "state": "TX",
+          "country": "USA"
+        },
+        {
+          "city": "Lafayette",
+          "state": "LA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "oceaneering-cybersecurity-soc-intern-2027",
       "company": {
         "name": "Oceaneering",
@@ -464622,6 +468020,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "oceaneering-software-engineer-intern-2027",
+      "company": {
+        "name": "Oceaneering",
+        "slug": "oceaneering"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Hanover",
+          "state": "MD",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -523845,6 +527295,110 @@
       "tags": [
         "auto-ingested",
         "src:ats"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "randa-apparel-accessories-data-analyst-intern-2027",
+      "company": {
+        "name": "Randa Apparel & Accessories",
+        "slug": "randa-apparel-accessories"
+      },
+      "role": "Data Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Farmers Branch",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "randa-apparel-accessories-it-product-project-management-intern-2027",
+      "company": {
+        "name": "Randa Apparel & Accessories",
+        "slug": "randa-apparel-accessories"
+      },
+      "role": "IT Product/Project Management Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Rosemont",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -597351,6 +600905,54 @@
     },
     {
       "schema_version": "1.0",
+      "id": "siemens-research-intern-machine-learning-for-electronics-design-auto-2027",
+      "company": {
+        "name": "Siemens",
+        "slug": "siemens"
+      },
+      "role": "Research Intern - Machine Learning for Electronics Design Automation",
+      "category": "machine-learning",
+      "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "remote",
+      "locations": [],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "siemens-research-intern-machine-learning-for-power-systems-2027",
       "company": {
         "name": "Siemens",
@@ -597359,6 +600961,54 @@
       "role": "Research Intern - Machine Learning for Power Systems",
       "category": "machine-learning",
       "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "remote",
+      "locations": [],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "siemens-research-intern-scientific-machine-learning-for-physics-and-2027",
+      "company": {
+        "name": "Siemens",
+        "slug": "siemens"
+      },
+      "role": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+      "category": "machine-learning",
+      "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
       "season": "spring",
       "year": 2027,
       "work_mode": "remote",
@@ -608825,6 +612475,58 @@
         "last_verified": "2026-08-24"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "sms-group-engineering-intern-2027",
+      "company": {
+        "name": "SMS group",
+        "slug": "sms-group"
+      },
+      "role": "Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184",
+      "season": "spring",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "East Pittsburgh",
+          "state": "PA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -624650,7 +628352,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -648628,7 +652330,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tenet-healthcare-data-engineer-intern-2027",
+      "id": "tenet-healthcare-data-engineer-intern-2027-61c522",
       "company": {
         "name": "Tenet Healthcare",
         "slug": "tenet-healthcare"
@@ -648669,13 +652371,65 @@
       },
       "dates": {
         "posted": "2026-11-05",
-        "discovered": "2026-11-06",
+        "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "tenet-healthcare-data-engineer-intern-2027",
+      "company": {
+        "name": "Tenet Healthcare",
+        "slug": "tenet-healthcare"
+      },
+      "role": "Data Engineer Intern",
+      "category": "data-engineering",
+      "apply_url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Dallas",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-11-06",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -715706,7 +719460,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -748972,7 +752726,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"

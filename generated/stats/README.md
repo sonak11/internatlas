@@ -33,42 +33,42 @@ _Generated 2026-12-25_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8271 | `██████████████` |
-| ai | 1451 | `███` |
-| machine-learning | 635 | `█` |
-| data-science | 568 | `█` |
-| quant | 443 | `█` |
+| software-engineering | 8322 | `██████████████` |
+| ai | 1459 | `███` |
+| machine-learning | 637 | `█` |
+| data-science | 569 | `█` |
+| quant | 444 | `█` |
 | hardware | 439 | `█` |
-| embedded | 432 | `█` |
-| research | 407 | `█` |
+| embedded | 433 | `█` |
+| research | 409 | `█` |
 | security | 403 | `█` |
-| product | 395 | `█` |
+| product | 398 | `█` |
 | design | 343 | `█` |
-| data-engineering | 307 | `█` |
-| cloud | 244 | `█` |
+| data-engineering | 308 | `█` |
+| cloud | 246 | `█` |
 
 ## Newest listings
 
 - 2026-12-25 — **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://go.vansh.nyc/29c)
 - 2026-12-25 — **Association of Universities for Research in Astronomy**: [Post Bachelors Intern - Nggong](https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3)
+- 2026-12-25 — **Autodesk**: [Cloud Developer Intern, Time Tracking](https://go.vansh.nyc/29F)
+- 2026-12-25 — **Autodesk**: [Cloud Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154510155)
+- 2026-12-25 — **Autodesk**: [PhD Research Intern - AI Research](https://autodesk.eightfold.ai/careers/job/1443153850250)
+- 2026-12-25 — **Autodesk**: [Product Management Intern - Manufacturing](https://autodesk.eightfold.ai/careers/job/1443154162149)
+- 2026-12-25 — **Autodesk**: [Researcher Intern](https://autodesk.eightfold.ai/careers/job/1443154034919)
+- 2026-12-25 — **Autodesk**: [Software Developer Intern](https://go.vansh.nyc/29H)
+- 2026-12-25 — **Autodesk**: [Software Developer Intern](https://autodesk.eightfold.ai/careers/job/1443153772173)
+- 2026-12-25 — **Autodesk**: [Software Developer Intern, Time Tracking](https://go.vansh.nyc/29G)
+- 2026-12-25 — **Autodesk**: [Software Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154567435)
+- 2026-12-25 — **Autodesk**: [Software Engineer Intern - C++/.Net, Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154045299)
+- 2026-12-25 — **Autodesk**: [Software Engineer Intern - JavaScript, Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154045294)
+- 2026-12-25 — **Autodesk**: [Software Engineer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443153846546)
+- 2026-12-25 — **BetaNXT**: [Product Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99)
+- 2026-12-25 — **BetaNXT**: [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105)
 - 2026-12-25 — **Bloom Energy**: [System Test Engineering Software Intern](https://go.vansh.nyc/29t)
 - 2026-12-25 — **Brady**: [Embedded Firmware Engineer Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806)
 - 2026-12-25 — **Brady**: [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800)
-- 2026-12-25 — **Faith Technologies**: [Digital Analyst Intern](https://go.vansh.nyc/29e)
-- 2026-12-25 — **Hendrickson**: [Marketing Data Analytics Intern](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506)
-- 2026-12-25 — **iA**: [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1)
-- 2026-12-25 — **iA**: [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1)
-- 2026-12-25 — **iA**: [Software Data Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1)
-- 2026-12-25 — **iA**: [Software Development Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1)
-- 2026-12-25 — **IBM**: [AI & Automation Data Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509)
-- 2026-12-25 — **IBM**: [AI Foundations Research Intern - Research Scientist](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827)
-- 2026-12-25 — **IBM**: [AI Foundations Research Intern - Software Engineer](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307)
-- 2026-12-25 — **IBM**: [AI-Native Hardware-Software Co-design Research Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725)
-- 2026-12-25 — **IBM**: [AI Native Systems Research Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)
-- 2026-12-25 — **IBM**: [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214)
-- 2026-12-25 — **IBM**: [Application Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797)
-- 2026-12-25 — **IBM**: [Application Developer Intern - Contact Centre Solutions](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354)
-- 2026-12-25 — **IBM**: [Application Developer Intern - Oracle](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815)
+- 2026-12-25 — **Deloitte**: [Analyst Intern, Analytic Insights](https://go.vansh.nyc/29T)
 
 ## Recently closed
 
@@ -800,6 +800,7 @@ _Generated 2026-12-25_
 - Stanley Black & Decker — Data Analyst Intern
 - State of Nebraska — Data Intern
 - State of Wisconsin Investment Board — Data Scientist Intern
+- State Street — AI Engineer Intern
 - State Street — Enterprise Risk Management – Interest Rate Risk Intern
 - State Street — Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations
 - State Street — Liquidity Product Intern - Liquidity Product Team
@@ -952,6 +953,7 @@ _Generated 2026-12-25_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - Uline — Marketing Intern
 - United Parcel Service — Business Analytics Intern - Americas Region
@@ -993,6 +995,7 @@ _Generated 2026-12-25_
 - Waymo — 2027 Summer Intern, PhD, Learning-Based Behavior for Special Vehicles
 - Waymo — 2027 Summer Intern, PhD, Planner Machine Learning
 - Waymo — Infrastructure Software Engineer Intern, Simulation
+- Waymo — Intern - Multiple Teams
 - Waymo — Machine Learning Engineer Intern - MS/PhD
 - Waymo — Research Intern - AV Planning
 - Waymo — Software Engineer Intern - Multiple Teams
