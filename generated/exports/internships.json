@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-25",
-  "count": 14220,
+  "count": 14222,
   "internships": [
     {
       "schema_version": "1.0",
@@ -176746,7 +176746,7 @@
         "discovered": "2026-08-13",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -225436,6 +225436,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "faith-technologies-digital-analyst-intern-2027",
+      "company": {
+        "name": "Faith Technologies",
+        "slug": "faith-technologies"
+      },
+      "role": "Digital Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/29e",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Menasha",
+          "state": "WI",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "falcomm-ai-ml-software-engineer-graduate-intern-ai-cad-integration-2027",
       "company": {
         "name": "Falcomm",
@@ -248501,7 +248553,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -249405,7 +249457,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -249722,7 +249774,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -306536,7 +306588,7 @@
         "discovered": "2026-12-11",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -615650,6 +615702,61 @@
     },
     {
       "schema_version": "1.0",
+      "id": "stanford-university-research-in-energy-of-computing-in-ai-scientific-application-2027",
+      "company": {
+        "name": "Stanford University",
+        "slug": "stanford-university"
+      },
+      "role": "Research in Energy of Computing in AI & Scientific Applications Intern",
+      "category": "ai",
+      "apply_url": "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "stanley-black-decker-data-analyst-intern-2027",
       "company": {
         "name": "Stanley Black & Decker",
@@ -630295,7 +630402,7 @@
         "discovered": "2026-12-09",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -630402,7 +630509,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -630614,7 +630721,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -678805,60 +678912,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "tiktok-backend-software-engineer-intern-2027-2e8703",
-      "company": {
-        "name": "TikTok",
-        "slug": "tiktok"
-      },
-      "role": "Backend Software Engineer Intern",
-      "category": "software-engineering",
-      "apply_url": "https://lifeattiktok.com/search/7667935739300317493",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Jose",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-08-03",
-        "discovered": "2026-08-03",
-        "last_verified": "2026-12-25"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "tiktok-backend-software-engineer-intern-2027-313718",
       "company": {
         "name": "TikTok",
@@ -678905,7 +678958,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -678974,7 +679027,7 @@
       },
       "role": "Backend Software Engineer Intern",
       "category": "software-engineering",
-      "apply_url": "https://lifeattiktok.com/search/7667933335084124469",
+      "apply_url": "https://lifeattiktok.com/search/7667935739300317493",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -679175,7 +679228,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -679443,7 +679496,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -679601,7 +679654,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -681178,7 +681231,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -682135,7 +682188,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -687134,7 +687187,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -687188,7 +687241,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -687242,7 +687295,7 @@
         "discovered": "2026-11-13",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -687922,7 +687975,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -687975,7 +688028,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -688559,7 +688612,7 @@
         "discovered": "2026-08-25",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -689198,7 +689251,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -689252,7 +689305,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -690808,7 +690861,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -690916,7 +690969,7 @@
         "discovered": "2026-08-04",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -691292,7 +691345,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -693524,7 +693577,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2026-12-25"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -700276,6 +700329,57 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "township-of-springwater-student-information-technology-gis-intern-2027",
+      "company": {
+        "name": "Township of Springwater",
+        "slug": "township-of-springwater"
+      },
+      "role": "Student – Information Technology/GIS Intern",
+      "category": "software-engineering",
+      "apply_url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Minesing",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-25",
+        "discovered": "2026-12-25",
+        "last_verified": "2026-12-25"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -709538,9 +709642,9 @@
       "dates": {
         "posted": "2026-09-21",
         "discovered": "2026-09-22",
-        "last_verified": "2026-12-24"
+        "last_verified": "2026-12-25"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"

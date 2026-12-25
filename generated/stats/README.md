@@ -9,7 +9,7 @@ _Generated 2026-12-25_
 | Company | Listings |
 |---|---|
 | Tesla | 332 |
-| TikTok | 321 |
+| TikTok | 320 |
 | RTX | 253 |
 | Amazon | 140 |
 | ByteDance | 131 |
@@ -33,8 +33,8 @@ _Generated 2026-12-25_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8206 | `██████████████` |
-| ai | 1430 | `███` |
+| software-engineering | 8207 | `██████████████` |
+| ai | 1431 | `███` |
 | machine-learning | 631 | `█` |
 | data-science | 566 | `█` |
 | quant | 435 | `█` |
@@ -50,6 +50,9 @@ _Generated 2026-12-25_
 ## Newest listings
 
 - 2026-12-25 — **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://go.vansh.nyc/29c)
+- 2026-12-25 — **Faith Technologies**: [Digital Analyst Intern](https://go.vansh.nyc/29e)
+- 2026-12-25 — **Stanford University**: [Research in Energy of Computing in AI & Scientific Applications Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053)
+- 2026-12-25 — **Township of Springwater**: [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad)
 - 2026-12-24 — **Amazon**: [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027)
 - 2026-12-24 — **ByteDance**: [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L)
 - 2026-12-24 — **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply)
@@ -66,9 +69,6 @@ _Generated 2026-12-25_
 - 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1)
 - 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1)
 - 2026-12-24 — **Guardant Health**: [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)
-- 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1)
-- 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1)
-- 2026-12-24 — **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1)
 
 ## Recently closed
 
@@ -262,6 +262,7 @@ _Generated 2026-12-25_
 - CrowdStrike — IT Launch Intern
 - CrowdStrike — Marketing and Analytics Launch Intern
 - CrowdStrike — Rev Ops Launch Intern - Summer 2027
+- Crowe — AI Engineering Intern
 - Crystal Dynamics — Game Design Intern
 - CVS Health — Innovation & Technology Data Science Intern
 - CVS Health — Innovation & Technology Internship - Product & Agile Delivery
@@ -348,10 +349,13 @@ _Generated 2026-12-25_
 - GCM Grosvenor — Software Engineer Intern
 - GEICO — TDP Software and AI Intern
 - Genentech — 2027 Fall Intern - Multiple Teams
+- Genentech — 2027 Summer Intern - AIBT
 - Genentech — 2027 Summer Intern - Multimodal AI - Lab Automation
 - Genentech — Agentic AI Intern - AI for Drug Discovery
 - Genentech — AI for Drug Discovery Intern
 - Genentech — Clinical AI Intern - AI for Biology & Translation - AIBT
+- Genentech — Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt
+- Genentech — Scientific Reasoning & Agents Intern
 - Genentech — Summer Intern - AI for Drug Discovery
 - Genentech — Technical Development Intern - Pharma - Engineering and Computer Science Focus
 - General Dynamics Information Technology — AI and Estimation Intern
@@ -406,6 +410,7 @@ _Generated 2026-12-25_
 - ICD — Cyber Security Intern
 - Idaho National Laboratory — Computational Science and AI/SI Intern
 - Idaho National Laboratory — Digital Twin Development Intern
+- Idaho National Laboratory — Large Language Models (LLM) Testing and Analysis Intern
 - IDEMIA — Engineering Intern
 - Impulse Space — Enterprise Software Engineer Intern
 - Impulse Space — Enterprise Software Engineer Intern
@@ -818,7 +823,10 @@ _Generated 2026-12-25_
 - Synopsys — AI Engineer Intern
 - Synopsys — AI Engineering Intern
 - Synopsys — AI for Power and Ground Design Intern
+- Synopsys — DME Intern
+- Synopsys — GPU-Accelerated Design Analysis & Verification Intern
 - Synopsys — Hardware-Assisted Verification & Agentic AI Intern
+- Synopsys — R&D Engineering Intern
 - Synopsys — R&D Intern - AI-Driven FPGA
 - Synopsys — R&D Intern - Hav
 - Synopsys — Research and Development Intern
@@ -907,10 +915,28 @@ _Generated 2026-12-25_
 - The Wonderful Company — Corporate Social Responsibility Intern - Health and Wellness Data and Analytics
 - Thrivent — Application Engineer Intern - Investments
 - Thrivent — Associate Software Engineer Intern
+- TikTok — Backend Software Engineer Intern
+- TikTok — Backend Software Engineer Intern - Digital Content Center
+- TikTok — Backend Software Engineer Intern - Innovative Growth
+- TikTok — Backend Software Engineer Intern - Product Infrastructure
 - TikTok — Backend Software Engineer Intern, Social Friending
+- TikTok — Data Science Intern - TikTok Live
+- TikTok — Frontend Software Engineer Intern - Ads Measurement Signal and Privacy
+- TikTok — Machine Learning Scientist Intern
+- TikTok — Machine Learning Scientist Intern - Content Ecology - LLM Application
+- TikTok — Machine Learning Scientist Intern - Local Services
+- TikTok — Product Manager Intern - Pgc
+- TikTok — Product Manager Intern - Pgc
+- TikTok — Product Operations Intern
+- TikTok — Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture
+- TikTok — Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch
 - TikTok — Software Development Engineer Intern, Global E-Commerce Quality Platform & AI Test Automation
+- TikTok — Software Engineer Intern
+- TikTok — Software Engineer Intern
+- TikTok — Software Engineer Intern - Agentic Creation-Effect Platform
 - TikTok — Software Engineer Intern - Effects Performance
 - TikTok — Software Engineer Intern - Intelligent Creation-Camera
+- TikTok — Software Engineer Intern - Social Friending
 - Together AI — Research Intern - Frontier Agents
 - Together AI — Research Intern - Inference
 - Together AI — Research Intern - Model Shaping
@@ -922,7 +948,6 @@ _Generated 2026-12-25_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Uhaul — Software Development Intern
 - Uline — Marketing Intern
 - United Parcel Service — Business Analytics Intern - Americas Region
