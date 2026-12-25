@@ -11,7 +11,7 @@ _Generated 2026-12-25_
 | Tesla | 332 |
 | TikTok | 321 |
 | RTX | 253 |
-| Amazon | 139 |
+| Amazon | 140 |
 | ByteDance | 131 |
 | Royal Bank of Canada | 131 |
 | NVIDIA | 125 |
@@ -33,7 +33,7 @@ _Generated 2026-12-25_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8199 | `██████████████` |
+| software-engineering | 8206 | `██████████████` |
 | ai | 1430 | `███` |
 | machine-learning | 631 | `█` |
 | data-science | 566 | `█` |
@@ -42,18 +42,21 @@ _Generated 2026-12-25_
 | embedded | 428 | `█` |
 | research | 407 | `█` |
 | security | 401 | `█` |
-| product | 392 | `█` |
+| product | 393 | `█` |
 | design | 341 | `█` |
 | data-engineering | 304 | `█` |
-| cloud | 243 | `█` |
+| cloud | 244 | `█` |
 
 ## Newest listings
 
+- 2026-12-25 — **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://go.vansh.nyc/29c)
+- 2026-12-24 — **Amazon**: [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027)
 - 2026-12-24 — **ByteDance**: [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L)
 - 2026-12-24 — **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply)
 - 2026-12-24 — **Consumers Credit Union**: [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec)
 - 2026-12-24 — **Consumers Credit Union**: [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22)
 - 2026-12-24 — **Cummins**: [Information Technology Intern](https://go.vansh.nyc/28R)
+- 2026-12-24 — **Dedicated Computing**: [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9)
 - 2026-12-24 — **Evolv Technologies**: [Applied Scientist Intern, CV & Sensor Fusion](https://go.vansh.nyc/298)
 - 2026-12-24 — **Evolve Technology**: [Applied Scientist Intern, CV and Sensor Fusion](https://go.vansh.nyc/28Q)
 - 2026-12-24 — **Evolve Technology**: [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply)
@@ -66,9 +69,6 @@ _Generated 2026-12-25_
 - 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1)
 - 2026-12-24 — **Guardant Health**: [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1)
 - 2026-12-24 — **Guardant Health**: [Software Engineer Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1)
-- 2026-12-24 — **Guardant Health**: [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1)
-- 2026-12-24 — **Kaiser Permanente**: [Data Analytics Intern](https://go.vansh.nyc/290)
-- 2026-12-24 — **Point72**: [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002)
 
 ## Recently closed
 
@@ -329,6 +329,7 @@ _Generated 2026-12-25_
 - Fortrea — AIML Rapid Development Studio Intern
 - Franklin Electric — Global Business Strategy Development Intern
 - G2 — AI Engineering Intern
+- Galaxy — Risk Intern
 - Garmin — Cyber Security Engineer Intern
 - Garmin — Embedded Software Engineer Intern, Audio Products
 - Garmin — IT DevOps Administrator Intern
@@ -839,6 +840,7 @@ _Generated 2026-12-25_
 - T-Mobile — Software Engineering AI & Data Intelligence Intern
 - T-Mobile — Software Engineering Intern
 - T-Mobile — Software Engineering Intern
+- Tapestry — Software Engineer Intern - Backend
 - TE Connectivity — Software Engineer Intern
 - Techo-Bloc — Data Engineering Intern
 - TELUS Digital — Product Analyst Intern

@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-25
 
-## 🆕 New this week (514)
+## 🆕 New this week (519)
 
 - **7-Eleven** — [Software Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Software-Engineer-Intern_R26_6029-1) · software-engineering · —
 - **AECOM** — [Project Support Intern](https://jobs.smartrecruiters.com/AECOM2/744000167898229) · software-engineering · —
@@ -19,6 +19,7 @@
 - **Aggreko** — [Software Engineer Intern](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790) · software-engineering · —
 - **Airbnb** — [Data Science Intern - Guest & Host](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) · data-science · —
 - **Airbnb** — [Legal Intern, Policy](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) · software-engineering · —
+- **Airborne Maintenance and Engineering Services** — [Software Engineer Intern](https://go.vansh.nyc/29c) · software-engineering · —
 - **Amazon** — [Junior Software Development Engineer Intern](https://go.vansh.nyc/25C) · software-engineering · —
 - **Amazon** — [Junior Software Development Engineer Intern](https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program) · software-engineering · —
 - **Amazon** — [Junior Software Development Engineer Intern](https://go.vansh.nyc/25v) · software-engineering · —
@@ -43,6 +44,7 @@
 - **Amazon** — [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25y) · software-engineering · —
 - **Amazon** — [Junior Software Development Engineer Intern, Junior Developer Program](https://go.vansh.nyc/25B) · software-engineering · —
 - **Amazon** — [Junior Software Development Engineer Intern - Junior Developer Program](https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program) · software-engineering · —
+- **Amazon** — [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) · product · —
 - **Ambiq** — [MCU Software Security Intern](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) · security · —
 - **Ambiq** — [MCU Software Security Intern](https://go.vansh.nyc/25b) · security · —
 - **Amentum** — [Software Engineer Intern](https://pae.wd1.myworkdayjobs.com/en-US/amentum_careers/job/US-AL-Huntsville/Intern---Software-Engineer-Summer-Intern_R0179117) · software-engineering · —
@@ -151,6 +153,7 @@
 - **Corsair** — [Test Automation Engineer Intern](https://go.vansh.nyc/24w) · software-engineering · —
 - **Crane Co.** — [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) · software-engineering · —
 - **Cummins** — [Information Technology Intern](https://go.vansh.nyc/28R) · software-engineering · —
+- **Dedicated Computing** — [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) · software-engineering · —
 - **Delta Dental** — [Application Development Intern](https://go.vansh.nyc/28K) · software-engineering · —
 - **Delta Dental** — [Application Development Intern - Application Development](https://rhsc.wd5.myworkdayjobs.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586) · software-engineering · —
 - **DensityAI** — [Technical Intern](https://job-boards.greenhouse.io/densityai/jobs/4435621009) · software-engineering · —
@@ -361,6 +364,7 @@
 - **Port Authority NY NJ** — [Summer Intern - Tunnel, Bridges, And Terminals, Revenue and Recovery](https://jobs.jobvite.com/panynj/job/otOeBfwQ?nl=1&nl=1&fr=false) · software-engineering · —
 - **Precision Drilling Corporation** — [Data Developer Intern](https://go.vansh.nyc/27A) · software-engineering · —
 - **Precision Drilling Corporation** — [Software Engineering Intern](https://go.vansh.nyc/27B) · software-engineering · —
+- **Primordiant** — [Robot Software Intern](https://go.vansh.nyc/299) · software-engineering · —
 - **Proofpoint** — [Software Engineer Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1) · software-engineering · —
 - **Proofpoint** — [Software Engineer Intern](https://go.vansh.nyc/25N) · software-engineering · —
 - **Prosper Global** — [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) · software-engineering · —
@@ -495,6 +499,7 @@
 - **Thomson Reuters** — [Research Engineer Intern](https://go.vansh.nyc/28u) · research · —
 - **Tokio Marine North America Services** — [Software Engineer Intern, Application Development](https://go.vansh.nyc/25i) · software-engineering · —
 - **Twenty-Six Defense** — [Embedded Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10780) · embedded · —
+- **Type One Energy** — [Computational Physicist Intern](https://ats.rippling.com/type-one-energy-group/jobs/ac9de477-1d3e-4581-85cb-6b8188da7554) · software-engineering · —
 - **Unanet** — [AI Builder Intern](https://go.vansh.nyc/26g) · ai · —
 - **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h) · ai · —
 - **United Educators** — [Data Engineer Intern](https://go.vansh.nyc/287) · data-engineering · —

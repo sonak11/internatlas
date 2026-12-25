@@ -89,6 +89,7 @@
 | [Air Products](../companies/air-products.md) | 0/1 | cloud |
 | [Air Space Intelligence](../companies/air-space-intelligence.md) | 2/2 | software-engineering |
 | [Airbnb](../companies/airbnb.md) | 11/19 | data-science, software-engineering |
+| [Airborne Maintenance and Engineering Services](../companies/airborne-maintenance-and-engineering-services.md) | 1/1 | software-engineering |
 | [Airbus](../companies/airbus.md) | 1/6 | software-engineering |
 | [Akamai Technologies](../companies/akamai-technologies.md) | 1/1 | product |
 | [Akuna Capital](../companies/akuna-capital.md) | 1/20 | cloud, hardware, quant, software-engineering |
@@ -127,7 +128,7 @@
 | [Altice USA](../companies/altice-usa.md) | 0/11 | data-engineering, product, software-engineering |
 | [Altman Solon](../companies/altman-solon.md) | 0/1 | software-engineering |
 | [Altom Transport](../companies/altom-transport.md) | 0/2 | software-engineering |
-| [Amazon](../companies/amazon.md) | 113/139 | ai, data-engineering, embedded, hardware, machine-learning, product, quant, security, software-engineering |
+| [Amazon](../companies/amazon.md) | 114/140 | ai, data-engineering, embedded, hardware, machine-learning, product, quant, security, software-engineering |
 | [Amazon Development Center U.S., Inc. - B02](../companies/amazon-development-center-u-s-inc-b02.md) | 0/1 | software-engineering |
 | [Amazon.com Services LLC](../companies/amazon-com-services-llc.md) | 0/1 | hardware |
 | [Ambarella](../companies/ambarella.md) | 7/8 | design, hardware, software-engineering |
@@ -695,6 +696,7 @@
 | [Decagon](../companies/decagon.md) | 0/2 | software-engineering |
 | [Decoda Health](../companies/decoda-health.md) | 1/1 | software-engineering |
 | [Dedalus Labs](../companies/dedalus-labs.md) | 0/3 | design, product, software-engineering |
+| [Dedicated Computing](../companies/dedicated-computing.md) | 1/1 | software-engineering |
 | [Dee Zee](../companies/dee-zee.md) | 0/2 | software-engineering |
 | [Deepgram](../companies/deepgram.md) | 0/2 | software-engineering |
 | [Deeplocal](../companies/deeplocal.md) | 3/3 | software-engineering |
@@ -973,7 +975,7 @@
 | [GRITT ROBOTICS INC](../companies/gritt-robotics-inc.md) | 1/1 | machine-learning |
 | [GRVTY](../companies/grvty.md) | 0/1 | ai |
 | [GTI Energy](../companies/gti-energy.md) | 2/2 | data-science |
-| [Galaxy](../companies/galaxy.md) | 1/2 | security, software-engineering |
+| [Galaxy](../companies/galaxy.md) | 0/2 | security, software-engineering |
 | [Galderma](../companies/galderma.md) | 1/1 | software-engineering |
 | [Gallup](../companies/gallup.md) | 0/6 | cloud, data-engineering, data-science, machine-learning, software-engineering |
 | [Garda Capital Partners](../companies/garda-capital-partners.md) | 1/5 | quant, software-engineering |
@@ -994,7 +996,7 @@
 | [Generac](../companies/generac.md) | 1/7 | data-science, embedded, software-engineering |
 | [General Astronautics](../companies/general-astronautics.md) | 0/1 | software-engineering |
 | [General Dynamics](../companies/general-dynamics.md) | 0/1 | software-engineering |
-| [General Dynamics Information Technology](../companies/general-dynamics-information-technology.md) | 16/42 | ai, cloud, machine-learning, security, software-engineering |
+| [General Dynamics Information Technology](../companies/general-dynamics-information-technology.md) | 17/43 | ai, cloud, machine-learning, security, software-engineering |
 | [General Dynamics Mission Systems](../companies/general-dynamics-mission-systems.md) | 23/34 | cloud, hardware, security, software-engineering |
 | [General Dynamics Mission Systems, Inc.](../companies/general-dynamics-mission-systems-inc.md) | 8/12 | data-engineering, embedded, hardware, security, software-engineering |
 | [General Intuition & Medal](../companies/general-intuition-medal.md) | 1/1 | software-engineering |
@@ -1391,6 +1393,7 @@
 | [Lightmatter](../companies/lightmatter.md) | 12/22 | ai, design, embedded, hardware, software-engineering |
 | [Lilly USA](../companies/lilly-usa.md) | 2/2 | ai, machine-learning |
 | [Lindsay](../companies/lindsay.md) | 1/1 | security |
+| [Lindt & Sprüngli](../companies/lindt-spr-ngli.md) | 1/1 | software-engineering |
 | [Linea Energy](../companies/linea-energy.md) | 1/1 | software-engineering |
 | [LinkedIn](../companies/linkedin.md) | 4/8 | cloud, machine-learning, security, software-engineering |
 | [Linkup](../companies/linkup.md) | 1/1 | software-engineering |
@@ -1849,6 +1852,7 @@
 | [Primer](../companies/primer.md) | 0/1 | software-engineering |
 | [Primetals Technologies](../companies/primetals-technologies.md) | 0/1 | software-engineering |
 | [Primient](../companies/primient.md) | 0/2 | ai, software-engineering |
+| [Primordiant](../companies/primordiant.md) | 1/1 | software-engineering |
 | [Principal Financial Group](../companies/principal-financial-group.md) | 0/6 | data-engineering, quant, software-engineering |
 | [PrizePicks](../companies/prizepicks.md) | 0/3 | data-science, software-engineering |
 | [ProArch](../companies/proarch.md) | 2/2 | security |
@@ -2319,7 +2323,7 @@
 | [Talos](../companies/talos.md) | 6/6 | quant, software-engineering |
 | [Tampa International Forest Products](../companies/tampa-international-forest-products.md) | 1/1 | ai |
 | [Tanium](../companies/tanium.md) | 3/3 | ai, product, software-engineering |
-| [Tapestry](../companies/tapestry.md) | 4/5 | software-engineering |
+| [Tapestry](../companies/tapestry.md) | 3/5 | software-engineering |
 | [Target](../companies/target.md) | 0/1 | software-engineering |
 | [Tarrant Regional Water District](../companies/tarrant-regional-water-district.md) | 3/3 | security, software-engineering |
 | [Taylor](../companies/taylor.md) | 0/1 | software-engineering |
@@ -2336,6 +2340,7 @@
 | [TensorWave](../companies/tensorwave.md) | 0/2 | security, software-engineering |
 | [Tensordyne](../companies/tensordyne.md) | 0/2 | embedded |
 | [Tenstorrent](../companies/tenstorrent.md) | 12/15 | ai, design, software-engineering |
+| [Tepa](../companies/tepa.md) | 2/2 | software-engineering |
 | [Tepa Companies](../companies/tepa-companies.md) | 1/1 | software-engineering |
 | [Teradyne](../companies/teradyne.md) | 2/2 | software-engineering |
 | [Terminal](../companies/terminal.md) | 0/2 | software-engineering |
@@ -2450,6 +2455,7 @@
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
 | [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
+| [Type One Energy](../companies/type-one-energy.md) | 1/1 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |
 | [UCAR - The University Corporation for Atmospheric Research](../companies/ucar-the-university-corporation-for-atmospheric-research.md) | 1/1 | research |
