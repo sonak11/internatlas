@@ -33,42 +33,42 @@ _Generated 2026-12-25_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8207 | `██████████████` |
-| ai | 1431 | `███` |
-| machine-learning | 631 | `█` |
-| data-science | 566 | `█` |
-| quant | 435 | `█` |
-| hardware | 434 | `█` |
-| embedded | 428 | `█` |
+| software-engineering | 8271 | `██████████████` |
+| ai | 1451 | `███` |
+| machine-learning | 635 | `█` |
+| data-science | 568 | `█` |
+| quant | 443 | `█` |
+| hardware | 439 | `█` |
+| embedded | 432 | `█` |
 | research | 407 | `█` |
-| security | 401 | `█` |
-| product | 393 | `█` |
-| design | 341 | `█` |
-| data-engineering | 304 | `█` |
+| security | 403 | `█` |
+| product | 395 | `█` |
+| design | 343 | `█` |
+| data-engineering | 307 | `█` |
 | cloud | 244 | `█` |
 
 ## Newest listings
 
 - 2026-12-25 — **Airborne Maintenance and Engineering Services**: [Software Engineer Intern](https://go.vansh.nyc/29c)
+- 2026-12-25 — **Association of Universities for Research in Astronomy**: [Post Bachelors Intern - Nggong](https://recruiting2.ultipro.com/SPA1004AURA/JobBoard/57b96f30-6a4b-42cc-8f73-d417a17b54e9/OpportunityDetail?opportunityId=8f854687-a620-4411-bc5e-f6f670f61af3)
+- 2026-12-25 — **Bloom Energy**: [System Test Engineering Software Intern](https://go.vansh.nyc/29t)
+- 2026-12-25 — **Brady**: [Embedded Firmware Engineer Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806)
+- 2026-12-25 — **Brady**: [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800)
 - 2026-12-25 — **Faith Technologies**: [Digital Analyst Intern](https://go.vansh.nyc/29e)
-- 2026-12-25 — **Stanford University**: [Research in Energy of Computing in AI & Scientific Applications Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053)
-- 2026-12-25 — **Township of Springwater**: [Student – Information Technology/GIS Intern](https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad)
-- 2026-12-24 — **Amazon**: [Technical Product Manager Intern](https://amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027)
-- 2026-12-24 — **ByteDance**: [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L)
-- 2026-12-24 — **CLO Virtual Fashion**: [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply)
-- 2026-12-24 — **Consumers Credit Union**: [Enterprise Data Solutions Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=4c4eafa1-9657-4e7b-b7ed-0e7a7052afec)
-- 2026-12-24 — **Consumers Credit Union**: [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22)
-- 2026-12-24 — **Cummins**: [Information Technology Intern](https://go.vansh.nyc/28R)
-- 2026-12-24 — **Dedicated Computing**: [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9)
-- 2026-12-24 — **Evolv Technologies**: [Applied Scientist Intern, CV & Sensor Fusion](https://go.vansh.nyc/298)
-- 2026-12-24 — **Evolve Technology**: [Applied Scientist Intern, CV and Sensor Fusion](https://go.vansh.nyc/28Q)
-- 2026-12-24 — **Evolve Technology**: [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply)
-- 2026-12-24 — **Fannie Mae**: [Cybersecurity Program Intern, Enterprise](https://go.vansh.nyc/297)
-- 2026-12-24 — **Genentech**: [Summer Intern - Functional Genomics, Automation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071)
-- 2026-12-24 — **Guardant Health**: [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1)
-- 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1)
-- 2026-12-24 — **Guardant Health**: [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1)
-- 2026-12-24 — **Guardant Health**: [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)
+- 2026-12-25 — **Hendrickson**: [Marketing Data Analytics Intern](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506)
+- 2026-12-25 — **iA**: [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936379928_1&requisitionId=9200936379928_1)
+- 2026-12-25 — **iA**: [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1)
+- 2026-12-25 — **iA**: [Software Data Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&requisitionId=9200936413732_1)
+- 2026-12-25 — **iA**: [Software Development Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1)
+- 2026-12-25 — **IBM**: [AI & Automation Data Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509)
+- 2026-12-25 — **IBM**: [AI Foundations Research Intern - Research Scientist](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827)
+- 2026-12-25 — **IBM**: [AI Foundations Research Intern - Software Engineer](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307)
+- 2026-12-25 — **IBM**: [AI-Native Hardware-Software Co-design Research Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725)
+- 2026-12-25 — **IBM**: [AI Native Systems Research Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)
+- 2026-12-25 — **IBM**: [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214)
+- 2026-12-25 — **IBM**: [Application Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797)
+- 2026-12-25 — **IBM**: [Application Developer Intern - Contact Centre Solutions](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354)
+- 2026-12-25 — **IBM**: [Application Developer Intern - Oracle](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815)
 
 ## Recently closed
 
@@ -139,6 +139,8 @@ _Generated 2026-12-25_
 - Arup — Geospatial Digital Consulting Intern
 - ASML — AI & Computational Science Intern
 - ASML — Test Bench Automation Intern
+- ASRC Federal — Software Development Intern - Data Applications
+- ASRC Federal — Super Intelligence Engineering Intern
 - Astera Labs — Applied AI Intern, Non-Silicon
 - Astranis — Software Engineer Enterprise Systems Intern - Summer 2027
 - AstraZeneca — Research Assistant Intern - AI Drug Discovery in Preclinical Hematology
@@ -163,7 +165,6 @@ _Generated 2026-12-25_
 - BDO Canada — Full-Stack Developer Co-op Intern
 - Bedrock Robotics — Onboard Infrastructure Engineer Intern - ML Inference
 - Bedrock Robotics — Onboard Infrastructure Engineer Intern, ML Inference
-- Bessemer Trust — Software Engineer Intern
 - Biodesix — AI Research & Development Intern
 - Biodesix — Data Analytics & Business Intelligence Intern
 - Biodesix — Software Development Intern
@@ -302,6 +303,7 @@ _Generated 2026-12-25_
 - ENFOS — Software Engineer Intern - Summer 2027
 - Engelhart — AI & Agentic Platform Intern
 - EQ Bank — Software Engineer Intern
+- EQT Corporation — Production Services Intern
 - Equitable Bank — Credit Risk Intern
 - Equitable Bank — Product Management Intern - Digital Banking
 - Equitable Bank — Software Engineer Intern
@@ -430,6 +432,7 @@ _Generated 2026-12-25_
 - Integration Innovation (i3) — Data Management Intern
 - Intel — AI Data Science / Software Engineering PhD Intern
 - Inter Miami CF — Business Intelligence Intern, Software Development
+- Interactive Brokers — Software Developer Intern
 - Intercontinental Exchange — Regulatory Products Intern
 - Intercontinental Exchange — Regulatory Products Intern
 - Intuit — Business Data Analyst Intern - Strategy & Planning
@@ -476,6 +479,7 @@ _Generated 2026-12-25_
 - LabCorp — Tax, Treasury & Risk Management Data Science & Analytics Intern - Treasury & Risk Management - Data Science & Analytics
 - Lazard — Data Governance Intern
 - Lazard — Data Governance Intern
+- Legence — Software Development Intern - Summer 2027
 - Leidos — Software Engineer Intern
 - Leidos — Software Engineer Intern
 - Leonardo — Software Engineer Intern

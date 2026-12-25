@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Legence | [Software Development Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127) | Long Beach, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
+| Legence | [Software Development Intern - Summer 2027](https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127) | Long Beach, CA | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

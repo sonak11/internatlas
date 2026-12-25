@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🎨 Design Internships
 
-**341** tracked · **141** open now
+**343** tracked · **143** open now
 
 ## Current openings
 
@@ -116,6 +116,8 @@
 | [Samsung Research America Internship](generated/companies/samsung-research-america-internship.md) | [Computational Designer Intern](https://go.vansh.nyc/1V8) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Samsung Research America Internship](generated/companies/samsung-research-america-internship.md) | [Computational Designer, 3D Specialist Intern](https://go.vansh.nyc/1V7) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Semtech](generated/companies/semtech.md) | [Digital IC Design Intern](https://go.vansh.nyc/Js) | Ottawa | Onsite | 2026-09-24 | Rolling | 🟢 Open | ❔ |
+| [Siemens](generated/companies/siemens.md) | [Physical Design & Product Engineering Intern - EDA](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) | Santa Clara, CA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
+| [Siemens](generated/companies/siemens.md) | [Physical Design & Product Engineering Intern, EDA](https://go.vansh.nyc/29p) | Santa Clara, CA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [Silabs](generated/companies/silabs.md) | [Design Engineering Intern](https://go.vansh.nyc/JM) | Austin, TX | Onsite | 2026-09-10 | Rolling | 🟢 Open | ❔ |
 | [SiMa.ai](generated/companies/sima-ai.md) | [VLSI CAD and Design Methodologies Intern](https://jobs.jobvite.com/simaai/job/o9raBfw5?nl=1&nl=1&fr=false) | San Jose, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [SK hynix](generated/companies/sk-hynix.md) | [ECC Design Engineering Intern](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | San Jose, CA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
@@ -399,6 +401,7 @@
 - S&P Global (2)
 - Samsung Research America (2)
 - Samsung Research America Internship (2)
+- Siemens (2)
 - Stripe (2)
 - Systems Planning and Analysis (2)
 - Apple (2)

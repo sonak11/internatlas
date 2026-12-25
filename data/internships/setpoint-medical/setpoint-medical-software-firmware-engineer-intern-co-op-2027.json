@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "id": "setpoint-medical-software-firmware-engineer-intern-co-op-2027",
+  "company": {
+    "name": "SetPoint Medical",
+    "slug": "setpoint-medical"
+  },
+  "role": "Software/Firmware Engineer Intern/Co-op",
+  "category": "embedded",
+  "apply_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Valencia",
+      "country": "Santa Clarita"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-19",
+    "discovered": "2026-12-25",
+    "last_verified": "2026-12-25"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

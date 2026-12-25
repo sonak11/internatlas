@@ -1,25 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "waymo-2027-summer-intern-ms-phd-machine-learning-simulation-realis-2027",
+  "id": "ibm-quantum-control-systems-fpga-developer-intern-2027",
   "company": {
-    "name": "Waymo",
-    "slug": "waymo",
-    "career_page": "https://waymo.com/careers"
+    "name": "IBM",
+    "slug": "ibm"
   },
-  "role": "2027 Summer Intern, MS/PhD, Machine Learning, Simulation Realism (World Model)",
-  "category": "machine-learning",
-  "apply_url": "https://careers.withwaymo.com/jobs?gh_jid=8358262",
+  "role": "Quantum Control Systems FPGA Developer Intern",
+  "category": "quant",
+  "apply_url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mountain View",
-      "country": "USA"
-    },
-    {
-      "city": "Mountain View",
-      "state": "CA",
+      "city": "Yorktown Heights",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -48,13 +43,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-06",
-    "discovered": "2026-09-17",
+    "posted": "2026-12-25",
+    "discovered": "2026-12-25",
     "last_verified": "2026-12-25"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:simplify"
   ]
 }

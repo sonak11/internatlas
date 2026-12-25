@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔩 Hardware Internships
 
-**434** tracked · **202** open now
+**439** tracked · **207** open now
 
 ## Current openings
 
@@ -69,6 +69,7 @@
 | [Bedrock Robotics](generated/companies/bedrock-robotics.md) | [Hardware Engineer Intern - Machine Integration & Test](https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9/application?embed=true) | SF | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
 | [Bedrock Robotics](generated/companies/bedrock-robotics.md) | [Sensor Hardware Test Engineer Intern](https://jobs.ashbyhq.com/bedrock-robotics/1f413f83-b897-4938-a19e-ab91bd326c51/application?embed=true) | SF | Onsite | 2026-09-08 | Rolling | 🟢 Open | ❔ |
 | [Booz Allen Hamilton](generated/companies/booz-allen-hamilton.md) | [Electronic Warfare FPGA Engineer Intern](https://go.vansh.nyc/M1) | Beavercreek, OH | Onsite | 2026-09-03 | Rolling | 🟢 Open | ❔ |
+| [Booz Allen Hamilton](generated/companies/booz-allen-hamilton.md) | [Hardware Test Engineer Intern](https://go.vansh.nyc/29C) | Rome, NY | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Brookhaven Lab](generated/companies/brookhaven-lab.md) | [Student Assistant Intern - High-Frequency ASIC Design](https://bnl.wd1.myworkdayjobs.com/externa/job/Upton-NY/Student-Assistant---High-Frequency-ASIC-Design_JR102849) | Upton | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Brookhaven Lab](generated/companies/brookhaven-lab.md) | [Student Assistant Intern, High-Frequency ASIC Design](https://go.vansh.nyc/251) | Upton, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [ByteDance](generated/companies/bytedance.md) | [ASIC Design Engineer Intern - Video Silicon IP](https://jobs.bytedance.com/en/position/7670332179383699717/detail) | San Jose, CA | Onsite | 2026-08-06 | Rolling | 🟢 Open | ❔ |
@@ -109,6 +110,9 @@
 | [HPR (Hyannis Port Research)](generated/companies/hpr-hyannis-port-research.md) | [FPGA Engineer Intern](https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822801003) | Needham, MA | Onsite | 2026-08-01 | Rolling | 🟢 Open | ❔ |
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [FPGA Verification and Developer Intern](https://go.vansh.nyc/QI) | New York, NY | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [Hardware Engineer Internship - Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7899574) | New York, NY | Onsite | 2026-08-31 | Rolling | 🟢 Open | ❔ |
+| [IBM](generated/companies/ibm.md) | [Hardware and Systems Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) | Austin, TX | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
+| [IBM](generated/companies/ibm.md) | [Hardware Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) | Austin, TX | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
+| [IBM](generated/companies/ibm.md) | [Hardware Developer Intern - Supply Chain](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) | Rochester, NY +1 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [Keysight Technologies](generated/companies/keysight-technologies.md) | [FPGA Design Intern](https://go.vansh.nyc/hE) | Calabasas, CA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Keysight Technologies](generated/companies/keysight-technologies.md) | [R&D Hardware Engineer Intern](https://go.vansh.nyc/ce) | Santa Clara, CA | Onsite | 2026-10-19 | Rolling | 🟢 Open | ❔ |
 | [Lanteris Space](generated/companies/lanteris-space.md) | [Electrical Hardware Engineering Intern, Digital](https://go.vansh.nyc/24T) | San Jose, CA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❌ |
@@ -140,6 +144,7 @@
 | [NVIDIA](generated/companies/nvidia.md) | [Hardware Engineering Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Engineering_JR2023508-1) | Santa Clara, CA | Onsite | 2026-08-19 | Rolling | 🟢 Open | ❔ |
 | [NVIDIA](generated/companies/nvidia.md) | [Hardware Physical Design / VLSI Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Physical-Design---VLSI_JR2023501) | Santa Clara, CA | Onsite | 2026-08-19 | Rolling | 🟢 Open | ❔ |
 | [NVIDIA](generated/companies/nvidia.md) | [Hardware Verification Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Hardware-Verification_JR2023500) | Santa Clara, CA | Onsite | 2026-08-19 | Rolling | 🟢 Open | ❔ |
+| [Plexus](generated/companies/plexus.md) | [Hardware Engineer Intern](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Livingston-United-Kingdom/Intern---Hardware_R042837) | Bathgate | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [PQShield](generated/companies/pqshield.md) | [Hardware Engineer Intern - Placement Year](https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101) | Oxford | Onsite | 2026-11-26 | Rolling | 🟢 Open | ❔ |
 | [Qualcomm](generated/companies/qualcomm.md) | [Camera HW ASIC Verification Intern](https://qualcomm.eightfold.ai/careers/job/446721829462) | Vancouver | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
 | [Qualcomm](generated/companies/qualcomm.md) | [Camera HW ASIC Verification Intern](https://go.vansh.nyc/11z) | Vancouver | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
@@ -475,6 +480,7 @@
 - Intel (4)
 - Bedrock Robotics (3)
 - ByteDance (3)
+- IBM (3)
 - Nokia (3)
 - Rockwell Automation (3)
 - Western Digital (3)
@@ -483,6 +489,7 @@
 - Zipline (3)
 - ADT (2)
 - Apple (2)
+- Booz Allen Hamilton (2)
 - Brookhaven Lab (2)
 - Cantor Fitzgerald (2)
 - Celestica (2)
@@ -521,13 +528,13 @@
 - Apex (1)
 - Apex Technology, Inc. (1)
 - Arista Networks (1)
-- Booz Allen Hamilton (1)
 - Cadence (1)
 - Draper (1)
 - DRW (1)
 - HPR (1)
 - HPR (Hyannis Port Research) (1)
 - Lanteris Space (1)
+- Plexus (1)
 - PQShield (1)
 - Qube Research and Technologies (1)
 - Reliable Robotics Corporation (1)

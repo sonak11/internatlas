@@ -7,7 +7,7 @@
   },
   "role": "Software Development Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -40,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-20",
+    "posted": "2026-12-25",
     "discovered": "2026-11-20",
-    "last_verified": "2026-12-09"
+    "last_verified": "2026-12-25"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"
