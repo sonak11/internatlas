@@ -7,14 +7,14 @@
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/2ah",
+  "apply_url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors",
   "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Hamilton",
-      "country": "Canada"
+      "country": "ON"
     }
   ],
   "compensation": {
@@ -46,6 +46,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

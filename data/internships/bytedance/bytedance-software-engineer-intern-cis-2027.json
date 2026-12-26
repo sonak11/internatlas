@@ -5,10 +5,10 @@
     "name": "ByteDance",
     "slug": "bytedance"
   },
-  "role": "Software Engineer Intern, CIS",
+  "role": "Software Engineer Intern - CIS",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Nj",
-  "season": "summer",
+  "apply_url": "https://jobs.bytedance.com/en/position/7713877957139810613/detail",
+  "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

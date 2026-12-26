@@ -5,17 +5,13 @@
     "name": "Siemens",
     "slug": "siemens"
   },
-  "role": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
+  "role": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
   "category": "security",
-  "apply_url": "https://go.vansh.nyc/29m",
+  "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
   "season": "summer",
   "year": 2027,
-  "work_mode": "onsite",
-  "locations": [
-    {
-      "country": "USA"
-    }
-  ],
+  "work_mode": "remote",
+  "locations": [],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -45,7 +41,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03",
-    "remote-available"
+    "src:simplify"
   ]
 }

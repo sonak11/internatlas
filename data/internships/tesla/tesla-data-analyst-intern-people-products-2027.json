@@ -5,16 +5,21 @@
     "name": "Tesla",
     "slug": "tesla"
   },
-  "role": "Data Analyst Intern, People Products",
+  "role": "Data Analyst Intern - People Products",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1a5",
-  "season": "winter",
+  "apply_url": "https://www.tesla.com/careers/search/job/286085",
+  "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Palo Alto",
       "state": "CA",
+      "country": "USA"
+    },
+    {
+      "city": "Austin",
+      "state": "TX",
       "country": "USA"
     }
   ],
@@ -40,13 +45,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-02",
+    "posted": "2026-10-08",
     "discovered": "2026-10-08",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

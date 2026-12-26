@@ -7,19 +7,22 @@
   },
   "role": "Machine Learning Research Intern",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/br",
+  "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "SF",
       "country": "USA"
     },
     {
-      "city": "San Francisco",
-      "state": "CA",
+      "city": "NYC",
+      "country": "USA"
+    },
+    {
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -52,6 +55,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

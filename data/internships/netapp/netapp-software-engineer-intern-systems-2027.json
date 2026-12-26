@@ -5,13 +5,18 @@
     "name": "NetApp",
     "slug": "netapp"
   },
-  "role": "Software Engineer Intern, Systems",
+  "role": "Software Engineer Intern - Systems",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1zs",
+  "apply_url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Systems)-CA-95128/1450619500/?ats=successfactors",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
+    {
+      "city": "Morrisville",
+      "state": "NC",
+      "country": "USA"
+    },
     {
       "city": "San Jose",
       "state": "CA",
@@ -25,7 +30,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +47,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-14",
+    "posted": "2026-11-13",
     "discovered": "2026-11-14",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

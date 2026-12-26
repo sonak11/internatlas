@@ -30,10 +30,8 @@
 | Amazon | [Data Engineer Intern](https://go.vansh.nyc/G7) | Seattle, WA | Onsite | 2026-10-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Data Engineer Intern](https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) | Seattle, WA | Onsite | 2026-10-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Economics Intern - Structural IO](https://amazon.jobs/en/jobs/10564110/phd-economics-intern-structural-io-summer-2027) | Seattle, WA +3 | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Front-End Engineer Intern](https://go.vansh.nyc/1Iu) | Seattle, WA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Front-End Engineer Intern](https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us) | Seattle, WA +2 | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Frontier AI & Robotics Intern](https://go.vansh.nyc/eL) | San Francisco, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Hardware Development Engineer Intern](https://go.vansh.nyc/1PY) | North Reading, MA +2 | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027) | North Reading, MA +2 | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Hardware Development Engineer Intern Co-op - Robotics](https://amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027) | North Reading, MA +1 | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Junior Software Development Engineer Intern](https://go.vansh.nyc/25C) | Tempe, AZ | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
@@ -68,7 +66,6 @@
 | Amazon | [PhD Economics Intern - Reduced Form Causal Inference](https://amazon.jobs/en/jobs/10564111/phd-economics-intern-reduced-form-causal-inference-summer-2027) | Seattle, WA +3 | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Product Manager Intern - ALA](https://amazon.jobs/en/jobs/10491935/2027-amazon-leadership-accelerator-ala-product-manager-internship) | Seattle, WA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Robotics Applied Scientist 2 Intern - Robotics](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states) | Seattle, WA +5 | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Robotics Software Development Engineer Intern](https://go.vansh.nyc/1Ws) | Toronto | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Security Engineer Intern](https://go.vansh.nyc/1yo) | Seattle, WA | Onsite | 2026-09-22 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Developer Intern](https://amazon.jobs/en/jobs/10554586/2027-software-dev-engineer-intern-united-kingdom) | London +3 | Onsite | 2026-10-16 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Development Engineer Intern](https://go.vansh.nyc/IN) | Vancouver | Onsite | 2026-09-18 | Rolling | 🟢 Open | ❔ |
@@ -86,31 +83,20 @@
 | Amazon | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/Mg) | Seattle, WA +6 | Onsite | 2026-09-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622150/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621264/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/Eh) | Seattle, WA +3 | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/27U) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1Yy) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T7) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621263/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622152/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621265/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622153/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T3) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/25H) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa) | Redmond, WA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622146/software-engineering-intern) | SF | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621262/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622148/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621267/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10619681/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1Vm) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622151/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10621266/software-engineering-intern) | SF | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622155/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T1) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/225) | San Francisco, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10622149/software-engineering-intern) | SF | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T2) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
-| Amazon | [Software Engineer Intern](https://go.vansh.nyc/21R) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc) | Seattle, WA +3 | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) | USA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | Amazon | [Software Engineer Intern - Embedded Systems](https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa) | Redmond, WA +1 | Onsite | 2026-10-07 | Rolling | 🟢 Open | ❔ |
@@ -128,17 +114,31 @@
 | Amazon | [Associate Delivery Consultant Intern - AWS Professional Services](https://amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services) | Arlington County +1 | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Database Engineer Intern](https://go.vansh.nyc/WF) | Seattle, WA +1 | Onsite | 2026-10-27 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Database Engineer Intern](https://amazon.jobs/en/jobs/10590290/database-engineer-intern-summer-2027) | Seattle, WA +1 | Onsite | 2026-10-27 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Front-End Engineer Intern](https://go.vansh.nyc/1Iu) | Seattle, WA | Onsite | 2026-11-20 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10584121/hardware-development-engineer-intern-winter-2027) | Bellevue, WA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Hardware Development Engineer Intern](https://go.vansh.nyc/1PY) | North Reading, MA +2 | Onsite | 2026-10-14 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Hardware Development Engineer Intern](https://go.vansh.nyc/gD) | Bellevue, WA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Quantum Applied Science Intern - Center for Quantum Computing](https://amazon.jobs/en/jobs/10419240/2026-fall-quantum-applied-science-internship-center-for-quantum-computing) | Pasadena, CA +1 | Onsite | 2026-06-03 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Quantum Applied Science Intern - Quantum Technologies team](https://amazon.jobs/en/jobs/10556930/2027-quantum-applied-science-internship-quantum-technologies-team) | Boston, MA +3 | Onsite | 2026-09-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Robotics - Software Development Engineer Intern/Co-op](https://www.amazon.jobs/en/jobs/3136266/robotics-software-development-engineer-intern-co-op-2026?no_int_redir=1) | Sunnyvale, CA +7 | Onsite | 2026-05-09 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Robotics Applied Scientist 2 Intern](https://amazon.jobs/en/jobs/10591833/2027-applied-science-internship-robotics-united-states) | Seattle, WA +5 | Onsite | 2026-10-28 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Robotics Software Development Engineer Intern](https://go.vansh.nyc/1Ws) | Toronto | Onsite | 2026-12-09 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Development Engineer Intern - Artificial General Intelligence](https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027) | Boston, MA +3 | Onsite | 2026-11-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Development Engineer Intern, AWS Data Services](https://www.amazon.jobs/en/jobs/10412530/software-development-engineer-intern-aws-data-services-fall-2026-us) | Seattle, WA | Onsite | 2026-05-09 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Development Engineer Intern, Robotics](https://go.vansh.nyc/17r) | Toronto | Onsite | 2025-12-03 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Development Engineer Internship - Fall 2026 - US](https://amazon.jobs/en/jobs/3116030/software-development-engineer-internship-fall-2026-us) | Seattle, WA | Onsite | 2026-05-15 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/Eh) | Seattle, WA +3 | Onsite | 2026-10-01 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/27U) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1Yy) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T7) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T3) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/25H) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10597379/software-development-engineer-intern-summer-2027) | Boston, MA +4 | Onsite | 2026-11-09 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1Vm) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T1) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/225) | San Francisco, CA | Onsite | 2026-12-16 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/1T2) | San Francisco, CA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
+| Amazon | [Software Engineer Intern](https://go.vansh.nyc/21R) | San Francisco, CA | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Engineer Intern](https://amazon.jobs/en/jobs/10559762/software-development-engineer-intern-amazon-leo-summer-2027-usa) | Redmond, WA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Engineer Intern, Embedded Systems](https://go.vansh.nyc/gE) | USA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | Amazon | [Software Engineer Intern, Embedded Systems](https://go.vansh.nyc/FS) | Redmond, WA +1 | Onsite | 2026-10-07 | Rolling | 🔴 Closed | ❔ |

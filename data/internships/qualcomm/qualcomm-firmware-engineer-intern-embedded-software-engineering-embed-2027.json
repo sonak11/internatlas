@@ -5,16 +5,16 @@
     "name": "Qualcomm",
     "slug": "qualcomm"
   },
-  "role": "Firmware Engineer Intern, Embedded Software Engineering, Embedded Firmware and SDK Development",
+  "role": "Firmware Engineer Intern - Embedded Software Engineering - Embedded Firmware and SDK Development",
   "category": "embedded",
-  "apply_url": "https://go.vansh.nyc/II",
+  "apply_url": "https://qualcomm.eightfold.ai/careers/job/446721141411",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Toronto",
-      "country": "Canada"
+      "country": "ON"
     }
   ],
   "compensation": {
@@ -46,6 +46,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

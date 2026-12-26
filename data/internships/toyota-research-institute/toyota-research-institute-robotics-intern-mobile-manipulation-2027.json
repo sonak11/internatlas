@@ -5,9 +5,9 @@
     "name": "Toyota Research Institute",
     "slug": "toyota-research-institute"
   },
-  "role": "Robotics Intern, Mobile Manipulation",
+  "role": "Robotics Intern - Mobile Manipulation",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Mu",
+  "apply_url": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

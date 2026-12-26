@@ -5,9 +5,9 @@
     "name": "STMicroelectronics",
     "slug": "stmicroelectronics"
   },
-  "role": "Software Algorithm/Embedded Intern, Algorithm Developer Engineer",
+  "role": "Software Algorithm/Embedded Intern - Algorithm Developer Engineer",
   "category": "embedded",
-  "apply_url": "https://go.vansh.nyc/2aJ",
+  "apply_url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173723239",
   "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

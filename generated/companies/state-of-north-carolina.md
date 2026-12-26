@@ -8,7 +8,6 @@
 |---|---|---|---|---|---|---|---|
 | State of North Carolina | [Advancing GIS-Based Natural Resource Management for NC State Parks Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Advancing-GIS-Based-Natural-Resource-Management-for-NC-State-Parks_JR-130374-1) | North Carolina | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | State of North Carolina | [Application Development Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759) | North Carolina | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
-| State of North Carolina | [Application Development Intern](https://go.vansh.nyc/1U9) | USA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | State of North Carolina | [Economic Research Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Economic-Research-Intern_JR-129894) | North Carolina | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | State of North Carolina | [From Pixels to Populations Intern, Computer Vision and Camera Traps for Mammal Reproduction](https://go.vansh.nyc/1X1) | USA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | State of North Carolina | [Geographic Information System Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Geographic-Information-System-GIS-Intern_JR-129706) | North Carolina | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |

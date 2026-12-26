@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | North Carolina's Electric Cooperatives | [Cybersecurity Intern](https://go.vansh.nyc/1Yn) | Raleigh, NC | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | North Carolina's Electric Cooperatives | [Cybersecurity Intern](https://go.vansh.nyc/1SR) | Raleigh, NC | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
-| North Carolina's Electric Cooperatives | [Data Analyst Intern](https://go.vansh.nyc/1T6) | Raleigh, NC | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
+| North Carolina's Electric Cooperatives | [Data Analyst Intern](https://go.vansh.nyc/1T6) | Raleigh, NC | Onsite | 2026-12-05 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

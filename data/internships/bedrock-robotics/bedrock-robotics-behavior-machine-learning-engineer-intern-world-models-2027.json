@@ -5,16 +5,15 @@
     "name": "Bedrock Robotics",
     "slug": "bedrock-robotics"
   },
-  "role": "Behavior Machine Learning Engineer Intern, World Models",
+  "role": "Behavior Machine Learning Engineer Intern - World Models",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1eF",
+  "apply_url": "https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1/application?embed=true",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Francisco",
-      "state": "CA",
+      "city": "SF",
       "country": "USA"
     }
   ],
@@ -50,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

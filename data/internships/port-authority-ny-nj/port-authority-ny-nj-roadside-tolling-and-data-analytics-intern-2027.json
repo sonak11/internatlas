@@ -7,14 +7,13 @@
   },
   "role": "Roadside Tolling and Data Analytics Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/28q",
+  "apply_url": "https://jobs.jobvite.com/panynj/job/oaMeBfwv?nl=1&nl=1&fr=false",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -47,6 +46,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

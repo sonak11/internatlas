@@ -7,12 +7,14 @@
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1wD",
+  "apply_url": "https://itw.wd5.myworkdayjobs.com/external/job/Fairmont---56031/Software-or-Computer-Engineer-Intern---Summer-2027_JR11356",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
+      "city": "Fairmont",
+      "state": "MN",
       "country": "USA"
     }
   ],
@@ -38,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-30",
+    "posted": "2026-11-23",
     "discovered": "2026-09-24",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

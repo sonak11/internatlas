@@ -7,7 +7,7 @@
   },
   "role": "UI Engineer Intern",
   "category": "design",
-  "apply_url": "https://go.vansh.nyc/25K",
+  "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

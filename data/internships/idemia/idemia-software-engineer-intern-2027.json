@@ -7,12 +7,14 @@
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/12W",
+  "apply_url": "https://uscareers-idemia.icims.com/jobs/8650/job?mobile=true&needsRedirect=false",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
+      "city": "Reston",
+      "state": "VA",
       "country": "USA"
     }
   ],
@@ -38,14 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-31",
+    "posted": "2026-10-05",
     "discovered": "2026-10-06",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03",
-    "remote-available"
+    "src:simplify"
   ]
 }

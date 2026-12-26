@@ -5,16 +5,16 @@
     "name": "Qualcomm",
     "slug": "qualcomm"
   },
-  "role": "AI/ML Research Intern, Autonomous Agents",
+  "role": "AI/ML Research Intern - Autonomous Agents",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1PI",
+  "apply_url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Markham",
-      "country": "Canada"
+      "country": "ON"
     }
   ],
   "compensation": {
@@ -24,7 +24,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -46,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

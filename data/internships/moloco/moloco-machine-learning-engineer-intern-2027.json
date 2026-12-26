@@ -7,19 +7,19 @@
   },
   "role": "Machine Learning Engineer Intern",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1NU",
+  "apply_url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Menlo Park",
-      "state": "CA",
+      "city": "Seattle",
+      "state": "WA",
       "country": "USA"
     },
     {
-      "city": "Seattle",
-      "state": "WA",
+      "city": "Menlo Park",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -30,7 +30,10 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -52,6 +55,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

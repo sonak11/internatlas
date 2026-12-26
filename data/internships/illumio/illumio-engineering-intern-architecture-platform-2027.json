@@ -5,9 +5,9 @@
     "name": "Illumio",
     "slug": "illumio"
   },
-  "role": "Engineering Intern, Architecture Platform",
+  "role": "Engineering Intern - Architecture Platform",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1HI",
+  "apply_url": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

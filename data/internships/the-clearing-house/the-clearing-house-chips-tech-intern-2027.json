@@ -7,7 +7,7 @@
   },
   "role": "Chips Tech Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1YD",
+  "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/New-York---Lower-Manhattan/Intern--CHIPs-Tech_JR100252",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -18,8 +18,7 @@
       "country": "USA"
     },
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -52,6 +51,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

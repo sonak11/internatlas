@@ -7,14 +7,13 @@
   },
   "role": "Engineering Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1KP",
+  "apply_url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Francisco",
-      "state": "CA",
+      "city": "SF",
       "country": "USA"
     }
   ],
@@ -47,6 +46,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

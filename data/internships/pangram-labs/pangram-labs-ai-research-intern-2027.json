@@ -7,11 +7,15 @@
   },
   "role": "AI Research Intern",
   "category": "ai",
-  "apply_url": "https://go.vansh.nyc/1eR",
+  "apply_url": "https://jobs.ashbyhq.com/pangramlabs/2d00752c-b3f2-40e1-9c50-60147c858d0b/application?embed=true",
   "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
+    {
+      "city": "NYC",
+      "country": "USA"
+    },
     {
       "city": "Brooklyn",
       "state": "NY",
@@ -50,6 +54,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

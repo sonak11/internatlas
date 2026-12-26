@@ -5,9 +5,9 @@
     "name": "Forward Networks",
     "slug": "forward-networks"
   },
-  "role": "Software Engineer Intern, Java Apps Team",
+  "role": "Software Engineer Intern - Java - Apps Team",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1W1",
+  "apply_url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

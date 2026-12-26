@@ -5,9 +5,9 @@
     "name": "Siemens",
     "slug": "siemens"
   },
-  "role": "Software Engineer Intern, Product Engineering Software",
+  "role": "Software Engineer Intern - Product Engineering Software",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/29k",
+  "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -47,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

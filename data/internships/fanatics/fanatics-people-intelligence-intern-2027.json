@@ -7,14 +7,13 @@
   },
   "role": "People Intelligence Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Zp",
+  "apply_url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -49,6 +48,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

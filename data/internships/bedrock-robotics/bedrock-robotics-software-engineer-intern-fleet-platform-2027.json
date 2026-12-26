@@ -5,16 +5,15 @@
     "name": "Bedrock Robotics",
     "slug": "bedrock-robotics"
   },
-  "role": "Software Engineer Intern, Fleet Platform",
+  "role": "Software Engineer Intern - Fleet Platform",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1eL",
+  "apply_url": "https://jobs.ashbyhq.com/bedrock-robotics/8927dd7e-a48d-49a2-92eb-09ec059432f4/application?embed=true",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "New York",
-      "state": "NY",
+      "city": "NYC",
       "country": "USA"
     }
   ],
@@ -49,6 +48,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

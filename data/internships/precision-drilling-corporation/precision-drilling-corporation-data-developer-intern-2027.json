@@ -7,14 +7,14 @@
   },
   "role": "Data Developer Intern",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/27A",
+  "apply_url": "https://jobs.precisiondrilling.com/job/Calgary-Data-Developer-Intern-AB-T2P-1G1/1458745400/?ats=successfactors",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Calgary",
-      "country": "Canada"
+      "country": "AB"
     }
   ],
   "compensation": {
@@ -39,13 +39,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-21",
+    "posted": "2026-12-26",
     "discovered": "2026-12-22",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

@@ -5,16 +5,16 @@
     "name": "TikTok",
     "slug": "tiktok"
   },
-  "role": "Software Engineer Intern, Recommendation Architecture, Feeds Infrastructure",
+  "role": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure",
   "category": "cloud",
-  "apply_url": "https://go.vansh.nyc/18o",
+  "apply_url": "https://lifeattiktok.com/search/7672926068681951493",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Jose",
-      "state": "CA",
+      "city": "Seattle",
+      "state": "WA",
       "country": "USA"
     }
   ],
@@ -42,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-01",
+    "posted": "2026-08-20",
     "discovered": "2026-08-20",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

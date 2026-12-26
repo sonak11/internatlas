@@ -5,9 +5,9 @@
     "name": "NVIDIA",
     "slug": "nvidia"
   },
-  "role": "Industrial Automation and Simulation Intern, Omniverse Product Management",
+  "role": "Industrial Automation and Simulation Intern - Omniverse Product Management",
   "category": "product",
-  "apply_url": "https://go.vansh.nyc/22b",
+  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -32,7 +32,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -54,6 +56,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

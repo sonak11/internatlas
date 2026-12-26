@@ -7,11 +7,19 @@
   },
   "role": "Data Scientist Intern",
   "category": "data-science",
-  "apply_url": "https://go.vansh.nyc/1A5",
+  "apply_url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
+    {
+      "city": "London",
+      "country": "UK"
+    },
+    {
+      "city": "NYC",
+      "country": "USA"
+    },
     {
       "city": "New York",
       "state": "NY",
@@ -47,6 +55,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
