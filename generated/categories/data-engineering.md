@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**308** tracked · **125** open now
+**312** tracked · **129** open now
 
 ## Current openings
 
@@ -33,6 +33,7 @@
 | [Cisco](generated/companies/cisco.md) | [Data Engineer I Intern](https://go.vansh.nyc/1Mm) | Research Triangle Park, NC | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Constellation Energy](generated/companies/constellation-energy.md) | [Geothermal Production Analytics Engineer Intern](https://jobs.constellationenergy.com/jobs/140400?icims=1&lang=en-us) | Middletown, CA | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [Constellation Energy](generated/companies/constellation-energy.md) | [IT Data Engineering Intern](https://jobs.constellationenergy.com/jobs/138716?icims=1) | Baltimore, MD | Onsite | 2026-09-12 | Rolling | 🟢 Open | ❔ |
+| [CRH](generated/companies/crh.md) | [Data Engineering Intern](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors) | Atlanta, GA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [DraftKings](generated/companies/draftkings.md) | [Data Engineer Intern](https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464) | Boston, MA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Eli Lilly and Company](generated/companies/eli-lilly-and-company.md) | [Customer Insights & Analytics Data Engineering Intern](https://go.vansh.nyc/1Pg) | Indianapolis, IN | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [enGen](generated/companies/engen.md) | [Data Engineer & Analyst Undergraduate Intern](https://go.vansh.nyc/1DQ) | Pittsburgh, PA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -62,6 +63,8 @@
 | [Jane Street](generated/companies/jane-street.md) | [Data Engineer Intern](https://go.vansh.nyc/42) | New York, NY | Onsite | 2026-07-24 | Rolling | 🟢 Open | ✅ |
 | [Jump Trading](generated/companies/jump-trading.md) | [Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998) | Chicago | Onsite | 2026-07-08 | Rolling | 🟢 Open | ❔ |
 | [Koch](generated/companies/koch.md) | [Data Engineering Intern](https://go.vansh.nyc/242) | USA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
+| [Lennar](generated/companies/lennar.md) | [Data Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) | Miami, FL | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
+| [Lennar](generated/companies/lennar.md) | [Data Engineer Intern - Growth Specialist](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) | Miami, FL | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Lockheed Martin](generated/companies/lockheed-martin.md) | [Data Engineer Intern](https://go.vansh.nyc/22J) | USA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Lockheed Martin](generated/companies/lockheed-martin.md) | [Data Engineer Intern](https://go.vansh.nyc/22C) | Colorado Springs, CO | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [LPL Financial Holdings](generated/companies/lpl-financial-holdings.md) | [Data Engineer Intern - Data](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914) | Austin, TX +2 | Onsite | 2026-08-10 | Rolling | 🟢 Open | ❔ |
@@ -100,6 +103,7 @@
 | [Riot Games](generated/companies/riot-games.md) | [Data Engineer Intern](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) | Remote | Remote | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Riot Games](generated/companies/riot-games.md) | [Data Engineering Intern](https://go.vansh.nyc/1sS) | Los Angeles, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❌ |
 | [Samsung](generated/companies/samsung.md) | [Data Engineer Intern](https://go.vansh.nyc/1L3) | Plano, TX | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
+| [Selective Insurance](generated/companies/selective-insurance.md) | [IT Data Engineering Intern](https://selective.wd504.myworkdayjobs.com/selective_insurance_careers/job/Charlotte-NC/IT-Information-Management-Summer-Internship---Charlotte--NC--Hybrid-_JR100029) | Charlotte, NC | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [SemiAnalysis](generated/companies/semianalysis.md) | [Data Engineer Intern](https://go.vansh.nyc/1rv) | Chicago, IL | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | [Shamrock Foods Company](generated/companies/shamrock-foods-company.md) | [Data Analytics Engineer Intern](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Shamrock Foods Company](generated/companies/shamrock-foods-company.md) | [Data Analytics Engineer Intern](https://go.vansh.nyc/1Og) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
@@ -354,6 +358,7 @@
 - IAT Insurance Group (2)
 - ID.me (2)
 - Invenergy (2)
+- Lennar (2)
 - Lockheed Martin (2)
 - Lutron (2)
 - Marmon Holdings (2)
@@ -399,6 +404,7 @@
 - Camping World (1)
 - Canadian Solar (1)
 - Cisco (1)
+- CRH (1)
 - DraftKings (1)
 - Eli Lilly and Company (1)
 - enGen (1)
@@ -428,6 +434,7 @@
 - Raft Company Website (1)
 - Rio Tinto (1)
 - Samsung (1)
+- Selective Insurance (1)
 - SemiAnalysis (1)
 - Southern Farm Bureau Life Insurance (1)
 - United Educators (1)

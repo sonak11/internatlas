@@ -22,6 +22,8 @@
 | [Dropbox](generated/companies/dropbox.md) | [Global Collections Analyst Intern (Summer 2027)](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | Remote | Remote | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) | Remote | Remote | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822) | Remote | Remote | 2026-11-10 | Rolling | 🟢 Open | ❔ |
+| [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) | Remote | Remote | 2026-12-20 | Rolling | 🟢 Open | ❔ |
+| [Endeavour](generated/companies/endeavour.md) | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Remote | Remote | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Energy Solutions](generated/companies/energy-solutions.md) | [Clean Transportation Intern](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229251007) | Remote | Remote | 2026-10-09 | Rolling | 🟢 Open | ❔ |
 | [Energy Solutions](generated/companies/energy-solutions.md) | [Solar Intern](https://job-boards.greenhouse.io/energysolutionsinternships/jobs/5229243007) | Remote | Remote | 2026-10-09 | Rolling | 🟢 Open | ❔ |
 | [Instacart](generated/companies/instacart.md) | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | Remote | Remote | 2026-12-16 | Rolling | 🟢 Open | ❔ |

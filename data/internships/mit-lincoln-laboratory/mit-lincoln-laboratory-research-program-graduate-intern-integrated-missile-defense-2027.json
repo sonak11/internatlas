@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "id": "mit-lincoln-laboratory-research-program-graduate-intern-integrated-missile-defense-2027",
+  "company": {
+    "name": "MIT Lincoln Laboratory",
+    "slug": "mit-lincoln-laboratory"
+  },
+  "role": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+  "category": "research",
+  "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Lexington",
+      "state": "MA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters",
+      "phd"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-26",
+    "discovered": "2026-12-26",
+    "last_verified": "2026-12-26"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

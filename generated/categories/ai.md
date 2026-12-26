@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1462** tracked · **692** open now
+**1477** tracked · **707** open now
 
 ## Current openings
 
@@ -32,6 +32,7 @@
 | [AeroVironment](generated/companies/aerovironment.md) | [Data Analytics and Generative AI Intern](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) | Simi Valley, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [AGCO](generated/companies/agco.md) | [AI & Data Science Intern](https://go.vansh.nyc/Ct) | Champaign, IL | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Air Combat Effectiveness Consulting Group](generated/companies/air-combat-effectiveness-consulting-group.md) | [AI Application Developer Intern](https://go.vansh.nyc/1T5) | Manchester, NH | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
+| [Alstom](generated/companies/alstom.md) | [Data Science & AI Intern - Quality](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) | St-Bruno-de-Montarville | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Applied Science Intern - Frontier AI & Robotics](https://amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics) | Seattle, WA +1 | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Applied Science Intern - Gen AI & Large Language Models](https://amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting) | Cambridge, MA +7 | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Frontier AI & Robotics Intern](https://go.vansh.nyc/eL) | San Francisco, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -153,6 +154,7 @@
 | [Celestica](generated/companies/celestica.md) | [Engineering AI Development Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Centene Corporation](generated/companies/centene-corporation.md) | [Undergraduate AI Security & Security Architecture Intern](https://go.vansh.nyc/1O8) | USA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Centene Corporation](generated/companies/centene-corporation.md) | [Undergraduate Security Engineering Intern, AI & Automation](https://go.vansh.nyc/1O4) | USA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| [Chiesi](generated/companies/chiesi.md) | [AI Analyst Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors) | Cary, NC | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Chiesi Farmaceutici](generated/companies/chiesi-farmaceutici.md) | [AI Analyst Intern](https://go.vansh.nyc/23J) | Cary, NC | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Cirrus Logic](generated/companies/cirrus-logic.md) | [Applied AI Engineering Intern](https://go.vansh.nyc/1pL) | Austin, TX | Onsite | 2026-11-09 | Rolling | 🟢 Open | ❔ |
 | [City of Greeley](generated/companies/city-of-greeley.md) | [AI Development and Testing Intern](https://go.vansh.nyc/1ZK) | Greeley, CO | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
@@ -194,14 +196,16 @@
 | [DV Trading](generated/companies/dv-trading.md) | [AI Engineer Intern](https://job-boards.greenhouse.io/dvtrading/jobs/4732429005) | Chicago, IL | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4650662) | Remote | Remote | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4647822) | Remote | Remote | 2026-11-10 | Rolling | 🟢 Open | ❔ |
-| [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://go.vansh.nyc/1sC) | USA | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://go.vansh.nyc/1sB) | USA | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
+| [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://go.vansh.nyc/1sC) | USA | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
+| [DwyerOmega](generated/companies/dwyeromega.md) | [Applied AI Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) | Remote | Remote | 2026-12-20 | Rolling | 🟢 Open | ❔ |
 | [Economy Polymers & Chemicals](generated/companies/economy-polymers-chemicals.md) | [AI & Business Systems Automation Intern](https://go.vansh.nyc/12u) | Houston, TX | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
 | [Element Biosciences](generated/companies/element-biosciences.md) | [AI Intern](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) | San Diego, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Ema](generated/companies/ema.md) | [AI Resident Intern](https://go.vansh.nyc/13C) | San Francisco, CA | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [Emerson Collective](generated/companies/emerson-collective.md) | [Technology Intern, CRM AI Enablement](https://go.vansh.nyc/1WJ) | New York, NY | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Empire State Realty Trust](generated/companies/empire-state-realty-trust.md) | [AI Intern](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) | NYC | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Empire State Realty Trust](generated/companies/empire-state-realty-trust.md) | [AI Intern](https://go.vansh.nyc/224) | New York, NY | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
+| [Endeavour](generated/companies/endeavour.md) | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Remote | Remote | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Entrust](generated/companies/entrust.md) | [AI Developer Intern](https://go.vansh.nyc/19k) | Shakopee, MN | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
 | [Envita Solutions](generated/companies/envita-solutions.md) | [Data Scientist Intern, Applied AI](https://go.vansh.nyc/1z8) | Indianapolis, IN | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [Envita Solutions](generated/companies/envita-solutions.md) | [Software Engineering Intern, Applied AI](https://go.vansh.nyc/1z7) | Indianapolis, IN | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
@@ -293,6 +297,7 @@
 | [Honeywell Aerospace](generated/companies/honeywell-aerospace.md) | [Software AI Intern](https://go.vansh.nyc/1wr) | USA | Onsite | 2026-08-28 | Rolling | 🟢 Open | ❌ |
 | [Hook Music](generated/companies/hook-music.md) | [AI Music Research Intern](https://go.vansh.nyc/1OQ) | USA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [HUB International](generated/companies/hub-international.md) | [AI Engineering Intern](https://go.vansh.nyc/1vr) | Chicago, IL | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
+| [Hubbell](generated/companies/hubbell.md) | [Engineering Intern - AI Software](https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors) | Herndon, VA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [AI & Automation Data Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | Toronto | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [AI Foundations Research Intern - Research Scientist](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [AI Foundations Research Intern - Software Engineer](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
@@ -313,6 +318,7 @@
 | [IDT](generated/companies/idt.md) | [AI Software Engineer Intern](https://go.vansh.nyc/1Vg) | Mount Laurel, NJ | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [IGM Financial](generated/companies/igm-financial.md) | [AI Intern](https://go.vansh.nyc/253) | Canada | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Illumio](generated/companies/illumio.md) | [AI-Based Scale & Performance Test Automation Intern](https://go.vansh.nyc/1HK) | Sunnyvale, CA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
+| [iManage](generated/companies/imanage.md) | [Applied AI Intern](https://job-boards.greenhouse.io/imanage/jobs/4551811009) | Chicago, IL | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Ingersoll Rand](generated/companies/ingersoll-rand.md) | [AI Engineer Intern](https://go.vansh.nyc/1x4) | USA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Inmar Intelligence](generated/companies/inmar-intelligence.md) | [Data, Analytics & AI Intern](https://go.vansh.nyc/1d1) | Winston Salem, NC | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Insperity](generated/companies/insperity.md) | [Rotational AI Intern](https://go.vansh.nyc/fM) | Kingwood, TX | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
@@ -351,6 +357,7 @@
 | [Lazard](generated/companies/lazard.md) | [AI Engineer Intern](https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606) | NYC | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Lazard](generated/companies/lazard.md) | [AI Engineer Intern](https://go.vansh.nyc/1Rt) | New York, NY | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [Leidos](generated/companies/leidos.md) | [AI/Automation Development Intern, Assessment & Authorization](https://go.vansh.nyc/27Q) | USA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
+| [Lennar](generated/companies/lennar.md) | [AI Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Irving-TX-Greenway/Intern---AI-Engineering_R26_0000004288) | Irving, TX | Onsite | 2026-10-08 | Rolling | 🟢 Open | ❔ |
 | [Lennox](generated/companies/lennox.md) | [AI & Analytics Intern](https://go.vansh.nyc/1Qf) | Richardson, TX | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [Lennox International](generated/companies/lennox-international.md) | [AI & Analytics Intern](https://uscareers-lennox.icims.com/jobs/54804/job?mobile=true&needsRedirect=false) | Richardson, TX | Onsite | 2026-09-17 | Rolling | 🟢 Open | ❔ |
 | [Lennox International](generated/companies/lennox-international.md) | [AI Engineering Intern - Summer 2027](https://uscareers-lennox.icims.com/jobs/54897/job?mobile=true&needsRedirect=false) | Richardson, TX | Onsite | 2026-09-17 | Rolling | 🟢 Open | ❔ |
@@ -393,6 +400,8 @@
 | [Milliman](generated/companies/milliman.md) | [AI Product Engineer Intern](https://go.vansh.nyc/1Fz) | Brookfield, WI +1 | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Milliman](generated/companies/milliman.md) | [AI Product Engineer Intern, CMH Health](https://go.vansh.nyc/1Uk) | USA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [Milliman](generated/companies/milliman.md) | [AI Product Engineer Intern, CMH Health](https://go.vansh.nyc/1A1) | Chicago, IL +1 | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
+| [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - Embedded and AI Systems Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MITRE](generated/companies/mitre.md) | [AI Solutions Architect Intern](https://go.vansh.nyc/13Y) | McLean, VA | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❌ |
 | [MITRE](generated/companies/mitre.md) | [Generative and Agentic AI Intern](https://go.vansh.nyc/1GB) | McLean, VA | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | [MITRE](generated/companies/mitre.md) | [Trustworthy AI Intern](https://go.vansh.nyc/10r) | McLean, VA | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
@@ -405,6 +414,7 @@
 | [NetApp](generated/companies/netapp.md) | [AI Intern](https://go.vansh.nyc/28i) | San Jose, CA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Neurocrine Biosciences](generated/companies/neurocrine-biosciences.md) | [R&D IT Analyst & Applied AI Intern](https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599) | San Diego, CA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Neurocrine Biosciences](generated/companies/neurocrine-biosciences.md) | [R&D IT Analyst & Applied AI Intern](https://go.vansh.nyc/28s) | San Diego, CA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [New York Power Authority](generated/companies/new-york-power-authority.md) | [AI Engineer Intern](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors) | White Plains, NY | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Newell Brands](generated/companies/newell-brands.md) | [Sales AI & Analytics Developer Intern](https://jobs.newellbrands.com/job/Huntersville-2027-Newell-Brands-Intern-Sales-AI-&-Analytics-Developer-Intern-Nort/1431281200/?ats=successfactors) | Huntersville, NC | Onsite | 2026-09-17 | Rolling | 🟢 Open | ❔ |
 | [Newell Brands](generated/companies/newell-brands.md) | [Sales AI & Analytics Developer Intern](https://go.vansh.nyc/IG) | Huntersville, NC | Onsite | 2026-09-17 | Rolling | 🟢 Open | ❔ |
 | [Nissan](generated/companies/nissan.md) | [AI Agent Architect Intern](https://go.vansh.nyc/G5) | Farmington Hills, MI | Onsite | 2026-10-08 | Rolling | 🟢 Open | ❔ |
@@ -526,6 +536,8 @@
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [Architecture Research Engineer Intern, Agentic AI Workload Characterization](https://go.vansh.nyc/1QJ) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [Generative AI Software Engineer Intern](https://go.vansh.nyc/1UO) | San Jose, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [LLM Inference Acceleration Architecture Intern, MoE & Attention–FFN Disaggregation](https://go.vansh.nyc/1IH) | San Jose, CA | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
+| [Sargent & Lundy](generated/companies/sargent-lundy.md) | [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) | Wilmington, DE | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
+| [Sargent & Lundy](generated/companies/sargent-lundy.md) | [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/AI---Automation-Intern--Summer-2027-_JR-2026-25986) | Chicago, IL | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Saronic](generated/companies/saronic.md) | [Enterprise Technology Intern - AI and Automation](https://jobs.ashbyhq.com/saronic/6118e5ce-36b0-4f9a-a0c4-34dceb46b9c1/application?embed=true) | Austin, TX | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
 | [Scale AI](generated/companies/scale-ai.md) | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | Doha | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
 | [Schnucks](generated/companies/schnucks.md) | [Data Science Generative AI Intern](https://schnucks.wd5.myworkdayjobs.com/SchnucksCareers/job/Schnucks-Store-Support-Center-Corporate-Office/XMLNAME-2027-Data-Science---Generative-AI-Internship_R-0043971) | St. Louis, MO +3 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
@@ -533,9 +545,11 @@
 | [Scout AI](generated/companies/scout-ai.md) | [AI Engineer Intern, Fury Team](https://go.vansh.nyc/hV) | Sunnyvale, CA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [SemiAnalysis](generated/companies/semianalysis.md) | [AI Tokenomics Intern](https://go.vansh.nyc/1TB) | San Francisco, CA | Onsite | 2026-12-06 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI & Distribution Analytics Intern](https://go.vansh.nyc/11Q) | USA | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
+| [Sephora](generated/companies/sephora.md) | [AI Analyst Intern - Merchandising](https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors) | SF | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI Analyst Intern, Merchandising](https://go.vansh.nyc/22u) | San Francisco, CA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI Automation Intern, WMS & DC Systems](https://go.vansh.nyc/11M) | USA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [AI Platform Infrastructure Intern, Technology](https://go.vansh.nyc/11N) | USA | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
+| [Sephora](generated/companies/sephora.md) | [Applied AI & Automation Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors) | SF | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Sephora](generated/companies/sephora.md) | [Applied AI & Automation Intern](https://go.vansh.nyc/250) | San Francisco, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [SharkNinja](generated/companies/sharkninja.md) | [Applied AI & Analytics Intern](https://go.vansh.nyc/1NC) | Needham, MA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [SharkNinja](generated/companies/sharkninja.md) | [Applied AI and Analytics Intern](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Miami, FL +1 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
@@ -565,6 +579,7 @@
 | [Southern Mississippi Trading](generated/companies/southern-mississippi-trading.md) | [AI and Business Analytics Intern](https://go.vansh.nyc/1DV) | Waynesboro, MS | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Spectrum Brands](generated/companies/spectrum-brands.md) | [AI & Automation Development Intern](https://go.vansh.nyc/26k) | USA | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
 | [Springs Window Fashions](generated/companies/springs-window-fashions.md) | [AI Intern, Information Technology](https://go.vansh.nyc/N4) | Middleton, WI | Onsite | 2026-09-04 | Rolling | 🟢 Open | ❔ |
+| [SPX Technologies](generated/companies/spx-technologies.md) | [Software Engineer Generative AI Intern](https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors) | Elk Grove Village, IL | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Stanford University](generated/companies/stanford-university.md) | [Research in Energy of Computing in AI & Scientific Applications Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053) | Menlo Park, CA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [State Street](generated/companies/state-street.md) | [Agentic AI Engineer Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277) | Quincy, MA +1 | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [State Street](generated/companies/state-street.md) | [Agentic AI Engineering Intern, Technology](https://go.vansh.nyc/1Lp) | Burlington, MA +1 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
@@ -1501,6 +1516,7 @@
 - GlobalFoundries (7)
 - Marvell (7)
 - Salesforce (7)
+- Sephora (7)
 - GE Vernova (7)
 - ABB (6)
 - Astreya (6)
@@ -1521,6 +1537,7 @@
 - Jump Trading (6)
 - Bosch Home Comfort (5)
 - Camping World (5)
+- DwyerOmega (5)
 - Guardant Health (5)
 - Hewlett Packard Enterprise (5)
 - Johns Hopkins Applied Physics Laboratory (5)
@@ -1530,7 +1547,6 @@
 - McKinstry (5)
 - Microsoft (5)
 - Robert Bosch Venture Capital (5)
-- Sephora (5)
 - TerraPower (5)
 - The Hartford (5)
 - V2X (5)
@@ -1546,7 +1562,6 @@
 - Bosch (4)
 - Constellation Brands (4)
 - Corsair (4)
-- DwyerOmega (4)
 - Eulerity (4)
 - Excellus BCBS (4)
 - Keysight Technologies (4)
@@ -1559,6 +1574,7 @@
 - Nissan Global (4)
 - Ralliant (4)
 - Rivian (4)
+- Sargent & Lundy (4)
 - SharkNinja (4)
 - Silna Health (4)
 - Electronic Arts (4)
@@ -1666,6 +1682,7 @@
 - Lennox International (2)
 - Lucid Motors (2)
 - Millennium (2)
+- MIT Lincoln Laboratory (2)
 - Motorola Solutions (2)
 - Neurocrine Biosciences (2)
 - Newell Brands (2)
@@ -1743,7 +1760,6 @@
 - ProCogia (2)
 - Revvity (2)
 - RTX (2)
-- Sargent & Lundy (2)
 - Schonfeld (2)
 - Sentara Health (2)
 - Tokyo Electron (2)
@@ -1755,6 +1771,7 @@
 - ADT (1)
 - AGCO (1)
 - Air Combat Effectiveness Consulting Group (1)
+- Alstom (1)
 - Amcor (1)
 - Americo Financial Life and Annuity (1)
 - Angi (1)
@@ -1783,6 +1800,7 @@
 - Campbell Soup Company (1)
 - CarMax (1)
 - CDPHP (1)
+- Chiesi (1)
 - Chiesi Farmaceutici (1)
 - City of Greeley (1)
 - CME Group (1)
@@ -1805,6 +1823,7 @@
 - Element Biosciences (1)
 - Ema (1)
 - Emerson Collective (1)
+- Endeavour (1)
 - Entrust (1)
 - Epic Games (1)
 - Equipment & Controls (1)
@@ -1825,10 +1844,12 @@
 - Honeywell (1)
 - Hook Music (1)
 - HUB International (1)
+- Hubbell (1)
 - ICONIQ Capital (1)
 - IDT (1)
 - IGM Financial (1)
 - Illumio (1)
+- iManage (1)
 - Ingersoll Rand (1)
 - Inmar Intelligence (1)
 - Insperity (1)
@@ -1843,6 +1864,7 @@
 - KPMG (1)
 - Kyowa Kirin (1)
 - Lanteris Space (1)
+- Lennar (1)
 - Lennox (1)
 - LG AI Research (1)
 - Lilly USA (1)
@@ -1857,6 +1879,7 @@
 - Moody's (1)
 - Nabors (1)
 - NetApp (1)
+- New York Power Authority (1)
 - Nokia (1)
 - Palantir Technologies (1)
 - Parspec (1)
@@ -1882,6 +1905,7 @@
 - Sony (1)
 - Southern Mississippi Trading (1)
 - Spectrum Brands (1)
+- SPX Technologies (1)
 - Stanford University (1)
 - Stellantis (1)
 - Systems Planning and Analysis (1)

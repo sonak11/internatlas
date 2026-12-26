@@ -5,14 +5,16 @@
     "name": "Yazaki",
     "slug": "yazaki"
   },
-  "role": "Software Engineer Intern, EI Software",
+  "role": "Software Engineer Intern - EI Software",
   "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1Rd",
+  "apply_url": "https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
+      "city": "Canton",
+      "state": "MI",
       "country": "USA"
     }
   ],
@@ -38,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-02",
+    "posted": "2026-12-26",
     "discovered": "2026-12-04",
     "last_verified": "2026-12-26"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
