@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**421** tracked · **221** open now
+**423** tracked · **223** open now
 
 ## Current openings
 
@@ -107,6 +107,8 @@
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - OneDrive - SharePoint](https://apply.careers.microsoft.com/careers/job/1970393557136624) | Redmond, WA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Graduate Intern - Integrated Missile Defense Technology Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Intern - Multiple Teams](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Intern, Air Traffic Control Systems](https://go.vansh.nyc/2ad) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Intern, Homeland Sensors and Analytics](https://go.vansh.nyc/2ae) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Microelectronics Intern - Advanced Imager Technology Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Microelectronics-Intern-2027,-Advanced-Imager-Technology-(Group-08-87)-MA-02420/1434255100/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - Advanced Undersea Systems and Technology Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Advanced-Undersea-Systems-and-Technology-(Group-03-37)-MA-02420/1434253400/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - Air Traffic Control Systems, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Air-Traffic-Control-Systems-(Group-04-43)-MA-02420/1434254800/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
@@ -435,9 +437,9 @@
 - NVIDIA (26)
 - ByteDance (16)
 - TikTok (14)
+- MIT Lincoln Laboratory (13)
 - Waymo (13)
 - Meta (11)
-- MIT Lincoln Laboratory (11)
 - Together AI (11)
 - General Motors (9)
 - Pennsylvania State University (9)

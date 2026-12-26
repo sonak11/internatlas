@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "mitsubishi-electric-research-laboratories-human-robot-interaction-based-on-multimodal-scene-understand-2027",
+  "company": {
+    "name": "Mitsubishi Electric Research Laboratories",
+    "slug": "mitsubishi-electric-research-laboratories"
+  },
+  "role": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
+  "category": "software-engineering",
+  "apply_url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Cambridge",
+      "state": "MA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-26",
+    "discovered": "2026-12-26",
+    "last_verified": "2026-12-26"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

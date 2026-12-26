@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔩 Hardware Internships
 
-**441** tracked · **209** open now
+**442** tracked · **210** open now
 
 ## Current openings
 
@@ -195,6 +195,7 @@
 | [SpaceX](generated/companies/spacex.md) | [Summer 2027 Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) | Flexible | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [SpaceX](generated/companies/spacex.md) | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) | Flexible | Onsite | 2026-08-03 | Rolling | 🟢 Open | ❔ |
 | [SpaceX](generated/companies/spacex.md) | [Summer 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) | Flexible | Onsite | 2026-08-03 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [ASIC Design Verification Intern, Mixed Verification Engineering](https://go.vansh.nyc/2aK) | Coppell, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Tacit](generated/companies/tacit.md) | [Radio Frequency Hardware Intern - Fall 2026](https://jobs.ashbyhq.com/tacit/d001e2d9-90af-4d0b-bc97-fd6fa149ad19/application?embed=true) | SF | Onsite | 2026-08-05 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Electrical Engineer Intern - High Speed Hardware Design](https://www.tesla.com/careers/search/job/289951) | Palo Alto, CA | Onsite | 2026-11-14 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Hardware Validation Engineer Intern - Optimus](https://www.tesla.com/careers/search/job/291556) | Palo Alto, CA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
@@ -548,6 +549,7 @@
 - Shield (1)
 - SiTime (1)
 - Skyband Systems (1)
+- STMicroelectronics (1)
 - Tacit (1)
 - Trace Labs (1)
 - UntilLabs (1)

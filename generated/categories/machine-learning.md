@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🧠 Machine Learning Internships
 
-**638** tracked · **369** open now
+**640** tracked · **371** open now
 
 ## Current openings
 
@@ -157,6 +157,7 @@
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern, AI/Machine Learning Numerics & Efficiency](https://go.vansh.nyc/1Dx) | Redmond, WA +1 | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern, Computer Vision and Deep Learning](https://go.vansh.nyc/1Cv) | Redmond, WA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Software Engineer Intern, AI/ML & LLM](https://go.vansh.nyc/5K) | Redmond, WA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ✅ |
+| [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Intern, AI & Machine Learning Researcher](https://go.vansh.nyc/2ac) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - AI & Machine Learning Researcher, Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Modal](generated/companies/modal.md) | [Machine Learning Research Intern](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a/application?embed=true) | SF +1 | Onsite | 2026-07-28 | Rolling | 🟢 Open | ❔ |
 | [Modal](generated/companies/modal.md) | [ML Research Intern](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) | New York | Onsite | 2026-07-28 | Rolling | 🟢 Open | ❔ |
@@ -355,6 +356,7 @@
 | [TMEIC Corporation Americas](generated/companies/tmeic-corporation-americas.md) | [Applications, AI and Machine Learning Intern](https://go.vansh.nyc/1Pr) | Roanoke, VA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Tower Research Capital](generated/companies/tower-research-capital.md) | [Machine Learning Intern](https://go.vansh.nyc/9U) | Montreal | Onsite | 2026-10-15 | Rolling | 🟢 Open | ❔ |
 | [Toyota Research Institute](generated/companies/toyota-research-institute.md) | [Automated Driving Advanced Development Intern - Machine Learning Research](https://jobs.lever.co/tri/e7cc38d2-2b08-4349-b322-4d56cac9fb1b/apply) | Los Altos, CA | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
+| [Trench Group](generated/companies/trench-group.md) | [AI & ML Intern](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Scarborough | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Unity](generated/companies/unity.md) | [Machine Learning Engineer Intern](https://go.vansh.nyc/C5) | Mountain View, CA | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
 | [Veeam Software](generated/companies/veeam-software.md) | [Machine Learning Intern - AI](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101) | San Jose, CA | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | [W.W. Grainger](generated/companies/w-w-grainger.md) | [Applied Machine Learning Intern](https://go.vansh.nyc/1Oj) | Chicago, IL | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
@@ -719,6 +721,7 @@
 - Johnson & Johnson (2)
 - Kiewit (2)
 - Lutron (2)
+- MIT Lincoln Laboratory (2)
 - Moloco (2)
 - Nokia (2)
 - Regeneron Pharmaceuticals (2)
@@ -796,7 +799,6 @@
 - Linde (1)
 - Match Group (1)
 - MDA (1)
-- MIT Lincoln Laboratory (1)
 - Moss (1)
 - National Laboratory of the Rockies (1)
 - Neuralink (1)
@@ -818,6 +820,7 @@
 - TMEIC (1)
 - Tower Research Capital (1)
 - Toyota Research Institute (1)
+- Trench Group (1)
 - Unity (1)
 - Veeam Software (1)
 - Woven by Toyota (1)

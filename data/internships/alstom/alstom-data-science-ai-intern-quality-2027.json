@@ -5,16 +5,16 @@
     "name": "Alstom",
     "slug": "alstom"
   },
-  "role": "Data Science & AI Intern - Quality",
+  "role": "Data Science & AI Intern, Quality",
   "category": "ai",
-  "apply_url": "https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors",
+  "apply_url": "https://go.vansh.nyc/2at",
   "season": "winter",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "St-Bruno-de-Montarville",
-      "country": "QC"
+      "country": "Canada"
     }
   ],
   "compensation": {
@@ -46,6 +46,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

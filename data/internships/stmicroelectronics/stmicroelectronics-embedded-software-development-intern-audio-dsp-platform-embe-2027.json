@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "stmicroelectronics-embedded-software-development-intern-audio-dsp-platform-embe-2027",
+  "company": {
+    "name": "STMicroelectronics",
+    "slug": "stmicroelectronics"
+  },
+  "role": "Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development",
+  "category": "embedded",
+  "apply_url": "https://go.vansh.nyc/2aI",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Carmel",
+      "state": "IN",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-26",
+    "discovered": "2026-12-26",
+    "last_verified": "2026-12-26"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:vanshb03"
+  ]
+}

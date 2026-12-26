@@ -33,42 +33,42 @@ _Generated 2026-12-26_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8408 | `██████████████` |
-| ai | 1477 | `███` |
-| machine-learning | 638 | `█` |
-| data-science | 574 | `█` |
+| software-engineering | 8453 | `██████████████` |
+| ai | 1486 | `███` |
+| machine-learning | 640 | `█` |
+| data-science | 577 | `█` |
 | quant | 447 | `█` |
-| hardware | 441 | `█` |
-| embedded | 434 | `█` |
-| research | 421 | `█` |
+| embedded | 443 | `█` |
+| hardware | 442 | `█` |
+| research | 423 | `█` |
 | security | 403 | `█` |
 | product | 403 | `█` |
-| design | 347 | `█` |
-| data-engineering | 312 | `█` |
+| design | 349 | `█` |
+| data-engineering | 316 | `█` |
 | cloud | 247 | `█` |
 
 ## Newest listings
 
+- 2026-12-26 — **Allen Institute**: [ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)
 - 2026-12-26 — **Alstom**: [Data Science & AI Intern - Quality](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors)
+- 2026-12-26 — **Alstom**: [Data Science & AI Intern, Quality](https://go.vansh.nyc/2at)
+- 2026-12-26 — **Americo Financial Life and Annuity**: [Software Development Intern](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)
+- 2026-12-26 — **Arrow Senior Living**: [Analytics Intern](https://go.vansh.nyc/2aM)
+- 2026-12-26 — **Arrow Senior Living**: [Analytics Intern](https://go.vansh.nyc/2ai)
 - 2026-12-26 — **Ayar Labs**: [Experimentalist Intern - Lasers and Opto-electronic System](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e)
 - 2026-12-26 — **Ayar Labs**: [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685)
 - 2026-12-26 — **Ayar Labs**: [Photonic Device Design Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb)
 - 2026-12-26 — **Ayar Labs**: [Photonics Design Intern - Advanced Filter Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a)
 - 2026-12-26 — **Ayar Labs**: [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004)
 - 2026-12-26 — **Ayar Labs**: [Semiconductor Laser Modeling and Characterization Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1)
+- 2026-12-26 — **Barge Design Solutions**: [Digital Data and Analytics Intern](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge)
 - 2026-12-26 — **Berkshire Hathaway Specialty Insurance**: [Technology Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1)
 - 2026-12-26 — **Boats Group**: [Product Manager Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66dfbaf1f016dff831d910369&id=8a78859fa2397f4601a25727c75015af)
 - 2026-12-26 — **Canadian National Railway**: [Energy Management Intern - Network Operations](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors)
 - 2026-12-26 — **Canadian National Railway**: [Market Analyst Automotive Intern](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors)
+- 2026-12-26 — **Canadian National Railway**: [Onboard and Network Developer Intern](https://go.vansh.nyc/2al)
 - 2026-12-26 — **Canadian National Railway**: [Onboard and Network Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Queb-H3B-2M9/608482617/?ats=successfactors)
 - 2026-12-26 — **Canadian National Railway**: [Onboard and Network Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors)
-- 2026-12-26 — **Canadian National Railway**: [Railcar Productivity Intern - Network Operations](https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors)
-- 2026-12-26 — **Canadian National Railway**: [Software Engineering Developer Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors)
-- 2026-12-26 — **Canadian National Railway**: [Software Engineering Intern](https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors)
-- 2026-12-26 — **Capcom**: [Data Science & Business Analytics Intern](https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false)
-- 2026-12-26 — **Chiesi**: [AI Analyst Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors)
-- 2026-12-26 — **Chiesi**: [Compliance Analyst Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-Compliance-Analyst-Summer-2027-NC/1379851857/?ats=successfactors)
-- 2026-12-26 — **Chiesi**: [Data Governance Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors)
 
 ## Recently closed
 
@@ -911,6 +911,7 @@ _Generated 2026-12-26_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - Uline — Marketing Intern

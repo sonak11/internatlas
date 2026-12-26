@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**434** tracked · **196** open now
+**443** tracked · **205** open now
 
 ## Current openings
 
@@ -161,7 +161,16 @@
 | [Solidigm](generated/companies/solidigm.md) | [Software Development & Firmware Engineering Intern - Multiple Teams](https://jobs.smartrecruiters.com/Solidigm/744000147613629) | Rancho Cordova, CA +2 | Onsite | 2026-09-05 | Rolling | 🟢 Open | ❔ |
 | [Space Kinetic](generated/companies/space-kinetic.md) | [Software Engineer Intern - Firmware - Engineering Development Program](https://job-boards.greenhouse.io/spacekinetic/jobs/5482826008) | El Segundo, CA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | [Space Kinetic](generated/companies/space-kinetic.md) | [Software Engineer Intern, Firmware](https://go.vansh.nyc/1Yz) | El Segundo, CA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
+| [SPX Technologies](generated/companies/spx-technologies.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/2a5) | Fremont, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [stealth-startup-community](generated/companies/stealth-startup-community.md) | [Embedded Firmware and Controls Engineer Intern](https://go.vansh.nyc/X4) | Austin, TX | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598) | Carmel, IN | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Embedded Software Development Intern, Audio DSP Platform, Embedded Software Design & Development](https://go.vansh.nyc/2aI) | Carmel, IN | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Embedded Software Sensor Algorithm Intern, Algorithm Dev Engineer](https://go.vansh.nyc/2aL) | Santa Clara, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Embedded Software Sensor Algorithm Intern, Algorithm Developer Engineer](https://go.vansh.nyc/2aH) | Santa Clara, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Software Algorithm Embedded Intern - Algorithm Development Engineering](https://stmicroelectronics.eightfold.ai/careers/job/563637173723238) | Santa Clara, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Software Algorithm Embedded Intern, Algorithm Development Engineering](https://go.vansh.nyc/2aG) | Santa Clara, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Software Algorithm/Embedded Intern - Algorithm Developer Engineer](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) | Santa Clara, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [STMicroelectronics](generated/companies/stmicroelectronics.md) | [Software Algorithm/Embedded Intern, Algorithm Developer Engineer](https://go.vansh.nyc/2aJ) | Santa Clara, CA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Tactile Medical](generated/companies/tactile-medical.md) | [Digital Firmware Engineer Intern](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Minneapolis, MN | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [Tactile Medical](generated/companies/tactile-medical.md) | [Digital Firmware Engineer Intern](https://go.vansh.nyc/1SK) | Minneapolis, MN | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [TASI Measurement](generated/companies/tasi-measurement.md) | [Embedded Engineer Intern](https://go.vansh.nyc/1Fr) | Kent, WA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -450,6 +459,7 @@
 - Astera Labs (8)
 - Marvell (8)
 - Rivian and Volkswagen Group Technologies (8)
+- STMicroelectronics (8)
 - AMD (8)
 - Amazon (6)
 - Micron Technology (6)
@@ -570,6 +580,7 @@
 - SetPoint Medical (1)
 - SK Hynix Memory Solution (1)
 - SK hynix memory solutions America Inc. (1)
+- SPX Technologies (1)
 - stealth-startup-community (1)
 - TASI Measurement (1)
 - TETRAMEM (1)
