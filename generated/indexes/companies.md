@@ -42,6 +42,7 @@
 | [ASML](../companies/asml.md) | 19/29 | ai, data-science, design, embedded, machine-learning, research, software-engineering |
 | [ASRC Federal](../companies/asrc-federal.md) | 2/4 | software-engineering |
 | [AT&T](../companies/at-t.md) | 1/1 | security |
+| [ATB Technologies](../companies/atb-technologies.md) | 1/1 | ai |
 | [ATC](../companies/atc.md) | 0/2 | security, software-engineering |
 | [ATSG](../companies/atsg.md) | 4/4 | security, software-engineering |
 | [AVARINT](../companies/avarint.md) | 1/1 | software-engineering |
@@ -186,7 +187,7 @@
 | [Apple](../companies/apple.md) | 7/18 | ai, design, hardware, machine-learning, security, software-engineering |
 | [Apple Bank](../companies/apple-bank.md) | 1/2 | security, software-engineering |
 | [Applied Intuition](../companies/applied-intuition.md) | 0/2 | research |
-| [Applied Materials](../companies/applied-materials.md) | 9/22 | data-science, machine-learning, quant, software-engineering |
+| [Applied Materials](../companies/applied-materials.md) | 10/23 | data-science, machine-learning, quant, software-engineering |
 | [Applied Research Associates](../companies/applied-research-associates.md) | 4/4 | data-science, software-engineering |
 | [Applied Visions & Software Design Solutions](../companies/applied-visions-software-design-solutions.md) | 1/1 | embedded |
 | [Apptronik](../companies/apptronik.md) | 0/1 | machine-learning |
@@ -1070,7 +1071,7 @@
 | [Group 1001](../companies/group-1001.md) | 0/1 | quant |
 | [Grow Financial Federal Credit Union](../companies/grow-financial-federal-credit-union.md) | 0/2 | software-engineering |
 | [Grow Therapy](../companies/grow-therapy.md) | 0/2 | software-engineering |
-| [Guardant Health](../companies/guardant-health.md) | 8/8 | ai, machine-learning, software-engineering |
+| [Guardant Health](../companies/guardant-health.md) | 12/12 | ai, machine-learning, software-engineering |
 | [Guardian Life](../companies/guardian-life.md) | 0/8 | cloud, data-engineering, machine-learning, product, security, software-engineering |
 | [GuidePoint Security](../companies/guidepoint-security.md) | 0/4 | ai, cloud, security |
 | [GuideStone](../companies/guidestone.md) | 0/2 | software-engineering |
@@ -1594,6 +1595,7 @@
 | [Multiply Labs](../companies/multiply-labs.md) | 1/2 | software-engineering |
 | [Multnomah County](../companies/multnomah-county.md) | 0/2 | software-engineering |
 | [Mum Industries](../companies/mum-industries.md) | 1/1 | software-engineering |
+| [Municipality of Chatham-Kent](../companies/municipality-of-chatham-kent.md) | 1/1 | software-engineering |
 | [Muon Space](../companies/muon-space.md) | 5/10 | security, software-engineering |
 | [Murata](../companies/murata.md) | 1/1 | software-engineering |
 | [Muru](../companies/muru.md) | 2/2 | software-engineering |
@@ -2489,7 +2491,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 8/11 | software-engineering |
 | [Type One Energy](../companies/type-one-energy.md) | 1/1 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |
@@ -2537,7 +2539,7 @@
 | [University of Pikeville](../companies/university-of-pikeville.md) | 0/1 | software-engineering |
 | [University of South Florida](../companies/university-of-south-florida.md) | 1/2 | security, software-engineering |
 | [University of St. Thomas](../companies/university-of-st-thomas.md) | 1/2 | ai, software-engineering |
-| [University of Texas at Austin](../companies/university-of-texas-at-austin.md) | 3/4 | research, software-engineering |
+| [University of Texas at Austin](../companies/university-of-texas-at-austin.md) | 4/5 | research, software-engineering |
 | [University of Virginia](../companies/university-of-virginia.md) | 0/2 | research, software-engineering |
 | [University of Virginia Investment Management Company (UVIMCO)](../companies/university-of-virginia-investment-management-company-uvimco.md) | 0/1 | software-engineering |
 | [UntilLabs](../companies/untillabs.md) | 3/3 | hardware, software-engineering |
