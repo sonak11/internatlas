@@ -5,9 +5,9 @@
     "name": "Public Service Enterprise Group",
     "slug": "public-service-enterprise-group"
   },
-  "role": "IT Intern - EAPS Integration",
+  "role": "IT Intern, EAPS Integration",
   "category": "software-engineering",
-  "apply_url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+  "apply_url": "https://go.vansh.nyc/28X",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -44,11 +44,11 @@
   "dates": {
     "posted": "2026-12-24",
     "discovered": "2026-12-24",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

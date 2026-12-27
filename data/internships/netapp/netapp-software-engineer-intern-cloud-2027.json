@@ -5,18 +5,13 @@
     "name": "NetApp",
     "slug": "netapp"
   },
-  "role": "Software Engineer Intern - Cloud",
+  "role": "Software Engineer Intern, Cloud",
   "category": "cloud",
-  "apply_url": "https://jobs.netapp.com/job/San-Jose-Intern-Software-Engineer-(Cloud)-CA-95128/1450618600/?ats=successfactors",
+  "apply_url": "https://go.vansh.nyc/1zr",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
-    {
-      "city": "Morrisville",
-      "state": "NC",
-      "country": "USA"
-    },
     {
       "city": "San Jose",
       "state": "CA",
@@ -47,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-13",
+    "posted": "2026-11-14",
     "discovered": "2026-11-14",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

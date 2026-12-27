@@ -5,23 +5,16 @@
     "name": "NVIDIA",
     "slug": "nvidia"
   },
-  "role": "Performance Engineering Intern - Platform Performance and Power",
+  "role": "Performance Engineering Intern, Platform Performance and Power",
   "category": "software-engineering",
-  "apply_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541",
+  "apply_url": "https://go.vansh.nyc/1sd",
   "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Canada",
-      "country": "USA"
-    },
-    {
       "city": "Santa Clara",
       "state": "CA",
-      "country": "USA"
-    },
-    {
       "country": "USA"
     }
   ],
@@ -51,11 +44,11 @@
   "dates": {
     "posted": "2026-11-10",
     "discovered": "2026-11-11",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

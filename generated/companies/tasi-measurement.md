@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| TASI Measurement | [Embedded Engineer Intern](https://go.vansh.nyc/1Fr) | Kent, WA | Onsite | 2026-11-20 | Rolling | 🔴 Closed | ❔ |
+| TASI Measurement | [Embedded Engineer Intern](https://go.vansh.nyc/1Fr) | Kent, WA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

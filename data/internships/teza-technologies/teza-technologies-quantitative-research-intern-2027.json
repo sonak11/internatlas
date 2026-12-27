@@ -7,23 +7,15 @@
   },
   "role": "Quantitative Research Intern",
   "category": "quant",
-  "apply_url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/1SW",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "London",
-      "country": "UK"
-    },
-    {
       "city": "Austin",
       "state": "TX",
       "country": "USA"
-    },
-    {
-      "city": "Yerevan",
-      "country": "Armenia"
     }
   ],
   "compensation": {
@@ -53,11 +45,11 @@
   "dates": {
     "posted": "2026-12-04",
     "discovered": "2026-12-05",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

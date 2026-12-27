@@ -5,9 +5,9 @@
     "name": "Zoox",
     "slug": "zoox"
   },
-  "role": "Software Engineer Intern - Software Platforms & Product",
+  "role": "Software Engineer Intern, Software Platforms & Product",
   "category": "software-engineering",
-  "apply_url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520/apply",
+  "apply_url": "https://go.vansh.nyc/1jV",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -45,11 +45,11 @@
   "dates": {
     "posted": "2026-11-06",
     "discovered": "2026-11-06",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

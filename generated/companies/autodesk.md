@@ -11,6 +11,7 @@
 | Autodesk | [PhD Research Intern - AI Research](https://autodesk.eightfold.ai/careers/job/1443153850250) | SF | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Autodesk | [Product Management Intern - Manufacturing](https://autodesk.eightfold.ai/careers/job/1443154162149) | Toronto | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Autodesk | [Researcher Intern](https://autodesk.eightfold.ai/careers/job/1443154034919) | NYC | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
+| Autodesk | [Software Developer Intern](https://go.vansh.nyc/29H) | Toronto | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Autodesk | [Software Developer Intern](https://autodesk.eightfold.ai/careers/job/1443153772173) | Toronto | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Autodesk | [Software Developer Intern - Time Tracking](https://autodesk.eightfold.ai/careers/job/1443154567435) | Montreal | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Autodesk | [Software Developer Intern, Time Tracking](https://go.vansh.nyc/29G) | Montreal | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
@@ -45,7 +46,6 @@
 | Autodesk | [Research Intern - Multimodal AI for Human Experience](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Boston-MA-USA/PhD-Researcher--Multimodal-AI-for-Human-Experience_26WD101433-1) | Boston, MA +1 | Onsite | 2026-10-05 | Rolling | 🔴 Closed | ❔ |
 | Autodesk | [Researcher Intern - Machine Learning for Construction](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Boston-MA-USA/Phd-Researcher--Machine-Learning-for-Construction_26WD101430-1) | Boston, MA | Onsite | 2026-10-05 | Rolling | 🔴 Closed | ❔ |
 | Autodesk | [Software Developer Intern](https://autodesk.wd1.myworkdayjobs.com/uni/job/Montreal-QC-CAN/Intern--Software-Developer--Stagiaire-en-Dveloppement-Logiciel_26WD101114) | Montreal | Onsite | 2026-09-17 | Rolling | 🔴 Closed | ❔ |
-| Autodesk | [Software Developer Intern](https://go.vansh.nyc/29H) | Toronto | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | Autodesk | [Software Developer Intern](https://autodesk.wd1.myworkdayjobs.com/uni/job/Montreal-QC-CAN/Intern--Software-Developer--Stagiaire-en-Dveloppement-Logiciel_26WD101101-1) | Montreal | Onsite | 2026-09-15 | Rolling | 🔴 Closed | ❔ |
 | Autodesk | [Software Developer Intern](https://autodesk.wd1.myworkdayjobs.com/uni/job/Toronto-ON-CAN/Software-Development-Internship--Summer-2027-_26WD101436) | Toronto | Onsite | 2026-10-01 | Rolling | 🔴 Closed | ❔ |
 | Autodesk | [Software Developer Intern - Interactive Graphics, Media & Entertainment](https://autodesk.wd1.myworkdayjobs.com/Ext/job/Montreal-QC-CAN/Intern-Software-Developer--Stagiaire-en-Dveloppement-Logiciel_26WD100398-2) | Montreal | Onsite | 2026-08-11 | Rolling | 🔴 Closed | ❔ |

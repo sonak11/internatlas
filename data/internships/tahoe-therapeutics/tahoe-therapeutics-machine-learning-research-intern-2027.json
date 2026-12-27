@@ -7,13 +7,14 @@
   },
   "role": "Machine Learning Research Intern",
   "category": "machine-learning",
-  "apply_url": "https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply",
+  "apply_url": "https://go.vansh.nyc/215",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "South SF",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -42,13 +43,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-15",
+    "posted": "2026-03-17",
     "discovered": "2026-12-15",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

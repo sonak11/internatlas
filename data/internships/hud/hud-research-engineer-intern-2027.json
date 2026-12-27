@@ -7,17 +7,14 @@
   },
   "role": "Research Engineer Intern",
   "category": "research",
-  "apply_url": "https://jobs.ashbyhq.com/hud/5e86e5e2-6b0a-41fd-b186-631b267a9cb6/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/22y",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "SF",
-      "country": "USA"
-    },
-    {
-      "city": "Singapore",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -48,11 +45,11 @@
   "dates": {
     "posted": "2026-12-16",
     "discovered": "2026-12-16",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

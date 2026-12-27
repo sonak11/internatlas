@@ -7,13 +7,14 @@
   },
   "role": "Applied AI Engineer Intern",
   "category": "ai",
-  "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/21x",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -41,11 +42,11 @@
   "dates": {
     "posted": "2026-12-15",
     "discovered": "2026-12-16",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

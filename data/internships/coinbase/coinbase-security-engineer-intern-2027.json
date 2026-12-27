@@ -3,18 +3,18 @@
   "id": "coinbase-security-engineer-intern-2027",
   "company": {
     "name": "Coinbase",
-    "slug": "coinbase",
-    "career_page": "https://www.coinbase.com/careers"
+    "slug": "coinbase"
   },
   "role": "Security Engineer Intern",
   "category": "security",
-  "apply_url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+  "apply_url": "https://go.vansh.nyc/1Ju",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Hybrid",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-11-25",
     "discovered": "2026-11-26",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:vanshb03"
   ]
 }

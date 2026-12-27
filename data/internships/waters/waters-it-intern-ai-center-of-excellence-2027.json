@@ -5,9 +5,9 @@
     "name": "Waters",
     "slug": "waters"
   },
-  "role": "IT Intern - AI Center of Excellence",
+  "role": "IT Intern, AI Center of Excellence",
   "category": "ai",
-  "apply_url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
+  "apply_url": "https://go.vansh.nyc/1RX",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-03",
     "discovered": "2026-12-04",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

@@ -7,13 +7,14 @@
   },
   "role": "FPGA Technology Intern",
   "category": "hardware",
-  "apply_url": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250628",
+  "apply_url": "https://go.vansh.nyc/1YL",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -41,11 +42,11 @@
   "dates": {
     "posted": "2026-12-03",
     "discovered": "2026-12-12",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

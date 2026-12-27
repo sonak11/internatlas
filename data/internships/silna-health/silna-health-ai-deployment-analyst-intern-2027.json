@@ -7,13 +7,14 @@
   },
   "role": "AI Deployment Analyst Intern",
   "category": "ai",
-  "apply_url": "https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/28J",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -41,11 +42,11 @@
   "dates": {
     "posted": "2026-12-23",
     "discovered": "2026-12-24",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

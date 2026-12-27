@@ -3,24 +3,18 @@
   "id": "asana-software-engineer-intern-2027",
   "company": {
     "name": "Asana",
-    "slug": "asana",
-    "career_page": "https://asana.com/jobs"
+    "slug": "asana"
   },
   "role": "Software Engineer Intern",
   "category": "software-engineering",
-  "apply_url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+  "apply_url": "https://go.vansh.nyc/1Xk",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Vancouver",
-      "state": "BC",
-      "country": "USA"
-    },
-    {
-      "city": "Vancouver",
-      "country": "BC"
+      "country": "Canada"
     }
   ],
   "compensation": {
@@ -47,11 +41,11 @@
   "dates": {
     "posted": "2026-12-10",
     "discovered": "2026-12-11",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:ats"
+    "src:vanshb03"
   ]
 }

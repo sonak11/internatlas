@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Xscape Photonics | [Firmware Development Intern](https://go.vansh.nyc/20m) | Santa Clara, CA | Onsite | 2026-12-14 | Rolling | 🔴 Closed | ❔ |
+| Xscape Photonics | [Firmware Development Intern](https://go.vansh.nyc/20m) | Santa Clara, CA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

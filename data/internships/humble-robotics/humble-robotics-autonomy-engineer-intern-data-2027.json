@@ -5,15 +5,16 @@
     "name": "Humble Robotics",
     "slug": "humble-robotics"
   },
-  "role": "Autonomy Engineer Intern - Data",
+  "role": "Autonomy Engineer Intern, Data",
   "category": "software-engineering",
-  "apply_url": "https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply",
+  "apply_url": "https://go.vansh.nyc/1Xa",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "SF",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -43,11 +44,11 @@
   "dates": {
     "posted": "2026-12-10",
     "discovered": "2026-12-11",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

@@ -5,9 +5,9 @@
     "name": "Kontoor Brands",
     "slug": "kontoor-brands"
   },
-  "role": "Data & Analytics Intern - Analytics & Data Governance",
+  "role": "Data & Analytics Intern, Analytics & Data Governance",
   "category": "software-engineering",
-  "apply_url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern--Analytics---Data-Governance_R-20261217-0006",
+  "apply_url": "https://go.vansh.nyc/25g",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -44,11 +44,11 @@
   "dates": {
     "posted": "2026-12-18",
     "discovered": "2026-12-18",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

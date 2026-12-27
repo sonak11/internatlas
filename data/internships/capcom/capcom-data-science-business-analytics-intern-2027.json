@@ -7,13 +7,17 @@
   },
   "role": "Data Science & Business Analytics Intern",
   "category": "data-science",
-  "apply_url": "https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false",
+  "apply_url": "https://go.vansh.nyc/1Sh",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "SF",
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
+    },
+    {
       "country": "USA"
     }
   ],
@@ -39,13 +43,14 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-26",
+    "posted": "2026-12-04",
     "discovered": "2026-12-04",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

@@ -5,20 +5,16 @@
     "name": "The Wonderful Company",
     "slug": "the-wonderful-company"
   },
-  "role": "CSR Intern - Health and Wellness Data and Analytics",
+  "role": "CSR Intern, Health and Wellness Data and Analytics",
   "category": "software-engineering",
-  "apply_url": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000168300968",
+  "apply_url": "https://go.vansh.nyc/22O",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Shafter",
+      "city": "Los Angeles",
       "state": "CA",
-      "country": "USA"
-    },
-    {
-      "state": "LA",
       "country": "USA"
     }
   ],
@@ -44,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-21",
+    "posted": "2026-12-16",
     "discovered": "2026-12-16",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

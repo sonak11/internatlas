@@ -7,13 +7,14 @@
   },
   "role": "Applied AI & Automation Intern",
   "category": "ai",
-  "apply_url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
+  "apply_url": "https://go.vansh.nyc/250",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "SF",
+      "city": "San Francisco",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -42,13 +43,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-26",
+    "posted": "2026-12-18",
     "discovered": "2026-12-18",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

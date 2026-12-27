@@ -5,9 +5,9 @@
     "name": "Nex",
     "slug": "nex"
   },
-  "role": "Software Engineer Intern - Sports & Fitness - Game Development",
+  "role": "Software Engineer Intern, Sports & Fitness Game Development",
   "category": "software-engineering",
-  "apply_url": "https://job-boards.greenhouse.io/nex/jobs/5421056008",
+  "apply_url": "https://go.vansh.nyc/1fL",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -44,11 +44,11 @@
   "dates": {
     "posted": "2026-11-03",
     "discovered": "2026-11-04",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

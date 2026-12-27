@@ -7,39 +7,14 @@
   },
   "role": "Hardware Engineering Intern",
   "category": "hardware",
-  "apply_url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
+  "apply_url": "https://go.vansh.nyc/1sa",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Fremont",
-      "state": "CA",
-      "country": "USA"
-    },
-    {
-      "city": "Rochester",
-      "state": "MN",
-      "country": "USA"
-    },
-    {
       "city": "San Jose",
       "state": "CA",
-      "country": "USA"
-    },
-    {
-      "city": "Irvine",
-      "state": "CA",
-      "country": "USA"
-    },
-    {
-      "city": "Colorado Springs",
-      "state": "CO",
-      "country": "USA"
-    },
-    {
-      "city": "Longmont",
-      "state": "CO",
       "country": "USA"
     }
   ],
@@ -70,11 +45,11 @@
   "dates": {
     "posted": "2026-11-10",
     "discovered": "2026-07-31",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

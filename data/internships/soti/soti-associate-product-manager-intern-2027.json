@@ -7,14 +7,14 @@
   },
   "role": "Associate Product Manager Intern",
   "category": "product",
-  "apply_url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Associate-Product-Manager-Intern--SOTI-Connect---May-2027---12-Months-_R10615",
+  "apply_url": "https://go.vansh.nyc/hh",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
       "city": "Mississauga",
-      "country": "ON"
+      "country": "Canada"
     }
   ],
   "compensation": {
@@ -41,11 +41,11 @@
   "dates": {
     "posted": "2026-10-23",
     "discovered": "2026-10-24",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

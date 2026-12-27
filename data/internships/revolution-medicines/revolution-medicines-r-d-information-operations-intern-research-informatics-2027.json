@@ -5,9 +5,9 @@
     "name": "Revolution Medicines",
     "slug": "revolution-medicines"
   },
-  "role": "R&D Information Operations Intern - Research Informatics",
+  "role": "R&D Information Operations Intern, Research Informatics",
   "category": "research",
-  "apply_url": "https://www.revmed.com/careers-list/?gh_jid=8238215003",
+  "apply_url": "https://go.vansh.nyc/25R",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-19",
     "discovered": "2026-12-19",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

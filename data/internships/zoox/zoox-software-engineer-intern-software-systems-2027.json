@@ -5,9 +5,9 @@
     "name": "Zoox",
     "slug": "zoox"
   },
-  "role": "Software Engineer Intern - Software Systems",
+  "role": "Software Engineer Intern, Software Systems",
   "category": "software-engineering",
-  "apply_url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20/apply",
+  "apply_url": "https://go.vansh.nyc/1jW",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -45,11 +45,11 @@
   "dates": {
     "posted": "2026-11-06",
     "discovered": "2026-11-06",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

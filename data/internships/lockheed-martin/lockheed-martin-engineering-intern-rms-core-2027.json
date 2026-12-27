@@ -5,15 +5,15 @@
     "name": "Lockheed Martin",
     "slug": "lockheed-martin"
   },
-  "role": "Engineering Intern - RMS Core",
+  "role": "Engineering Intern, RMS Core",
   "category": "software-engineering",
-  "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996478131488",
+  "apply_url": "https://go.vansh.nyc/29O",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Mt Laurel Township",
+      "city": "Mt Laurel",
       "state": "NJ",
       "country": "USA"
     }
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-25",
     "discovered": "2026-12-25",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

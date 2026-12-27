@@ -5,13 +5,17 @@
     "name": "Siemens",
     "slug": "siemens"
   },
-  "role": "Software Development Intern - Simulation and Test Solutions",
+  "role": "Software Development Intern, Simulation and Test Solutions",
   "category": "software-engineering",
-  "apply_url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+  "apply_url": "https://go.vansh.nyc/29l",
   "season": "summer",
   "year": 2027,
-  "work_mode": "remote",
-  "locations": [],
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "country": "USA"
+    }
+  ],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -36,11 +40,12 @@
   "dates": {
     "posted": "2026-12-25",
     "discovered": "2026-12-25",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

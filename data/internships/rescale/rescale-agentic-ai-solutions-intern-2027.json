@@ -7,11 +7,15 @@
   },
   "role": "Agentic AI Solutions Intern",
   "category": "ai",
-  "apply_url": "https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3/application?embed=true",
+  "apply_url": "https://go.vansh.nyc/1SH",
   "season": "spring",
   "year": 2027,
-  "work_mode": "remote",
-  "locations": [],
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "country": "USA"
+    }
+  ],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -36,11 +40,12 @@
   "dates": {
     "posted": "2026-12-04",
     "discovered": "2026-12-05",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03",
+    "remote-available"
   ]
 }

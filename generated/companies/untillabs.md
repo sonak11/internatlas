@@ -8,6 +8,7 @@
 |---|---|---|---|---|---|---|---|
 | UntilLabs | [Hardware Intern - Instrument Fabrication](https://jobs.lever.co/until/42ef2e0b-9320-40f6-80fd-dfd87bb90d46/apply) | California | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | UntilLabs | [Robotics & Software Intern](https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c/apply) | USA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| UntilLabs | [Robotics & Software Intern](https://go.vansh.nyc/1WA) | USA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

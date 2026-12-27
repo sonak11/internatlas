@@ -7,14 +7,14 @@
   },
   "role": "Firmware Engineer Intern",
   "category": "embedded",
-  "apply_url": "https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors",
+  "apply_url": "https://go.vansh.nyc/1IO",
   "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Eden Prairie",
-      "state": "MN",
+      "city": "Fort Collins",
+      "state": "CO",
       "country": "USA"
     }
   ],
@@ -43,13 +43,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-02",
+    "posted": "2026-11-25",
     "discovered": "2026-11-25",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

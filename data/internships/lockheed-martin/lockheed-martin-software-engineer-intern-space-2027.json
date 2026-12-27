@@ -5,16 +5,16 @@
     "name": "Lockheed Martin",
     "slug": "lockheed-martin"
   },
-  "role": "Software Engineer Intern - Space",
+  "role": "Software Engineer Intern, Space",
   "category": "software-engineering",
-  "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477783255",
+  "apply_url": "https://go.vansh.nyc/29K",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Huntsville",
-      "state": "AL",
+      "city": "Littleton",
+      "state": "CO",
       "country": "USA"
     }
   ],
@@ -42,11 +42,11 @@
   "dates": {
     "posted": "2026-12-25",
     "discovered": "2026-12-25",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

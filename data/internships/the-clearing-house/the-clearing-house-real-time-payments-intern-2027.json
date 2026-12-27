@@ -7,7 +7,7 @@
   },
   "role": "Real-Time Payments Intern",
   "category": "software-engineering",
-  "apply_url": "https://theclearinghouse.wd108.myworkdayjobs.com/TheClearingHouse/job/North-Carolina---Winston-Salem-Office/Intern--RTP-Tech_JR100259",
+  "apply_url": "https://go.vansh.nyc/1YE",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -18,7 +18,8 @@
       "country": "USA"
     },
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -46,11 +47,11 @@
   "dates": {
     "posted": "2026-12-11",
     "discovered": "2026-12-12",
-    "last_verified": "2026-12-26"
+    "last_verified": "2026-12-27"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }
