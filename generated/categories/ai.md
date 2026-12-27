@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1493** tracked · **722** open now
+**1493** tracked · **721** open now
 
 ## Current openings
 
@@ -193,7 +193,6 @@
 | [DFX5](generated/companies/dfx5.md) | [AI Engineer Intern](https://go.vansh.nyc/1Wx) | Toronto | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Direct Agents](generated/companies/direct-agents.md) | [AI Development Intern](https://go.vansh.nyc/1Oh) | New York, NY | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Direct Supply](generated/companies/direct-supply.md) | [AI Engineer Intern](https://go.vansh.nyc/1ep) | Milwaukee, WI | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
-| [Disney](generated/companies/disney.md) | [AI Software Engineering Intern](https://go.vansh.nyc/24Y) | Orlando, FL | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Duolingo](generated/companies/duolingo.md) | [AI Research Intern](https://job-boards.greenhouse.io/duolingounirecruitment/jobs/8928923002) | Pittsburgh, PA +1 | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [Duolingo](generated/companies/duolingo.md) | [AI Research Intern](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) | Pittsburgh, PA +2 | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | [DV Trading](generated/companies/dv-trading.md) | [AI Engineer Intern](https://job-boards.greenhouse.io/dvtrading/jobs/4732429005) | Chicago, IL | Onsite | 2026-09-09 | Rolling | 🟢 Open | ❔ |
@@ -949,6 +948,7 @@
 | [Deloitte](generated/companies/deloitte.md) | [Data & AI Solutions Engineering Summer Scholar Intern](https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Summer-Scholar-Data-AI-Solutions-Engineering/363475) | Atlanta, GA | Onsite | 2026-08-19 | Rolling | 🔴 Closed | ❔ |
 | [Dev Technology Group](generated/companies/dev-technology-group.md) | [AI/Agentic Solution Engineer Intern - Summer 2027](https://job-boards.greenhouse.io/devtechnology/jobs/8728292002) | Reston, VA | Onsite | 2026-09-01 | Rolling | 🔴 Closed | ❔ |
 | [Dev Technology Group](generated/companies/dev-technology-group.md) | [Microsoft Power Platform & AI Intern - Summer 2027](https://job-boards.greenhouse.io/devtechnology/jobs/8726259002) | Reston, VA | Onsite | 2026-09-01 | Rolling | 🔴 Closed | ❔ |
+| [Disney](generated/companies/disney.md) | [AI Software Engineering Intern](https://go.vansh.nyc/24Y) | Orlando, FL | Onsite | 2026-12-18 | Rolling | 🔴 Closed | ❔ |
 | [DivcoWest](generated/companies/divcowest.md) | [AI Intern](https://go.vansh.nyc/18L) | San Francisco, CA | Onsite | 2026-11-01 | Rolling | 🔴 Closed | ❔ |
 | [DLH Corporation](generated/companies/dlh-corporation.md) | [AI & Technology Support Intern](https://go.vansh.nyc/1ST) | USA | Onsite | 2026-12-04 | Rolling | 🔴 Closed | ❔ |
 | [Dmg Media](generated/companies/dmg-media.md) | [AI Engineer Intern - Innovation Team](https://www.dmgmedia.co.uk/careers/jobs/id/8130352?gh_jid=8130352) | London | Onsite | 2026-08-14 | Rolling | 🔴 Closed | ❔ |
@@ -1840,7 +1840,6 @@
 - DFX5 (1)
 - Direct Agents (1)
 - Direct Supply (1)
-- Disney (1)
 - DV Trading (1)
 - Economy Polymers & Chemicals (1)
 - Element Biosciences (1)
@@ -2009,6 +2008,7 @@
 - CTGT (1)
 - DataRobot (1)
 - Datasite (1)
+- Disney (1)
 - DivcoWest (1)
 - DLH Corporation (1)
 - Dmg Media (1)

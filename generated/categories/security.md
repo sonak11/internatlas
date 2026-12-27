@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**403** tracked · **228** open now
+**404** tracked · **229** open now
 
 ## Current openings
 
@@ -145,6 +145,7 @@
 | [Microsoft](generated/companies/microsoft.md) | [Software Engineer Intern, Security & Identity](https://go.vansh.nyc/5J) | Redmond, WA | Onsite | 2026-08-04 | Rolling | 🟢 Open | ❔ |
 | [Midrex Technologies](generated/companies/midrex-technologies.md) | [IT Cyber Security Intern](https://go.vansh.nyc/1zU) | Charlotte, NC | Onsite | 2026-11-14 | Rolling | 🟢 Open | ❔ |
 | [Minitab](generated/companies/minitab.md) | [Cybersecurity Intern](https://go.vansh.nyc/1sN) | State College, PA | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
+| [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Research Program Intern, CI Cybersecurity, Energy Systems](https://go.vansh.nyc/2bd) | Lexington, MA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❌ |
 | [MITRE](generated/companies/mitre.md) | [Cybersecurity and Information Security Intern](https://go.vansh.nyc/1GC) | McLean, VA | Onsite | 2026-11-23 | Rolling | 🟢 Open | ❔ |
 | [MITRE](generated/companies/mitre.md) | [Embedded Security Intern, Electronics Prototype](https://go.vansh.nyc/1GA) | Bedford, MA | Onsite | 2026-11-22 | Rolling | 🟢 Open | ❔ |
 | [Morgan Street](generated/companies/morgan-street.md) | [Security Intern](https://go.vansh.nyc/1WQ) | Chicago, IL | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
@@ -553,6 +554,7 @@
 - Medpace (1)
 - Midrex Technologies (1)
 - Minitab (1)
+- MIT Lincoln Laboratory (1)
 - Morgan Street (1)
 - Nabors (1)
 - National Laboratory of the Rockies (1)

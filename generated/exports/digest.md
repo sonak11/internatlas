@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-27
 
-## 🆕 New this week (693)
+## 🆕 New this week (694)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ASICS** — [Sales AI and Analytics Intern](https://go.vansh.nyc/29A) · ai · —
@@ -356,6 +356,7 @@
 - **MIT Lincoln Laboratory** — [Research Program Intern, AI and Geospatial Analysis for Natural Hazards](https://go.vansh.nyc/2af) · ai · —
 - **MIT Lincoln Laboratory** — [Research Program Intern, AI & Machine Learning Researcher](https://go.vansh.nyc/2ac) · machine-learning · —
 - **MIT Lincoln Laboratory** — [Research Program Intern, Air Traffic Control Systems](https://go.vansh.nyc/2ad) · research · —
+- **MIT Lincoln Laboratory** — [Research Program Intern, CI Cybersecurity, Energy Systems](https://go.vansh.nyc/2bd) · security · —
 - **MIT Lincoln Laboratory** — [Research Program Intern, Embedded and AI Systems](https://go.vansh.nyc/2ab) · ai · —
 - **MIT Lincoln Laboratory** — [Research Program Intern, Homeland Sensors and Analytics](https://go.vansh.nyc/2ae) · research · —
 - **MIT Lincoln Laboratory** — [Research Program Intern - Multiple Teams](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors) · research · —

@@ -41,8 +41,8 @@ _Generated 2026-12-27_
 | embedded | 443 | `█` |
 | hardware | 442 | `█` |
 | research | 424 | `█` |
+| security | 404 | `█` |
 | product | 404 | `█` |
-| security | 403 | `█` |
 | design | 349 | `█` |
 | data-engineering | 317 | `█` |
 | cloud | 247 | `█` |
@@ -265,6 +265,8 @@ _Generated 2026-12-27_
 - Dell Technologies — Hardware Engineering Intern - Infrastructure Solutions Group
 - Dewberry — GIS Analyst Intern
 - Dick's Sporting Goods — Product Management Intern - Corporate Internship
+- Disney — AI Software Engineering Intern
+- Disney — Site Reliability Engineering Intern
 - Divergent Technologies — Production Business Intelligence Intern
 - Divergent Technologies — Production Business Intelligence Intern
 - Docusign — Product Manager Intern
@@ -850,7 +852,6 @@ _Generated 2026-12-27_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - United Parcel Service — Business Analytics Intern - Americas Region

@@ -763,7 +763,7 @@
 | [Dimensional Innovations](../companies/dimensional-innovations.md) | 1/1 | software-engineering |
 | [Direct Agents](../companies/direct-agents.md) | 1/1 | ai |
 | [Direct Supply](../companies/direct-supply.md) | 2/2 | ai, software-engineering |
-| [Disney](../companies/disney.md) | 2/10 | ai, cloud, data-engineering, software-engineering |
+| [Disney](../companies/disney.md) | 0/10 | ai, cloud, data-engineering, software-engineering |
 | [District Municipality of Muskoka](../companies/district-municipality-of-muskoka.md) | 1/1 | software-engineering |
 | [Ditto](../companies/ditto.md) | 0/1 | software-engineering |
 | [DivcoWest](../companies/divcowest.md) | 0/1 | ai |
@@ -1511,7 +1511,7 @@
 | [MEMX](../companies/memx.md) | 0/3 | data-engineering, security |
 | [METECS](../companies/metecs.md) | 1/1 | software-engineering |
 | [MFS](../companies/mfs.md) | 0/4 | software-engineering |
-| [MIT Lincoln Laboratory](../companies/mit-lincoln-laboratory.md) | 23/23 | ai, machine-learning, quant, research, software-engineering |
+| [MIT Lincoln Laboratory](../companies/mit-lincoln-laboratory.md) | 24/24 | ai, machine-learning, quant, research, security, software-engineering |
 | [MITRE](../companies/mitre.md) | 11/13 | ai, cloud, data-science, security, software-engineering |
 | [MKS Instruments](../companies/mks-instruments.md) | 0/1 | software-engineering |
 | [MP+F](../companies/mp-f.md) | 1/1 | software-engineering |
@@ -2576,7 +2576,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 8/11 | software-engineering |
 | [Type One Energy](../companies/type-one-energy.md) | 0/1 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |
