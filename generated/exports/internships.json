@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-27",
-  "count": 14663,
+  "count": 14668,
   "internships": [
     {
       "schema_version": "1.0",
@@ -83063,7 +83063,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -83165,7 +83165,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -83828,7 +83828,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -84083,7 +84083,7 @@
         "discovered": "2026-08-21",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -85261,7 +85261,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -85523,7 +85523,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -86085,7 +86085,7 @@
         "discovered": "2026-12-01",
         "last_verified": "2026-12-27"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -157178,6 +157178,59 @@
     },
     {
       "schema_version": "1.0",
+      "id": "clear-conversational-ai-member-experience-intern-2027",
+      "company": {
+        "name": "CLEAR",
+        "slug": "clear"
+      },
+      "role": "Conversational AI & Member Experience Intern",
+      "category": "ai",
+      "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "NYC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-27",
+        "discovered": "2026-12-27",
+        "last_verified": "2026-12-27"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "clear-lakes-dental-franchise-software-engineer-intern-2027",
       "company": {
         "name": "Clear Lakes Dental Franchise",
@@ -180333,6 +180386,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "crowdstrike-threat-intelligence-launch-intern-2027",
+      "company": {
+        "name": "CrowdStrike",
+        "slug": "crowdstrike"
+      },
+      "role": "Threat Intelligence Launch Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2b5",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Arlington",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-27",
+        "discovered": "2026-12-27",
+        "last_verified": "2026-12-27"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -633203,6 +633308,110 @@
     },
     {
       "schema_version": "1.0",
+      "id": "spotlight-software-development-intern-2027-e65e30",
+      "company": {
+        "name": "Spotlight",
+        "slug": "spotlight"
+      },
+      "role": "Software Development Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2b6",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Kansas City",
+          "state": "MO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-02",
+        "discovered": "2026-12-27",
+        "last_verified": "2026-12-27"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "spotlight-software-development-intern-2027",
+      "company": {
+        "name": "Spotlight",
+        "slug": "spotlight"
+      },
+      "role": "Software Development Intern",
+      "category": "software-engineering",
+      "apply_url": "https://careers.spotlightar.com/jobs/751591-software-development-intern?ats=teamtailor",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Kansas City",
+          "state": "MO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-02",
+        "discovered": "2026-12-27",
+        "last_verified": "2026-12-27"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "spreeai-machine-learning-engineer-intern-computer-vision-multimodal-2026",
       "company": {
         "name": "SpreeAI",
@@ -724338,6 +724547,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "trackman-baseball-data-operations-intern-2027",
+      "company": {
+        "name": "Trackman",
+        "slug": "trackman"
+      },
+      "role": "Baseball Data Operations Intern",
+      "category": "software-engineering",
+      "apply_url": "https://trackman.recruitee.com/o/trackman-baseball-data-operations-employee-1",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Stamford",
+          "state": "CT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-02",
+        "discovered": "2026-12-27",
+        "last_verified": "2026-12-27"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "tradeweb-ai-engineering-intern-2027",
       "company": {
         "name": "Tradeweb",
@@ -732229,7 +732490,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-27"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"

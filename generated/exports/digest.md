@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-27
 
-## 🆕 New this week (675)
+## 🆕 New this week (677)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ASICS** — [Sales AI and Analytics Intern](https://go.vansh.nyc/29A) · ai · —
@@ -74,6 +74,7 @@
 - **Brady** — [Embedded Firmware Engineer Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806) · embedded · —
 - **Brady** — [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800) · software-engineering · —
 - **ByteDance** — [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L) · ai · —
+- **CLEAR** — [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) · ai · —
 - **CLO Virtual Fashion** — [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) · software-engineering · —
 - **CRH** — [Data Engineering Intern](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors) · data-engineering · —
 - **CRH** — [Data Engineering Intern](https://go.vansh.nyc/2ao) · data-engineering · —
@@ -118,6 +119,7 @@
 - **Consumers Credit Union** — [Product Management Intern](https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22) · product · —
 - **Corbion** — [Data Lab Intern](https://jobs.corbion.com/job/Lenexa-Data-Lab-Intern-KS/1467447633/?ats=successfactors) · software-engineering · —
 - **Crane Co.** — [Operations Analyst Intern](https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Operations-Analyst-Intern_JR103198) · software-engineering · —
+- **CrowdStrike** — [Threat Intelligence Launch Intern](https://go.vansh.nyc/2b5) · software-engineering · —
 - **Cummins** — [Information Technology Intern](https://go.vansh.nyc/28R) · software-engineering · —
 - **Dalio Family Office** — [Data & AI Intern](https://go.vansh.nyc/29x) · ai · —
 - **Dallas Mavericks** — [Business Analytics Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) · software-engineering · —

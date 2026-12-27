@@ -33,8 +33,8 @@ _Generated 2026-12-27_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8477 | `██████████████` |
-| ai | 1489 | `███` |
+| software-engineering | 8481 | `██████████████` |
+| ai | 1490 | `███` |
 | machine-learning | 642 | `█` |
 | data-science | 578 | `█` |
 | quant | 448 | `█` |
@@ -49,6 +49,8 @@ _Generated 2026-12-27_
 
 ## Newest listings
 
+- 2026-12-27 — **CLEAR**: [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036)
+- 2026-12-27 — **CrowdStrike**: [Threat Intelligence Launch Intern](https://go.vansh.nyc/2b5)
 - 2026-12-27 — **Kentucky Personnel Cabinet**: [Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet)
 - 2026-12-27 — **Kentucky Personnel Cabinet**: [Team Kentucky Internship - Transportation, Department of Highways](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet)
 - 2026-12-26 — **ACS Technologies**: [Software Engineer Intern](https://go.vansh.nyc/2b1)
@@ -67,8 +69,6 @@ _Generated 2026-12-27_
 - 2026-12-26 — **Ayar Labs**: [Photonics Design Intern - Advanced Filter Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a)
 - 2026-12-26 — **Ayar Labs**: [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004)
 - 2026-12-26 — **Ayar Labs**: [Semiconductor Laser Modeling and Characterization Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1)
-- 2026-12-26 — **Barge Design Solutions**: [Digital Data and Analytics Intern](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge)
-- 2026-12-26 — **Berkshire Hathaway Specialty Insurance**: [Technology Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1)
 
 ## Recently closed
 
@@ -148,7 +148,14 @@ _Generated 2026-12-27_
 - AXA — Underwriting Data & Analytics Intern
 - Axon — Software Engineer Intern
 - Baker Hughes — Software Developer Intern
+- Bank of Montreal — Agile Center of Excellence Co-op Intern - 4 Months
+- Bank of Montreal — Business Analyst Co-op Intern
+- Bank of Montreal — Data Analyst Intern Co-op
+- Bank of Montreal — Data Science Analyst Co-op Intern - Audit AI & Analytics
 - Bank of Montreal — Global Markets Analyst Intern - Quantitative
+- Bank of Montreal — Product Associate Co-op Intern
+- Bank of Montreal — Regulatory Data Analyst Co-op Intern
+- Bank of Montreal — Valuation Product Controls Analyst Co-op Intern
 - Barnes & Thornburg — Information Security Intern
 - BDO Canada — Full-Stack Developer Co-op Intern
 - Bedrock Robotics — Onboard Infrastructure Engineer Intern - ML Inference
@@ -843,7 +850,6 @@ _Generated 2026-12-27_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - United Parcel Service — Business Analytics Intern - Americas Region
