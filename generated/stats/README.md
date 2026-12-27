@@ -33,11 +33,11 @@ _Generated 2026-12-27_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8481 | `██████████████` |
-| ai | 1490 | `███` |
+| software-engineering | 8494 | `██████████████` |
+| ai | 1493 | `███` |
 | machine-learning | 642 | `█` |
 | data-science | 578 | `█` |
-| quant | 448 | `█` |
+| quant | 449 | `█` |
 | embedded | 443 | `█` |
 | hardware | 442 | `█` |
 | research | 424 | `█` |
@@ -50,6 +50,10 @@ _Generated 2026-12-27_
 ## Newest listings
 
 - 2026-12-27 — **CLEAR**: [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036)
+- 2026-12-27 — **CLEAR**: [Conversational AI & Member Experience Intern](https://go.vansh.nyc/2b7)
+- 2026-12-27 — **CLEAR**: [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848)
+- 2026-12-27 — **CLEAR**: [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034)
+- 2026-12-27 — **CLEAR**: [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148)
 - 2026-12-27 — **CrowdStrike**: [Threat Intelligence Launch Intern](https://go.vansh.nyc/2b5)
 - 2026-12-27 — **Kentucky Personnel Cabinet**: [Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet)
 - 2026-12-27 — **Kentucky Personnel Cabinet**: [Team Kentucky Internship - Transportation, Department of Highways](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet)
@@ -65,10 +69,6 @@ _Generated 2026-12-27_
 - 2026-12-26 — **Arrow Senior Living**: [Analytics Intern](https://go.vansh.nyc/2ai)
 - 2026-12-26 — **Ayar Labs**: [Experimentalist Intern - Lasers and Opto-electronic System](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e)
 - 2026-12-26 — **Ayar Labs**: [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685)
-- 2026-12-26 — **Ayar Labs**: [Photonic Device Design Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb)
-- 2026-12-26 — **Ayar Labs**: [Photonics Design Intern - Advanced Filter Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a)
-- 2026-12-26 — **Ayar Labs**: [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004)
-- 2026-12-26 — **Ayar Labs**: [Semiconductor Laser Modeling and Characterization Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1)
 
 ## Recently closed
 
@@ -138,6 +138,7 @@ _Generated 2026-12-27_
 - AstraZeneca — Research Assistant Intern - AI Drug Discovery in Preclinical Hematology
 - Atlas Copco Group — Business Intelligence Intern
 - Atlassian — Software Engineer Intern
+- Atomic Semi — Infrastructure Software Engineering Intern
 - Attain Partners — Data Analytics Intern
 - Attain Partners — Data Analytics Intern
 - Austin Sensing Company — Electrical Engineer Intern
@@ -160,6 +161,8 @@ _Generated 2026-12-27_
 - BDO Canada — Full-Stack Developer Co-op Intern
 - Bedrock Robotics — Onboard Infrastructure Engineer Intern - ML Inference
 - Bedrock Robotics — Onboard Infrastructure Engineer Intern, ML Inference
+- Beli — Data Science Intern
+- Beli — Software Engineer Intern
 - Blizzard Entertainment — Animation & Cinematic Tools Engineering Intern - Animation & Cinematic Tools Engineering
 - Blizzard Entertainment — Data Platform Engineering Intern - Data Platform Engineering
 - Blue Cross Blue Shield of Massachusetts — Healthcare Data Analytics & Cost Reporting Intern
@@ -355,7 +358,6 @@ _Generated 2026-12-27_
 - Great American Insurance Company — IT Data Intern
 - GRVTY — AI Scientist Intern
 - Harvard Companies — AI Engineering Intern
-- HCompany — Research Intern
 - Henry Ford Health — College Data Analytics Intern
 - Henry Ford Health — College Intern Data Analytics
 - Henry Ford Health — Data Analytics Intern
@@ -452,7 +454,6 @@ _Generated 2026-12-27_
 - Madison International Realty — Business Analytics Intern
 - ManTech — C/C++ Developer Intern
 - ManTech — C/C++ Developer Intern
-- ManTech — C++ Developer Intern
 - Marvell — Data Center Silicon Hardware Engineering Intern Co-op - BS
 - Marvell — Design for Test Intern
 - Marvell — Design for Test Intern
@@ -615,7 +616,6 @@ _Generated 2026-12-27_
 - Renesas Electronics — Reliability Stress Lab Engineering Intern
 - ResponsiveAds — Full-Stack Developer Intern - ResponsiveAds - Studio 4
 - Revelyst — Marketing Analyst Intern
-- Rippling — Machine Learning Software Engineer Intern
 - Rippling — Machine Learning Software Engineer Intern - Summer 2027
 - Rivian — Artificial Intelligence, Machine Learning, & Data Intern
 - Rivian — Controls, Automation & Embedded Software Intern
@@ -850,6 +850,7 @@ _Generated 2026-12-27_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - United Parcel Service — Business Analytics Intern - Americas Region

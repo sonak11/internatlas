@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1490** tracked · **719** open now
+**1493** tracked · **722** open now
 
 ## Current openings
 
@@ -161,6 +161,7 @@
 | [City of Greeley](generated/companies/city-of-greeley.md) | [AI Development and Testing Intern](https://go.vansh.nyc/1ZK) | Greeley, CO | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Clarios](generated/companies/clarios.md) | [IT Digital/AI Intern](https://go.vansh.nyc/1qy) | Milwaukee, WI | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❌ |
 | [CLEAR](generated/companies/clear.md) | [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) | NYC | Onsite | 2026-12-27 | Rolling | 🟢 Open | ❔ |
+| [CLEAR](generated/companies/clear.md) | [Conversational AI & Member Experience Intern](https://go.vansh.nyc/2b7) | New York, NY | Onsite | 2026-12-27 | Rolling | 🟢 Open | ❔ |
 | [CME Group](generated/companies/cme-group.md) | [Applied AI Research Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) | Chicago, IL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | [CoBot](generated/companies/cobot.md) | [AI Research Engineer Intern](https://go.vansh.nyc/229) | Santa Clara, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Collaborative Robotics](generated/companies/collaborative-robotics.md) | [AI Research Engineer Intern](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) | Seattle, WA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
@@ -208,6 +209,8 @@
 | [Empire State Realty Trust](generated/companies/empire-state-realty-trust.md) | [AI Intern](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply) | NYC | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Empire State Realty Trust](generated/companies/empire-state-realty-trust.md) | [AI Intern](https://go.vansh.nyc/224) | New York, NY | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Endeavour](generated/companies/endeavour.md) | [BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009) | Remote | Remote | 2026-12-16 | Rolling | 🟢 Open | ❔ |
+| [ENGIE](generated/companies/engie.md) | [AI Governance & Agent Development Intern](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) | Houston, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [ENGIE](generated/companies/engie.md) | [AI Governance & Agent Development Intern](https://go.vansh.nyc/2b9) | Houston, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Entrust](generated/companies/entrust.md) | [AI Developer Intern](https://go.vansh.nyc/19k) | Shakopee, MN | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
 | [Envita Solutions](generated/companies/envita-solutions.md) | [Data Scientist Intern, Applied AI](https://go.vansh.nyc/1z8) | Indianapolis, IN | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [Envita Solutions](generated/companies/envita-solutions.md) | [Software Engineering Intern, Applied AI](https://go.vansh.nyc/1z7) | Indianapolis, IN | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
@@ -1674,12 +1677,14 @@
 - Callaway Golf (2)
 - Carnival Corporation (2)
 - Clarios (2)
+- CLEAR (2)
 - Cooper Standard (2)
 - Copart (2)
 - CornerStone Partners (2)
 - Cotiviti (2)
 - Duolingo (2)
 - Empire State Realty Trust (2)
+- ENGIE (2)
 - Envita Solutions (2)
 - EP Wealth Advisors (2)
 - Faith Technologies (2)
@@ -1821,7 +1826,6 @@
 - Chiesi (1)
 - Chiesi Farmaceutici (1)
 - City of Greeley (1)
-- CLEAR (1)
 - CME Group (1)
 - CoBot (1)
 - Collaborative Robotics (1)

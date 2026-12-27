@@ -7,13 +7,14 @@
   },
   "role": "Conversational AI & Member Experience Intern",
   "category": "ai",
-  "apply_url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+  "apply_url": "https://go.vansh.nyc/2b7",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "NYC",
+      "city": "New York",
+      "state": "NY",
       "country": "USA"
     }
   ],
@@ -48,6 +49,6 @@
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

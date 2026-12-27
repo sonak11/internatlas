@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-27
 
-## 🆕 New this week (677)
+## 🆕 New this week (693)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ASICS** — [Sales AI and Analytics Intern](https://go.vansh.nyc/29A) · ai · —
@@ -75,6 +75,10 @@
 - **Brady** — [Software Development Intern](https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001242071800) · software-engineering · —
 - **ByteDance** — [Software Engineer Project Intern, AI Agent Security](https://go.vansh.nyc/28L) · ai · —
 - **CLEAR** — [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036) · ai · —
+- **CLEAR** — [Conversational AI & Member Experience Intern](https://go.vansh.nyc/2b7) · ai · —
+- **CLEAR** — [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) · software-engineering · —
+- **CLEAR** — [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034) · software-engineering · —
+- **CLEAR** — [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) · software-engineering · —
 - **CLO Virtual Fashion** — [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) · software-engineering · —
 - **CRH** — [Data Engineering Intern](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors) · data-engineering · —
 - **CRH** — [Data Engineering Intern](https://go.vansh.nyc/2ao) · data-engineering · —
@@ -142,6 +146,18 @@
 - **DwyerOmega** — [Applied AI Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030) · ai · —
 - **DwyerOmega** — [Electrical Engineer Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1080) · software-engineering · —
 - **DwyerOmega** — [Electrical Engineer Intern](https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1079) · software-engineering · —
+- **ENGIE** — [AI Governance & Agent Development Intern](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors) · ai · —
+- **ENGIE** — [AI Governance & Agent Development Intern](https://go.vansh.nyc/2b9) · ai · —
+- **ENGIE** — [Application Development Intern - Grid Scale Renewables GIS](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors) · software-engineering · —
+- **ENGIE** — [Application Development Intern, Grid Scale Renewables GIS](https://go.vansh.nyc/2ba) · software-engineering · —
+- **ENGIE** — [Application Integration Intern](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors) · software-engineering · —
+- **ENGIE** — [Application Integration Intern](https://go.vansh.nyc/2bc) · software-engineering · —
+- **ENGIE** — [Data Transformation Intern](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors) · software-engineering · —
+- **ENGIE** — [Data Transformation Intern](https://go.vansh.nyc/2bb) · software-engineering · —
+- **ENGIE** — [GIS Intern - Grid Scale Renewables](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors) · software-engineering · —
+- **ENGIE** — [GIS Intern - Grid Scale Renewables](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors) · software-engineering · —
+- **ENGIE** — [Performance Analytics Intern](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors) · software-engineering · —
+- **ENGIE** — [Performance Reporting Intern](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors) · software-engineering · —
 - **Echo Neurotechnologies** — [Machine Learning Intern](https://go.vansh.nyc/27b) · machine-learning · —
 - **Edible Brands** — [Data Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60) · software-engineering · —
 - **Edible Brands** — [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66) · software-engineering · —
