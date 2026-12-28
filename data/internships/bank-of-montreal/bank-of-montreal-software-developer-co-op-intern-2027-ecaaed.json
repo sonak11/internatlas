@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "pimco-quant-research-analyst-intern-client-solutions-analytics-2027-7d477d",
+  "id": "bank-of-montreal-software-developer-co-op-intern-2027-ecaaed",
   "company": {
-    "name": "PIMCO",
-    "slug": "pimco"
+    "name": "Bank of Montreal",
+    "slug": "bank-of-montreal"
   },
-  "role": "Quant Research Analyst Intern - Client Solutions & Analytics",
-  "category": "quant",
-  "apply_url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/XMLNAME-2027-Summer-Intern---PhD-Quant-Research-Analyst--Client-Solutions---Analytics--US_R106815",
+  "role": "Software Developer Co-op Intern",
+  "category": "software-engineering",
+  "apply_url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Newport Beach",
-      "state": "CA",
-      "country": "USA"
+      "city": "Toronto",
+      "country": "ON"
     }
   ],
   "compensation": {
@@ -25,9 +24,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "phd"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,8 +39,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-01",
-    "discovered": "2026-09-01",
+    "posted": "2026-12-28",
+    "discovered": "2026-12-28",
     "last_verified": "2026-12-28"
   },
   "status": "open",

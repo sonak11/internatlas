@@ -20,7 +20,6 @@
 | Seagate Technology | [Physical Intelligence Engineering Intern](https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors) | Shakopee, MN | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Seagate Technology | [Reader Characterization Intern](https://seagatecareers.com/job/Bloomington-Reader-Characterization-Intern-Summer-2027-MN/1443691900/?ats=successfactors) | USA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Seagate Technology | [Recording Subsystem Modeling and Optimization Intern](https://seagatecareers.com/job/Bloomington-Recording-Subsystem-Modeling-and-Optimization-Internship-Summer-2027-MN/1456888500/?ats=successfactors) | USA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
-| Seagate Technology | [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) | Shakopee, MN | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Seagate Technology | [Semiconductor Equipment Engineering Intern](https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors) | USA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Seagate Technology | [Software Engineer Intern - Edge Engineering, Client Software](https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors) | Bloomington, MN +4 | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Seagate Technology | [Software Engineering Intern, Edge Engineering Client Software](https://go.vansh.nyc/1Xy) | Fremont, CA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
@@ -29,6 +28,7 @@
 | Seagate Technology | [Embedded Firmware Intern, Research Group](https://go.vansh.nyc/1zt) | Shakopee, MN | Onsite | 2026-11-14 | Rolling | 🔴 Closed | ❔ |
 | Seagate Technology | [Machine Learning for Corporate Strategy Intern](https://go.vansh.nyc/Sr) | Bloomington, MN | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 | Seagate Technology | [Recording Media R&D Intern, AI & Data Science](https://go.vansh.nyc/St) | Fremont, CA | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
+| Seagate Technology | [Research Intern - ML and Security](https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors) | Shakopee, MN | Onsite | 2026-12-22 | Rolling | 🔴 Closed | ❔ |
 | Seagate Technology | [Software and Data Analytics Development Intern, AFM](https://go.vansh.nyc/Sq) | Bloomington, MN | Onsite | 2026-10-18 | Rolling | 🔴 Closed | ❔ |
 
 ## Related

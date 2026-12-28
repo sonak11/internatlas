@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "general-dynamics-information-technology-data-analytics-associate-intern-2027-55a51b",
+  "id": "kiddefenwal-embedded-software-engineering-co-op-intern-2027",
   "company": {
-    "name": "General Dynamics Information Technology",
-    "slug": "general-dynamics-information-technology"
+    "name": "KiddeFenwal",
+    "slug": "kiddefenwal"
   },
-  "role": "Data Analytics Associate Intern",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/1XM",
-  "season": "summer",
+  "role": "Embedded Software Engineering Co-op Intern",
+  "category": "embedded",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c811143-29d4-4b53-a728-29426c33870e&jobId=9207647236822_44&requisitionId=9207647236822_44",
+  "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Chantilly",
-      "state": "VA",
+      "city": "Ashland",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,13 +42,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-10",
-    "discovered": "2026-12-21",
+    "posted": "2026-12-28",
+    "discovered": "2026-12-28",
     "last_verified": "2026-12-28"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
