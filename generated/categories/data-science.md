@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**578** tracked · **252** open now
+**580** tracked · **254** open now
 
 ## Current openings
 
@@ -145,6 +145,7 @@
 | [Micron Technology](generated/companies/micron-technology.md) | [Data Science Intern, SMAI](https://go.vansh.nyc/1Ap) | Boise, ID | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Data Scientist Intern, CoreAI](https://go.vansh.nyc/1wj) | Redmond, WA | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [MiTek](generated/companies/mitek.md) | [Data Scientist Intern](https://mii.wd5.myworkdayjobs.com/MiTekInterns/job/Earth-City-Missouri-USA/Data-Scientist-Intern_R06666-6) | Earth City, MO | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
+| [MiTek](generated/companies/mitek.md) | [Data Scientist Intern](https://go.vansh.nyc/2bg) | Earth City, MO | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MITRE](generated/companies/mitre.md) | [Data Science and Engineering Intern](https://go.vansh.nyc/10t) | McLean, VA | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❌ |
 | [Momentive](generated/companies/momentive.md) | [Data Science Intern, Enterprise Reporting & Analytics](https://go.vansh.nyc/1cF) | Niskayuna, NY | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Motorola Solutions](generated/companies/motorola-solutions.md) | [Data Scientist Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914) | Schaumburg, IL | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
@@ -179,6 +180,7 @@
 | [Pinterest](generated/companies/pinterest.md) | [Data Science Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) | Palo Alto, CA +4 | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
 | [Pinterest](generated/companies/pinterest.md) | [Data Science Intern](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) | Palo Alto, CA +4 | Onsite | 2026-10-01 | Rolling | 🟢 Open | ❔ |
 | [Plexus](generated/companies/plexus.md) | [IT Data Science Intern](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---IT-Data-Science--Summer-2027-_R041586) | Neenah, WI | Onsite | 2026-09-01 | Rolling | 🟢 Open | ❔ |
+| [Plymouth Rock Assurance](generated/companies/plymouth-rock-assurance.md) | [Data Science Intern](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) | Boston, MA | Onsite | 2026-12-27 | Rolling | 🟢 Open | ❔ |
 | [PODS](generated/companies/pods.md) | [Operations Data Science Intern](https://go.vansh.nyc/1yX) | Clearwater, FL | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [Point72](generated/companies/point72.md) | [Data Scientist Intern](https://boards.greenhouse.io/point72/jobs/8885299002) | NYC | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Procter & Gamble](generated/companies/procter-gamble.md) | [Data Scientist Intern](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Scientist--Master-s-Degree--Internship_R000157504) | Cincinnati, OH | Onsite | 2026-08-24 | Rolling | 🟢 Open | ❔ |
@@ -665,6 +667,7 @@
 - Mackenzie Investments (2)
 - Marmon Holdings (2)
 - Meta (2)
+- MiTek (2)
 - MITRE (2)
 - Momentive (2)
 - New York Mets (2)
@@ -784,12 +787,12 @@
 - Mativ Holdings (1)
 - Meijer (1)
 - Microsoft (1)
-- MiTek (1)
 - National Interstate Insurance (1)
 - NCR Atleos (1)
 - Northwaysports (1)
 - Park National Bank (1)
 - Plexus (1)
+- Plymouth Rock Assurance (1)
 - PODS (1)
 - Point72 (1)
 - QinetiQ (1)

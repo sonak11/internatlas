@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "beech-nut-nutrition-company-category-and-business-analytics-intern-sales-2027",
+  "company": {
+    "name": "Beech-Nut Nutrition Company",
+    "slug": "beech-nut-nutrition-company"
+  },
+  "role": "Category and Business Analytics Intern - Sales",
+  "category": "software-engineering",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "New Jersey",
+      "country": "USA"
+    },
+    {
+      "city": "Amsterdam",
+      "state": "NY",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-27",
+    "discovered": "2026-12-28",
+    "last_verified": "2026-12-28"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

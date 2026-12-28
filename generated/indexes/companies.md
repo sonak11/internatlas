@@ -326,6 +326,7 @@
 | [Bayesian Health](../companies/bayesian-health.md) | 2/2 | data-science |
 | [Beacon Software](../companies/beacon-software.md) | 0/1 | software-engineering |
 | [Bedrock Robotics](../companies/bedrock-robotics.md) | 16/20 | hardware, machine-learning, software-engineering |
+| [Beech-Nut Nutrition Company](../companies/beech-nut-nutrition-company.md) | 1/1 | software-engineering |
 | [Behaviour Interactive](../companies/behaviour-interactive.md) | 0/1 | product |
 | [Belden](../companies/belden.md) | 0/1 | software-engineering |
 | [Beli](../companies/beli.md) | 0/2 | data-science, software-engineering |
@@ -1064,6 +1065,7 @@
 | [Georgian Partners Growth](../companies/georgian-partners-growth.md) | 1/1 | ai |
 | [Geotab](../companies/geotab.md) | 0/19 | data-science, embedded, hardware, product, software-engineering |
 | [German American Bank](../companies/german-american-bank.md) | 2/2 | security |
+| [Geronimo Power](../companies/geronimo-power.md) | 1/1 | software-engineering |
 | [Gilead Sciences](../companies/gilead-sciences.md) | 0/6 | ai |
 | [Ginkgo Bioworks](../companies/ginkgo-bioworks.md) | 1/1 | software-engineering |
 | [Girl Scouts of Eastern Missouri](../companies/girl-scouts-of-eastern-missouri.md) | 1/1 | software-engineering |
@@ -1494,7 +1496,7 @@
 | [Lunar Outpost](../companies/lunar-outpost.md) | 7/9 | embedded, software-engineering |
 | [Lutron](../companies/lutron.md) | 8/12 | data-engineering, embedded, machine-learning, software-engineering |
 | [Lux Aeterna](../companies/lux-aeterna.md) | 0/3 | software-engineering |
-| [Lyft](../companies/lyft.md) | 14/17 | data-engineering, data-science, machine-learning, software-engineering |
+| [Lyft](../companies/lyft.md) | 13/17 | data-engineering, data-science, machine-learning, software-engineering |
 | [Lynco Products](../companies/lynco-products.md) | 4/4 | software-engineering |
 | [Lyte AI](../companies/lyte-ai.md) | 0/1 | software-engineering |
 | [Léger](../companies/l-ger.md) | 0/1 | research |
@@ -1598,7 +1600,7 @@
 | [Metova Federal](../companies/metova-federal.md) | 0/1 | ai |
 | [Metropolitan Transportation Authority](../companies/metropolitan-transportation-authority.md) | 2/12 | data-engineering, software-engineering |
 | [Mettler Toledo](../companies/mettler-toledo.md) | 0/2 | embedded |
-| [MiTek](../companies/mitek.md) | 3/3 | data-science, software-engineering |
+| [MiTek](../companies/mitek.md) | 6/6 | ai, data-science, software-engineering |
 | [Michael Baker International](../companies/michael-baker-international.md) | 0/1 | software-engineering |
 | [Michaels Stores](../companies/michaels-stores.md) | 4/4 | software-engineering |
 | [Michelin](../companies/michelin.md) | 0/1 | data-engineering |
@@ -1616,6 +1618,7 @@
 | [Miller Industries, LLC](../companies/miller-industries-llc.md) | 2/2 | design |
 | [MillerKnoll](../companies/millerknoll.md) | 2/2 | ai, software-engineering |
 | [Milliman](../companies/milliman.md) | 4/8 | ai, software-engineering |
+| [Milwaukee Bucks](../companies/milwaukee-bucks.md) | 3/3 | research, software-engineering |
 | [Mindsmith](../companies/mindsmith.md) | 2/2 | software-engineering |
 | [Minitab](../companies/minitab.md) | 3/3 | design, security, software-engineering |
 | [Mirego](../companies/mirego.md) | 1/1 | software-engineering |
@@ -1783,6 +1786,7 @@
 | [Obsidian Entertainment](../companies/obsidian-entertainment.md) | 2/2 | software-engineering |
 | [Obsidian Solutions Group](../companies/obsidian-solutions-group.md) | 0/1 | software-engineering |
 | [OceanComm](../companies/oceancomm.md) | 1/2 | software-engineering |
+| [OceanFirst Bank](../companies/oceanfirst-bank.md) | 2/2 | software-engineering |
 | [OceanX](../companies/oceanx.md) | 3/3 | ai, software-engineering |
 | [Oceaneering](../companies/oceaneering.md) | 9/11 | cloud, security, software-engineering |
 | [Oceanus Marine Technologies](../companies/oceanus-marine-technologies.md) | 0/1 | software-engineering |
@@ -1929,6 +1933,7 @@
 | [Plexus](../companies/plexus.md) | 5/6 | data-science, embedded, hardware, software-engineering |
 | [PlusAI](../companies/plusai.md) | 0/1 | machine-learning |
 | [Plusgrade](../companies/plusgrade.md) | 0/4 | ai, data-science, design |
+| [Plymouth Rock Assurance](../companies/plymouth-rock-assurance.md) | 1/1 | data-science |
 | [Podium](../companies/podium.md) | 3/4 | software-engineering |
 | [Podium Automation](../companies/podium-automation.md) | 0/2 | software-engineering |
 | [Point C](../companies/point-c.md) | 0/1 | software-engineering |
@@ -2130,6 +2135,7 @@
 | [RosaicLabs](../companies/rosaiclabs.md) | 3/4 | ai, design, software-engineering |
 | [Rothesay](../companies/rothesay.md) | 0/2 | quant, software-engineering |
 | [Roto](../companies/roto.md) | 2/2 | software-engineering |
+| [RouteOne](../companies/routeone.md) | 3/3 | software-engineering |
 | [Royal Bank of Canada](../companies/royal-bank-of-canada.md) | 35/131 | ai, data-engineering, data-science, product, quant, software-engineering |
 | [Royal Caribbean Group](../companies/royal-caribbean-group.md) | 0/1 | software-engineering |
 | [Royal Electric Company](../companies/royal-electric-company.md) | 1/1 | security |
@@ -2576,7 +2582,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 4/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 8/11 | software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 7/11 | software-engineering |
 | [Type One Energy](../companies/type-one-energy.md) | 0/1 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 0/1 | data-science |

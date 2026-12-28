@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Statistics
 
-_Generated 2026-12-27_
+_Generated 2026-12-28_
 
 ## Top hiring companies
 
@@ -33,14 +33,14 @@ _Generated 2026-12-27_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8494 | `██████████████` |
-| ai | 1493 | `███` |
+| software-engineering | 8504 | `██████████████` |
+| ai | 1494 | `███` |
 | machine-learning | 642 | `█` |
-| data-science | 578 | `█` |
+| data-science | 580 | `█` |
 | quant | 449 | `█` |
 | embedded | 443 | `█` |
 | hardware | 442 | `█` |
-| research | 424 | `█` |
+| research | 425 | `█` |
 | security | 404 | `█` |
 | product | 404 | `█` |
 | design | 349 | `█` |
@@ -49,26 +49,26 @@ _Generated 2026-12-27_
 
 ## Newest listings
 
+- 2026-12-28 — **Milwaukee Bucks**: [Business Strategy & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38)
+- 2026-12-28 — **Milwaukee Bucks**: [Digital Platforms Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38)
+- 2026-12-28 — **Milwaukee Bucks**: [Research and Insights Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201853491206_1&requisitionId=9201853491206_1)
+- 2026-12-27 — **Beech-Nut Nutrition Company**: [Category and Business Analytics Intern - Sales](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1)
 - 2026-12-27 — **CLEAR**: [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036)
 - 2026-12-27 — **CLEAR**: [Conversational AI & Member Experience Intern](https://go.vansh.nyc/2b7)
 - 2026-12-27 — **CLEAR**: [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848)
 - 2026-12-27 — **CLEAR**: [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034)
 - 2026-12-27 — **CLEAR**: [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148)
 - 2026-12-27 — **CrowdStrike**: [Threat Intelligence Launch Intern](https://go.vansh.nyc/2b5)
+- 2026-12-27 — **Geronimo Power**: [Meteorology Performance Analysis Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1)
 - 2026-12-27 — **Kentucky Personnel Cabinet**: [Team Kentucky Internship Program Intern - Economic Development, Research and Strategy Division](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82887/application?c=kypersonnelcabinet)
 - 2026-12-27 — **Kentucky Personnel Cabinet**: [Team Kentucky Internship - Transportation, Department of Highways](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet)
+- 2026-12-27 — **OceanFirst Bank**: [Data and Engineering Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200)
+- 2026-12-27 — **OceanFirst Bank**: [Department Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940700)
+- 2026-12-27 — **Plymouth Rock Assurance**: [Data Science Intern](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200)
+- 2026-12-27 — **RouteOne**: [Business Intelligence Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1)
+- 2026-12-27 — **RouteOne**: [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1)
+- 2026-12-27 — **RouteOne**: [Software Engineer Intern - Java](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1)
 - 2026-12-26 — **ACS Technologies**: [Software Engineer Intern](https://go.vansh.nyc/2b1)
-- 2026-12-26 — **Advanced Assembly Products**: [AI & Automation Engineer Intern](https://go.vansh.nyc/2b0)
-- 2026-12-26 — **Air Transport Services Group**: [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4)
-- 2026-12-26 — **Allen Institute**: [ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)
-- 2026-12-26 — **Alstom**: [Data Science & AI Intern - Quality](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors)
-- 2026-12-26 — **Alstom**: [Data Science & AI Intern, Quality](https://go.vansh.nyc/2at)
-- 2026-12-26 — **American Society of Anesthesiologists**: [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)
-- 2026-12-26 — **Americo Financial Life and Annuity**: [Software Development Intern](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)
-- 2026-12-26 — **Arrow Senior Living**: [Analytics Intern](https://go.vansh.nyc/2aM)
-- 2026-12-26 — **Arrow Senior Living**: [Analytics Intern](https://go.vansh.nyc/2ai)
-- 2026-12-26 — **Ayar Labs**: [Experimentalist Intern - Lasers and Opto-electronic System](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e)
-- 2026-12-26 — **Ayar Labs**: [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685)
 
 ## Recently closed
 
@@ -452,6 +452,7 @@ _Generated 2026-12-27_
 - Lux Aeterna — Electrical Engineer Intern
 - Lux Aeterna — Software Engineer Intern - Ground & Operations
 - Lux Aeterna — Software Engineering Intern, Ground & Operations
+- Lyft — Applied Scientist Intern
 - Lyft — Software Engineer Intern
 - Madison International Realty — Business Analytics Intern
 - ManTech — C/C++ Developer Intern
@@ -523,7 +524,6 @@ _Generated 2026-12-27_
 - North Atlantic Industries — Software Engineer Intern
 - Northrop Grumman — Embedded Software Engineer Intern
 - Northrop Grumman — Hardware Electronics Engineer Intern
-- Northrop Grumman — Hardware Electronics Engineering Intern
 - Northrop Grumman — Software Digital Engineering Intern
 - Northrop Grumman — Software Engineer Intern
 - Northrop Grumman — Software Engineer Intern
@@ -578,7 +578,6 @@ _Generated 2026-12-27_
 - Pinterest — Content Enablement Intern 2027 (USA)
 - Pinterest — Solutions Engineer Intern 2027 (USA)
 - Pinterest — Strategy & Operations Intern 2027 (USA)
-- Planet — Software Engineer Intern, Enterprise AI
 - PNC Financial Services — Data, Modeling, and Analytics Intern - Modeling
 - PNC Financial Services — Product Innovation Intern
 - PNC Financial Services — Technology Undergraduate Intern
@@ -635,7 +634,6 @@ _Generated 2026-12-27_
 - Roche — Systems & Hardware Development Intern
 - Rocket Companies — Marketing Application Developer Intern
 - Rockwell Automation — AI Software Engineer Intern
-- Rodriguez Services — Full-Stack Software Engineer Intern
 - Royal Bank of Canada — Capital Markets AidenEdge Program Winter Analyst Intern
 - Royal Bank of Canada — Creditor Insurance Product Analyst Intern
 - Royal Bank of Canada — Data Analyst Intern - Commercial Banking
@@ -852,6 +850,7 @@ _Generated 2026-12-27_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - United Parcel Service — Business Analytics Intern - Americas Region
