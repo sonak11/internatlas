@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-28
 
-## 🆕 New this week (702)
+## 🆕 New this week (705)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ASICS** — [Sales AI and Analytics Intern](https://go.vansh.nyc/29A) · ai · —
@@ -381,9 +381,11 @@
 - **McLaren** — [Data Engineering Industrial Placement Intern](https://mclaren.avature.net/careers/JobDetail/59976) · data-engineering · —
 - **MedPro Group** — [Application Developer Intern](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou) · software-engineering · —
 - **Medical Mutual of Ohio** — [IT Intern](https://go.vansh.nyc/27Z) · software-engineering · —
+- **Meijer** — [Data Science Intern](https://go.vansh.nyc/2bk) · data-science · —
 - **Metropolitan Transportation Authority** — [Ridership Analysis Modeling Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/oqTfBfwT?nl=1&nl=1&fr=false) · software-engineering · —
 - **MiTek** — [AI Intern](https://go.vansh.nyc/2bh) · ai · —
 - **MiTek** — [Data Scientist Intern](https://go.vansh.nyc/2bg) · data-science · —
+- **MiTek** — [Software Engineering Intern, Production](https://go.vansh.nyc/2bj) · software-engineering · —
 - **MiTek** — [Software Engineering Intern, Structure](https://go.vansh.nyc/2bi) · software-engineering · —
 - **Microsoft** — [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) · research · —
 - **Midwest Heritage** — [Financial Data Analyst Intern](https://hyvee.wd1.myworkdayjobs.com/midwestheritagecareers/job/Midwest-Heritage-Ep-True-Parkway-West-Des-Moines-IA/Financial-Data-Analyst-Internship-Summer-2027_R266755) · software-engineering · —
@@ -544,6 +546,7 @@
 - **Sargent & Lundy** — [AI & Automation Intern](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Wilmington-DE/AI---Automation-Intern--Summer-2027-_JR-2026-25857) · ai · —
 - **Sargent & Lundy** — [AI & Automation Intern](https://go.vansh.nyc/2aX) · ai · —
 - **Sargent & Lundy** — [AI & Automation Intern](https://go.vansh.nyc/2aW) · ai · —
+- **Sargent & Lundy** — [Cyber Security Intern](https://go.vansh.nyc/2bn) · security · —
 - **Sargent & Lundy** — [Software Engineer Intern](https://go.vansh.nyc/2aV) · software-engineering · —
 - **Sargent & Lundy** — [Software Engineer Intern - Summer 2027](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889) · software-engineering · —
 - **Savannah River National Laboratory** — [Global Security Software Engineer Undergraduate Intern](https://go.vansh.nyc/27v) · security · —

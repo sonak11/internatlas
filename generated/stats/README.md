@@ -25,23 +25,23 @@ _Generated 2026-12-28_
 | Anduril | 69 |
 | T-Mobile | 69 |
 | Microsoft | 64 |
-| Bank of Montreal | 62 |
 | General Motors | 62 |
+| Bank of Montreal | 60 |
 | Johns Hopkins Applied Physics Laboratory | 60 |
 
 ## Listings by category
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8504 | `██████████████` |
+| software-engineering | 8503 | `██████████████` |
 | ai | 1494 | `███` |
 | machine-learning | 642 | `█` |
-| data-science | 580 | `█` |
+| data-science | 581 | `█` |
 | quant | 449 | `█` |
 | embedded | 443 | `█` |
 | hardware | 442 | `█` |
 | research | 425 | `█` |
-| security | 404 | `█` |
+| security | 405 | `█` |
 | product | 404 | `█` |
 | design | 349 | `█` |
 | data-engineering | 317 | `█` |
@@ -68,11 +68,13 @@ _Generated 2026-12-28_
 - 2026-12-27 — **RouteOne**: [Business Intelligence Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1)
 - 2026-12-27 — **RouteOne**: [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1)
 - 2026-12-27 — **RouteOne**: [Software Engineer Intern - Java](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1)
-- 2026-12-26 — **ACS Technologies**: [Software Engineer Intern](https://go.vansh.nyc/2b1)
+- 2026-12-27 — **Sargent & Lundy**: [Cyber Security Intern](https://go.vansh.nyc/2bn)
 
 ## Recently closed
 
 - 7-Eleven — Data Engineer Intern
+- ABB — AI Engineering ERP Intern
+- ABB — AI Engineering Intern - Business Systems
 - ABB — Product Management Intern
 - Acumatica — Developer Intern
 - Aechelon Technology — Junior Software Engineer Intern, RTK
@@ -151,9 +153,12 @@ _Generated 2026-12-28_
 - Baker Hughes — Software Developer Intern
 - Bank of Montreal — Agile Center of Excellence Co-op Intern - 4 Months
 - Bank of Montreal — Business Analyst Co-op Intern
+- Bank of Montreal — Cloud Business & Strategy Analytics Analyst Co-op Intern
 - Bank of Montreal — Data Analyst Intern Co-op
 - Bank of Montreal — Data Science Analyst Co-op Intern - Audit AI & Analytics
+- Bank of Montreal — Data Scientist Intern Co-op
 - Bank of Montreal — Global Markets Analyst Intern - Quantitative
+- Bank of Montreal — Junior Mainframe Developer Co-op Intern
 - Bank of Montreal — Product Associate Co-op Intern
 - Bank of Montreal — Regulatory Data Analyst Co-op Intern
 - Bank of Montreal — Valuation Product Controls Analyst Co-op Intern
@@ -263,6 +268,8 @@ _Generated 2026-12-28_
 - Davidson Kempner — Quantitative Investment Research Intern
 - Definity Financial — Technology Business Administration Co-op Intern - IT Business Management
 - Dell Technologies — Hardware Engineering Intern - Infrastructure Solutions Group
+- DensityAI — Technical Intern
+- DensityAI — Technical Intern
 - Dewberry — GIS Analyst Intern
 - Dick's Sporting Goods — Product Management Intern - Corporate Internship
 - Disney — AI Software Engineering Intern
@@ -850,7 +857,6 @@ _Generated 2026-12-28_
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
 - Trimble — Product Management Intern
 - TTP — Software Engineering Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - United Parcel Service — Business Analytics Intern - Americas Region
