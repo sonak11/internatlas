@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📈 Quant Internships
 
-**448** tracked · **177** open now
+**448** tracked · **173** open now
 
 ## Current openings
 
@@ -66,12 +66,8 @@
 | [Hewlett Packard Enterprise](generated/companies/hewlett-packard-enterprise.md) | [Quantum Computing Research Associate Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs---Quantum-Computing-Research-Associate-Intern_1218730) | Milpitas, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [Algorithm Development (Quant Research & Trading) PhD Internship – Summer 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059837) | London | Onsite | 2026-07-13 | Rolling | 🟢 Open | ❔ |
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [Algorithm Development Intern - Quant Research](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062) | NYC +1 | Onsite | 2026-07-13 | Rolling | 🟢 Open | ❔ |
-| [IBM](generated/companies/ibm.md) | [Quantum Control Distributed Runtime Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) | Cambridge, MA +1 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| [IBM](generated/companies/ibm.md) | [Quantum Control Systems FPGA Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| [IBM](generated/companies/ibm.md) | [Quantum Data Analyst Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [Quantum Error Correction Theory Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131910) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [Quantum Hardware EDA & Circuit Design Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| [IBM](generated/companies/ibm.md) | [Quantum Hardware Test Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) | Poughkeepsie, NY | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [Quantum Performance and Demonstrations Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133798) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IBM](generated/companies/ibm.md) | [Research Intern - Superconducting Circuit Design for Quantum Computing](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133129) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [IMC Trading](generated/companies/imc-trading.md) | [Quantitative Research Intern](https://job-boards.eu.greenhouse.io/imc/jobs/4907400101) | Chicago, IL +1 | Onsite | 2026-07-01 | Rolling | 🟢 Open | ❔ |
@@ -298,6 +294,10 @@
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [Internship Program Manager](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8268234) | New York, NY | Onsite | 2026-10-21 | Rolling | 🔴 Closed | ❔ |
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [PhD Winter Internship - 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8212741) | New York, NY | Onsite | 2026-09-18 | Rolling | 🔴 Closed | ❔ |
 | [Hudson River Trading](generated/companies/hudson-river-trading.md) | [Women in Trading and Technology Internship (WiTTI) – Winter 2027](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8188637) | New York, NY | Onsite | 2026-09-14 | Rolling | 🔴 Closed | ❔ |
+| [IBM](generated/companies/ibm.md) | [Quantum Control Distributed Runtime Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) | Cambridge, MA +1 | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
+| [IBM](generated/companies/ibm.md) | [Quantum Control Systems FPGA Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
+| [IBM](generated/companies/ibm.md) | [Quantum Data Analyst Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
+| [IBM](generated/companies/ibm.md) | [Quantum Hardware Test Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134130) | Poughkeepsie, NY | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | [IMC](generated/companies/imc.md) | [Quantitative Research Intern](https://www.imc.com/us/careers/jobs/4907399101) | Chicago, IL | Onsite | 2026-07-24 | Rolling | 🔴 Closed | ✅ |
 | [IMC](generated/companies/imc.md) | [Quantitative Research Intern (PHD)](https://www.imc.com/us/careers/jobs/4907400101) | Chicago | Onsite | 2026-07-24 | Rolling | 🔴 Closed | ✅ |
 | [IMC Trading](generated/companies/imc-trading.md) | [2027 - Quant Research Intern - BITS Pilani](https://job-boards.eu.greenhouse.io/imc/jobs/4942958101) | Amsterdam | Onsite | 2026-08-01 | Rolling | 🔴 Closed | ❔ |

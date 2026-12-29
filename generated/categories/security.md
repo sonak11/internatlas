@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**405** tracked · **230** open now
+**406** tracked · **231** open now
 
 ## Current openings
 
@@ -120,6 +120,7 @@
 | [L3Harris Technologies](generated/companies/l3harris-technologies.md) | [Information Security Systems Engineer Intern](https://go.vansh.nyc/XU) | Salt Lake City, UT | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❌ |
 | [Lawrence Livermore National Laboratory (LLNL)](generated/companies/lawrence-livermore-national-laboratory-llnl.md) | [Cybersecurity Undergraduate Intern, Cyber and Critical Infrastructure](https://go.vansh.nyc/1DP) | Livermore, CA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Leidos](generated/companies/leidos.md) | [Cybersecurity Intern](https://go.vansh.nyc/1AO) | Fort Belvoir, VA | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❌ |
+| [Lennar](generated/companies/lennar.md) | [Security Engineer Intern](https://go.vansh.nyc/2c6) | Irving, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❌ |
 | [Lindsay](generated/companies/lindsay.md) | [Cybersecurity Intern](https://go.vansh.nyc/1TE) | Omaha, NE | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
 | [LinkedIn](generated/companies/linkedin.md) | [Information Security Engineering Intern, Detection and Response](https://go.vansh.nyc/1Vf) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [LLNL](generated/companies/llnl.md) | [Cybersecurity Intern, Cyber and Critical Infrastructure Summer Institute](https://go.vansh.nyc/al) | Livermore, CA | Onsite | 2026-10-16 | Rolling | 🟢 Open | ❔ |
@@ -545,6 +546,7 @@
 - Koniag Cyber Solutions (1)
 - Kontoor Brands (1)
 - Lawrence Livermore National Laboratory (LLNL) (1)
+- Lennar (1)
 - Lindsay (1)
 - LinkedIn (1)
 - LPL Financial Holdings (1)

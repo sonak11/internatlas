@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**583** tracked · **257** open now
+**587** tracked · **261** open now
 
 ## Current openings
 
@@ -20,6 +20,8 @@
 | [Applied Research Associates](generated/companies/applied-research-associates.md) | [Data Science Intern](https://go.vansh.nyc/26D) | Alexandria, VA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❌ |
 | [Ardian](generated/companies/ardian.md) | [Data Scientist Intern](https://go.vansh.nyc/9B) | New York, NY | Onsite | 2026-10-15 | Rolling | 🟢 Open | ❔ |
 | [Ardian](generated/companies/ardian.md) | [Secondaries & Primaries Data Scientist Intern](https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355) | London | Onsite | 2026-11-25 | Rolling | 🟢 Open | ❔ |
+| [AriensCo](generated/companies/ariensco.md) | [Data Scientist Intern](https://go.vansh.nyc/2bR) | USA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
+| [AriensCo](generated/companies/ariensco.md) | [Data Scientist Intern](https://arienscompany.wd5.myworkdayjobs.com/external/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) | USA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [ASML](generated/companies/asml.md) | [Data Scientist Intern](https://go.vansh.nyc/1yl) | Wilton, CT | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [ASML](generated/companies/asml.md) | [Data Scientist Intern](https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462) | Wilton, CT | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [AspenTech](generated/companies/aspentech.md) | [Data Science Intern](https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Data-Science-Intern---Summer-2027---Bedford--MA_R9459) | Bedford, MA | Onsite | 2026-09-15 | Rolling | 🟢 Open | ❔ |
@@ -33,6 +35,7 @@
 | [Baxter International](generated/companies/baxter-international.md) | [Data Science Intern](https://go.vansh.nyc/221) | Round Lake, IL | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Bayesian Health](generated/companies/bayesian-health.md) | [Data Science Intern](https://jobs.ashbyhq.com/bayesianhealth/4fc0701b-2fd3-4ee0-b39a-04c15e93b269/application?embed=true) | Remote | Remote | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Bayesian Health](generated/companies/bayesian-health.md) | [Data Science Intern](https://go.vansh.nyc/1W6) | USA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
+| [Beli](generated/companies/beli.md) | [Data Science Intern](https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true) | NYC | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❔ |
 | [Blackstone](generated/companies/blackstone.md) | [Investment Data Science Analyst Intern](https://go.vansh.nyc/2bq) | New York, NY | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Bloom Energy](generated/companies/bloom-energy.md) | [Data Science Intern](https://go.vansh.nyc/1vm) | San Jose, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Bloom Energy](generated/companies/bloom-energy.md) | [RMCC Data Science Intern](https://go.vansh.nyc/1vI) | San Jose, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -95,6 +98,8 @@
 | [First Solar (US)](generated/companies/first-solar-us.md) | [Data Science Intern, Device Characterization](https://go.vansh.nyc/H7) | Perrysburg, OH | Onsite | 2026-10-05 | Rolling | 🟢 Open | ❔ |
 | [Frazer-Nash Consultancy](generated/companies/frazer-nash-consultancy.md) | [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) | Leatherhead | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [G-Research](generated/companies/g-research.md) | [Data Science Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679) | London | Onsite | 2026-07-23 | Rolling | 🟢 Open | ❔ |
+| [Gallo](generated/companies/gallo.md) | [Geospatial Data Science Intern](https://go.vansh.nyc/2bE) | Modesto, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
+| [Gallo](generated/companies/gallo.md) | [Geospatial Data Science Intern](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) | Modesto, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Global Partners](generated/companies/global-partners.md) | [Data Science Intern](https://go.vansh.nyc/20a) | Newton, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Global Partners](generated/companies/global-partners.md) | [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Newton, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [GM financial](generated/companies/gm-financial.md) | [Data Science Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260839) | Fort Worth, TX | Onsite | 2026-09-16 | Rolling | 🟢 Open | ❔ |
@@ -242,7 +247,6 @@
 | [TRC Companies](generated/companies/trc-companies.md) | [Data Science Intern](https://go.vansh.nyc/1P1) | Exton, PA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [UL Solutions](generated/companies/ul-solutions.md) | [Data Science Intern](https://go.vansh.nyc/DO) | Northbrook, IL +1 | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |
 | [UL Solutions](generated/companies/ul-solutions.md) | [Data Science Intern](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/10629) | Northbrook, IL +1 | Onsite | 2026-09-28 | Rolling | 🟢 Open | ❔ |
-| [Underwriters Laboratories](generated/companies/underwriters-laboratories.md) | [Data Science Intern](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) | Remote | Remote | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [Underwriters Laboratories](generated/companies/underwriters-laboratories.md) | [Data Science Intern](https://go.vansh.nyc/1Uy) | USA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [United Educators](generated/companies/united-educators.md) | [Data Scientist Intern](https://go.vansh.nyc/1WU) | Bethesda, MD | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Vanguard](generated/companies/vanguard.md) | [Data Science Intern - Information Technology](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Data-Science--PA-_181766) | Malvern, PA | Onsite | 2026-08-20 | Rolling | 🟢 Open | ❔ |
@@ -297,7 +301,6 @@
 | [Bank of Montreal](generated/companies/bank-of-montreal.md) | [Data Science Risk Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Risk-Analyst--Winter-2027--Co-op-Internship----4-Months_R260024735-2) | Toronto | Onsite | 2026-09-07 | Rolling | 🔴 Closed | ❔ |
 | [Bank of Montreal](generated/companies/bank-of-montreal.md) | [Data Scientist Co-op/Internship - Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist--Fall-2026---Co-op-Internship----12-months_R260019879) | Toronto | Onsite | 2026-07-07 | Rolling | 🔴 Closed | ❔ |
 | [Barr](generated/companies/barr.md) | [Data Science Intern](https://barr.wd1.myworkdayjobs.com/barrcareers/job/Minneapolis-MN/Internship---Data-Science--Remote-_R-102342) | Minneapolis, MN | Onsite | 2026-09-16 | Rolling | 🔴 Closed | ❔ |
-| [Beli](generated/companies/beli.md) | [Data Science Intern](https://go.vansh.nyc/11U) | New York, NY | Onsite | 2026-10-28 | Rolling | 🔴 Closed | ❔ |
 | [Blue Cross Blue Shield of Michigan](generated/companies/blue-cross-blue-shield-of-michigan.md) | [Data Science / Biostatistician Intern](https://go.vansh.nyc/1xL) | Detroit, MI | Onsite | 2026-11-12 | Rolling | 🔴 Closed | ❔ |
 | [BlueCross BlueShield of Nebraska](generated/companies/bluecross-blueshield-of-nebraska.md) | [Data Intern - Data Science - Data Analytics](https://nebraskablue.wd1.myworkdayjobs.com/BCBSNE/job/Omaha-NE/Data-Intern--Summer-2027_JR101406) | Omaha, NE | Onsite | 2026-08-31 | Rolling | 🔴 Closed | ❔ |
 | [Boeing](generated/companies/boeing.md) | [Data Science Intern](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/CAN---Richmond-Canada/Data-Science-Intern_JR2026526159) | Vancouver +1 | Onsite | 2026-10-15 | Rolling | 🔴 Closed | ❔ |
@@ -560,6 +563,7 @@
 | [TWG Global](generated/companies/twg-global.md) | [Data Science Intern - MAQR](https://apply.workable.com/twgai/j/AC536E5EE2/apply) | Santa Monica, CA | Onsite | 2026-09-01 | Rolling | 🔴 Closed | ❔ |
 | [TWG Global](generated/companies/twg-global.md) | [Data Science Intern - SOLT](https://apply.workable.com/twgai/j/263B34D737/apply) | Santa Monica, CA | Onsite | 2026-09-01 | Rolling | 🔴 Closed | ❔ |
 | [U.S. Venture](generated/companies/u-s-venture.md) | [Data Science Intern - Breakthrough](https://usventure.wd1.myworkdayjobs.com/usvexternal/job/WI---Green-Bay/Data-Science-Intern---Breakthrough_R8528-1) | Green Bay, WI +1 | Onsite | 2026-08-27 | Rolling | 🔴 Closed | ❔ |
+| [Underwriters Laboratories](generated/companies/underwriters-laboratories.md) | [Data Science Intern](https://ulse.wd5.myworkdayjobs.com/ulricareers/job/Remote/Summer-2027-Data-Science-Intern---Fire-Safety-Research-Institute_JR1642-1) | Remote | Remote | 2026-12-07 | Rolling | 🔴 Closed | ❔ |
 | [URBN](generated/companies/urbn.md) | [Data Science Intern](https://homeoffice-na-urbn.icims.com/jobs/30444/job?mobile=true&needsRedirect=false) | Philadelphia, PA | Onsite | 2026-09-14 | Rolling | 🔴 Closed | ❔ |
 | [USAA](generated/companies/usaa.md) | [Data Scientist Intern](https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/Plano-Legacy/Data-Scientist-Intern_R0121200) | Plano, TX | Onsite | 2026-09-22 | Rolling | 🔴 Closed | ❔ |
 | [Vanguard](generated/companies/vanguard.md) | [Data Science Intern - College to Corporate IT](https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Charlotte-NC/College-to-Corporate-IT-Internship---Data-Science--NC-_181765) | Charlotte, NC | Onsite | 2026-08-20 | Rolling | 🔴 Closed | ❔ |
@@ -644,6 +648,7 @@
 - State Farm (3)
 - Analysis Group (2)
 - APEX Analytix (2)
+- AriensCo (2)
 - Atlassian (2)
 - AutoZone (2)
 - Barclays (2)
@@ -658,6 +663,7 @@
 - Ekimetrics (2)
 - Entergy (2)
 - First Solar (US) (2)
+- Gallo (2)
 - Global Partners (2)
 - GTI Energy (2)
 - Hadrian (2)
@@ -754,6 +760,7 @@
 - Applied Research Associates (1)
 - AspenTech (1)
 - Baxter International (1)
+- Beli (1)
 - Blackstone (1)
 - Breeze Airways (1)
 - Campbell Soup Company (1)
@@ -827,7 +834,6 @@
 - Ascension (1)
 - AtkinsRéalis (1)
 - Barr (1)
-- Beli (1)
 - Blue Cross Blue Shield of Michigan (1)
 - BlueCross BlueShield of Nebraska (1)
 - C&S Wholesale Grocers (1)

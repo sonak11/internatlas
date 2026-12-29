@@ -9,6 +9,7 @@
 | Intuitive Surgical | [Computer Vision Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000168572679) | Sunnyvale, CA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | Intuitive Surgical | [Manufacturing Software Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | Sunnyvale, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | Intuitive Surgical | [Product Management MBA Intern](https://jobs.smartrecruiters.com/Intuitive/744000163546809) | Sunnyvale, CA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
+| Intuitive Surgical | [Reinforcement Learning Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000169163197) | Sunnyvale, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | Intuitive Surgical | [AI Research Intern](https://jobs.smartrecruiters.com/Intuitive/744000151714759) | Sunnyvale, CA | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
 | Intuitive Surgical | [AI/ML Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000164381059) | Sunnyvale, CA | Onsite | 2026-11-30 | Rolling | 🔴 Closed | ❔ |
 | Intuitive Surgical | [Computer Vision Engineer Intern](https://jobs.smartrecruiters.com/Intuitive/744000133458290) | Sunnyvale, CA | Onsite | 2026-06-22 | Rolling | 🔴 Closed | ❔ |

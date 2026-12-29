@@ -6,8 +6,8 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Beli | [Data Science Intern](https://go.vansh.nyc/11U) | New York, NY | Onsite | 2026-10-28 | Rolling | 🔴 Closed | ❔ |
-| Beli | [Software Engineer Intern](https://go.vansh.nyc/11T) | New York, NY | Onsite | 2026-10-28 | Rolling | 🔴 Closed | ❔ |
+| Beli | [Data Science Intern](https://jobs.ashbyhq.com/beli/25876312-d48f-4464-bf22-3080b0ed9187/application?embed=true) | NYC | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❔ |
+| Beli | [Software Engineer Intern](https://jobs.ashbyhq.com/beli/6650a9e5-30e8-4742-979c-7bc3efe0845b/application?embed=true) | NYC | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

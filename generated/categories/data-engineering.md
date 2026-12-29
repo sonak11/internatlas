@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**317** tracked · **133** open now
+**318** tracked · **132** open now
 
 ## Current openings
 
@@ -22,8 +22,6 @@
 | [Atlassian](generated/companies/atlassian.md) | [Data Engineer Intern](https://campus-americas.icims.com/jobs/26272/data-engineer-intern%2c-2027-summer-u.s./job) | Seattle, WA | Onsite | 2026-10-05 | Rolling | 🟢 Open | ❔ |
 | [Auto-Owners Insurance](generated/companies/auto-owners-insurance.md) | [Data Engineering Intern](https://go.vansh.nyc/1cL) | Lansing, MI | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❌ |
 | [Avanade](generated/companies/avanade.md) | [Data Engineering Intern](https://go.vansh.nyc/1Nt) | Ottawa | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
-| [Barracuda Networks](generated/companies/barracuda-networks.md) | [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) | Campbell, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
-| [Barracuda Networks](generated/companies/barracuda-networks.md) | [Data Engineer Intern](https://go.vansh.nyc/22P) | Campbell, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Calamos Investments](generated/companies/calamos-investments.md) | [Data Engineering Intern](https://go.vansh.nyc/1FY) | Naperville, IL | Onsite | 2026-11-21 | Rolling | 🟢 Open | ❔ |
 | [Cambridge Investment Research](generated/companies/cambridge-investment-research.md) | [Data Engineering Intern](https://go.vansh.nyc/1cj) | Phoenix, AZ +1 | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Camping World](generated/companies/camping-world.md) | [Data Engineering Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297) | Chicago, IL +1 | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
@@ -69,6 +67,7 @@
 | [Koch](generated/companies/koch.md) | [Data Engineering Intern](https://go.vansh.nyc/242) | USA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Lennar](generated/companies/lennar.md) | [Data Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) | Miami, FL | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Lennar](generated/companies/lennar.md) | [Data Engineer Intern - Growth Specialist](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---Growth-Specialist_R26_0000004516) | Miami, FL | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
+| [Lennar](generated/companies/lennar.md) | [Data Engineering Intern](https://go.vansh.nyc/2c2) | Miami, FL | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❌ |
 | [Lockheed Martin](generated/companies/lockheed-martin.md) | [Data Engineer Intern](https://go.vansh.nyc/22J) | USA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Lockheed Martin](generated/companies/lockheed-martin.md) | [Data Engineer Intern](https://go.vansh.nyc/22C) | Colorado Springs, CO | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [LPL Financial Holdings](generated/companies/lpl-financial-holdings.md) | [Data Engineer Intern - Data](https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914) | Austin, TX +2 | Onsite | 2026-08-10 | Rolling | 🟢 Open | ❔ |
@@ -160,6 +159,8 @@
 | [APEX Analytix](generated/companies/apex-analytix.md) | [Data Engineering Intern](https://go.vansh.nyc/1ik) | Greensboro, NC | Onsite | 2026-11-05 | Rolling | 🔴 Closed | ❔ |
 | [Artisan Partners](generated/companies/artisan-partners.md) | [Data Engineer Intern - Platform & Product](https://www.artisanpartners.com/careers/career-opportunities.html?gh_jid=8132641) | Milwaukee, WI | Onsite | 2026-08-17 | Rolling | 🔴 Closed | ❔ |
 | [Auto-Owners Insurance](generated/companies/auto-owners-insurance.md) | [Data Engineering Intern - Summer 2027](https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Data-Engineering-Internship---Summer-2026_R_12318) | Lansing, MI | Onsite | 2026-08-26 | Rolling | 🔴 Closed | ❔ |
+| [Barracuda Networks](generated/companies/barracuda-networks.md) | [Data Engineer Intern](https://jobs.jobvite.com/barracuda-networks-inc/job/otqcBfwq?nl=1&nl=1&fr=false) | Campbell, CA | Onsite | 2026-12-16 | Rolling | 🔴 Closed | ❔ |
+| [Barracuda Networks](generated/companies/barracuda-networks.md) | [Data Engineer Intern](https://go.vansh.nyc/22P) | Campbell, CA | Onsite | 2026-12-16 | Rolling | 🔴 Closed | ❔ |
 | [Boston Scientific](generated/companies/boston-scientific.md) | [Data Engineer Intern](https://bostonscientific.eightfold.ai/careers/job/563602813501949) | Maple Grove, MN | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
 | [Brookhaven Lab](generated/companies/brookhaven-lab.md) | [Data Engineering Student Assistant Intern](https://go.vansh.nyc/fb) | Upton, NY | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 | [CAI](generated/companies/cai.md) | [Data Engineer Intern](https://cai.wd5.myworkdayjobs.com/computer_aid/job/PA-CLIENT-STATE/Data-Engineering-Intern_R8481) | Pennsylvania | Onsite | 2026-09-15 | Rolling | 🔴 Closed | ❔ |
@@ -338,6 +339,7 @@
 - Medpace (4)
 - Navy Federal (4)
 - GM Financial (3)
+- Lennar (3)
 - Mackenzie Investments (3)
 - State Street (3)
 - Techo-Bloc (3)
@@ -355,7 +357,6 @@
 - Astera Labs (2)
 - Atlassian (2)
 - Auto-Owners Insurance (2)
-- Barracuda Networks (2)
 - Capital One (2)
 - Constellation Energy (2)
 - CRH (2)
@@ -365,7 +366,6 @@
 - IAT Insurance Group (2)
 - ID.me (2)
 - Invenergy (2)
-- Lennar (2)
 - Lockheed Martin (2)
 - Lutron (2)
 - Marmon Holdings (2)
@@ -389,6 +389,7 @@
 - Alstom (2)
 - American Family Insurance Group (2)
 - Amgen (2)
+- Barracuda Networks (2)
 - CapTech Consulting (2)
 - Cloudflare (2)
 - Clēnera (2)

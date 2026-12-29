@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🎨 Design Internships
 
-**349** tracked · **149** open now
+**354** tracked · **154** open now
 
 ## Current openings
 
@@ -61,6 +61,7 @@
 | [Indie](generated/companies/indie.md) | [Design Verification Engineer Intern](https://go.vansh.nyc/1td) | Aliso Viejo, CA | Onsite | 2026-10-14 | Rolling | 🟢 Open | ❔ |
 | [Intel](generated/companies/intel.md) | [Design Verification Engineer Intern](https://go.vansh.nyc/1M3) | Austin, TX +3 | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Intel](generated/companies/intel.md) | [High Speed SerDes Logic Design Intern](https://go.vansh.nyc/23S) | Toronto | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
+| [KEB America](generated/companies/keb-america.md) | [Software Design Engineer Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4507357) | Shakopee, MN | Onsite | 2026-09-17 | Rolling | 🟢 Open | ❔ |
 | [Leidos](generated/companies/leidos.md) | [Network Site Design Intern](https://go.vansh.nyc/ea) | Remote | Remote | 2026-10-21 | Rolling | 🟢 Open | ❔ |
 | [Lightmatter](generated/companies/lightmatter.md) | [Design Verification Intern](https://boards.greenhouse.io/lightmatter/jobs/5493962008) | Boston, MA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
 | [Lightmatter](generated/companies/lightmatter.md) | [Design Verification Intern](https://boards.greenhouse.io/lightmatter/jobs/5474684008) | Mountain View, CA | Onsite | 2026-11-24 | Rolling | 🟢 Open | ❔ |
@@ -82,6 +83,10 @@
 | [Miller Industries, LLC](generated/companies/miller-industries-llc.md) | [Design Automation Development Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) | Fenton, MI | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Miller Industries, LLC](generated/companies/miller-industries-llc.md) | [Design Automation Development Intern](https://go.vansh.nyc/2a8) | Fenton, MI | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Minitab](generated/companies/minitab.md) | [Research & Design Intern](https://go.vansh.nyc/1QD) | State College, PA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
+| [Murata Americas](generated/companies/murata-americas.md) | [Analog Design Intern](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-Analog-Design,-Technology-Platforms-Spring-2027-CA-92101/1446858300/?ats=successfactors) | San Diego, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
+| [Murata Americas](generated/companies/murata-americas.md) | [Intern – Radio Frequency Integrated Circuit Design Validation and Characterization](https://jobs.murata.com/pSemi/job/Arlington-Heights-Intern,-RFIC-Design-Validation-and-Characterization-Spring-2027-IL-60004/1449019800/?ats=successfactors) | Arlington Heights, IL | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
+| [Murata Americas](generated/companies/murata-americas.md) | [RFIC Design Intern](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1434048800/?ats=successfactors) | San Diego, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
+| [Murata Americas](generated/companies/murata-americas.md) | [RFIC Design Intern](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) | San Diego, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Neuralink](generated/companies/neuralink.md) | [Analog and Mixed-Signal IC Design Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/7565469003?gh_jid=7565469003) | South San Francisco | Onsite | 2026-02-18 | Rolling | 🟢 Open | ❔ |
 | [Neuralink](generated/companies/neuralink.md) | [Digital IC Design Engineer Intern](https://boards.greenhouse.io/neuralink/jobs/7090489003?gh_jid=7090489003) | South San Francisco | Onsite | 2025-10-27 | Rolling | 🟢 Open | ❔ |
 | [Nokia](generated/companies/nokia.md) | [RFIC Design Intern](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011) | New Providence, NJ | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
@@ -378,6 +383,7 @@
 - Semtech (5)
 - Renesas Electronics (5)
 - AFL (4)
+- Murata Americas (4)
 - Skyworks (4)
 - Zoox (4)
 - AMD (4)
@@ -432,6 +438,7 @@
 - Databricks (1)
 - fab2 (1)
 - Indie (1)
+- KEB America (1)
 - lowRISC CIC (1)
 - Minitab (1)
 - Notion (1)

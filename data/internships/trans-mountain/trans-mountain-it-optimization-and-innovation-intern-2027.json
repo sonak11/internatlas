@@ -1,21 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "scout-ai-embedded-software-engineer-intern-2027-4ee6d9",
+  "id": "trans-mountain-it-optimization-and-innovation-intern-2027",
   "company": {
-    "name": "Scout AI",
-    "slug": "scout-ai"
+    "name": "Trans Mountain",
+    "slug": "trans-mountain"
   },
-  "role": "Embedded Software Engineer Intern",
-  "category": "embedded",
-  "apply_url": "https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true",
+  "role": "IT Optimization and Innovation Intern",
+  "category": "software-engineering",
+  "apply_url": "https://careers.transmountain.com/job/Calgary-Optimisation-IT-et-innovation,-emploi-d'%C3%A9t%C3%A9-Albe/1291874347/?ats=successfactors",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Sunnyvale",
-      "state": "CA",
-      "country": "USA"
+      "city": "Calgary",
+      "country": "AB"
     }
   ],
   "compensation": {
@@ -25,9 +24,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,9 +39,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-08",
-    "discovered": "2026-12-27",
-    "last_verified": "2026-12-28"
+    "posted": "2026-12-28",
+    "discovered": "2026-12-29",
+    "last_verified": "2026-12-29"
   },
   "status": "open",
   "tags": [

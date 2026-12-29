@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "vertiv-technical-innovation-intern-2027-44f570",
+  "id": "altren-ai-ai-data-science-intern-2027",
   "company": {
-    "name": "Vertiv",
-    "slug": "vertiv"
+    "name": "ALTREN AI",
+    "slug": "altren-ai"
   },
-  "role": "Technical Innovation Intern",
-  "category": "software-engineering",
-  "apply_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279287",
+  "role": "AI Data Science Intern",
+  "category": "ai",
+  "apply_url": "https://apply.workable.com/altrenai/j/AC536E5EE2/apply",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Westerville",
-      "state": "OH",
+      "city": "Santa Monica",
+      "state": "CA",
       "country": "USA"
     }
   ],
@@ -25,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-05",
-    "discovered": "2026-10-06",
-    "last_verified": "2026-12-28"
+    "posted": "2026-12-29",
+    "discovered": "2026-12-29",
+    "last_verified": "2026-12-29"
   },
   "status": "open",
   "tags": [

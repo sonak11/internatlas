@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "ruan-application-development-intern-2027-698f2d",
+  "id": "boston-children-s-hospital-machine-learning-in-brain-image-analysis-intern-coach-colleg-2027",
   "company": {
-    "name": "Ruan",
-    "slug": "ruan"
+    "name": "Boston Children's Hospital",
+    "slug": "boston-children-s-hospital"
   },
-  "role": "Application Development Intern",
-  "category": "software-engineering",
-  "apply_url": "https://ruan.wd5.myworkdayjobs.com/ruan_careers/job/Des-Moines-IA/Apps-Dev-Intern---Summer-2027_2026-R124",
+  "role": "Machine Learning in Brain Image Analysis Intern - COACH College",
+  "category": "machine-learning",
+  "apply_url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Des Moines",
-      "state": "IA",
+      "city": "Boston",
+      "state": "MA",
       "country": "USA"
     }
   ],
@@ -40,9 +40,9 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-21",
-    "discovered": "2026-12-26",
-    "last_verified": "2026-12-28"
+    "posted": "2026-12-28",
+    "discovered": "2026-12-29",
+    "last_verified": "2026-12-29"
   },
   "status": "open",
   "tags": [

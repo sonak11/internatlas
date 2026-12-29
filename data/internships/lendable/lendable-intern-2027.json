@@ -7,7 +7,7 @@
   },
   "role": "Intern",
   "category": "software-engineering",
-  "apply_url": "https://jobs.ashbyhq.com/lendable/e001dc0b-6e0f-46a7-95ba-38a3733db2f4/application?embed=true",
+  "apply_url": "https://jobs.ashbyhq.com/zable/e001dc0b-6e0f-46a7-95ba-38a3733db2f4/application?embed=true",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -39,11 +39,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-08-29",
+    "posted": "2026-08-28",
     "discovered": "2026-10-19",
-    "last_verified": "2026-12-09"
+    "last_verified": "2026-12-29"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"
