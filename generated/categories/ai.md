@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1512** tracked · **726** open now
+**1513** tracked · **727** open now
 
 ## Current openings
 
@@ -166,6 +166,7 @@
 | [CoBot](generated/companies/cobot.md) | [AI Research Engineer Intern](https://go.vansh.nyc/229) | Santa Clara, CA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Collaborative Robotics](generated/companies/collaborative-robotics.md) | [AI Research Engineer Intern](https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true) | Seattle, WA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Cologix](generated/companies/cologix.md) | [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply) | Columbus, OH | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
+| [Cologix](generated/companies/cologix.md) | [Software Development Intern, Data Center AI](https://go.vansh.nyc/2ce) | Columbus, OH | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Commonwealth of Massachusetts](generated/companies/commonwealth-of-massachusetts.md) | [AI Engineering Co-op Intern](https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1) | Boston, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Constellation Brands](generated/companies/constellation-brands.md) | [AI & Automation Engineering Intern](https://go.vansh.nyc/1h2) | Rochester, NY | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
 | [Constellation Brands](generated/companies/constellation-brands.md) | [AI Innovation Intern](https://go.vansh.nyc/1iF) | Rochester, NY +1 | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
@@ -1699,6 +1700,7 @@
 - Carnival Corporation (2)
 - Clarios (2)
 - CLEAR (2)
+- Cologix (2)
 - Cooper Standard (2)
 - Copart (2)
 - CornerStone Partners (2)
@@ -1854,7 +1856,6 @@
 - CME Group (1)
 - CoBot (1)
 - Collaborative Robotics (1)
-- Cologix (1)
 - Commonwealth of Massachusetts (1)
 - Crocs (1)
 - Crusoe (1)

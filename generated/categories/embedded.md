@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**447** tracked · **209** open now
+**447** tracked · **208** open now
 
 ## Current openings
 
@@ -149,7 +149,6 @@
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [SSD Firmware Engineer Intern](https://go.vansh.nyc/1Cu) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [Schneider Electric](generated/companies/schneider-electric.md) | [Firmware/Software Engineer Intern](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) | Cedar Rapids, IA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | [Schneider Electric](generated/companies/schneider-electric.md) | [Firmware/Software Engineer Intern](https://go.vansh.nyc/1VR) | Cedar Rapids, IA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
-| [Scout AI](generated/companies/scout-ai.md) | [Embedded Software Engineer Intern](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
 | [Seagate Technology](generated/companies/seagate-technology.md) | [Embedded Software Engineer Intern](https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors) | Shakopee, MN +1 | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | [Semtech](generated/companies/semtech.md) | [Firmware Intern](https://go.vansh.nyc/Jr) | Ottawa | Onsite | 2026-09-24 | Rolling | 🟢 Open | ❔ |
 | [SetPoint Medical](generated/companies/setpoint-medical.md) | [Software/Firmware Engineer Intern/Co-op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318) | Valencia | Onsite | 2026-12-19 | Rolling | 🟢 Open | ❔ |
@@ -381,6 +380,7 @@
 | [RTX](generated/companies/rtx.md) | [Embedded Software Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Summer-2027-Embedded-Software-Engineering-Intern--Onsite-_01878014) | East Hartford, CT | Onsite | 2026-09-30 | Rolling | 🔴 Closed | ❔ |
 | [RTX](generated/companies/rtx.md) | [Embedded Software Engineering Intern](https://go.vansh.nyc/BP) | East Hartford, CT | Onsite | 2026-10-26 | Rolling | 🔴 Closed | ❌ |
 | [RTX](generated/companies/rtx.md) | [Embedded System Engineering Intern](https://go.vansh.nyc/1L2) | Windsor Locks, CT | Onsite | 2026-11-24 | Rolling | 🔴 Closed | ❌ |
+| [Scout AI](generated/companies/scout-ai.md) | [Embedded Software Engineer Intern](https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292/application?embed=true) | Sunnyvale, CA | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
 | [Scout Space](generated/companies/scout-space.md) | [Embedded Firmware Engineer Intern](https://job-boards.greenhouse.io/scoutspace/jobs/5489232008) | Reston, VA | Onsite | 2026-11-19 | Rolling | 🔴 Closed | ❔ |
 | [Scout Space](generated/companies/scout-space.md) | [Embedded Firmware Engineering Intern](https://go.vansh.nyc/1CU) | Reston, VA +1 | Onsite | 2026-11-19 | Rolling | 🔴 Closed | ❌ |
 | [Seagate Technology](generated/companies/seagate-technology.md) | [Embedded Firmware Intern, Research Group](https://go.vansh.nyc/1zu) | Longmont, CO | Onsite | 2026-11-14 | Rolling | 🔴 Closed | ❔ |
@@ -583,7 +583,6 @@
 - Price Industries (1)
 - Q-Block Computing (1)
 - REGENT (1)
-- Scout AI (1)
 - SetPoint Medical (1)
 - SK Hynix Memory Solution (1)
 - SK hynix memory solutions America Inc. (1)
@@ -632,6 +631,7 @@
 - Quantum Signal AI (1)
 - Redwood Materials (1)
 - Robert Bosch Venture Capital (1)
+- Scout AI (1)
 - Shield (1)
 - Smith+Nephew (1)
 - Textron (1)

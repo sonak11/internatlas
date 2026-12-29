@@ -33,19 +33,19 @@ _Generated 2026-12-29_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8596 | `██████████████` |
-| ai | 1512 | `███` |
+| software-engineering | 8602 | `██████████████` |
+| ai | 1513 | `███` |
 | machine-learning | 643 | `█` |
 | data-science | 587 | `█` |
 | quant | 448 | `█` |
 | embedded | 447 | `█` |
 | hardware | 444 | `█` |
-| research | 431 | `█` |
+| research | 432 | `█` |
 | security | 406 | `█` |
 | product | 406 | `█` |
 | design | 354 | `█` |
 | data-engineering | 318 | `█` |
-| cloud | 249 | `█` |
+| cloud | 250 | `█` |
 
 ## Newest listings
 
@@ -62,13 +62,13 @@ _Generated 2026-12-29_
 - 2026-12-29 — **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764)
 - 2026-12-29 — **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154)
 - 2026-12-29 — **BAE Systems**: [Technical Intern 4](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043)
+- 2026-12-29 — **Bitdeer**: [Research Engineer Intern, Model Efficiency](https://go.vansh.nyc/2cd)
 - 2026-12-29 — **Cologix**: [Business Intelligence & Data Analytics Intern](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade/apply)
+- 2026-12-29 — **Cologix**: [Business Intelligence & Data Analytics Intern](https://go.vansh.nyc/2cf)
 - 2026-12-29 — **Cologix**: [Data Center AI and Software Development Intern](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply)
+- 2026-12-29 — **Cologix**: [Software Development Intern, Data Center AI](https://go.vansh.nyc/2ce)
 - 2026-12-29 — **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238083)
 - 2026-12-29 — **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5237938)
-- 2026-12-29 — **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5238048)
-- 2026-12-29 — **General Atomics**: [Undergraduate Intern - Technical](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25539&siteid=5313&PageType=JobDetails&jobid=5234636)
-- 2026-12-29 — **Port Authority NY NJ**: [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false)
 
 ## Recently closed
 
@@ -97,6 +97,7 @@ _Generated 2026-12-29_
 - Amazon — Junior Software Development Engineer Intern - Jr. Developer Program
 - Amentum — Digital & Logic Design Engineer Intern
 - Ameren — Crisis Management Meteorology Intern
+- American Family Insurance Group — Enterprise Data Intern, Enablement, Service & Support
 - American Family Insurance Group — Enterprise Data Intern - Enablement, Service & Support
 - Amgen — R&D Business Insights & Performance Intern
 - Amperity — Software Development Engineer Intern
@@ -209,6 +210,7 @@ _Generated 2026-12-29_
 - Centene — Data Analytics Intern - Specialty Pharmacy, Undergraduate
 - Centene — Health Equity Data Analyst Intern - Undergraduate
 - Cerebras — Signal Integrity/Power Integrity Intern
+- Certa — Frontend Engineer Intern
 - CesiumAstro — Electrical Engineering Intern - FPGA
 - CesiumAstro — Electrical Engineering Intern, FPGA
 - CesiumAstro — Electrical Engineering Intern - Hardware
@@ -227,6 +229,7 @@ _Generated 2026-12-29_
 - Clarios — IT Digital/AI Intern - Summer 2027
 - Clear Lakes Dental Franchise — Software Engineer Intern
 - Cloudflare — People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)
+- CNA Insurance — Software Engineering Intern, Technology
 - Coinbase — Acceleration Programs Intern
 - Coinbase — Analytics Engineer Intern
 - Coinbase — Analytics Engineer Intern
@@ -287,6 +290,7 @@ _Generated 2026-12-29_
 - Draper — Systems Engineer Intern
 - Draper — Systems Integration & Test Intern
 - DriveTime — Software Engineer Intern - Summer 2027
+- DriveTime — Software Engineering Intern
 - DV Group — Quantitative Risk Intern
 - DV Trading — Quantitative Risk Intern
 - Eight Sleep — Hardware Support & Test Intern
@@ -401,6 +405,7 @@ _Generated 2026-12-29_
 - ICD — Cyber Security Intern
 - Idaho National Laboratory — Computational Science and AI/SI Intern
 - Idaho National Laboratory — Large Language Models (LLM) Testing and Analysis Intern
+- Illinois Tool Works — Product Management Intern
 - Illinois Tool Works — Product Management Intern
 - Impulse Space — Enterprise Software Engineer Intern
 - Impulse Space — Enterprise Software Engineer Intern
@@ -589,6 +594,7 @@ _Generated 2026-12-29_
 - Podium Automation — Software Engineer Intern - Summer 2027
 - PODS — Marketing Analytics/Business Intelligence Intern
 - Point72 — Quantitative Developer Intern
+- Port Authority NY NJ — Roadside Tolling and Data Analytics Intern
 - Post Holdings — SAP Programming/ABAP Intern
 - PPL — AI Governance & Automation Intern
 - PPL — Information Technology Intern
@@ -660,6 +666,8 @@ _Generated 2026-12-29_
 - Samsara — Account Development Representative Intern - Phoenix
 - Samsara — Account Development Representative Intern - Phoenix
 - Samsung Semiconductor — AI Application Engineer Intern
+- Santander — Data & Analytics Intern
+- Santander — Digital Product Management & Transformation Intern
 - Saronic — Forward Deployed Engineer Intern - Summer 2027
 - SAS — Quantum Research & Development Intern
 - Saviynt — Research Scientist Intern
@@ -667,6 +675,7 @@ _Generated 2026-12-29_
 - Schneider Electric — Offer Management Intern
 - Schonfeld — PhD Quantitative Research Intern
 - Schonfeld — Platform Engineering Intern
+- Scout AI — Embedded Software Engineer Intern
 - Scout Clean Energy — Geospatial Intern
 - Seagate Technology — Research Intern - ML and Security
 - Seasats — Electronics Engineering Intern
@@ -860,6 +869,7 @@ _Generated 2026-12-29_
 - TTM Technologies — Software Engineer Intern
 - TTP — Software Engineering Intern
 - Two Six Technologies — Systems Software Engineer Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - Unanet — AI Builder Intern

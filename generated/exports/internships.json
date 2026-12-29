@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-29",
-  "count": 14841,
+  "count": 14850,
   "internships": [
     {
       "schema_version": "1.0",
@@ -42460,7 +42460,7 @@
         "discovered": "2026-12-19",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -95657,6 +95657,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "bitdeer-research-engineer-intern-model-efficiency-2027",
+      "company": {
+        "name": "Bitdeer",
+        "slug": "bitdeer"
+      },
+      "role": "Research Engineer Intern, Model Efficiency",
+      "category": "research",
+      "apply_url": "https://go.vansh.nyc/2cd",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Austin",
+          "state": "TX",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "bitgo-product-management-intern-2027",
       "company": {
         "name": "BitGo",
@@ -146335,7 +146387,7 @@
         "discovered": "2026-10-28",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -164732,7 +164784,7 @@
         "discovered": "2026-11-03",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -169481,7 +169533,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "cologix-business-intelligence-data-analytics-intern-2027",
+      "id": "cologix-business-intelligence-data-analytics-intern-2027-69f072",
       "company": {
         "name": "Cologix",
         "slug": "cologix"
@@ -169543,6 +169595,68 @@
     },
     {
       "schema_version": "1.0",
+      "id": "cologix-business-intelligence-data-analytics-intern-2027",
+      "company": {
+        "name": "Cologix",
+        "slug": "cologix"
+      },
+      "role": "Business Intelligence & Data Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2cf",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Ashburn",
+          "state": "VA",
+          "country": "USA"
+        },
+        {
+          "city": "Columbus",
+          "state": "OH",
+          "country": "USA"
+        },
+        {
+          "city": "Denver",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "cologix-data-center-ai-and-software-development-intern-2027",
       "company": {
         "name": "Cologix",
@@ -169591,6 +169705,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "cologix-software-development-intern-data-center-ai-2027",
+      "company": {
+        "name": "Cologix",
+        "slug": "cologix"
+      },
+      "role": "Software Development Intern, Data Center AI",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/2ce",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Columbus",
+          "state": "OH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -205233,7 +205399,7 @@
         "discovered": "2026-11-03",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -323012,7 +323178,7 @@
         "discovered": "2026-09-16",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -492393,6 +492559,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "oshkosh-digital-technology-intern-application-development-2027",
+      "company": {
+        "name": "Oshkosh",
+        "slug": "oshkosh"
+      },
+      "role": "Digital Technology Intern, Application Development",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2ck",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Roy",
+          "state": "UT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "oshkosh-digital-technology-intern-application-development-year-round-2026",
       "company": {
         "name": "Oshkosh",
@@ -503183,6 +503401,110 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "paylocity-implementation-software-engineer-intern-2027-082dab",
+      "company": {
+        "name": "Paylocity",
+        "slug": "paylocity"
+      },
+      "role": "Implementation Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2ci",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Pittsford",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-19",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "paylocity-implementation-software-engineer-intern-2027-906588",
+      "company": {
+        "name": "Paylocity",
+        "slug": "paylocity"
+      },
+      "role": "Implementation Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2cj",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Schaumburg",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-22",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -518467,6 +518789,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "port-authority-ny-nj-customer-service-data-analytics-intern-e-zpass-2027",
+      "company": {
+        "name": "Port Authority NY NJ",
+        "slug": "port-authority-ny-nj"
+      },
+      "role": "Customer Service & Data Analytics Intern, E-ZPass",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2cg",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "port-authority-ny-nj-data-analysis-performance-reporting-intern-2027",
       "company": {
         "name": "Port Authority NY NJ",
@@ -518873,7 +519247,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -547376,7 +547750,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "redwire-software-engineer-intern-2027",
+      "id": "redwire-software-engineer-intern-2027-8ba9b7",
       "company": {
         "name": "Redwire",
         "slug": "redwire"
@@ -547424,6 +547798,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "redwire-software-engineer-intern-2027",
+      "company": {
+        "name": "Redwire",
+        "slug": "redwire"
+      },
+      "role": "Software Engineer Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2ch",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Centennial",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -602334,7 +602760,7 @@
         "discovered": "2026-12-19",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602442,7 +602868,7 @@
         "discovered": "2026-12-19",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -607846,7 +608272,7 @@
         "discovered": "2026-12-09",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -741548,7 +741974,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-29"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -789214,6 +789640,58 @@
         "last_verified": "2026-12-12"
       },
       "status": "closed",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "xpansiv-devops-intern-2027",
+      "company": {
+        "name": "Xpansiv",
+        "slug": "xpansiv"
+      },
+      "role": "DevOps Intern",
+      "category": "cloud",
+      "apply_url": "https://go.vansh.nyc/2cn",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-29",
+        "last_verified": "2026-12-29"
+      },
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:vanshb03"

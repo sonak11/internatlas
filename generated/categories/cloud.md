@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ☁️ Cloud Internships
 
-**249** tracked · **140** open now
+**250** tracked · **141** open now
 
 ## Current openings
 
@@ -148,6 +148,7 @@
 | [Tyler Technologies](generated/companies/tyler-technologies.md) | [DevOps Engineer Intern](https://go.vansh.nyc/2c7) | Plano, TX | Onsite | 2026-12-27 | Rolling | 🟢 Open | ❔ |
 | [University of Arkansas](generated/companies/university-of-arkansas.md) | [Cloud Data Integration and Infrastructure Analytics Intern](https://go.vansh.nyc/21X) | Fayetteville, AR | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Western Alliance Bancorporation](generated/companies/western-alliance-bancorporation.md) | [Platform Engineering Intern](https://go.vansh.nyc/1jh) | Columbus, OH | Onsite | 2026-11-05 | Rolling | 🟢 Open | ❔ |
+| [Xpansiv](generated/companies/xpansiv.md) | [DevOps Intern](https://go.vansh.nyc/2cn) | New York, NY | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [AbbVie](generated/companies/abbvie.md) | [Business Technology Solutions Intern - Cloud Engineering](https://go.vansh.nyc/1tv) | North Chicago, IL | Onsite | 2026-09-25 | Rolling | 🔴 Closed | ❔ |
 | [Aerospace Corporation](generated/companies/aerospace-corporation.md) | [Cloud Solutions Engineer / Site Reliability Intern](https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016714) | El Segundo, CA +2 | Onsite | 2026-10-19 | Rolling | 🔴 Closed | ❌ |
 | [Aerospace Corporation](generated/companies/aerospace-corporation.md) | [Cloud Solutions Engineer Intern, Site Reliability](https://go.vansh.nyc/gq) | El Segundo, CA +2 | Onsite | 2026-10-21 | Rolling | 🔴 Closed | ❌ |
@@ -353,6 +354,7 @@
 - TransMarket Group (1)
 - Tyler Technologies (1)
 - University of Arkansas (1)
+- Xpansiv (1)
 - AbbVie (1)
 - Air Products (1)
 - Allegion (1)
