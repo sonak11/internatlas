@@ -18,6 +18,7 @@
 | ENGIE | [GIS Intern - Grid Scale Renewables](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)%E2%80%8B-TX-77056/1377256755/?ats=successfactors) | Houston, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | ENGIE | [Performance Analytics Intern](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors) | Houston, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | ENGIE | [Performance Reporting Intern](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors) | Houston, TX | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| ENGIE | [Utility Performance Engineer Intern](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors) | Iowa City, IA | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 
 ## Related
 

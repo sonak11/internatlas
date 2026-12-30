@@ -11,7 +11,7 @@ _Generated 2026-12-30_
 | Tesla | 332 |
 | TikTok | 320 |
 | RTX | 253 |
-| Amazon | 140 |
+| Amazon | 141 |
 | ByteDance | 131 |
 | Royal Bank of Canada | 131 |
 | NVIDIA | 126 |
@@ -33,13 +33,13 @@ _Generated 2026-12-30_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8629 | `██████████████` |
-| ai | 1523 | `███` |
-| machine-learning | 644 | `█` |
+| software-engineering | 8636 | `██████████████` |
+| ai | 1524 | `███` |
+| machine-learning | 645 | `█` |
 | data-science | 588 | `█` |
 | embedded | 450 | `█` |
 | quant | 448 | `█` |
-| hardware | 444 | `█` |
+| hardware | 445 | `█` |
 | research | 432 | `█` |
 | security | 409 | `█` |
 | product | 406 | `█` |
@@ -49,6 +49,7 @@ _Generated 2026-12-30_
 
 ## Newest listings
 
+- 2026-12-30 — **ENGIE**: [Utility Performance Engineer Intern](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors)
 - 2026-12-29 — **Altis**: [Software Engineering Intern](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true)
 - 2026-12-29 — **Altis**: [Software Engineering Intern](https://go.vansh.nyc/2cy)
 - 2026-12-29 — **ALTREN AI**: [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply)
@@ -68,7 +69,6 @@ _Generated 2026-12-30_
 - 2026-12-29 — **Bank of Montreal**: [Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2)
 - 2026-12-29 — **Bank of Montreal**: [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1)
 - 2026-12-29 — **Bank of Montreal**: [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2)
-- 2026-12-29 — **Bank of Montreal**: [Valuation Product Controls Analyst Co-op Intern - Summer 2027, 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874-2)
 
 ## Recently closed
 
@@ -366,6 +366,7 @@ _Generated 2026-12-30_
 - GM Financial — Product Owner Intern
 - Google — Data Science PhD Intern
 - Google — Software Engineering or Site Reliability Engineering PhD Intern
+- Government of Nova Scotia — Agricultural Data Solutions Intern
 - Great American Insurance Company — Data Engineer Intern
 - Great American Insurance Company — IT Data Intern
 - GRVTY — AI Scientist Intern
@@ -666,6 +667,7 @@ _Generated 2026-12-30_
 - Shield — Software Engineering Intern
 - Shield AI — Software Engineering Intern
 - SIDEARM Sports — Partner Intelligence Intern
+- SIG SAUER — Electrical/Computer Engineering Intern - Uncrewed Systems
 - SIG SAUER — Electrical Engineer Intern
 - Signet Jewelers — AWS Developer Intern
 - Signet Jewelers — Business Analyst Intern
@@ -709,6 +711,7 @@ _Generated 2026-12-30_
 - State Street — Enterprise Risk Management – Interest Rate Risk Intern
 - State Street — Enterprise Risk Management Intern - Centralized Modeling, Analytics and Operations
 - State Street — Liquidity Product Intern - Liquidity Product Team
+- State Street — Product Intern - Data Intelligence
 - State Street — Software Engineer Intern
 - State Street — Software Engineer Intern
 - Stoke Space — Software Intern
@@ -798,6 +801,7 @@ _Generated 2026-12-30_
 - The Toro Company — IT Business Analyst Intern, Ditch Witch
 - The Wonderful Company — Corporate Social Responsibility Intern - Health and Wellness Data and Analytics
 - Thrivent — Application Engineer Intern - Investments
+- Thrivent — Application Engineer Intern, Investments
 - Thrivent — Associate Software Engineer Intern
 - TikTok — Backend Software Engineer Intern
 - TikTok — Backend Software Engineer Intern - Digital Content Center
@@ -814,6 +818,7 @@ _Generated 2026-12-30_
 - TikTok — Product Operations Intern
 - TikTok — Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture
 - TikTok — Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch
+- TikTok — Research Scientist Intern - Neural Graphics and World Models
 - TikTok — Software Development Engineer Intern, Global E-Commerce Quality Platform & AI Test Automation
 - TikTok — Software Engineer Intern
 - TikTok — Software Engineer Intern
@@ -831,7 +836,6 @@ _Generated 2026-12-30_
 - TTM Technologies — Software Engineer Intern
 - TTP — Software Engineering Intern
 - Two Six Technologies — Systems Software Engineer Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Uhaul — Software Development Intern
 - Unanet — AI Builder Intern

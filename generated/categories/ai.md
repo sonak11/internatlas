@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1523** tracked · **729** open now
+**1524** tracked · **730** open now
 
 ## Current openings
 
@@ -590,6 +590,7 @@
 | [Siemens](generated/companies/siemens.md) | [AI Software Developer Intern, T&I](https://go.vansh.nyc/29q) | Mason, OH | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | [Siemens Digital Industries Software](generated/companies/siemens-digital-industries-software.md) | [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x) | Mason, OH | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Sierra Nevada Corporation](generated/companies/sierra-nevada-corporation.md) | [AI Intern](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254) | Lone Tree, CO | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
+| [Sierra Nevada Corporation](generated/companies/sierra-nevada-corporation.md) | [AI Intern](https://go.vansh.nyc/2cX) | Lone Tree, CO | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
 | [Silna Health](generated/companies/silna-health.md) | [AI Deployment Analyst Intern](https://jobs.ashbyhq.com/silnahealth.com/adee4411-305e-4eac-9a31-d0554295f1a4/application?embed=true) | NYC | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Silna Health](generated/companies/silna-health.md) | [AI Deployment Analyst Intern](https://go.vansh.nyc/28J) | New York, NY | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Silna Health](generated/companies/silna-health.md) | [Applied AI Engineer Intern](https://jobs.ashbyhq.com/silnahealth.com/46da25e7-e7c7-48e2-9973-4df9fe1bcd5f/application?embed=true) | NYC | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
@@ -1764,6 +1765,7 @@
 - Scout AI (2)
 - ShyftLabs (2)
 - Siemens (2)
+- Sierra Nevada Corporation (2)
 - Simbe Robotics (2)
 - Springs Window Fashions (2)
 - SPX Technologies (2)
@@ -1960,7 +1962,6 @@
 - Schnucks (1)
 - SemiAnalysis (1)
 - Siemens Digital Industries Software (1)
-- Sierra Nevada Corporation (1)
 - SimIS (1)
 - Skyworks (1)
 - SOCOTEC UK & Ireland (1)

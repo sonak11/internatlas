@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🧠 Machine Learning Internships
 
-**644** tracked · **375** open now
+**645** tracked · **376** open now
 
 ## Current openings
 
@@ -260,6 +260,7 @@
 | [Susquehanna International Group](generated/companies/susquehanna-international-group.md) | [Machine Learning Engineering Intern](https://go.vansh.nyc/RM) | Bala Cynwyd, PA | Onsite | 2026-10-18 | Rolling | 🟢 Open | ❔ |
 | [Tahoe Therapeutics](generated/companies/tahoe-therapeutics.md) | [Machine Learning Research Intern](https://jobs.lever.co/tahoebio-ai/8c201ed5-7ee1-4fdf-aa6b-fa8efb43c336/apply) | South SF | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Tahoe Therapeutics](generated/companies/tahoe-therapeutics.md) | [Machine Learning Research Intern](https://go.vansh.nyc/215) | San Francisco, CA | Onsite | 2026-03-17 | Rolling | 🟢 Open | ❔ |
+| [Takeda](generated/companies/takeda.md) | [AI/ML for Drug Discovery Intern](https://go.vansh.nyc/2cT) | Cambridge, MA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Takeda](generated/companies/takeda.md) | [Manufacturing Science AI/ML Intern](https://takeda.wd502.myworkdayjobs.com/external/job/USA---IL---Round-Lake---Drug-Delivery/XMLNAME-2027-Summer-Internship-Program--Manufacturing-Science-AI-ML-Intern_R0193740) | Round Lake, IL | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Takeda](generated/companies/takeda.md) | [Manufacturing Science AI/ML Intern](https://go.vansh.nyc/29g) | Round Lake, IL | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Machine Learning Engineer Intern, Factory Software](https://go.vansh.nyc/1aC) | Fremont, CA | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
@@ -704,6 +705,7 @@
 - Seagate Technology (3)
 - Seven Research (3)
 - Siemens (3)
+- Takeda (3)
 - Brain Co. (3)
 - Corning (3)
 - Genentech (3)
@@ -734,7 +736,6 @@
 - Scale AI (2)
 - Sigma Computing (2)
 - Tahoe Therapeutics (2)
-- Takeda (2)
 - The Home Depot (2)
 - TMEIC Corporation Americas (2)
 - Trench Group (2)
