@@ -33,7 +33,7 @@ _Generated 2026-12-30_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8636 | `██████████████` |
+| software-engineering | 8653 | `██████████████` |
 | ai | 1524 | `███` |
 | machine-learning | 645 | `█` |
 | data-science | 588 | `█` |
@@ -45,30 +45,30 @@ _Generated 2026-12-30_
 | product | 406 | `█` |
 | design | 357 | `█` |
 | data-engineering | 318 | `█` |
-| cloud | 250 | `█` |
+| cloud | 255 | `█` |
 
 ## Newest listings
 
-- 2026-12-30 — **ENGIE**: [Utility Performance Engineer Intern](https://jobs.engie.com/job/IOWA-CITY-Intern_Utility-Performance-Engineer-IA-52240/1382628755/?ats=successfactors)
-- 2026-12-29 — **Altis**: [Software Engineering Intern](https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true)
-- 2026-12-29 — **Altis**: [Software Engineering Intern](https://go.vansh.nyc/2cy)
-- 2026-12-29 — **ALTREN AI**: [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply)
-- 2026-12-29 — **ALTREN AI**: [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://apply.workable.com/altrenai/j/263B34D737/apply)
-- 2026-12-29 — **Archer Daniels Midland**: [Audit Data Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907)
-- 2026-12-29 — **Archer Daniels Midland**: [Power BI & Database Management Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238)
-- 2026-12-29 — **BAE Systems**: [Software Engineer 1 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347)
-- 2026-12-29 — **BAE Systems**: [Software Engineer 2 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305469)
-- 2026-12-29 — **BAE Systems**: [Software Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042)
-- 2026-12-29 — **BAE Systems**: [Technical 3 Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=305180)
-- 2026-12-29 — **BAE Systems**: [Technical Intern 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355)
-- 2026-12-29 — **BAE Systems**: [Technical Intern 2](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306222)
-- 2026-12-29 — **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306764)
-- 2026-12-29 — **BAE Systems**: [Technical Intern 3](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=301154)
-- 2026-12-29 — **BAE Systems**: [Technical Intern 4](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302043)
-- 2026-12-29 — **Bank of Montreal**: [Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1)
-- 2026-12-29 — **Bank of Montreal**: [Data Analyst Co-op Intern](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-2)
-- 2026-12-29 — **Bank of Montreal**: [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1)
-- 2026-12-29 — **Bank of Montreal**: [Data Science Analyst Co-op Intern - Audit AI & Analytics](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-2)
+- 2026-12-30 — **DC Water**: [Engineering and Technical Services Planning Intern](https://go.vansh.nyc/2cZ)
+- 2026-12-30 — **DC Water**: [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399)
+- 2026-12-30 — **DC Water**: [Facilities Asset Data Analytics Intern](https://go.vansh.nyc/2d5)
+- 2026-12-30 — **DC Water**: [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396)
+- 2026-12-30 — **DC Water**: [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394)
+- 2026-12-30 — **DC Water**: [Innovation Intern](https://go.vansh.nyc/2d3)
+- 2026-12-30 — **DC Water**: [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1)
+- 2026-12-30 — **DC Water**: [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0)
+- 2026-12-30 — **DC Water**: [Project Management Information Systems Analyst Intern](https://go.vansh.nyc/2d4)
+- 2026-12-30 — **DC Water**: [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392)
+- 2026-12-30 — **DC Water**: [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390)
+- 2026-12-30 — **DC Water**: [Summer Intern - LFDC Inventory Data](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384)
+- 2026-12-30 — **DC Water**: [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382)
+- 2026-12-30 — **DC Water**: [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412)
+- 2026-12-30 — **DC Water**: [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402)
+- 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407)
+- 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406)
+- 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://go.vansh.nyc/2d2)
+- 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404)
+- 2026-12-30 — **DC Water**: [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405)
 
 ## Recently closed
 
@@ -172,11 +172,13 @@ _Generated 2026-12-30_
 - Booz Allen — Data Scientist Intern - University
 - Booz Allen — Quantum Computing Research Intern - University
 - Booz Allen — Quantum Research Intern - Summer 2027
+- Booz Allen — Software Developer Intern
 - Booz Allen — Software Developer Intern - University
 - Booz Allen — Systems Engineer Intern - Summer Games
 - Booz Allen — Systems Engineer Intern - University - 2027 Summer Games
 - Booz Allen — Systems Engineer Intern - University
 - Bosch — Information Security and Privacy Intern
+- Bosch — Software Engineer Intern, Agentic AI Platform
 - Brave — Software Engineer Intern
 - Bristol Myers Squibb — Data Science Intern - MS/PhD
 - Brunswick — G3 Software Engineer Intern
@@ -263,6 +265,7 @@ _Generated 2026-12-30_
 - CVS Health — Innovation & Technology Internship - Product & Agile Delivery
 - CVS Health — Innovation & Technology Internship - Software Engineering: Data & Intelligence
 - CVS Health — Store Brands Corporate Internship
+- Dare — Trading Intern
 - Databricks — Software Engineering Intern (2027 Start) - Amsterdam
 - Datadog — Applied Science Intern
 - Davidson Kempner — Quantitative Investment Research Intern
@@ -273,6 +276,8 @@ _Generated 2026-12-30_
 - Dewberry — GIS Analyst Intern
 - Diamond Foundry — Device Engineering Intern
 - Dick's Sporting Goods — Product Management Intern - Corporate Internship
+- Diffuse Bio — ML Research Intern
+- Diffuse Bio — Software Engineering Intern
 - Disney — AI Software Engineering Intern
 - Disney — Site Reliability Engineering Intern
 - Divergent Technologies — Production Business Intelligence Intern
@@ -340,12 +345,15 @@ _Generated 2026-12-30_
 - GEICO — TDP Software and AI Intern
 - Genentech — 2027 Fall Intern - Multiple Teams
 - Genentech — 2027 Summer Intern - Agentic AI for Drug Discovery
+- Genentech — 2027 Summer Intern - AI Biology & Translation
 - Genentech — 2027 Summer Intern - AIBT
 - Genentech — 2027 Summer Intern - Multimodal AI - Lab Automation
 - Genentech — Agentic AI Intern - AI for Drug Discovery
 - Genentech — AI for Drug Discovery Intern
 - Genentech — Clinical AI Intern - AI for Biology & Translation - AIBT
+- Genentech — Computational Sciences Center of Excellence Intern - Analytics and Workflows
 - Genentech — Computational Sciences Intern - Center of Excellence
+- Genentech — Data and Digital Catalysts Intern
 - Genentech — Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt
 - Genentech — Machine Learning Scientist Intern - AI for Drug Discovery - AIDD
 - Genentech — Scientific Reasoning & Agents Intern
@@ -479,6 +487,7 @@ _Generated 2026-12-30_
 - Madison International Realty — Business Analytics Intern
 - ManTech — C/C++ Developer Intern
 - ManTech — C/C++ Developer Intern
+- Mantlebio — Computational Biology Research Engineer Intern
 - Marvell — Data Center Silicon Hardware Engineering Intern Co-op - BS
 - Marvell — Design for Test Intern
 - Marvell — Design for Test Intern
@@ -519,6 +528,7 @@ _Generated 2026-12-30_
 - MSA Safety — Electrical Engineering Technology Intern Co-op
 - National Life — Data Science Intern - Summer 2027
 - Navy Federal — Associate Data Engineer Intern
+- Navy Federal — Associate Product Security Engineer Intern
 - Navy Federal — Associate Zero Trust Information Security Analyst Intern
 - Navy Federal — Summer Associate Internship - Technical Product Analyst
 - Nemours — Information Security Intern
@@ -551,6 +561,7 @@ _Generated 2026-12-30_
 - OpusClip — AI Product Management Intern
 - Oshkosh — Software Engineer Intern - Software - Summer 2027
 - Paccar — Application Developer Intern
+- Paccar — Pricing & Sales Analytics Intern
 - Paccar — Summer Internship - Advanced Controls - Automated Vehicle Diagnostics
 - Pacific Defense — Software Engineer Intern
 - Pacific Defense — Software Engineering Intern
@@ -563,6 +574,7 @@ _Generated 2026-12-30_
 - Parsons — Electrical Engineering Intern
 - PCL Construction — Cybersecurity Intern
 - Peak Energy — Systems Integration and Test Engineer Intern - Winter 2027
+- Pebl — DevSecOps Intern
 - Pella — Data Engineer Intern - Summer 2027
 - Pennsylvania State University — Energy Savings Program Intern
 - Philips — Upstream Product Management Intern
@@ -618,11 +630,13 @@ _Generated 2026-12-30_
 - Rivian — Cybersecurity Intern
 - Rivian — Software Engineering Intern
 - Rivian and Volkswagen Group Technologies — Mechanical Lab Engineering Intern
+- Robert Bosch LLC — Software Engineering Intern, Agentic AI Platform
 - Robert Bosch Venture Capital — Product Management Intern
 - Robert Bosch Venture Capital — Quality Projects Intern
 - Robinhood — Software Engineer Intern - Android - Summer 2027
 - Robinhood — Software Engineering Intern, Android (Summer 2027)
 - Roche — Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution
+- Roche — Digital Pathology Intern
 - Roche — Product Definition Intern - Multiple Teams
 - Roche — Systems & Hardware Development Intern
 - Rocket Companies — Marketing Application Developer Intern
@@ -649,6 +663,7 @@ _Generated 2026-12-30_
 - Samsara — Account Development Representative Intern - Phoenix
 - Samsara — Account Development Representative Intern - Phoenix
 - Samsara — Account Development Representative Intern - Phoenix
+- Samsara — Software Engineering Internship - London
 - Samsung Semiconductor — AI Application Engineer Intern
 - Santander — Data & Analytics Intern
 - Santander — Digital Product Management & Transformation Intern
@@ -868,6 +883,7 @@ _Generated 2026-12-30_
 - Vizient — Contract Operations Intern - Analytics
 - Vizient — Data Management Intern
 - Vizo Financial Corporate Credit Union — Software Development Intern
+- Vooma — Software Engineering Intern
 - Walmart — Corporate Intern: APD Automation Engineer
 - Walmart — MBA Product Manager Intern - MBA
 - Watts Water — Strategic Marketing Intern - Analytics & Segmentation

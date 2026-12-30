@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-30
 
-## 🆕 New this week (705)
+## 🆕 New this week (727)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ALTREN AI** — [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) · ai · —
@@ -166,6 +166,26 @@
 - **CoxHealth** — [IT Software Engineer Intern](https://go.vansh.nyc/2bS) · software-engineering · —
 - **CrowdStrike** — [Threat Intelligence Launch Intern](https://go.vansh.nyc/2b5) · software-engineering · —
 - **Cummins** — [Information Technology Intern](https://go.vansh.nyc/28R) · software-engineering · —
+- **DC Water** — [Engineering and Technical Services Planning Intern](https://go.vansh.nyc/2cZ) · software-engineering · —
+- **DC Water** — [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) · software-engineering · —
+- **DC Water** — [Facilities Asset Data Analytics Intern](https://go.vansh.nyc/2d5) · software-engineering · —
+- **DC Water** — [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) · software-engineering · —
+- **DC Water** — [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) · software-engineering · —
+- **DC Water** — [Innovation Intern](https://go.vansh.nyc/2d3) · software-engineering · —
+- **DC Water** — [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1) · software-engineering · —
+- **DC Water** — [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) · software-engineering · —
+- **DC Water** — [Project Management Information Systems Analyst Intern](https://go.vansh.nyc/2d4) · software-engineering · —
+- **DC Water** — [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) · software-engineering · —
+- **DC Water** — [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) · software-engineering · —
+- **DC Water** — [Summer Intern - LFDC Inventory Data](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2384) · software-engineering · —
+- **DC Water** — [Summer Intern - Operations Asset Management](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2382) · software-engineering · —
+- **DC Water** — [Summer Intern Project Management Information Systems Analyst](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2412) · software-engineering · —
+- **DC Water** — [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402) · software-engineering · —
+- **DC Water** — [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) · cloud · —
+- **DC Water** — [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) · cloud · —
+- **DC Water** — [Water Infrastructure Intern](https://go.vansh.nyc/2d2) · cloud · —
+- **DC Water** — [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) · cloud · —
+- **DC Water** — [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) · cloud · —
 - **Dalio Family Office** — [Data & AI Intern](https://go.vansh.nyc/29x) · ai · —
 - **Dallas Mavericks** — [Business Analytics Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a7887a1a2397e2501a27b56c3135f37) · software-engineering · —
 - **Dedicated Computing** — [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9) · software-engineering · —
@@ -246,6 +266,7 @@
 - **GlobalFoundries** — [Design Engineer Intern - CPU IP Engineering](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) · design · —
 - **Glydways** — [Autonomy Software Engineering Intern](https://go.vansh.nyc/2cQ) · software-engineering · —
 - **Government of Nova Scotia** — [Agricultural Data Solutions Intern](https://jobs.novascotia.ca/job/BIBLE-HILL-Agricultural-Data-Solutions-Internship-NS-B2N2P3/608986417/?ats=successfactors) · software-engineering · —
+- **Green Bay Packaging** — [Data Analytics Intern](https://go.vansh.nyc/2d6) · software-engineering · —
 - **Guardant Health** — [AI/Data Science Intern](https://go.vansh.nyc/2a2) · ai · —
 - **Guardant Health** — [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) · ai · —
 - **Guardant Health** — [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1) · machine-learning · —
@@ -503,6 +524,7 @@
 - **PCL Construction** — [Data Science Intern](https://go.vansh.nyc/2cE) · data-science · —
 - **PCL Construction** — [Software Developer Intern](https://go.vansh.nyc/2cD) · software-engineering · —
 - **PCL Construction** — [Student AI Developer Intern](https://go.vansh.nyc/28x) · ai · —
+- **PODS** — [IT Data Analytics & Application Integration Intern](https://go.vansh.nyc/2d7) · software-engineering · —
 - **PSEG** — [IT Intern, EAPS Integration](https://go.vansh.nyc/2aY) · software-engineering · —
 - **Parsons** — [Electro-Optical Systems / Computer Vision Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) · software-engineering · —
 - **Parsons** — [Electro-Optical Systems / Computer Vision Intern](https://go.vansh.nyc/2cB) · software-engineering · —

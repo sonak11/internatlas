@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ☁️ Cloud Internships
 
-**250** tracked · **140** open now
+**255** tracked · **145** open now
 
 ## Current openings
 
@@ -41,6 +41,11 @@
 | [CAS](generated/companies/cas.md) | [Infrastructure Engineer Intern, Technology](https://go.vansh.nyc/1Ej) | Columbus, OH | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Cboe Global Markets](generated/companies/cboe-global-markets.md) | [DevOps Intern](https://go.vansh.nyc/1xz) | Overland Park, KS | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [Corning](generated/companies/corning.md) | [HPC DevOps Engineer Intern, Science & Technology](https://go.vansh.nyc/1lY) | Corning, NY | Onsite | 2026-11-07 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://go.vansh.nyc/2d2) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [Dominion Energy](generated/companies/dominion-energy.md) | [Data Platform Engineer Intern](https://go.vansh.nyc/245) | Richmond, VA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [DotDash Meredith](generated/companies/dotdash-meredith.md) | [Cloud Platform Engineering Intern](https://go.vansh.nyc/GX) | Edmonton +1 | Onsite | 2026-09-29 | Rolling | 🟢 Open | ❔ |
 | [DRW](generated/companies/drw.md) | [Platform Engineer Intern](https://go.vansh.nyc/5p) | Chicago, IL | Onsite | 2026-07-31 | Rolling | 🟢 Open | ❔ |
@@ -267,6 +272,7 @@
 - Autodesk (8)
 - Aptiv (7)
 - Palantir Technologies (7)
+- DC Water (5)
 - Motional (4)
 - General Dynamics Information Technology (3)
 - Lawrence Livermore National Laboratory (LLNL) (3)
