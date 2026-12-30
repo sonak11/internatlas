@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "skydio-embedded-software-engineer-intern-2027-4be66a",
+  "id": "rocket-lab-information-systems-intern-2027",
   "company": {
-    "name": "Skydio",
-    "slug": "skydio"
+    "name": "Rocket Lab",
+    "slug": "rocket-lab"
   },
-  "role": "Embedded Software Engineer Intern",
-  "category": "embedded",
-  "apply_url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260/application?embed=true",
+  "role": "Information Systems Intern",
+  "category": "software-engineering",
+  "apply_url": "https://go.vansh.nyc/2dj",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "San Mateo",
-      "state": "CA",
+      "city": "Albuquerque",
+      "state": "NM",
       "country": "USA"
     }
   ],
@@ -40,13 +40,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-10-13",
-    "discovered": "2026-10-21",
-    "last_verified": "2026-10-24"
+    "posted": "2026-12-30",
+    "discovered": "2026-12-30",
+    "last_verified": "2026-12-30"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:simplify"
+    "src:vanshb03"
   ]
 }

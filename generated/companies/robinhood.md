@@ -19,7 +19,6 @@
 | Robinhood | [Enterprise Risk Management Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src%3D&gh_jid=8421861) | Washington, DC | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Robinhood | [Enterprise Security Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src%3D&gh_jid=8383312) | Menlo Park, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Robinhood | [External Affairs Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src%3D&gh_jid=8430292) | New York, NY | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
-| Robinhood | [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src%3D&gh_jid=8421830) | Menlo Park, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Robinhood | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src%3D&gh_jid=8430220) | New York, NY | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | Robinhood | [Financial Reporting Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src%3D&gh_jid=8475675) | Menlo Park, CA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
 | Robinhood | [Government Affairs Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src%3D&gh_jid=8415762) | Washington, DC | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
@@ -41,6 +40,7 @@
 | Robinhood | [Crypto Operations Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193484?t=gh_src%3D&gh_jid=8193484) | New York, NY | Onsite | 2026-09-14 | Rolling | 🔴 Closed | ❔ |
 | Robinhood | [Data Science Intern](https://boards.greenhouse.io/robinhood/jobs/8241738) | Menlo Park, CA | Onsite | 2026-09-30 | Rolling | 🔴 Closed | ❔ |
 | Robinhood | [Data Science Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8241738?t=gh_src%3D&gh_jid=8241738) | Menlo Park, CA | Onsite | 2026-09-29 | Rolling | 🔴 Closed | ❔ |
+| Robinhood | [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src%3D&gh_jid=8421830) | Menlo Park, CA | Onsite | 2026-12-01 | Rolling | 🔴 Closed | ❔ |
 | Robinhood | [Fraud Operations Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8198241?t=gh_src%3D&gh_jid=8198241) | Denver, CO | Onsite | 2026-09-14 | Rolling | 🔴 Closed | ❔ |
 | Robinhood | [Futures & Prediction Market Operations Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8187309?t=gh_src%3D&gh_jid=8187309) | Chicago, IL | Onsite | 2026-09-14 | Rolling | 🔴 Closed | ❔ |
 | Robinhood | [Growth Marketing Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8192367?t=gh_src%3D&gh_jid=8192367) | Menlo Park, CA | Onsite | 2026-09-14 | Rolling | 🔴 Closed | ❔ |

@@ -18,7 +18,7 @@ _Generated 2026-12-30_
 | Qualcomm | 106 |
 | Marvell | 103 |
 | Waymo | 94 |
-| Bank of Montreal | 86 |
+| Bank of Montreal | 87 |
 | American Express | 79 |
 | AMD | 78 |
 | Booz Allen | 76 |
@@ -33,7 +33,7 @@ _Generated 2026-12-30_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8653 | `██████████████` |
+| software-engineering | 8667 | `██████████████` |
 | ai | 1524 | `███` |
 | machine-learning | 645 | `█` |
 | data-science | 588 | `█` |
@@ -41,18 +41,21 @@ _Generated 2026-12-30_
 | quant | 448 | `█` |
 | hardware | 445 | `█` |
 | research | 432 | `█` |
-| security | 409 | `█` |
-| product | 406 | `█` |
+| security | 410 | `█` |
+| product | 407 | `█` |
 | design | 357 | `█` |
 | data-engineering | 318 | `█` |
-| cloud | 255 | `█` |
+| cloud | 257 | `█` |
 
 ## Newest listings
 
+- 2026-12-30 — **Bank of Montreal**: [Business Analyst Co-op Intern - Data and Change Management](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196)
+- 2026-12-30 — **Bank of Montreal**: [Business Analyst Co-op Intern - Data and Change Management](https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1)
 - 2026-12-30 — **DC Water**: [Engineering and Technical Services Planning Intern](https://go.vansh.nyc/2cZ)
 - 2026-12-30 — **DC Water**: [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399)
 - 2026-12-30 — **DC Water**: [Facilities Asset Data Analytics Intern](https://go.vansh.nyc/2d5)
 - 2026-12-30 — **DC Water**: [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396)
+- 2026-12-30 — **DC Water**: [GeoAI Infrastructure Resilience Intern](https://go.vansh.nyc/2dc)
 - 2026-12-30 — **DC Water**: [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394)
 - 2026-12-30 — **DC Water**: [Innovation Intern](https://go.vansh.nyc/2d3)
 - 2026-12-30 — **DC Water**: [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1)
@@ -66,9 +69,6 @@ _Generated 2026-12-30_
 - 2026-12-30 — **DC Water**: [Summer Intern - Pumping Data Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2402)
 - 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407)
 - 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406)
-- 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://go.vansh.nyc/2d2)
-- 2026-12-30 — **DC Water**: [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404)
-- 2026-12-30 — **DC Water**: [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405)
 
 ## Recently closed
 
@@ -107,6 +107,7 @@ _Generated 2026-12-30_
 - Amtrak — System Engineer Intern
 - Analog Devices — Analog Design Engineer Intern
 - Analog Devices — Digital Design Engineer Intern
+- Analog Devices — Mixed Signal Engineer Intern
 - Analog Devices — Product Engineer Intern - Product Development
 - Analog Devices — Research Science Engineer Intern
 - Analog Devices — Systems Integration Engineer Intern
@@ -160,6 +161,7 @@ _Generated 2026-12-30_
 - Bank of Montreal — Software Developer Co-op Intern
 - Bank of Montreal — Valuation Product Controls Analyst Co-op Intern
 - Barnes & Thornburg — Information Security Intern
+- Barnes & Thornburg — Information Technology Data Intern
 - Barracuda Networks — Data Engineer Intern
 - Barracuda Networks — Data Engineer Intern
 - BDO Canada — Full-Stack Developer Co-op Intern
@@ -169,6 +171,7 @@ _Generated 2026-12-30_
 - Blue Cross Blue Shield of Michigan — Data Analytics Intern - HEDIS
 - Blue Cross Blue Shield of Michigan — Data Science / Biostatistician Intern
 - Blue Cross Blue Shield of Michigan — Epidemiology / Biostatistics Intern
+- Blue Sky Innovators — DevSecOps and Cybersecurity Intern, CCI
 - Booz Allen — Data Scientist Intern - University
 - Booz Allen — Quantum Computing Research Intern - University
 - Booz Allen — Quantum Research Intern - Summer 2027
@@ -186,7 +189,6 @@ _Generated 2026-12-30_
 - ByteDance — Student Researcher Intern, Seed Model - AI Foundation Models Infrastructure
 - ByteDance — Student Researcher Intern, Seed Model - Infra - Compiler
 - C.H. Robinson — Software Engineer Intern
-- Callaway Golf — Artificial Intelligence Intern
 - Callaway Golf — Business Data Reporting and Analytics Intern
 - Cambridge Associates — Data Science & AI Engineer Intern
 - Cambridge Consultants — Electronics Systems Engineering Intern
@@ -206,6 +208,7 @@ _Generated 2026-12-30_
 - Cartesian Systems — Research Assistant Micro-Intern - IAP - Alumni Host
 - Category Labs — Research Intern
 - Caterpillar — Corporate Intern - Autonomy & Intelligent Systems Engineering
+- Cboe Global Markets — Software Engineer Intern, C++
 - CCC Intelligent Solutions — R&D & Data Science Intern
 - Celestica — Supply Chain Management Data Analyst Intern
 - Cencora — IT Software Development Intern
@@ -292,8 +295,12 @@ _Generated 2026-12-30_
 - DriveTime — Software Engineer Intern - Summer 2027
 - DriveTime — Software Engineering Intern
 - DV Group — Quantitative Risk Intern
+- DV Trading — Quantitative Research Intern - DV Equities
 - DV Trading — Quantitative Risk Intern
+- DV Trading — Quantitative Trading Intern - DV Equities
+- DV Trading — Software Developer Intern
 - Eight Sleep — Hardware Support & Test Intern
+- Ekimetrics — Data Science & Marketing Effectiveness Intern
 - Election Systems & Software — Software Development Intern
 - Electronic Theatre Controls (ETC) — Software Engineer Intern
 - Elevance Health — Data Analytics Intern
@@ -313,6 +320,7 @@ _Generated 2026-12-30_
 - Fab2 — Automation Software Engineer Intern - Winter
 - Fabri — DevOps, IT & Cybersecurity Intern
 - Fanatics — Product Intern
+- Farm Bureau Financial Services — Information Technology Intern
 - Fenwick & West — Forward Deployed Operations Intern
 - Figma — PhD Intern, Software Engineer - Interaction Design (2027)
 - Figma — PhD Intern - Software Engineer - Interaction Design
@@ -448,6 +456,7 @@ _Generated 2026-12-30_
 - JP Morgan Chase — Machine Learning Center of Excellence Summer Associate Intern - Time Series and Reinforcement Learning - Tsrl
 - Jump Trading — Campus Python Software Engineer (Intern)
 - Jump Trading — Campus Systems Engineer (Intern)
+- Kaiser Permanente — Data Analytics Intern
 - Kepler Communications — Embedded Software Engineer Intern
 - Kepler Communications Inc. — Embedded Software Engineering Intern
 - Keysight Technologies — R&D DSP/FPGA Design Automation Intern
@@ -513,7 +522,6 @@ _Generated 2026-12-30_
 - MongoDB — Software Engineer Intern
 - Monolithic Power Systems — AI Developer Intern
 - Moog — Computer Science Intern - Data Analytics
-- Moog — Electrical Engineering Intern
 - Mosaic — Artificial Intelligence Co-op Intern
 - Motorola — Software Engineer Intern - Summer 2027
 - Motorola Solutions — Electrical Engineer Intern
@@ -624,6 +632,7 @@ _Generated 2026-12-30_
 - Resultant — Data & Analytics Consultant Intern
 - Revelyst — Marketing Analyst Intern
 - Riddell — AI and Automation Intern
+- Rippling — Machine Learning Software Engineer Intern
 - Rippling — Machine Learning Software Engineer Intern - Summer 2027
 - Rivian — Artificial Intelligence, Machine Learning, & Data Intern
 - Rivian — Controls, Automation & Embedded Software Intern
@@ -633,6 +642,7 @@ _Generated 2026-12-30_
 - Robert Bosch LLC — Software Engineering Intern, Agentic AI Platform
 - Robert Bosch Venture Capital — Product Management Intern
 - Robert Bosch Venture Capital — Quality Projects Intern
+- Robinhood — Finance and Strategy Intern (Summer 2027)
 - Robinhood — Software Engineer Intern - Android - Summer 2027
 - Robinhood — Software Engineering Intern, Android (Summer 2027)
 - Roche — Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution
@@ -884,6 +894,7 @@ _Generated 2026-12-30_
 - Vizient — Data Management Intern
 - Vizo Financial Corporate Credit Union — Software Development Intern
 - Vooma — Software Engineering Intern
+- W.W. Grainger — Data Science Intern
 - Walmart — Corporate Intern: APD Automation Engineer
 - Walmart — MBA Product Manager Intern - MBA
 - Watts Water — Strategic Marketing Intern - Analytics & Segmentation
@@ -904,6 +915,7 @@ _Generated 2026-12-30_
 - Westinghouse Electric Company — Summer Intern - Reporting & Analytics
 - Workday — Data Scientist Intern
 - Workday — Machine Learning Engineer Intern
+- WPS Health Solutions — Data Analyst Intern
 - Zebra Technologies — Software Engineer Intern
 - Zipline — Data Analytics Intern
 - Zipline — System Test Automation Intern

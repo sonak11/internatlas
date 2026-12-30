@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-30",
-  "count": 14930,
+  "count": 14948,
   "internships": [
     {
       "schema_version": "1.0",
@@ -43570,6 +43570,110 @@
     },
     {
       "schema_version": "1.0",
+      "id": "american-homes-4-rent-identity-and-access-management-iam-intern-2027",
+      "company": {
+        "name": "American Homes 4 Rent",
+        "slug": "american-homes-4-rent"
+      },
+      "role": "Identity and Access Management (IAM) Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2db",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Las Vegas",
+          "state": "NV",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-29",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "american-homes-4-rent-it-security-intern-2027",
+      "company": {
+        "name": "American Homes 4 Rent",
+        "slug": "american-homes-4-rent"
+      },
+      "role": "IT Security Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/2da",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Las Vegas",
+          "state": "NV",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-28",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "american-institutes-for-research-data-science-intern-2026",
       "company": {
         "name": "American Institutes for Research",
@@ -46513,7 +46617,7 @@
         "discovered": "2026-08-21",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -84715,6 +84819,57 @@
     },
     {
       "schema_version": "1.0",
+      "id": "bank-of-montreal-business-analyst-co-op-intern-data-and-change-management-2027-18b577",
+      "company": {
+        "name": "Bank of Montreal",
+        "slug": "bank-of-montreal"
+      },
+      "role": "Business Analyst Co-op Intern - Data and Change Management",
+      "category": "software-engineering",
+      "apply_url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Toronto",
+          "country": "ON"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "bank-of-montreal-business-analyst-co-op-intern-data-and-change-management-2027-c3871f",
       "company": {
         "name": "Bank of Montreal",
@@ -84773,8 +84928,8 @@
       },
       "role": "Business Analyst Co-op Intern - Data and Change Management",
       "category": "software-engineering",
-      "apply_url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management---Winter-2027--Co-op-Internship----4-Months_R260024737-2",
-      "season": "winter",
+      "apply_url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196-1",
+      "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
@@ -84805,11 +84960,11 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-09-07",
+        "posted": "2026-12-30",
         "discovered": "2026-09-03",
-        "last_verified": "2026-09-20"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -87620,9 +87775,9 @@
       "dates": {
         "posted": "2026-11-06",
         "discovered": "2026-11-07",
-        "last_verified": "2026-12-04"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -87674,9 +87829,9 @@
       "dates": {
         "posted": "2026-11-06",
         "discovered": "2026-11-07",
-        "last_verified": "2026-12-04"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -90138,7 +90293,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -100351,7 +100506,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -129259,9 +129414,9 @@
       "dates": {
         "posted": "2026-12-21",
         "discovered": "2026-12-27",
-        "last_verified": "2026-12-29"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -142396,7 +142551,7 @@
         "discovered": "2026-10-17",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -192947,6 +193102,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "dc-water-geoai-infrastructure-resilience-intern-2027",
+      "company": {
+        "name": "DC Water",
+        "slug": "dc-water"
+      },
+      "role": "GeoAI Infrastructure Resilience Intern",
+      "category": "cloud",
+      "apply_url": "https://go.vansh.nyc/2dc",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Washington",
+          "state": "DC",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "dc-water-gis-intern-gis-2027",
       "company": {
         "name": "DC Water",
@@ -210705,7 +210912,7 @@
         "discovered": "2026-09-11",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -210811,7 +211018,7 @@
         "discovered": "2026-09-11",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -210864,7 +211071,7 @@
         "discovered": "2026-09-11",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -214681,7 +214888,7 @@
         "discovered": "2026-09-15",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -238139,7 +238346,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -244843,9 +245050,9 @@
       "dates": {
         "posted": "2026-11-20",
         "discovered": "2026-11-20",
-        "last_verified": "2026-12-03"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -290311,7 +290518,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "green-bay-packaging-data-analytics-intern-2027",
+      "id": "green-bay-packaging-data-analytics-intern-2027-d01454",
       "company": {
         "name": "Green Bay Packaging",
         "slug": "green-bay-packaging"
@@ -290359,6 +290566,58 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "green-bay-packaging-data-analytics-intern-2027",
+      "company": {
+        "name": "Green Bay Packaging",
+        "slug": "green-bay-packaging"
+      },
+      "role": "Data Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=2feacf12-3bbf-4735-a1fb-6257d0975ef5",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Green Bay",
+          "state": "WI",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -294372,6 +294631,266 @@
       "dates": {
         "posted": "2026-09-02",
         "discovered": "2026-11-04",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "haemonetics-devops-intern-2027",
+      "company": {
+        "name": "Haemonetics",
+        "slug": "haemonetics"
+      },
+      "role": "DevOps Intern",
+      "category": "cloud",
+      "apply_url": "https://go.vansh.nyc/2di",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "haemonetics-service-org-analytics-intern-2027-975407",
+      "company": {
+        "name": "Haemonetics",
+        "slug": "haemonetics"
+      },
+      "role": "Service Org Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Service-Org-Analytics-Intern--Hybrid--Boston-_R11354",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "haemonetics-service-org-analytics-intern-2027",
+      "company": {
+        "name": "Haemonetics",
+        "slug": "haemonetics"
+      },
+      "role": "Service Org Analytics Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2de",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "haemonetics-software-development-intern-r-d-2027-8a5121",
+      "company": {
+        "name": "Haemonetics",
+        "slug": "haemonetics"
+      },
+      "role": "Software Development Intern - R&D",
+      "category": "software-engineering",
+      "apply_url": "https://haemonetics.wd5.myworkdayjobs.com/HAE/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "haemonetics-software-development-intern-r-d-2027",
+      "company": {
+        "name": "Haemonetics",
+        "slug": "haemonetics"
+      },
+      "role": "Software Development Intern, R&D",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2df",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
         "last_verified": "2026-12-30"
       },
       "status": "open",
@@ -362553,7 +363072,7 @@
         "discovered": "2026-12-24",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -439446,9 +439965,9 @@
       "dates": {
         "posted": "2026-11-06",
         "discovered": "2026-11-07",
-        "last_verified": "2026-12-26"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -439785,14 +440304,14 @@
       },
       "role": "Software Engineer Intern",
       "category": "software-engineering",
-      "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Mineral-Wells-TX/Intern--Software-Engineering_R-26-19965",
+      "apply_url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "Mineral Wells",
-          "state": "TX",
+          "city": "Torrance",
+          "state": "CA",
           "country": "USA"
         }
       ],
@@ -439820,11 +440339,11 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-10-08",
+        "posted": "2026-12-30",
         "discovered": "2026-10-09",
-        "last_verified": "2026-10-26"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -445522,6 +446041,60 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "muon-space-product-management-intern-information-systems-2027",
+      "company": {
+        "name": "Muon Space",
+        "slug": "muon-space"
+      },
+      "role": "Product Management Intern - Information Systems",
+      "category": "product",
+      "apply_url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -560442,7 +561015,7 @@
         "discovered": "2026-07-17",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -568463,7 +569036,7 @@
         "discovered": "2026-09-15",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -572130,6 +572703,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "rocket-lab-information-systems-intern-2027",
+      "company": {
+        "name": "Rocket Lab",
+        "slug": "rocket-lab"
+      },
+      "role": "Information Systems Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2dj",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Albuquerque",
+          "state": "NM",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "rocket-lab-software-intern-2026",
       "company": {
         "name": "Rocket Lab",
@@ -572227,6 +572852,61 @@
       "dates": {
         "posted": "2026-12-11",
         "discovered": "2026-12-12",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "rocket-lab-corporation-information-systems-intern-2027",
+      "company": {
+        "name": "Rocket Lab Corporation",
+        "slug": "rocket-lab-corporation"
+      },
+      "role": "Information Systems Intern",
+      "category": "software-engineering",
+      "apply_url": "https://job-boards.greenhouse.io/rocketlab/jobs/8237280003",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Albuquerque",
+          "state": "NM",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
         "last_verified": "2026-12-30"
       },
       "status": "open",
@@ -627972,6 +628652,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "sig-sauer-electrical-engineering-intern-2027",
+      "company": {
+        "name": "SIG SAUER",
+        "slug": "sig-sauer"
+      },
+      "role": "Electrical Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://recruiting.ultipro.com/sig1011sigsa/JobBoard/9ec422f8-2ba7-4e60-983b-b473bf030bd6/OpportunityDetail?opportunityId=a87bc100-66eb-4a87-9d66-888ca67c0ab1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Exeter",
+          "state": "NH",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "sightcall-web-developer-intern-2026",
       "company": {
         "name": "SightCall",
@@ -632212,6 +632944,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "skydio-embedded-software-engineer-intern-2026",
+      "company": {
+        "name": "Skydio",
+        "slug": "skydio"
+      },
+      "role": "Embedded Software Engineer Intern",
+      "category": "embedded",
+      "apply_url": "https://go.vansh.nyc/2dd",
+      "season": "fall",
+      "year": 2026,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Mateo",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "skydio-embedded-software-engineer-intern-2027-238291",
       "company": {
         "name": "Skydio",
@@ -632255,58 +633039,6 @@
         "posted": "2026-10-23",
         "discovered": "2026-10-25",
         "last_verified": "2026-12-15"
-      },
-      "status": "closed",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "skydio-embedded-software-engineer-intern-2027-4be66a",
-      "company": {
-        "name": "Skydio",
-        "slug": "skydio"
-      },
-      "role": "Embedded Software Engineer Intern",
-      "category": "embedded",
-      "apply_url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260/application?embed=true",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Mateo",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-10-13",
-        "discovered": "2026-10-21",
-        "last_verified": "2026-10-24"
       },
       "status": "closed",
       "tags": [
@@ -632375,8 +633107,8 @@
       },
       "role": "Embedded Software Engineer Intern",
       "category": "embedded",
-      "apply_url": "https://go.vansh.nyc/BD",
-      "season": "winter",
+      "apply_url": "https://jobs.ashbyhq.com/skydio/8994767e-fd53-4ca2-b0ef-fe0923c1e260/application?embed=true",
+      "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
@@ -632408,14 +633140,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-10-25",
+        "posted": "2026-10-13",
         "discovered": "2026-10-13",
-        "last_verified": "2026-12-15"
+        "last_verified": "2026-12-30"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -679177,6 +679909,112 @@
       "dates": {
         "posted": "2026-12-18",
         "discovered": "2026-12-18",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "terac-engineering-intern-2027-dab33c",
+      "company": {
+        "name": "Terac",
+        "slug": "terac"
+      },
+      "role": "Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://jobs.ashbyhq.com/terac/5a7820f1-90f6-4c52-a749-d8b4a8fdf137/application?embed=true",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "SF",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "terac-engineering-intern-2027",
+      "company": {
+        "name": "Terac",
+        "slug": "terac"
+      },
+      "role": "Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2dg",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
         "last_verified": "2026-12-30"
       },
       "status": "open",
@@ -749648,6 +750486,122 @@
     },
     {
       "schema_version": "1.0",
+      "id": "united-airlines-digital-technology-intern-2027-874734",
+      "company": {
+        "name": "United Airlines",
+        "slug": "united-airlines"
+      },
+      "role": "Digital Technology Intern",
+      "category": "software-engineering",
+      "apply_url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Houston",
+          "state": "TX",
+          "country": "USA"
+        },
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "united-airlines-digital-technology-intern-2027",
+      "company": {
+        "name": "United Airlines",
+        "slug": "united-airlines"
+      },
+      "role": "Digital Technology Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2dh",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Houston",
+          "state": "TX",
+          "country": "USA"
+        },
+        {
+          "city": "Chicago",
+          "state": "IL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-30",
+        "discovered": "2026-12-30",
+        "last_verified": "2026-12-30"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "united-airlines-digital-technology-intern-summer-2027-2027",
       "company": {
         "name": "United Airlines",
@@ -772748,7 +773702,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -790732,7 +791686,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2026-12-30"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ☁️ Cloud Internships
 
-**255** tracked · **145** open now
+**257** tracked · **147** open now
 
 ## Current openings
 
@@ -41,6 +41,7 @@
 | [CAS](generated/companies/cas.md) | [Infrastructure Engineer Intern, Technology](https://go.vansh.nyc/1Ej) | Columbus, OH | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [Cboe Global Markets](generated/companies/cboe-global-markets.md) | [DevOps Intern](https://go.vansh.nyc/1xz) | Overland Park, KS | Onsite | 2026-11-12 | Rolling | 🟢 Open | ❔ |
 | [Corning](generated/companies/corning.md) | [HPC DevOps Engineer Intern, Science & Technology](https://go.vansh.nyc/1lY) | Corning, NY | Onsite | 2026-11-07 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [GeoAI Infrastructure Resilience Intern](https://go.vansh.nyc/2dc) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Water Infrastructure Intern](https://go.vansh.nyc/2d2) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
@@ -62,6 +63,7 @@
 | [General Dynamics Mission Systems](generated/companies/general-dynamics-mission-systems.md) | [DevOps Engineer Intern](https://go.vansh.nyc/12S) | Pittsburgh, PA | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❌ |
 | [Great American Insurance Company](generated/companies/great-american-insurance-company.md) | [Cloud Data Platform Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Cloud-Data-Platform-Intern---Summer-2027_R9795) | Cincinnati, OH | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [Great American Insurance Group](generated/companies/great-american-insurance-group.md) | [Cloud Data Platform Intern](https://go.vansh.nyc/Wu) | Cincinnati, OH | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
+| [Haemonetics](generated/companies/haemonetics.md) | [DevOps Intern](https://go.vansh.nyc/2di) | Boston, MA | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [HCSC](generated/companies/hcsc.md) | [Infrastructure Engineer Intern](https://go.vansh.nyc/1R8) | Chicago, IL +1 | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❔ |
 | [HeartFlow](generated/companies/heartflow.md) | [Platform Engineering Intern](https://go.vansh.nyc/1Ds) | San Francisco, CA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❔ |
 | [Hewlett Packard Enterprise](generated/companies/hewlett-packard-enterprise.md) | [Cloud Developer Intern](https://go.vansh.nyc/1XO) | Sunnyvale, CA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
@@ -272,7 +274,7 @@
 - Autodesk (8)
 - Aptiv (7)
 - Palantir Technologies (7)
-- DC Water (5)
+- DC Water (6)
 - Motional (4)
 - General Dynamics Information Technology (3)
 - Lawrence Livermore National Laboratory (LLNL) (3)
@@ -324,6 +326,7 @@
 - Garmin International (1)
 - General Dynamics Mission Systems (1)
 - Great American Insurance Group (1)
+- Haemonetics (1)
 - HCSC (1)
 - HeartFlow (1)
 - Hewlett Packard Enterprise (1)

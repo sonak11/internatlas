@@ -10,6 +10,7 @@
 | DC Water | [Engineering and Technical Services Planning Intern - Multiple Teams](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2399) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Facilities Asset Data Analytics Intern](https://go.vansh.nyc/2d5) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Facilities Asset Data Analytics Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2396) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| DC Water | [GeoAI Infrastructure Resilience Intern](https://go.vansh.nyc/2dc) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Innovation Intern](https://go.vansh.nyc/2d3) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
