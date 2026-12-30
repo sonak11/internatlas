@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**449** tracked · **210** open now
+**450** tracked · **211** open now
 
 ## Current openings
 
@@ -146,6 +146,7 @@
 | [Rockwell Automation](generated/companies/rockwell-automation.md) | [Firmware and Software Test Development Intern](https://go.vansh.nyc/1R5) | Mequon, WI +1 | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❌ |
 | [Rockwell Automation](generated/companies/rockwell-automation.md) | [Firmware Engineer Intern](https://go.vansh.nyc/gA) | Mequon, WI +1 | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Rockwell Automation](generated/companies/rockwell-automation.md) | [Firmware Engineering Intern](https://go.vansh.nyc/1Ey) | Milwaukee, WI | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❌ |
+| [SAIC](generated/companies/saic.md) | [Junior Embedded Software Engineer Intern](https://go.vansh.nyc/2cH) | Panama City Beach, FL | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [SSD Firmware Development Intern](https://go.vansh.nyc/1z0) | San Jose, CA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [Samsung Semiconductor](generated/companies/samsung-semiconductor.md) | [SSD Firmware Engineer Intern](https://go.vansh.nyc/1Cu) | San Jose, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [Schneider Electric](generated/companies/schneider-electric.md) | [Firmware/Software Engineer Intern](https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us) | Cedar Rapids, IA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
@@ -586,6 +587,7 @@
 - Price Industries (1)
 - Q-Block Computing (1)
 - REGENT (1)
+- SAIC (1)
 - SetPoint Medical (1)
 - SK Hynix Memory Solution (1)
 - SK hynix memory solutions America Inc. (1)

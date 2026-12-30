@@ -21,7 +21,6 @@
 | Synopsys | [Simulation and Analysis Design Intern](https://go.vansh.nyc/23P) | Canonsburg, PA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | Synopsys | [Software Engineering Intern - Year in Industry](https://synopsys.avature.net/careers/JobDetail/19805) | Horsham | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | Synopsys | [Technical Engineer Intern](https://go.vansh.nyc/10b) | Ottawa | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
-| Synopsys | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19536) | Sunnyvale, CA | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
 | Synopsys | [Agentic AI Intern](https://synopsys.avature.net/careers/JobDetail/20082) | Sunnyvale, CA | Onsite | 2026-12-11 | Rolling | 🔴 Closed | ❔ |
 | Synopsys | [AI Engineer Intern](https://synopsys.avature.net/careers/JobDetail/20050) | Sunnyvale, CA | Onsite | 2026-12-14 | Rolling | 🔴 Closed | ❔ |
 | Synopsys | [AI Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20043) | Mississauga | Onsite | 2026-12-16 | Rolling | 🔴 Closed | ❔ |
@@ -40,6 +39,7 @@
 | Synopsys | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20003) | Sunnyvale, CA | Onsite | 2026-12-11 | Rolling | 🔴 Closed | ❔ |
 | Synopsys | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19923) | Sunnyvale, CA | Onsite | 2026-12-03 | Rolling | 🔴 Closed | ❔ |
 | Synopsys | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19910) | Austin, TX | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
+| Synopsys | [Technical Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19536) | Sunnyvale, CA | Onsite | 2026-10-30 | Rolling | 🔴 Closed | ❔ |
 | Synopsys | [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/19195) | Mississauga | Onsite | 2026-10-16 | Rolling | 🔴 Closed | ❔ |
 
 ## Related

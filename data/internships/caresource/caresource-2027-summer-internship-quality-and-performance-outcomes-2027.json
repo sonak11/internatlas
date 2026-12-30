@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "id": "caresource-2027-summer-internship-quality-and-performance-outcomes-2027",
+  "company": {
+    "name": "CareSource",
+    "slug": "caresource"
+  },
+  "role": "2027 Summer Internship - Quality and Performance Outcomes",
+  "category": "software-engineering",
+  "apply_url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Quality-and-Performance-Outcomes_R14177",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "remote",
+  "locations": [],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2026-12-29",
+    "discovered": "2026-12-30",
+    "last_verified": "2026-12-30"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

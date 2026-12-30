@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**406** tracked · **231** open now
+**409** tracked · **234** open now
 
 ## Current openings
 
@@ -191,6 +191,9 @@
 | [Robinhood](generated/companies/robinhood.md) | [Security Risk Management Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src%3D&gh_jid=8207970) | Menlo Park, CA | Onsite | 2026-09-16 | Rolling | 🟢 Open | ❔ |
 | [Royal Electric Company](generated/companies/royal-electric-company.md) | [Cybersecurity Intern](https://go.vansh.nyc/1OK) | Sacramento, CA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❔ |
 | [Salesforce](generated/companies/salesforce.md) | [DevOps Engineer Intern, Security & Government](https://go.vansh.nyc/1X0) | San Francisco, CA +1 | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❌ |
+| [Salesforce](generated/companies/salesforce.md) | [Product Management Intern - Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | Seattle, WA +2 | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
+| [Salesforce](generated/companies/salesforce.md) | [Product Management Intern - Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2) | Seattle, WA +2 | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
+| [Salesforce](generated/companies/salesforce.md) | [Product Management Intern, Enterprise Security](https://go.vansh.nyc/2cL) | Seattle, WA +2 | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Salesforce](generated/companies/salesforce.md) | [Software Engineer Intern, Security/Government](https://go.vansh.nyc/bA) | San Francisco, CA +1 | Onsite | 2026-10-19 | Rolling | 🟢 Open | ❌ |
 | [Samsung Research America](generated/companies/samsung-research-america.md) | [Software Engineer Intern - Knox Security](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) | Mountain View, CA | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Sandia National Laboratories](generated/companies/sandia-national-laboratories.md) | [Undergraduate Cyber Security Initiatives Intern](https://go.vansh.nyc/1M9) | Albuquerque, NM | Onsite | 2026-11-29 | Rolling | 🟢 Open | ❌ |
@@ -421,6 +424,7 @@
 - Microsoft (10)
 - Johns Hopkins Applied Physics Laboratory (7)
 - Navy Federal (6)
+- Salesforce (5)
 - ByteDance (4)
 - Ericsson (4)
 - Idaho National Laboratory (4)
@@ -463,7 +467,6 @@
 - NVIDIA (2)
 - OCLC (2)
 - ProArch (2)
-- Salesforce (2)
 - Schneider Electric (2)
 - Siemens (2)
 - T-Mobile (2)

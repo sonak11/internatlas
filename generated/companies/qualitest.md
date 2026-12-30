@@ -6,6 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| Qualitest | [Enablement Intern, AI Center of Excellence](https://go.vansh.nyc/2cO) | USA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | Qualitest | [AI & Data Center of Excellence Intern](https://go.vansh.nyc/1Pz) | Santa Clara, CA | Onsite | 2026-12-02 | Rolling | 🔴 Closed | ❔ |
 
 ## Related

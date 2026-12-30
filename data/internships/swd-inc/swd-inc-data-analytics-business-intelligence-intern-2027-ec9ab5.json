@@ -1,23 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "parsons-ai-ml-engineer-intern-2027-0ec286",
+  "id": "swd-inc-data-analytics-business-intelligence-intern-2027-ec9ab5",
   "company": {
-    "name": "Parsons",
-    "slug": "parsons"
+    "name": "SWD INC",
+    "slug": "swd-inc"
   },
-  "role": "AI/ML Engineer Intern",
-  "category": "machine-learning",
-  "apply_url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/AI-ML-Engineering-Intern-Summer-2027_R188194",
-  "season": "summer",
+  "role": "Data Analytics/Business Intelligence Intern",
+  "category": "software-engineering",
+  "apply_url": "https://swdinc.applytojob.com/apply/hbeJU2d74L/Data-AnalyticsBusiness-Intelligence-Intern-Spring-2027",
+  "season": "spring",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Centreville",
-      "state": "VA",
-      "country": "USA"
-    },
-    {
+      "city": "Addison",
+      "state": "IL",
       "country": "USA"
     }
   ],
@@ -28,9 +25,7 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [
-      "masters"
-    ],
+    "degree_levels": [],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -45,11 +40,11 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-04",
-    "discovered": "2026-11-04",
-    "last_verified": "2026-11-09"
+    "posted": "2026-12-29",
+    "discovered": "2026-12-30",
+    "last_verified": "2026-12-30"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
     "src:simplify"

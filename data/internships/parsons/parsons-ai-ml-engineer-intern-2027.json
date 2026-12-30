@@ -7,7 +7,7 @@
   },
   "role": "AI/ML Engineer Intern",
   "category": "machine-learning",
-  "apply_url": "https://go.vansh.nyc/1gF",
+  "apply_url": "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---VA-Centreville/AI-ML-Engineering-Intern-Summer-2027_R188194",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
@@ -15,6 +15,9 @@
     {
       "city": "Centreville",
       "state": "VA",
+      "country": "USA"
+    },
+    {
       "country": "USA"
     }
   ],
@@ -25,7 +28,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -42,11 +47,11 @@
   "dates": {
     "posted": "2026-11-04",
     "discovered": "2026-11-04",
-    "last_verified": "2026-11-09"
+    "last_verified": "2026-12-30"
   },
-  "status": "closed",
+  "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }
