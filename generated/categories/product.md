@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🧭 Product Internships
 
-**407** tracked · **172** open now
+**408** tracked · **173** open now
 
 ## Current openings
 
@@ -148,6 +148,7 @@
 | [TE Connectivity](generated/companies/te-connectivity.md) | [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors) | Middletown, PA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [TE Connectivity](generated/companies/te-connectivity.md) | [Product Management Intern](https://go.vansh.nyc/1Zf) | Middletown, PA | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | [TE Connectivity](generated/companies/te-connectivity.md) | [Product Management Intern](https://careers.te.com/job/MIDDLETOWN-Product-Management-Intern-PA-17057-3172/1461044900/?ats=successfactors) | Middletown, PA | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [TE Connectivity](generated/companies/te-connectivity.md) | [Product Manager Intern](https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors) | Middletown, PA | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Commercial Charging Product Management Intern - Energy Engineering](https://www.tesla.com/careers/search/job/283156) | Palo Alto, CA | Onsite | 2026-09-11 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Internship - Product Management - Megapack Services - Winter/Spring 2027](https://www.tesla.com/careers/search/job/287443) | Fremont, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Product Management Intern - Product Management - Megapack Services 3](https://www.tesla.com/careers/search/job/288805) | Palo Alto, CA | Onsite | 2026-11-04 | Rolling | 🟢 Open | ❔ |
@@ -438,13 +439,13 @@
 - Blackhawk Network Holdings (4)
 - Microsoft (4)
 - Royal Bank of Canada (4)
+- TE Connectivity (4)
 - Coinbase (4)
 - Salesforce (4)
 - USAA (4)
 - Amazon (3)
 - Signify (3)
 - Springs Window Fashions (3)
-- TE Connectivity (3)
 - Zurn Elkay Water Solutions (3)
 - Altice USA (3)
 - Duolingo (3)

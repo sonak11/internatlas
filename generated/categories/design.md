@@ -2,12 +2,14 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🎨 Design Internships
 
-**357** tracked · **157** open now
+**359** tracked · **159** open now
 
 ## Current openings
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| [Activision-Blizzard](generated/companies/activision-blizzard.md) | [Summer Intern UI/UX Tech Design - UI/UX Tech Design](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072) | Middleton, WI | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
+| [Activision-Blizzard](generated/companies/activision-blizzard.md) | [UI Programming Intern](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Quebec/Stage-Beenox-t-2027---Stagiaire-en-programmation-UI_R028423) | Québec City | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Adobe](generated/companies/adobe.md) | [Design Engineer Intern](https://go.vansh.nyc/1XW) | San Francisco, CA +1 | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [Adobe](generated/companies/adobe.md) | [Design Engineer Intern](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616) | SF +1 | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [AFL](generated/companies/afl.md) | [Web Design/Development Intern](https://go.vansh.nyc/1mq) | Duncan, SC | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
@@ -404,6 +406,7 @@
 - Texas Instruments (3)
 - Versant (3)
 - Versant3 (3)
+- Activision-Blizzard (2)
 - Adobe (2)
 - Ambiq (2)
 - DoorDash (2)

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**432** tracked · **230** open now
+**434** tracked · **232** open now
 
 ## Current openings
 
@@ -124,6 +124,7 @@
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - Tactical Autonomy Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - Tactical Autonomy Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1439585400/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [MIT Lincoln Laboratory](generated/companies/mit-lincoln-laboratory.md) | [Summer Research Program Intern - Transportation Safety and Resilience Group](https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors) | Lexington, MA | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| [MITRE](generated/companies/mitre.md) | [Economic Research & Data Analytics Intern](https://careers.mitre.org/us/en/job/R118139) | Bedford, MA | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [Mobius Logic](generated/companies/mobius-logic.md) | [Computational Research & Autonomous Systems Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845) | Remote | Remote | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Mobius Logic](generated/companies/mobius-logic.md) | [Computational Research & Autonomous Systems Intern](https://go.vansh.nyc/2c8) | USA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Morph Labs](generated/companies/morph-labs.md) | [Research Intern](https://job-boards.greenhouse.io/morph/jobs/4463089009) | NYC | Onsite | 2026-10-21 | Rolling | 🟢 Open | ❔ |
@@ -235,6 +236,7 @@
 | [Waymo](generated/companies/waymo.md) | [2027 Summer Intern, PhD, Research, World Action Model](https://careers.withwaymo.com/jobs?gh_jid=8243732) | Mountain View, CA | Onsite | 2026-10-02 | Rolling | 🟢 Open | ❔ |
 | [Waymo](generated/companies/waymo.md) | [2027 Summer Intern, PhD, Research, World Modeling Evaluation](https://careers.withwaymo.com/jobs?gh_jid=8265173) | Mountain View, CA | Onsite | 2026-10-08 | Rolling | 🟢 Open | ❔ |
 | [Waymo](generated/companies/waymo.md) | [2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics](https://careers.withwaymo.com/jobs?gh_jid=8197899) | Mountain View, CA | Onsite | 2026-09-14 | Rolling | 🟢 Open | ❔ |
+| [WCIRB California](generated/companies/wcirb-california.md) | [Data Research Intern - Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1) | SF | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [WorldEngine AI](generated/companies/worldengine-ai.md) | [Research Intern, Robotics Data - Real-to-Sim](https://go.vansh.nyc/Xy) | San Francisco, CA | Onsite | 2026-10-28 | Rolling | 🟢 Open | ❔ |
 | [XPENG Motors](generated/companies/xpeng-motors.md) | [Research Scientist Intern, Foundation Models, World Models, and Closed-Loop RL](https://go.vansh.nyc/1Ul) | Santa Clara, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | [Yotta Labs](generated/companies/yotta-labs.md) | [Research Engineer Intern](https://go.vansh.nyc/5V) | Remote | Remote | 2026-08-04 | Rolling | 🟢 Open | ❔ |
@@ -549,6 +551,7 @@
 - Mackenzie Investments (1)
 - McGill University (1)
 - Milwaukee Bucks (1)
+- MITRE (1)
 - Morph Labs (1)
 - National Basketball Players Association (1)
 - National Life (1)
@@ -573,6 +576,7 @@
 - USAFacts (1)
 - Vertiv (1)
 - Vizient (1)
+- WCIRB California (1)
 - WorldEngine AI (1)
 - XPENG Motors (1)
 - Yotta Labs (1)

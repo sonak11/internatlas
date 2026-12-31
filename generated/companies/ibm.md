@@ -26,7 +26,6 @@
 | IBM | [Digital Product and Delivery Consultant Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149361) | Toronto | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [Federal Software Engineer Intern - Software Engineering](https://careers.ibm.com/en_US/careers/JobDetail?jobId=148558) | Ottawa | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [Hardware and Systems Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110) | Austin, TX | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| IBM | [Hardware Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) | Tucson, AZ | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | IBM | [Hardware Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094) | Austin, TX | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [Hardware Developer Intern - Supply Chain](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131135) | Rochester, NY +1 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [Intern Applied AI Specialist - Cloud Full Stack Development](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146960) | Bedford | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
@@ -44,6 +43,7 @@
 | IBM | [Software Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497) | Austin, TX +3 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [AI Native Systems Research Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | IBM | [Back End Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876) | Poughkeepsie, NY | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
+| IBM | [Hardware Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130928) | Tucson, AZ | Onsite | 2026-12-28 | Rolling | 🔴 Closed | ❔ |
 | IBM | [Quantum Control Distributed Runtime Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145) | Cambridge, MA +1 | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | IBM | [Quantum Control Systems FPGA Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133140) | Yorktown Heights, NY | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | IBM | [Quantum Data Analyst Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132431) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**318** tracked · **131** open now
+**322** tracked · **135** open now
 
 ## Current openings
 
@@ -44,6 +44,8 @@
 | [Federal Home Loan Bank of Indianapolis](generated/companies/federal-home-loan-bank-of-indianapolis.md) | [Analytics Engineer Intern](https://go.vansh.nyc/1NE) | Indianapolis, IN | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Firework](generated/companies/firework.md) | [Data Engineer Intern](https://go.vansh.nyc/11I) | San Mateo, CA | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | [General Dynamics Mission Systems, Inc.](generated/companies/general-dynamics-mission-systems-inc.md) | [Data Engineering and Analytics Intern](https://go.vansh.nyc/1PP) | Scottsdale, AZ | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❌ |
+| [Genmab](generated/companies/genmab.md) | [Data Engineer and Analyst Intern - Databricks](https://careers.genmab.com/global/en/job/R18979) | Princeton, NJ | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| [Genmab](generated/companies/genmab.md) | [Data Engineer and Analyst Intern, Databricks](https://go.vansh.nyc/2dm) | Princeton, NJ | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [Global Partners](generated/companies/global-partners.md) | [Data Engineer Intern](https://go.vansh.nyc/24A) | Newton, MA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [GM Financial](generated/companies/gm-financial.md) | [Data Engineer Intern](https://go.vansh.nyc/24H) | Fort Worth, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [GM Financial](generated/companies/gm-financial.md) | [Data Engineer Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) | Fort Worth, TX | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
@@ -135,6 +137,8 @@
 | [TikTok](generated/companies/tiktok.md) | [Data Engineer Intern, Data Platform TikTok BP](https://go.vansh.nyc/18a) | San Jose, CA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 | [TikTok](generated/companies/tiktok.md) | [Data Engineer Intern, Monetization Data](https://go.vansh.nyc/18f) | San Jose, CA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
 | [TikTok](generated/companies/tiktok.md) | [Data Engineering Project Intern, Ads Targeting](https://go.vansh.nyc/186) | San Jose, CA | Onsite | 2026-11-01 | Rolling | 🟢 Open | ❔ |
+| [U.S. Venture](generated/companies/u-s-venture.md) | [Data Analytics Engineer Intern](https://go.vansh.nyc/2dw) | Green Bay, WI | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| [U.S. Venture](generated/companies/u-s-venture.md) | [Data Analytics Engineer Intern](https://careers.usventure.com/us/en/job/R8572) | Green Bay, WI | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [United Educators](generated/companies/united-educators.md) | [Data Engineer Intern](https://go.vansh.nyc/287) | Bethesda, MD | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [University of Phoenix](generated/companies/university-of-phoenix.md) | [Data Engineer Intern](https://go.vansh.nyc/23p) | USA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Weave](generated/companies/weave.md) | [Data Engineer Intern](https://go.vansh.nyc/28z) | Lehi, UT | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
@@ -361,6 +365,7 @@
 - Constellation Energy (2)
 - CRH (2)
 - Faith Technologies (2)
+- Genmab (2)
 - Greystar Worldwide (2)
 - IAT Insurance Group (2)
 - ID.me (2)
@@ -383,6 +388,7 @@
 - Takeda (2)
 - Tenet Healthcare (2)
 - The Aerospace Corporation (2)
+- U.S. Venture (2)
 - University of Phoenix (2)
 - Weave (2)
 - Alstom (2)

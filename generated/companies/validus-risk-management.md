@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Validus Risk Management | [Macro Strategies Intern Co-op](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Toronto | Onsite | 2026-12-08 | Rolling | 🟢 Open | ❔ |
+| Validus Risk Management | [Macro Strategies Intern Co-op](https://apply.workable.com/validus-risk-management/j/61D0F5E0CF/apply) | Toronto | Onsite | 2026-12-08 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 
