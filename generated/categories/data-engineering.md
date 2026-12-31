@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🛠 Data Engineering Internships
 
-**322** tracked · **132** open now
+**323** tracked · **135** open now
 
 ## Current openings
 
@@ -110,8 +110,10 @@
 | [SemiAnalysis](generated/companies/semianalysis.md) | [Data Engineer Intern](https://go.vansh.nyc/1rv) | Chicago, IL | Onsite | 2026-11-10 | Rolling | 🟢 Open | ❔ |
 | [Shamrock Foods Company](generated/companies/shamrock-foods-company.md) | [Data Analytics Engineer Intern](https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Shamrock Foods Company](generated/companies/shamrock-foods-company.md) | [Data Analytics Engineer Intern](https://go.vansh.nyc/1Og) | Phoenix, AZ | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
+| [Shamrock Trading](generated/companies/shamrock-trading.md) | [Analytics Engineer Intern](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) | Overland Park, KS | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [Southern Farm Bureau Life Insurance](generated/companies/southern-farm-bureau-life-insurance.md) | [Data Engineer Intern](https://go.vansh.nyc/1Fu) | Jackson, MS | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | [State of Wisconsin Investment Board](generated/companies/state-of-wisconsin-investment-board.md) | [Data Analytics Engineering Intern](https://go.vansh.nyc/1uG) | Madison, WI | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
+| [State Street](generated/companies/state-street.md) | [Data Engineering & Product Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) | Quincy, MA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [State Street](generated/companies/state-street.md) | [Data Engineering & Product Intern, Technology](https://go.vansh.nyc/1Ld) | Boston, MA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❌ |
 | [State Street](generated/companies/state-street.md) | [Data Engineering & Product Intern, Technology](https://go.vansh.nyc/1Lc) | Quincy, MA | Onsite | 2026-11-19 | Rolling | 🟢 Open | ❌ |
 | [Takeda](generated/companies/takeda.md) | [Process Data Engineer Intern](https://takeda.wd502.myworkdayjobs.com/external/job/Lexington-MA/XMLNAME-2027-Summer-Internship-Program--Process-Data-Engineer-Intern_R0193752) | Lexington, MA | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
@@ -137,6 +139,7 @@
 | [U.S. Venture](generated/companies/u-s-venture.md) | [Data Analytics Engineer Intern](https://go.vansh.nyc/2dw) | Green Bay, WI | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [U.S. Venture](generated/companies/u-s-venture.md) | [Data Analytics Engineer Intern](https://careers.usventure.com/us/en/job/R8572) | Green Bay, WI | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [United Educators](generated/companies/united-educators.md) | [Data Engineer Intern](https://go.vansh.nyc/287) | Bethesda, MD | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
+| [University of Phoenix](generated/companies/university-of-phoenix.md) | [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) | Remote | Remote | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [University of Phoenix](generated/companies/university-of-phoenix.md) | [Data Engineer Intern](https://go.vansh.nyc/23p) | USA | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Weave](generated/companies/weave.md) | [Data Engineer Intern](https://go.vansh.nyc/28z) | Lehi, UT | Onsite | 2026-12-23 | Rolling | 🟢 Open | ❔ |
 | [Wurl](generated/companies/wurl.md) | [Data Engineering Intern](https://go.vansh.nyc/1Ep) | USA | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
@@ -294,7 +297,6 @@
 | [Southwest Airlines](generated/companies/southwest-airlines.md) | [Data Engineer Intern](https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Summer-2027-Data-Engineer-Internship_R-2026-73271) | Dallas, TX | Onsite | 2026-10-01 | Rolling | 🔴 Closed | ❔ |
 | [State of North Carolina](generated/companies/state-of-north-carolina.md) | [Data Engineer Intern](https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Data-Engineering-Intern_JR-125224) | Raleigh, NC | Onsite | 2026-10-05 | Rolling | 🔴 Closed | ❔ |
 | [State of Wisconsin Investment Board](generated/companies/state-of-wisconsin-investment-board.md) | [Data Analytics Engineering Intern](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Analytics-Engineering-Intern_R-001330) | Madison, WI | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
-| [State Street](generated/companies/state-street.md) | [Data Engineering & Product Intern](https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276) | Quincy, MA | Onsite | 2026-11-18 | Rolling | 🔴 Closed | ❔ |
 | [STV](generated/companies/stv.md) | [Data Engineer Intern](https://stvinc.wd5.myworkdayjobs.com/stv/job/Chicago-Illinois/Data-Engineering-Intern---Spring-2027_JR6379) | Chicago, IL | Onsite | 2026-10-13 | Rolling | 🔴 Closed | ❔ |
 | [Sundt](generated/companies/sundt.md) | [Support Group Intern, Data Engineering](https://go.vansh.nyc/1Ol) | Tempe, AZ | Onsite | 2026-12-01 | Rolling | 🔴 Closed | ❔ |
 | [Super](generated/companies/super.md) | [Data Engineer Intern](https://jobs.ashbyhq.com/super.com/c54cf7df-73b3-49d4-acff-5dc04fba15a4/application?embed=true) | Toronto | Onsite | 2026-09-04 | Rolling | 🔴 Closed | ❔ |
@@ -319,7 +321,6 @@
 | [The Aerospace Corporation](generated/companies/the-aerospace-corporation.md) | [Data Engineer Intern](https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Data-Engineer-Grad-Intern_R017343) | Colorado Springs, CO | Onsite | 2026-11-30 | Rolling | 🔴 Closed | ❔ |
 | [The Hartford](generated/companies/the-hartford.md) | [Data Engineer Intern - Tech & Data Program](https://thehartford.wd5.myworkdayjobs.com/Careers_External/job/Columbus-OH/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Columbus-_R2626610) | Columbus, OH | Onsite | 2026-08-24 | Rolling | 🔴 Closed | ❔ |
 | [Trace3](generated/companies/trace3.md) | [Data and Analytics Engineer Intern](https://go.vansh.nyc/dV) | Irvine, CA | Onsite | 2026-10-21 | Rolling | 🔴 Closed | ❔ |
-| [University of Phoenix](generated/companies/university-of-phoenix.md) | [Data Engineer Intern](https://uop.avature.net/careers/JobDetail/26122) | Remote | Remote | 2026-12-17 | Rolling | 🔴 Closed | ❔ |
 | [Veeam Software](generated/companies/veeam-software.md) | [Data & Analytics Engineering Intern](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4996533101) | Alpharetta, GA | Onsite | 2026-10-16 | Rolling | 🔴 Closed | ❔ |
 | [Veeam Software](generated/companies/veeam-software.md) | [Data & Analytics Engineering Intern](https://go.vansh.nyc/ar) | Alpharetta, GA | Onsite | 2026-10-16 | Rolling | 🔴 Closed | ❌ |
 | [Weave](generated/companies/weave.md) | [Data Engineer Intern](https://jobs.ashbyhq.com/weave/1318e017-3ea6-4a1f-aac7-1c11a46cda8d/application?embed=true) | Lehi, UT | Onsite | 2026-08-21 | Rolling | 🔴 Closed | ❔ |
@@ -449,6 +450,7 @@
 - Rio Tinto (1)
 - Samsung (1)
 - SemiAnalysis (1)
+- Shamrock Trading (1)
 - Southern Farm Bureau Life Insurance (1)
 - United Educators (1)
 - Wurl (1)

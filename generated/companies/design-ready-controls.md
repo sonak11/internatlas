@@ -6,7 +6,7 @@
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
-| Design Ready Controls | [Software Developer Intern](https://go.vansh.nyc/2aD) | Brooklyn Park, MN | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
+| Design Ready Controls | [Software Developer Intern](https://go.vansh.nyc/2aD) | Brooklyn Park, MN | Onsite | 2026-12-26 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

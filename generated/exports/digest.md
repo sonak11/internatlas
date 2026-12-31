@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-31
 
-## 🆕 New this week (706)
+## 🆕 New this week (712)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ALTREN AI** — [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) · ai · —
@@ -132,6 +132,9 @@
 - **CLEAR** — [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034) · software-engineering · —
 - **CLEAR** — [Product Intern - Travel](https://job-boards.greenhouse.io/clear/jobs/8507148) · software-engineering · —
 - **CLO Virtual Fashion** — [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) · software-engineering · —
+- **CNH Industrial** — [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) · embedded · —
+- **CNH Industrial** — [Firmware Software Intern](https://go.vansh.nyc/2dQ) · embedded · —
+- **CNH Industrial** — [Geomatics Engineer Intern](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) · software-engineering · —
 - **CRH** — [Data Engineering Intern](https://jobs.crh.com/job/Atlanta-Data-Engineering-Intern-GA-30328/1468422133/?ats=successfactors) · data-engineering · —
 - **CRH** — [Data Engineering Intern](https://go.vansh.nyc/2ao) · data-engineering · —
 - **Canadian National Railway** — [Energy Management Intern - Network Operations](https://careers.cn.ca/job/Montreal-Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Queb-H3B-2M9/608466117/?ats=successfactors) · software-engineering · —
@@ -464,6 +467,7 @@
 - **MiTek** — [Data Scientist Intern](https://go.vansh.nyc/2bg) · data-science · —
 - **MiTek** — [Software Engineering Intern, Production](https://go.vansh.nyc/2bj) · software-engineering · —
 - **MiTek** — [Software Engineering Intern, Structure](https://go.vansh.nyc/2bi) · software-engineering · —
+- **Microsoft** — [Research Intern, Azure Research - Systems](https://go.vansh.nyc/2dO) · research · —
 - **Microsoft** — [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) · research · —
 - **Midland Scientific** — [Agentic AI Developer Intern](https://go.vansh.nyc/2c3) · ai · —
 - **Miller Industries, LLC** — [Design Automation Development Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) · design · —
@@ -515,6 +519,7 @@
 - **PCL Construction** — [Software Developer Intern](https://go.vansh.nyc/2cD) · software-engineering · —
 - **PODS** — [IT Data Analytics & Application Integration Intern](https://go.vansh.nyc/2d7) · software-engineering · —
 - **PSEG** — [IT Intern, EAPS Integration](https://go.vansh.nyc/2aY) · software-engineering · —
+- **PanAgora** — [Data Scientist Intern](https://go.vansh.nyc/2dR) · data-science · —
 - **Parsons** — [Electro-Optical Systems / Computer Vision Intern](https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---CO-Westminster/Electro-Optical-Systems---Computer-Vision-Intern---Summer-2027_R189936) · software-engineering · —
 - **Parsons** — [Electro-Optical Systems / Computer Vision Intern](https://go.vansh.nyc/2cB) · software-engineering · —
 - **PennEngineering** — [AI & Data Intern](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) · ai · —
@@ -592,6 +597,7 @@
 - **Sephora** — [AI Analyst Intern - Merchandising](https://jobs.sephora.com/USA/job/San-Francisco-Intern-AI-Analyst,-Merchandising-CA-USA_522762/1374302355/?ats=successfactors) · ai · —
 - **Sephora** — [Applied AI & Automation Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors) · ai · —
 - **Sephora** — [Ecommerce Engineer Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors) · software-engineering · —
+- **Shamrock Trading** — [Analytics Engineer Intern](https://jobs.dayforcehcm.com/en-US/shamrocktc/CANDIDATEPORTAL/jobs/4664) · data-engineering · —
 - **Shape Corp** — [Computer Science Engineer Intern](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500) · software-engineering · —
 - **Shape Corp** — [Digital Transformation Engineer Intern](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900) · software-engineering · —
 - **Sharp Electronics** — [AI & Automation Intern](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) · ai · —

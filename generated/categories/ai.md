@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1531** tracked · **730** open now
+**1532** tracked · **731** open now
 
 ## Current openings
 
@@ -353,8 +353,9 @@
 | [Keysight Technologies](generated/companies/keysight-technologies.md) | [R&D Software Engineer Intern, AI Developer Tooling](https://go.vansh.nyc/1Mp) | Colorado Springs, CO | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Kira Learning](generated/companies/kira-learning.md) | [AI Research Engineer Intern](https://go.vansh.nyc/256) | San Francisco, CA +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Kira Learning](generated/companies/kira-learning.md) | [AI Research Engineer Intern - Summer](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true) | SF +1 | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
-| [KLA](generated/companies/kla.md) | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) | Ann Arbor, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [KLA](generated/companies/kla.md) | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530-1) | Ann Arbor, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| [KLA](generated/companies/kla.md) | [Edge AI / Smart Sensors Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Edge-AI---Smart-Sensors-Intern_2643530) | Ann Arbor, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
+| [KLA](generated/companies/kla.md) | [Edge AI / Smart Sensors Intern](https://go.vansh.nyc/2dP) | Ann Arbor, MI | Onsite | 2026-12-10 | Rolling | 🟢 Open | ❔ |
 | [KLA](generated/companies/kla.md) | [Engineering AI Analytics for Robotics Intern](https://go.vansh.nyc/1N3) | Milpitas, CA | Onsite | 2026-11-30 | Rolling | 🟢 Open | ❔ |
 | [Knights of Columbus](generated/companies/knights-of-columbus.md) | [Data Analytics & AI Intern](https://go.vansh.nyc/2bQ) | New Haven, CT | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Kognitos](generated/companies/kognitos.md) | [Software Engineer Intern - AI-Native](https://jobs.ashbyhq.com/Kognitos/a3c5bd4c-f6fb-4eb0-b943-e0e1a1d878c5/application?embed=true) | San Jose, CA | Onsite | 2026-08-27 | Rolling | 🟢 Open | ❔ |
@@ -1598,6 +1599,7 @@
 - Hewlett Packard Enterprise (5)
 - Johns Hopkins Applied Physics Laboratory (5)
 - JP Morgan Chase (5)
+- KLA (5)
 - Mackenzie Investments (5)
 - Marmon Holdings (5)
 - McKinstry (5)
@@ -1620,7 +1622,6 @@
 - Eulerity (4)
 - Excellus BCBS (4)
 - Keysight Technologies (4)
-- KLA (4)
 - Lazard (4)
 - Leidos (4)
 - Mawer Investment Management (4)

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # ⚙️ Embedded Internships
 
-**451** tracked · **213** open now
+**453** tracked · **215** open now
 
 ## Current openings
 
@@ -43,6 +43,8 @@
 | [Castelion](generated/companies/castelion.md) | [Embedded Software Engineer Intern](https://job-boards.greenhouse.io/castelioncorporation/jobs/4386047009) | Torrance, CA | Onsite | 2026-09-07 | Rolling | 🟢 Open | ❔ |
 | [Castelion](generated/companies/castelion.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/1gh) | Torrance, CA | Onsite | 2026-10-30 | Rolling | 🟢 Open | ❔ |
 | [Cisco](generated/companies/cisco.md) | [Software Engineer Embedded Systems I Intern](https://go.vansh.nyc/1sE) | San Jose, CA +2 | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
+| [CNH Industrial](generated/companies/cnh-industrial.md) | [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors) | Oak Brook, IL | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
+| [CNH Industrial](generated/companies/cnh-industrial.md) | [Firmware Software Intern](https://go.vansh.nyc/2dQ) | Oak Brook, IL | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [Doosan](generated/companies/doosan.md) | [Embedded Software Engineer Intern](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) | Bismarck, ND +1 | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Doosan](generated/companies/doosan.md) | [Embedded Software Engineer Intern](https://go.vansh.nyc/2bL) | Bismarck, ND +1 | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Element Biosciences](generated/companies/element-biosciences.md) | [Embedded System Intern](https://go.vansh.nyc/27N) | San Diego, CA | Onsite | 2026-12-22 | Rolling | 🟢 Open | ❔ |
@@ -513,6 +515,7 @@
 - AeroVironment (2)
 - Baxter International (2)
 - Castelion (2)
+- CNH Industrial (2)
 - Doosan (2)
 - Element Biosciences (2)
 - fab2 (2)
