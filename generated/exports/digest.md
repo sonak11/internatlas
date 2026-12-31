@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2026-12-31
 
-## 🆕 New this week (704)
+## 🆕 New this week (706)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ALTREN AI** — [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) · ai · —
@@ -464,6 +464,7 @@
 - **MiTek** — [Data Scientist Intern](https://go.vansh.nyc/2bg) · data-science · —
 - **MiTek** — [Software Engineering Intern, Production](https://go.vansh.nyc/2bj) · software-engineering · —
 - **MiTek** — [Software Engineering Intern, Structure](https://go.vansh.nyc/2bi) · software-engineering · —
+- **Microsoft** — [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) · research · —
 - **Midland Scientific** — [Agentic AI Developer Intern](https://go.vansh.nyc/2c3) · ai · —
 - **Miller Industries, LLC** — [Design Automation Development Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12) · design · —
 - **Miller Industries, LLC** — [Design Automation Development Intern](https://go.vansh.nyc/2a8) · design · —
@@ -499,6 +500,7 @@
 - **New York Power Authority** — [Product Development Intern](https://careers.nypa.gov/job/White-Plains-Product-Development-Intern-NY-10601/1448790900/?ats=successfactors) · software-engineering · —
 - **Northrop Grumman Federal Credit Union** — [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23) · software-engineering · —
 - **Nuro** — [2027 Summer Intern, Embedded Software Engineer](https://nuro.ai/careersitem?gh_jid=8470421) · embedded · —
+- **Nuro** — [Embedded Software Engineer Intern](https://go.vansh.nyc/2dL) · embedded · —
 - **OMERS** — [Data Analyst Intern - Capital Market Finance](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Analyst---Capital-Market-Finance--Summer-2027--8-Months-_JR-8648) · software-engineering · —
 - **OMERS** — [Data Engineering Student Intern - Analytics & AI, 8 Months](https://omers.wd3.myworkdayjobs.com/omers_external/job/Toronto-Ontario/Student--Data-Engineering--Analytics---AI--Summer-2027--8-Months-_JR-8653) · ai · —
 - **OMERS** — [Full-Stack Developer Intern](https://omers.wd3.myworkdayjobs.com/omers_external/job/Head-Office-Toronto/Student--Full-Stack-Developer--Summer-2027--4-Months-_JR-8654) · software-engineering · —

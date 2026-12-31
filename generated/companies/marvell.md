@@ -33,6 +33,7 @@
 | Marvell | [IC Validation Engineer Intern - MS - Multiple Teams](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/IC-Validation-Engineer-Intern--MS---Summer-2027_2604515-1) | Irvine, CA +2 | Onsite | 2026-09-04 | Rolling | 🟢 Open | ❔ |
 | Marvell | [Legal AI Enablement Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582) | Santa Clara, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Marvell | [Legal AI Enablement Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Legal-Operations-Intern--BS-BA---Summer-2027_2605582-1) | Santa Clara, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
+| Marvell | [Legal AI Enablement Intern](https://go.vansh.nyc/2dM) | Santa Clara, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
 | Marvell | [RTL Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006) | Santa Clara, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Marvell | [RTL Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1) | Santa Clara, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |
 | Marvell | [RTL Design Intern](https://go.vansh.nyc/1Uq) | Santa Clara, CA | Onsite | 2026-12-07 | Rolling | 🟢 Open | ❔ |

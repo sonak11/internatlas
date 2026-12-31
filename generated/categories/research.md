@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔬 Research Internships
 
-**434** tracked · **232** open now
+**435** tracked · **233** open now
 
 ## Current openings
 
@@ -107,6 +107,7 @@
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | USA | Onsite | 2026-12-21 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | Hillsboro, OR +2 | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - Frontier Tuning](https://apply.careers.microsoft.com/careers/job/1970393557075074) | Boston, MA +6 | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
+| [Microsoft](generated/companies/microsoft.md) | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | Redmond, WA | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - Mind Gliders](https://apply.careers.microsoft.com/careers/job/1970393557109739) | Cambridge, MA +1 | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - Multiple Teams](https://apply.careers.microsoft.com/careers/job/1970393557138809) | Cambridge | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
 | [Microsoft](generated/companies/microsoft.md) | [Research Intern - OneDrive - SharePoint](https://apply.careers.microsoft.com/careers/job/1970393557136624) | Redmond, WA | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |
@@ -454,8 +455,8 @@
 - Together AI (11)
 - General Motors (9)
 - Pennsylvania State University (9)
+- Microsoft (8)
 - Google (7)
-- Microsoft (7)
 - Tencent (7)
 - Eaton (5)
 - Snap (5)

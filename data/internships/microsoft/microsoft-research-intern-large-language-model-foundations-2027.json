@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "advanced-energy-firmware-engineer-intern-2027-089ccf",
+  "id": "microsoft-research-intern-large-language-model-foundations-2027",
   "company": {
-    "name": "Advanced Energy",
-    "slug": "advanced-energy"
+    "name": "Microsoft",
+    "slug": "microsoft"
   },
-  "role": "Firmware Engineer Intern",
-  "category": "embedded",
-  "apply_url": "https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors",
-  "season": "spring",
+  "role": "Research Intern - Large Language Model Foundations",
+  "category": "research",
+  "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+  "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Eden Prairie",
-      "state": "MN",
+      "city": "Redmond",
+      "state": "WA",
       "country": "USA"
     }
   ],
@@ -43,8 +43,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-12-02",
-    "discovered": "2026-12-27",
+    "posted": "2026-12-31",
+    "discovered": "2026-12-31",
     "last_verified": "2026-12-31"
   },
   "status": "open",

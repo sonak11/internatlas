@@ -8845,61 +8845,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "advanced-energy-firmware-engineer-intern-2027-089ccf",
-      "company": {
-        "name": "Advanced Energy",
-        "slug": "advanced-energy"
-      },
-      "role": "Firmware Engineer Intern",
-      "category": "embedded",
-      "apply_url": "https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors",
-      "season": "spring",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Eden Prairie",
-          "state": "MN",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters",
-          "phd"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-02",
-        "discovered": "2026-12-27",
-        "last_verified": "2026-12-31"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "advanced-energy-firmware-engineer-intern-2027-2328f7",
       "company": {
         "name": "Advanced Energy",
@@ -9002,7 +8947,7 @@
         "discovered": "2026-11-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -9017,14 +8962,14 @@
       },
       "role": "Firmware Engineer Intern",
       "category": "embedded",
-      "apply_url": "https://go.vansh.nyc/1IO",
+      "apply_url": "https://jobs.advanced-energy.com/job/Eden-Prairie-Intern-Firmware-Engineer-Spring-2027-MN-55344/1455255600/?ats=successfactors",
       "season": "spring",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "Fort Collins",
-          "state": "CO",
+          "city": "Eden Prairie",
+          "state": "MN",
           "country": "USA"
         }
       ],
@@ -9053,14 +8998,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-11-25",
+        "posted": "2026-12-02",
         "discovered": "2026-11-25",
         "last_verified": "2026-12-31"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:vanshb03"
+        "src:simplify"
       ]
     },
     {
@@ -65315,7 +65260,7 @@
         "discovered": "2026-12-03",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -80527,7 +80472,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -80578,7 +80523,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -92012,7 +91957,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "baxter-international-embedded-software-intern-r-d-2027-74101f",
+      "id": "baxter-international-embedded-software-intern-r-d-2027",
       "company": {
         "name": "Baxter International",
         "slug": "baxter-international"
@@ -92053,65 +91998,13 @@
       },
       "dates": {
         "posted": "2026-12-21",
-        "discovered": "2026-12-22",
-        "last_verified": "2026-12-31"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "baxter-international-embedded-software-intern-r-d-2027",
-      "company": {
-        "name": "Baxter International",
-        "slug": "baxter-international"
-      },
-      "role": "Embedded Software Intern - R&D",
-      "category": "embedded",
-      "apply_url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Raleigh-North-Carolina/Intern---Embedded-Software---R-D_JR-214615-1",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Raleigh",
-          "state": "NC",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-21",
         "discovered": "2026-12-21",
         "last_verified": "2026-12-31"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -92160,7 +92053,7 @@
         "discovered": "2026-12-21",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -92220,7 +92113,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "baxter-international-research-and-development-intern-embedded-software-2027-11e892",
+      "id": "baxter-international-research-and-development-intern-embedded-software-2027",
       "company": {
         "name": "Baxter International",
         "slug": "baxter-international"
@@ -92261,65 +92154,13 @@
       },
       "dates": {
         "posted": "2026-12-21",
-        "discovered": "2026-12-22",
-        "last_verified": "2026-12-31"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "baxter-international-research-and-development-intern-embedded-software-2027",
-      "company": {
-        "name": "Baxter International",
-        "slug": "baxter-international"
-      },
-      "role": "Research and Development Intern - Embedded Software",
-      "category": "embedded",
-      "apply_url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Round-Lake-Illinois/Intern---R-D---Embedded-Software_JR-214617-1",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Round Lake",
-          "state": "IL",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-21",
         "discovered": "2026-12-21",
         "last_verified": "2026-12-31"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -185907,7 +185748,7 @@
         "discovered": "2026-08-21",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -185961,7 +185802,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -188500,7 +188341,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -218372,7 +218213,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -283534,7 +283375,7 @@
         "discovered": "2026-08-15",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -283637,7 +283478,7 @@
         "discovered": "2026-11-19",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -320478,7 +320319,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -320581,7 +320422,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -320633,7 +320474,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -320898,7 +320739,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -321002,7 +320843,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -359520,7 +359361,7 @@
         "discovered": "2026-10-07",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -360033,7 +359874,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -360192,7 +360033,7 @@
         "discovered": "2026-10-27",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -360980,7 +360821,7 @@
         "discovered": "2026-10-25",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -386279,7 +386120,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -411509,7 +411350,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "marvell-legal-ai-enablement-intern-2027",
+      "id": "marvell-legal-ai-enablement-intern-2027-f07579",
       "company": {
         "name": "Marvell",
         "slug": "marvell"
@@ -411550,13 +411391,65 @@
       },
       "dates": {
         "posted": "2026-12-09",
-        "discovered": "2026-12-10",
+        "discovered": "2026-12-31",
         "last_verified": "2026-12-31"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "marvell-legal-ai-enablement-intern-2027",
+      "company": {
+        "name": "Marvell",
+        "slug": "marvell"
+      },
+      "role": "Legal AI Enablement Intern",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/2dM",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-09",
+        "discovered": "2026-12-10",
+        "last_verified": "2026-12-31"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -430981,6 +430874,61 @@
     },
     {
       "schema_version": "1.0",
+      "id": "microsoft-research-intern-large-language-model-foundations-2027",
+      "company": {
+        "name": "Microsoft",
+        "slug": "microsoft"
+      },
+      "role": "Research Intern - Large Language Model Foundations",
+      "category": "research",
+      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Redmond",
+          "state": "WA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-31",
+        "discovered": "2026-12-31",
+        "last_verified": "2026-12-31"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "microsoft-research-intern-mind-gliders-2027",
       "company": {
         "name": "Microsoft",
@@ -433136,7 +433084,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -453432,7 +453380,7 @@
         "discovered": "2026-11-11",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -453704,7 +453652,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -455494,7 +455442,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -455549,7 +455497,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -479493,6 +479441,11 @@
         {
           "city": "Mountain View",
           "country": "USA"
+        },
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "country": "USA"
         }
       ],
       "compensation": {
@@ -479502,7 +479455,10 @@
       },
       "eligibility": {
         "graduation_years": [],
-        "degree_levels": [],
+        "degree_levels": [
+          "masters",
+          "phd"
+        ],
         "citizenship_required": false,
         "security_clearance_required": false,
         "visa_sponsorship": "unknown"
@@ -479585,6 +479541,58 @@
       "tags": [
         "auto-ingested",
         "src:ats"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "nuro-embedded-software-engineer-intern-2027",
+      "company": {
+        "name": "Nuro",
+        "slug": "nuro"
+      },
+      "role": "Embedded Software Engineer Intern",
+      "category": "embedded",
+      "apply_url": "https://go.vansh.nyc/2dL",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-31",
+        "discovered": "2026-12-31",
+        "last_verified": "2026-12-31"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -494134,7 +494142,7 @@
         "discovered": "2026-09-26",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -496707,7 +496715,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -579414,7 +579422,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -579465,7 +579473,7 @@
         "discovered": "2026-09-08",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -584252,7 +584260,7 @@
         "discovered": "2026-12-18",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -630531,7 +630539,7 @@
         "discovered": "2026-10-07",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -655311,7 +655319,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656054,7 +656062,7 @@
         "discovered": "2026-12-21",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656106,7 +656114,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656160,7 +656168,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656212,7 +656220,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656316,7 +656324,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656368,7 +656376,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -656689,7 +656697,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -667066,7 +667074,7 @@
         "discovered": "2026-12-03",
         "last_verified": "2026-12-31"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -748956,7 +748964,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2026-12-31"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
