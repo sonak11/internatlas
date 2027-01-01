@@ -1,23 +1,17 @@
 {
   "schema_version": "1.0",
-  "id": "microsoft-software-engineer-intern-coreai-2027-8c26f2",
+  "id": "astm-international-product-management-intern-2027",
   "company": {
-    "name": "Microsoft",
-    "slug": "microsoft"
+    "name": "ASTM International",
+    "slug": "astm-international"
   },
-  "role": "Software Engineer Intern, CoreAI",
-  "category": "software-engineering",
-  "apply_url": "https://go.vansh.nyc/19t",
+  "role": "Product Management Intern",
+  "category": "product",
+  "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
   "season": "summer",
   "year": 2027,
-  "work_mode": "onsite",
-  "locations": [
-    {
-      "city": "Redmond",
-      "state": "WA",
-      "country": "USA"
-    }
-  ],
+  "work_mode": "remote",
+  "locations": [],
   "compensation": {
     "currency": "USD",
     "housing_stipend": false,
@@ -40,13 +34,13 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-11-02",
-    "discovered": "2026-12-07",
+    "posted": "2027-01-01",
+    "discovered": "2027-01-01",
     "last_verified": "2027-01-01"
   },
   "status": "open",
   "tags": [
     "auto-ingested",
-    "src:vanshb03"
+    "src:simplify"
   ]
 }

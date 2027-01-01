@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2027-01-01
 
-## 🆕 New this week (681)
+## 🆕 New this week (691)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ALTREN AI** — [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) · ai · —
@@ -10,6 +10,12 @@
 - **ARC Resources** — [Information Management Intern](https://go.vansh.nyc/2bu) · software-engineering · —
 - **ARC Resources** — [Information Management Summer Intern](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) · software-engineering · —
 - **ASRC Federal** — [Electronics Technician Intern](https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/33276) · software-engineering · —
+- **ASTM International** — [Additive Manufacturing Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92) · software-engineering · —
+- **ASTM International** — [Additive Manufacturing Materials Data Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42) · software-engineering · —
+- **ASTM International** — [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1) · product · —
+- **ASTM International** — [Publishing Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) · software-engineering · —
+- **Adidas** — [AI & Automation Engineering Intern - Software Engineering](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors) · ai · —
+- **Adidas** — [AI & Automation Engineering Intern, Software Engineering](https://go.vansh.nyc/2e3) · ai · —
 - **Advanced Assembly Products** — [AI & Automation Engineer Intern](https://go.vansh.nyc/2b0) · ai · —
 - **Air Transport Services Group** — [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4) · software-engineering · —
 - **Airborne Maintenance and Engineering Services** — [Software Engineer Intern](https://go.vansh.nyc/29c) · software-engineering · —
@@ -200,6 +206,8 @@
 - **Deloitte** — [Technology and Transformation Intern - AI and Data, Data Modernization and Migration](https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/1458191400/?ats=successfactors) · ai · —
 - **Design Ready Controls** — [Software Developer Intern](https://go.vansh.nyc/2aD) · software-engineering · —
 - **District Municipality of Muskoka** — [Summer Student - 911 Verification Intern - Verification](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) · software-engineering · —
+- **Dollar Tree** — [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) · software-engineering · —
+- **Dollar Tree** — [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) · software-engineering · —
 - **Doosan** — [Embedded Software Engineer Intern](https://jobs.doosan.com/bobcat/job/Bismarck-Embedded-Software-Engineer-Student-Experience-Summer-2027-ND-58504/1433532900/?ats=successfactors) · embedded · —
 - **Doosan** — [Embedded Software Engineer Intern](https://go.vansh.nyc/2bL) · embedded · —
 - **Dropbox** — [Global Marketing Campaigns Intern (Summer 2027)](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) · software-engineering · —
@@ -638,6 +646,8 @@
 - **Teradyne** — [Mixed-Signal and Analog Circuit Design Engineer Intern](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors) · design · —
 - **TerraForm Power** — [Performance Engineering Intern](https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8) · software-engineering · —
 - **Tesla** — [Electrical Engineer Intern - Embedded Systems & Test Engineering, Supply Chain](https://www.tesla.com/careers/search/job/292731) · embedded · —
+- **The Church of Jesus Christ of Latter-day Saints** — [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290) · product · —
+- **The Church of Jesus Christ of Latter-day Saints** — [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) · software-engineering · —
 - **The Kresge Foundation** — [Information Technology Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149) · software-engineering · —
 - **The Opportunity Network** — [Graduate Intern - Partnerships Data and Evaluation](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025dc5a3-14a8-4dfe-8735-f62ee396f689&jobId=9201943919422_3&requisitionId=9201943919422_3) · software-engineering · —
 - **The Venetian Resort Las Vegas** — [Enterprise Analytics Intern](https://go.vansh.nyc/2dx) · software-engineering · —

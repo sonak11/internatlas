@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "id": "dollar-tree-supply-chain-intern-engineering-analytics-2027",
+  "company": {
+    "name": "Dollar Tree",
+    "slug": "dollar-tree"
+  },
+  "role": "Supply Chain Intern - Engineering & Analytics",
+  "category": "software-engineering",
+  "apply_url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Chesapeake",
+      "state": "VA",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2027-01-01",
+    "discovered": "2027-01-01",
+    "last_verified": "2027-01-01"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}

@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 📊 Data Science Internships
 
-**592** tracked · **257** open now
+**592** tracked · **255** open now
 
 ## Current openings
 
@@ -97,8 +97,6 @@
 | [Figma](generated/companies/figma.md) | [PhD Intern, Data Science (2027)](https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004) | San Francisco | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Frazer-Nash Consultancy](generated/companies/frazer-nash-consultancy.md) | [Data Science & Software Engineer Intern](https://apply.workable.com/frazer-nash-15/j/BD645E702D/apply) | Leatherhead | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [G-Research](generated/companies/g-research.md) | [Data Science Intern](https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679) | London | Onsite | 2026-07-23 | Rolling | 🟢 Open | ❔ |
-| [Gallo](generated/companies/gallo.md) | [Geospatial Data Science Intern](https://go.vansh.nyc/2bE) | Modesto, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
-| [Gallo](generated/companies/gallo.md) | [Geospatial Data Science Intern](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) | Modesto, CA | Onsite | 2026-12-28 | Rolling | 🟢 Open | ❔ |
 | [Global Partners](generated/companies/global-partners.md) | [Data Science Intern](https://go.vansh.nyc/20a) | Newton, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [Global Partners](generated/companies/global-partners.md) | [Data Science Intern](https://global.wd1.myworkdayjobs.com/globalpartnerscareers/job/Newton-Office/Data-Science-Intern_R0032284) | Newton, MA | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
 | [GM financial](generated/companies/gm-financial.md) | [Data Science Intern](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260839) | Fort Worth, TX | Onsite | 2026-09-16 | Rolling | 🟢 Open | ❔ |
@@ -384,6 +382,8 @@
 | [First Solar](generated/companies/first-solar.md) | [Data Science Intern - Device Characterization](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161) | Perrysburg, OH | Onsite | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | [First Solar (US)](generated/companies/first-solar-us.md) | [Data Science Intern](https://go.vansh.nyc/K2) | Perrysburg, OH | Onsite | 2026-09-26 | Rolling | 🔴 Closed | ❔ |
 | [First Solar (US)](generated/companies/first-solar-us.md) | [Data Science Intern, Device Characterization](https://go.vansh.nyc/H7) | Perrysburg, OH | Onsite | 2026-10-05 | Rolling | 🔴 Closed | ❔ |
+| [Gallo](generated/companies/gallo.md) | [Geospatial Data Science Intern](https://go.vansh.nyc/2bE) | Modesto, CA | Onsite | 2026-12-28 | Rolling | 🔴 Closed | ❔ |
+| [Gallo](generated/companies/gallo.md) | [Geospatial Data Science Intern](https://careers.gallo.com/job/Modesto-Geospatial-Data-Science-Internship-2027-CA-95354/1426872900/?ats=successfactors) | Modesto, CA | Onsite | 2026-12-28 | Rolling | 🔴 Closed | ❔ |
 | [Gallup](generated/companies/gallup.md) | [Data Science Intern - Summer 2027](https://job-boards.greenhouse.io/gallup/jobs/4395491009) | SF | Onsite | 2026-09-09 | Rolling | 🔴 Closed | ❔ |
 | [Garmin](generated/companies/garmin.md) | [Data Scientist Intern](https://go.vansh.nyc/1nn) | Louisville, CO | Onsite | 2026-10-13 | Rolling | 🔴 Closed | ❔ |
 | [Generac](generated/companies/generac.md) | [Data Science Intern](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Intern-Data_JR14262) | Toronto | Onsite | 2026-07-21 | Rolling | 🔴 Closed | ❔ |
@@ -668,7 +668,6 @@
 - DriveTime (2)
 - Ekimetrics (2)
 - Entergy (2)
-- Gallo (2)
 - Global Partners (2)
 - GTI Energy (2)
 - Hadrian (2)
@@ -731,6 +730,7 @@
 - EMC Insurance (2)
 - Epic Games (2)
 - First Solar (US) (2)
+- Gallo (2)
 - Generac (2)
 - Geotab (2)
 - Gordon Food Service (2)

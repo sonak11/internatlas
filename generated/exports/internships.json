@@ -1,6 +1,6 @@
 {
   "generated": "2027-01-01",
-  "count": 15017,
+  "count": 15026,
   "internships": [
     {
       "schema_version": "1.0",
@@ -7367,6 +7367,112 @@
     },
     {
       "schema_version": "1.0",
+      "id": "adidas-ai-automation-engineering-intern-software-engineering-2027-3cd3ba",
+      "company": {
+        "name": "Adidas",
+        "slug": "adidas"
+      },
+      "role": "AI & Automation Engineering Intern - Software Engineering",
+      "category": "ai",
+      "apply_url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Portland",
+          "state": "OR",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "adidas-ai-automation-engineering-intern-software-engineering-2027",
+      "company": {
+        "name": "Adidas",
+        "slug": "adidas"
+      },
+      "role": "AI & Automation Engineering Intern, Software Engineering",
+      "category": "ai",
+      "apply_url": "https://go.vansh.nyc/2e3",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Portland",
+          "state": "OR",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "adobe-ai-architecture-intern-2027-4b4d8f",
       "company": {
         "name": "Adobe",
@@ -8892,7 +8998,7 @@
         "discovered": "2026-12-04",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -69071,6 +69177,217 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "astm-international-additive-manufacturing-data-analyst-intern-2027",
+      "company": {
+        "name": "ASTM International",
+        "slug": "astm-international"
+      },
+      "role": "Additive Manufacturing Data Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_92&requisitionId=9202099531856_92",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "West Conshohocken",
+          "state": "PA",
+          "country": "USA"
+        },
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "astm-international-additive-manufacturing-materials-data-intern-2027",
+      "company": {
+        "name": "ASTM International",
+        "slug": "astm-international"
+      },
+      "role": "Additive Manufacturing Materials Data Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "West Conshohocken",
+          "state": "PA",
+          "country": "USA"
+        },
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "astm-international-product-management-intern-2027",
+      "company": {
+        "name": "ASTM International",
+        "slug": "astm-international"
+      },
+      "role": "Product Management Intern",
+      "category": "product",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "remote",
+      "locations": [],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "astm-international-publishing-analyst-intern-2027",
+      "company": {
+        "name": "ASTM International",
+        "slug": "astm-international"
+      },
+      "role": "Publishing Analyst Intern",
+      "category": "software-engineering",
+      "apply_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "West Conshohocken",
+          "state": "PA",
+          "country": "USA"
+        },
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {
@@ -203147,6 +203464,110 @@
     },
     {
       "schema_version": "1.0",
+      "id": "dollar-tree-merchandising-intern-co-op-advanced-analytics-2027",
+      "company": {
+        "name": "Dollar Tree",
+        "slug": "dollar-tree"
+      },
+      "role": "Merchandising Intern Co-op - Advanced Analytics",
+      "category": "software-engineering",
+      "apply_url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chesapeake",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "dollar-tree-supply-chain-intern-engineering-analytics-2027",
+      "company": {
+        "name": "Dollar Tree",
+        "slug": "dollar-tree"
+      },
+      "role": "Supply Chain Intern - Engineering & Analytics",
+      "category": "software-engineering",
+      "apply_url": "https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Chesapeake",
+          "state": "VA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "dominion-energy-data-platform-engineer-intern-2027",
       "company": {
         "name": "Dominion Energy",
@@ -255010,7 +255431,7 @@
         "discovered": "2026-12-29",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -255064,7 +255485,7 @@
         "discovered": "2026-12-29",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -263962,7 +264383,7 @@
         "discovered": "2026-12-18",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -303263,7 +303684,7 @@
         "discovered": "2026-09-15",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -325337,7 +325758,7 @@
         "discovered": "2026-12-31",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -394558,7 +394979,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -432775,58 +433196,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "microsoft-software-engineer-intern-coreai-2027-8c26f2",
-      "company": {
-        "name": "Microsoft",
-        "slug": "microsoft"
-      },
-      "role": "Software Engineer Intern, CoreAI",
-      "category": "software-engineering",
-      "apply_url": "https://go.vansh.nyc/19t",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Redmond",
-          "state": "WA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-11-02",
-        "discovered": "2026-12-07",
-        "last_verified": "2027-01-01"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:vanshb03"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "microsoft-software-engineer-intern-coreai-2027-bd0c6b",
       "company": {
         "name": "Microsoft",
@@ -432883,24 +433252,16 @@
         "name": "Microsoft",
         "slug": "microsoft"
       },
-      "role": "Software Engineer Intern - CoreAI",
+      "role": "Software Engineer Intern, CoreAI",
       "category": "software-engineering",
-      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+      "apply_url": "https://go.vansh.nyc/19t",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
         {
-          "city": "SF",
-          "country": "USA"
-        },
-        {
           "city": "Redmond",
           "state": "WA",
-          "country": "USA"
-        },
-        {
-          "city": "NYC",
           "country": "USA"
         }
       ],
@@ -432928,14 +433289,14 @@
         "resume_keywords": []
       },
       "dates": {
-        "posted": "2026-12-07",
+        "posted": "2026-11-02",
         "discovered": "2026-08-03",
         "last_verified": "2027-01-01"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
-        "src:simplify"
+        "src:vanshb03"
       ]
     },
     {
@@ -456407,7 +456768,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -463693,7 +464054,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -479458,7 +479819,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -505981,7 +506342,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -535272,7 +535633,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -570768,7 +571129,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -570821,7 +571182,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -570927,7 +571288,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -570980,7 +571341,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571086,7 +571447,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571139,7 +571500,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571456,7 +571817,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571615,7 +571976,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571668,7 +572029,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571827,7 +572188,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571933,7 +572294,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -571986,7 +572347,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -572461,7 +572822,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -572567,7 +572928,7 @@
         "discovered": "2026-09-16",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -573097,7 +573458,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -573367,7 +573728,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -573420,7 +573781,7 @@
         "discovered": "2026-09-14",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:ats"
@@ -578250,7 +578611,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -615900,7 +616261,7 @@
         "discovered": "2026-12-22",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -616705,7 +617066,7 @@
         "discovered": "2026-12-22",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -650597,7 +650958,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -706354,6 +706715,115 @@
       "tags": [
         "auto-ingested",
         "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "the-church-of-jesus-christ-of-latter-day-saints-product-management-technical-intern-2027",
+      "company": {
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "slug": "the-church-of-jesus-christ-of-latter-day-saints"
+      },
+      "role": "Product Management Technical Intern",
+      "category": "product",
+      "apply_url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Riverton",
+          "state": "UT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "the-church-of-jesus-christ-of-latter-day-saints-software-engineer-technical-intern-2027",
+      "company": {
+        "name": "The Church of Jesus Christ of Latter-day Saints",
+        "slug": "the-church-of-jesus-christ-of-latter-day-saints"
+      },
+      "role": "Software Engineer Technical Intern",
+      "category": "software-engineering",
+      "apply_url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Riverton",
+          "state": "UT",
+          "country": "USA"
+        },
+        {
+          "city": "Lehi",
+          "state": "UT",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:simplify"
       ]
     },
     {

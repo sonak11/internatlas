@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "id": "adidas-ai-automation-engineering-intern-software-engineering-2027-3cd3ba",
+  "company": {
+    "name": "Adidas",
+    "slug": "adidas"
+  },
+  "role": "AI & Automation Engineering Intern - Software Engineering",
+  "category": "ai",
+  "apply_url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+  "season": "summer",
+  "year": 2027,
+  "work_mode": "onsite",
+  "locations": [
+    {
+      "city": "Portland",
+      "state": "OR",
+      "country": "USA"
+    }
+  ],
+  "compensation": {
+    "currency": "USD",
+    "housing_stipend": false,
+    "relocation_assistance": false
+  },
+  "eligibility": {
+    "graduation_years": [],
+    "degree_levels": [
+      "masters"
+    ],
+    "citizenship_required": false,
+    "security_clearance_required": false,
+    "visa_sponsorship": "unknown"
+  },
+  "interview": {},
+  "tech": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "languages": [],
+    "frameworks": [],
+    "cloud_platforms": [],
+    "resume_keywords": []
+  },
+  "dates": {
+    "posted": "2027-01-01",
+    "discovered": "2027-01-01",
+    "last_verified": "2027-01-01"
+  },
+  "status": "open",
+  "tags": [
+    "auto-ingested",
+    "src:simplify"
+  ]
+}
