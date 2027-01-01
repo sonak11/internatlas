@@ -14,7 +14,7 @@ _Generated 2027-01-01_
 | Amazon | 142 |
 | ByteDance | 131 |
 | Royal Bank of Canada | 131 |
-| NVIDIA | 126 |
+| NVIDIA | 127 |
 | Qualcomm | 106 |
 | Marvell | 104 |
 | Waymo | 94 |
@@ -33,7 +33,7 @@ _Generated 2027-01-01_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8709 | `██████████████` |
+| software-engineering | 8711 | `██████████████` |
 | ai | 1537 | `███` |
 | machine-learning | 646 | `█` |
 | data-science | 592 | `█` |
@@ -41,7 +41,7 @@ _Generated 2027-01-01_
 | quant | 447 | `█` |
 | hardware | 446 | `█` |
 | research | 436 | `█` |
-| security | 410 | `█` |
+| security | 411 | `█` |
 | product | 410 | `█` |
 | design | 360 | `█` |
 | data-engineering | 323 | `█` |
@@ -57,18 +57,18 @@ _Generated 2027-01-01_
 - 2027-01-01 — **ASTM International**: [Publishing Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33)
 - 2027-01-01 — **Dollar Tree**: [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)
 - 2027-01-01 — **Dollar Tree**: [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)
+- 2027-01-01 — **NVIDIA**: [Technical Program Management Intern](https://go.vansh.nyc/2e5)
+- 2027-01-01 — **Pollen**: [Software Engineering Intern](https://go.vansh.nyc/2e8)
 - 2027-01-01 — **The Church of Jesus Christ of Latter-day Saints**: [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)
 - 2027-01-01 — **The Church of Jesus Christ of Latter-day Saints**: [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280)
 - 2026-12-31 — **Amazon**: [Cloud Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)
+- 2026-12-31 — **Applied Technical Services**: [Cyber Security Intern](https://go.vansh.nyc/2e9)
 - 2026-12-31 — **Brown & Brown Insurance**: [Technology Solutions Intern](https://go.vansh.nyc/2dE)
 - 2026-12-31 — **CNH Industrial**: [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors)
 - 2026-12-31 — **CNH Industrial**: [Firmware Software Intern](https://go.vansh.nyc/2dQ)
 - 2026-12-31 — **CNH Industrial**: [Geomatics Engineer Intern](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors)
 - 2026-12-31 — **Empower**: [Data Scientist Intern](https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444)
 - 2026-12-31 — **Genentech**: [Summer Intern - R&D Autonomous Lab Accelerator](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-R-D-Autonomous-Lab-Accelerator_202612-132632)
-- 2026-12-31 — **Hypertherm Associates**: [Product Marketing Co-op Intern - Laser Business](https://hypertherm.wd503.myworkdayjobs.com/hypertherm-careers/job/Hanover-NH/Product-Marketing-Summer-Fall-Internship---Laser-Business--6-month-Co-Op-_R4221)
-- 2026-12-31 — **IBM**: [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)
-- 2026-12-31 — **ICCU**: [Software Development Intern](https://go.vansh.nyc/2dV)
 
 ## Recently closed
 
@@ -159,6 +159,7 @@ _Generated 2027-01-01_
 - Blue Cross Blue Shield of Michigan — Epidemiology / Biostatistics Intern
 - Blue Sky Innovators — DevSecOps and Cybersecurity Intern, CCI
 - Booz Allen — Data Scientist Intern - University
+- Booz Allen — Enterprise Cybersecurity Data and Business Intelligence Analyst Intern
 - Booz Allen — Quantum Computing Research Intern - University
 - Booz Allen — Quantum Research Intern - Summer 2027
 - Booz Allen — Software Developer Intern
@@ -175,6 +176,7 @@ _Generated 2027-01-01_
 - Cambridge Consultants — Electronics Systems Engineering Intern
 - Camping World — BI & AI Analyst Intern
 - Camping World — Data Analyst Intern - AI & Machine Learning Focus
+- Camping World — Data Engineering Intern
 - Camping World — Junior AI Engineer Intern
 - Canada Rocket Company — Avionics Intern - Avionics
 - Cantor Fitzgerald — FPGA Technology Intern
@@ -216,6 +218,8 @@ _Generated 2027-01-01_
 - Clear Lakes Dental Franchise — Software Engineer Intern
 - Cloudflare — People Team Intern, EMEA Employment Compliance & Manager Enablement (Spring 2027)
 - CNA Insurance — Software Engineering Intern, Technology
+- CohnReznick — Back-End Developer Intern
+- CohnReznick — Front-End Developer Intern
 - Coinbase — Analytics Engineer Intern
 - Coinbase — Analytics Engineer Intern
 - Coinbase — Analytics Engineer Intern
@@ -254,6 +258,7 @@ _Generated 2027-01-01_
 - Datadog — Applied Science Intern
 - DataVisor — Software Engineer Intern
 - Davidson Kempner — Quantitative Investment Research Intern
+- DC Water — LFDC Inventory Data Intern
 - Definity Financial — Technology Business Administration Co-op Intern - IT Business Management
 - Dell Technologies — Hardware Engineering Intern - Infrastructure Solutions Group
 - DensityAI — Technical Intern
@@ -442,6 +447,7 @@ _Generated 2027-01-01_
 - Lux Aeterna — Software Engineer Intern - Ground & Operations
 - Lux Aeterna — Software Engineering Intern, Ground & Operations
 - Lyft — Applied Scientist Intern
+- Man Group — Systematic Quant Researcher Intern
 - ManTech — C/C++ Developer Intern
 - ManTech — C/C++ Developer Intern
 - Mantlebio — Computational Biology Research Engineer Intern
@@ -784,6 +790,7 @@ _Generated 2027-01-01_
 - TTM Technologies — Software Engineer Intern
 - TTP — Software Engineering Intern
 - Two Six Technologies — Systems Software Engineer Intern
+- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Unanet — AI Builder Intern
 - Unanet — AI Data Strategy Intern

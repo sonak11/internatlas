@@ -8,7 +8,7 @@
 
 No dead links, no generic careers pages. Just current openings, newest first, with the date each one was posted.
 
-![summer 2027](https://img.shields.io/badge/summer%202027-11574-blue?style=for-the-badge) ![open now](https://img.shields.io/badge/open%20now-5695-brightgreen?style=for-the-badge) ![companies](https://img.shields.io/badge/companies-2946-purple?style=for-the-badge) ![visa sponsors](https://img.shields.io/badge/visa%20sponsors-32-orange?style=for-the-badge) ![remote roles](https://img.shields.io/badge/remote%20roles-224-teal?style=for-the-badge) ![sync](https://img.shields.io/badge/sync-hourly-success?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2027--01--01%2011:30%20AM%20EST-lightgrey?style=for-the-badge)
+![summer 2027](https://img.shields.io/badge/summer%202027-11576-blue?style=for-the-badge) ![open now](https://img.shields.io/badge/open%20now-5692-brightgreen?style=for-the-badge) ![companies](https://img.shields.io/badge/companies-2947-purple?style=for-the-badge) ![visa sponsors](https://img.shields.io/badge/visa%20sponsors-32-orange?style=for-the-badge) ![remote roles](https://img.shields.io/badge/remote%20roles-224-teal?style=for-the-badge) ![sync](https://img.shields.io/badge/sync-hourly-success?style=for-the-badge) ![updated](https://img.shields.io/badge/updated-2027--01--01%205:38%20PM%20EST-lightgrey?style=for-the-badge)
 
 [**📋 Browse listings**](#-summer-2027-internships) · [**🗓 Other terms**](#-other-open-terms) · [**➕ Add one**](CONTRIBUTING.md) · [**🔗 Sources**](SOURCES.md)
 
@@ -27,9 +27,9 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 
 ## ☀️ Summer 2027 internships
 
-**11574 open right now**, grouped by category with the newest postings first. Every **Role** link goes straight to the live application page; the **Posted** column shows when it went up (`*` = the date we first saw it, when the source didn't publish one).
+**11576 open right now**, grouped by category with the newest postings first. Every **Role** link goes straight to the live application page; the **Posted** column shows when it went up (`*` = the date we first saw it, when the source didn't publish one).
 
-### 💻 Software Engineering (6695 · 3094 open)
+### 💻 Software Engineering (6696 · 3091 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
@@ -38,6 +38,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [ASTM International](generated/companies/astm-international.md) | [Publishing Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202095072991_33&requisitionId=9202095072991_33) | West Conshohocken, PA +1 | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
 | [Dollar Tree](generated/companies/dollar-tree.md) | [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878) | Chesapeake, VA | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
 | [Dollar Tree](generated/companies/dollar-tree.md) | [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958) | Chesapeake, VA | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
+| [NVIDIA](generated/companies/nvidia.md) | [Technical Program Management Intern](https://go.vansh.nyc/2e5) | Santa Clara, CA | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
 | [The Church of Jesus Christ of Latter-day Saints](generated/companies/the-church-of-jesus-christ-of-latter-day-saints.md) | [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280) | Riverton, UT +1 | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
 | [Brown & Brown Insurance](generated/companies/brown-brown-insurance.md) | [Technology Solutions Intern](https://go.vansh.nyc/2dE) | Plano, TX | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [CNH Industrial](generated/companies/cnh-industrial.md) | [Geomatics Engineer Intern](https://join.cnh.com/job/Calgary-Geomatics-Engineer-Intern-AB/1367232055/?ats=successfactors) | Calgary | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
@@ -62,7 +63,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [DC Water](generated/companies/dc-water.md) | [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Innovation Intern](https://go.vansh.nyc/2d3) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
-| [DC Water](generated/companies/dc-water.md) | [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Project Management Information Systems Analyst Intern](https://go.vansh.nyc/2d4) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | [DC Water](generated/companies/dc-water.md) | [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
@@ -783,8 +783,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Celestica](generated/companies/celestica.md) | [Engineering Data Analytics Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [Celestica](generated/companies/celestica.md) | [Student Intern - Analytics Centre of Excellence](https://careers.celestica.com/job/Toronto-Student-Intern,-Analytics-Centre-of-Excellence-ON/1456506333/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [CoBot](generated/companies/cobot.md) | [SWE Intern, Platform](https://go.vansh.nyc/21H) | Santa Clara, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
-| [CohnReznick](generated/companies/cohnreznick.md) | [Back-End Developer Intern](https://go.vansh.nyc/22o) | Boca Raton, FL +3 | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❌ |
-| [CohnReznick](generated/companies/cohnreznick.md) | [Front-End Developer Intern](https://go.vansh.nyc/22p) | Austin, TX +1 | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❌ |
 | [Corcept Therapeutics](generated/companies/corcept-therapeutics.md) | [Biostatistics Intern](https://go.vansh.nyc/22v) | Redwood City, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
 | [General Dynamics Mission Systems, Inc.](generated/companies/general-dynamics-mission-systems-inc.md) | [Software Engineer Intern](https://go.vansh.nyc/21r) | Dedham, MA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❌ |
 | [Keysight Technologies](generated/companies/keysight-technologies.md) | [Software Verification Engineering Intern](https://go.vansh.nyc/21G) | Santa Rosa, CA | Onsite | 2026-12-15 | Rolling | 🟢 Open | ❔ |
@@ -2675,7 +2673,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Macy's](generated/companies/macy-s.md) | [Technology Intern](https://go.vansh.nyc/J0) | Johns Creek, GA | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Skyworks](generated/companies/skyworks.md) | [Timing IC-Validation Intern](https://careers.skyworksinc.com/job/Austin-Timing-IC-Validation-Summer-Intern-TX-78702/1431925700/?ats=successfactors) | Austin, TX | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Tyler Technologies](generated/companies/tyler-technologies.md) | [Software Development Intern](https://go.vansh.nyc/J2) | Plano, TX | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
-| [Tyler Technologies](generated/companies/tyler-technologies.md) | [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) | Yarmouth, ME +2 | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [Tyler Technologies](generated/companies/tyler-technologies.md) | [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oMAPAfwv?nl=1&nl=1&fr=false) | Plano, TX | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [RTX](generated/companies/rtx.md) | [Software Engineer Intern](https://go.vansh.nyc/IR) | Cambridge, MA | Onsite | 2026-09-19 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Software Development Engineer Intern](https://go.vansh.nyc/IN) | Vancouver | Onsite | 2026-09-18 | Rolling | 🟢 Open | ❔ |
@@ -3127,6 +3124,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Databricks](generated/companies/databricks.md) | [Software Engineering Intern (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) | Bellevue | Onsite | 2023-08-04 | Rolling | 🟢 Open | ❔ |
 | [LAXIR](generated/companies/laxir.md) | [Junior Full-Stack Engineer Intern](https://go.vansh.nyc/Qx) | USA | Onsite | 2022-06-21 | Rolling | 🟢 Open | ❔ |
 | [BlinqLABS](generated/companies/blinqlabs.md) | [Java Web Development Intern](https://go.vansh.nyc/Qw) | USA | Onsite | 2021-02-05 | Rolling | 🟢 Open | ❔ |
+| [DC Water](generated/companies/dc-water.md) | [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🔴 Closed | ❔ |
 | [Idaho National Laboratory](generated/companies/idaho-national-laboratory.md) | [Automated Spectrum Test System Development Intern - Aspect](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544) | Idaho Falls, ID | Onsite | 2026-12-30 | Rolling | 🔴 Closed | ❔ |
 | [CareSource](generated/companies/caresource.md) | [2027 Summer Internship - IT Encounter modernization and Automation](https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786) | Remote | Remote | 2026-12-28 | Rolling | 🔴 Closed | ❔ |
 | [Port Authority NY NJ](generated/companies/port-authority-ny-nj.md) | [Revenue & Recovery Intern](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false) | NYC | Onsite | 2026-12-28 | Rolling | 🔴 Closed | ❔ |
@@ -3224,6 +3222,8 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [WPS Health Solutions](generated/companies/wps-health-solutions.md) | [Data Analyst Intern](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8) | Madison, WI | Onsite | 2026-12-16 | Rolling | 🔴 Closed | ❔ |
 | [Businessolver](generated/companies/businessolver.md) | [Software Engineer Intern](https://go.vansh.nyc/21z) | USA | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 | [Celestica](generated/companies/celestica.md) | [Supply Chain Management Data Analyst Intern](https://careers.celestica.com/job/Toronto-Student-Intern,-SCM-Data-Analyst-ON/1449998233/?ats=successfactors) | Toronto | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
+| [CohnReznick](generated/companies/cohnreznick.md) | [Back-End Developer Intern](https://go.vansh.nyc/22o) | Boca Raton, FL +3 | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❌ |
+| [CohnReznick](generated/companies/cohnreznick.md) | [Front-End Developer Intern](https://go.vansh.nyc/22p) | Austin, TX +1 | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❌ |
 | [CrowdStrike](generated/companies/crowdstrike.md) | [Rev Ops Launch Intern - Summer 2027](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Rev-Ops-Launch-Intern--Summer-2027-_R30625) | Sunnyvale, CA | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 | [Foot Locker](generated/companies/foot-locker.md) | [GenAI & Automation Intern, Technology](https://go.vansh.nyc/22m) | New York, NY | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
 | [Foot Locker](generated/companies/foot-locker.md) | [iOS Mobile Engineering Intern, Technology](https://go.vansh.nyc/22l) | New York, NY | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
@@ -5346,6 +5346,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [The Marzetti Company](generated/companies/the-marzetti-company.md) | [IT Analytics Intern](https://careers.marzetticompany.com/jobs/8067?icims=1&lang=en-us) | Columbus, OH | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
 | [Tyler Technologies](generated/companies/tyler-technologies.md) | [Software Development Intern](https://jobs.jobvite.com/tylertech/job/oKQJAfwD?nl=1&nl=1&fr=false) | Lubbock, TX | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
 | [Tyler Technologies](generated/companies/tyler-technologies.md) | [Software Development Intern](https://go.vansh.nyc/J3) | Lubbock, TX | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
+| [Tyler Technologies](generated/companies/tyler-technologies.md) | [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oxAPAfwg?nl=1&nl=1&fr=false) | Yarmouth, ME +2 | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
 | [Upbound Group](generated/companies/upbound-group.md) | [Customer Performance Analytics Intern](https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Customer-Performance-Analytics-Intern_R-100769) | Plano, TX | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
 | [Upbound Group](generated/companies/upbound-group.md) | [Digital Commerce Intern](https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Digital-Commerce-Intern_R-100767) | Plano, TX | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
 | [Upbound Group](generated/companies/upbound-group.md) | [Software Engineer Intern](https://upbound.wd501.myworkdayjobs.com/Upbound/job/Plano-TX/Software-Engineer-Intern_R-100762) | Plano, TX | Onsite | 2026-09-21 | Rolling | 🔴 Closed | ❔ |
@@ -8915,7 +8916,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Walleye Capital](generated/companies/walleye-capital.md) | [Investment Data Science Intern](https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676587006) | New York, NY | Onsite | 2026-07-24 | Rolling | 🔴 Closed | ❔ |
 | [AlixPartners](generated/companies/alixpartners.md) | [Data Scientist Intern](https://www.alixpartners.com/careers/7725335003?gh_jid=7725335003) | NYC | Onsite | 2026-07-06 | Rolling | 🔴 Closed | ❔ |
 
-### 🛠 Data Engineering (257 · 114 open)
+### 🛠 Data Engineering (257 · 113 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
@@ -8987,7 +8988,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [National Interstate Insurance](generated/companies/national-interstate-insurance.md) | [Data Engineer Developer Intern](https://go.vansh.nyc/1Ek) | Cincinnati, OH | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | [Octaura](generated/companies/octaura.md) | [Data Engineer Intern](https://job-boards.greenhouse.io/octaura/jobs/4662934007) | NYC | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | [Octaura](generated/companies/octaura.md) | [Data Engineer Intern](https://go.vansh.nyc/1A6) | New York, NY | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
-| [Camping World](generated/companies/camping-world.md) | [Data Engineering Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297) | Chicago, IL +1 | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [Nexus Cognitive Technologies](generated/companies/nexus-cognitive-technologies.md) | [Data Engineer Intern](https://jobs.ashbyhq.com/nexus-cognitive/22c64819-67fc-48d0-b206-5b41d370f6a5/application?embed=true) | Atlanta, GA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [NexusOne](generated/companies/nexusone.md) | [Data Engineering Intern](https://go.vansh.nyc/1z2) | Atlanta, GA | Onsite | 2026-11-13 | Rolling | 🟢 Open | ❔ |
 | [Paccar](generated/companies/paccar.md) | [Data Engineering Intern](https://go.vansh.nyc/1x9) | USA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
@@ -9053,6 +9053,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Piper Sandler](generated/companies/piper-sandler.md) | [Data Engineering Intern](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Minneapolis-MN---HQ/XMLNAME-2027-Summer-Internship-Program---Data-Engineering_R-100805) | Minneapolis, MN | Onsite | 2026-11-19 | Rolling | 🔴 Closed | ❔ |
 | [Great American Insurance Company](generated/companies/great-american-insurance-company.md) | [Data Engineer Intern](https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919) | Cincinnati, OH | Onsite | 2026-11-18 | Rolling | 🔴 Closed | ❔ |
 | [Disney](generated/companies/disney.md) | [Data Engineering Intern](https://go.vansh.nyc/1AL) | New York, NY | Onsite | 2026-11-17 | Rolling | 🔴 Closed | ❔ |
+| [Camping World](generated/companies/camping-world.md) | [Data Engineering Intern](https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Engineering-Intern_26_09297) | Chicago, IL +1 | Onsite | 2026-11-13 | Rolling | 🔴 Closed | ❔ |
 | [Entegris](generated/companies/entegris.md) | [Data Engineering Intern](https://go.vansh.nyc/1xB) | Aurora, IL | Onsite | 2026-11-12 | Rolling | 🔴 Closed | ❔ |
 | [Lennar](generated/companies/lennar.md) | [Data Engineer Intern](https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Intern---Data-Engineering_R26_0000004248) | Miami, FL | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
 | [State of Wisconsin Investment Board](generated/companies/state-of-wisconsin-investment-board.md) | [Data Analytics Engineering Intern](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Analytics-Engineering-Intern_R-001330) | Madison, WI | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
@@ -10229,10 +10230,11 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Etched](generated/companies/etched.md) | [Firmware Intern](https://jobs.ashbyhq.com/Etched/8134a9bf-9624-48dd-98be-0bf1c3cb1f55) | San Jose, CA | Onsite | 2026-05-22 | Rolling | 🔴 Closed | ❔ |
 | [Apex Technology, Inc.](generated/companies/apex-technology-inc.md) | [Software Engineering Intern, Embedded Systems](https://jobs.ashbyhq.com/apex-technology-inc/5ec2dfa9-724d-4ce4-ab97-5067ec747f11) | Los Angeles | Onsite | 2026-05-11 | Rolling | 🔴 Closed | ❔ |
 
-### 🔐 Security (349 · 202 open)
+### 🔐 Security (350 · 203 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| [Applied Technical Services](generated/companies/applied-technical-services.md) | [Cyber Security Intern](https://go.vansh.nyc/2e9) | Colorado Springs, CO | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [Salesforce](generated/companies/salesforce.md) | [Product Management Intern - Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) | Seattle, WA +2 | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Salesforce](generated/companies/salesforce.md) | [Product Management Intern - Enterprise Security](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085-2) | Seattle, WA +2 | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Salesforce](generated/companies/salesforce.md) | [Product Management Intern, Enterprise Security](https://go.vansh.nyc/2cL) | Seattle, WA +2 | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
@@ -11671,10 +11673,10 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 
 ## 🗓 Other open terms
 
-**3452** more live roles for Fall 2026, Winter 2027 and Spring 2027 — real, currently-open, just not Summer 2027, so they're tucked away to keep the main list clean.
+**3453** more live roles for Fall 2026, Winter 2027 and Spring 2027 — real, currently-open, just not Summer 2027, so they're tucked away to keep the main list clean.
 
 <details>
-<summary><b>Show other open terms (3452)</b></summary>
+<summary><b>Show other open terms (3453)</b></summary>
 
 ### 🍂 Fall 2026 (1603 · 259 open)
 
@@ -13284,10 +13286,11 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Tencent](generated/companies/tencent.md) | [Research Intern](https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-Washington-Bellevue/Research-Internship---Reinforcement-Learning-for-Large-Foundation-Models_R106337) | Bellevue, WA | Onsite | 2026-01-21 | Rolling | 🔴 Closed | ❔ |
 | [Astranis](generated/companies/astranis.md) | [Embedded Software Developer – Network/Payload Software Intern](https://job-boards.greenhouse.io/astranis/jobs/4601135006) | SF | Onsite | 2025-12-31 | Rolling | 🔴 Closed | ❔ |
 
-### ❄️ Winter 2027 (1217 · 352 open)
+### ❄️ Winter 2027 (1218 · 351 open)
 
 | Company | Role | Location | Mode | Posted | Deadline | Status | Visa |
 |---|---|---|---|---|---|---|---|
+| [Pollen](generated/companies/pollen.md) | [Software Engineering Intern](https://go.vansh.nyc/2e8) | New York, NY | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
 | [WCIRB California](generated/companies/wcirb-california.md) | [Data Research Intern - Data Analytics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bb244608-e6f4-40bb-bc83-efdedb8af462&jobId=9201289431485_1&requisitionId=9201289431485_1) | SF | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | [BAE Systems](generated/companies/bae-systems.md) | [Technical Intern 1](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=306355) | Cedar Rapids, IA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Xpansiv](generated/companies/xpansiv.md) | [DevOps Intern](https://go.vansh.nyc/2cn) | New York, NY | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
@@ -13337,7 +13340,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Eulerity](generated/companies/eulerity.md) | [Forward Deployed Engineer Intern](https://go.vansh.nyc/25q) | New York, NY | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Novonesis](generated/companies/novonesis.md) | [Data Pipeline Operations Intern](https://go.vansh.nyc/2aT) | Franklinton, NC | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
 | [Pika](generated/companies/pika.md) | [Growth Analytics Intern, Applied AI](https://go.vansh.nyc/24l) | Palo Alto, CA | Onsite | 2026-12-18 | Rolling | 🟢 Open | ❔ |
-| [Man Group](generated/companies/man-group.md) | [Systematic Quant Researcher Intern](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | London | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [McGill University](generated/companies/mcgill-university.md) | [Back-End Research Assistant Intern](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Back-End-Student-RA_JR0000084350) | Québec City | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [McGill University](generated/companies/mcgill-university.md) | [Front-End Developer Intern](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Bronfman-Building/DataSphere-Lab---Front-End-Student-RA_JR0000084345) | Québec City | Onsite | 2026-12-17 | Rolling | 🟢 Open | ❔ |
 | [Airbus](generated/companies/airbus.md) | [Data Analyst Intern - Support & Services](https://ag.wd3.myworkdayjobs.com/Airbus/job/Grand-Prairie-TX/Short-term-Internship---Support---Services-Data-Analyst_JR10465376) | Grand Prairie, TX | Onsite | 2026-12-16 | Rolling | 🟢 Open | ❔ |
@@ -13551,7 +13553,6 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Morph Labs](generated/companies/morph-labs.md) | [Electrical Engineer Intern](https://job-boards.greenhouse.io/morph/jobs/4467369009) | NYC | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | [SOTI](generated/companies/soti.md) | [Performance Test Engineer Intern](https://go.vansh.nyc/SG) | Mississauga | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
 | [SOTI](generated/companies/soti.md) | [Quality Assurance Specialist Intern, SOTI Connect](https://go.vansh.nyc/SH) | Mississauga | Onsite | 2026-10-26 | Rolling | 🟢 Open | ❔ |
-| [Booz Allen](generated/companies/booz-allen.md) | [Enterprise Cybersecurity Data and Business Intelligence Analyst Intern](https://go.vansh.nyc/fl) | McLean, VA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Tesla](generated/companies/tesla.md) | [Internship - Product Management - Megapack Services - Winter/Spring 2027](https://www.tesla.com/careers/search/job/287443) | Fremont, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Twitch](generated/companies/twitch.md) | [Undergrad Software Engineering Intern](https://go.vansh.nyc/f5) | San Francisco, CA | Onsite | 2026-10-22 | Rolling | 🟢 Open | ❔ |
 | [Morph Labs](generated/companies/morph-labs.md) | [Research Intern](https://job-boards.greenhouse.io/morph/jobs/4463089009) | NYC | Onsite | 2026-10-21 | Rolling | 🟢 Open | ❔ |
@@ -13651,6 +13652,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [Novonesis](generated/companies/novonesis.md) | [Student Worker Intern - Data Pipeline Operations](https://novonesis.wd103.myworkdayjobs.com/Novonesis_Careers/job/Franklinton/Student-Worker---Data-Pipeline-Operations_JR114212) | Franklinton, NC | Onsite | 2026-12-18 | Rolling | 🔴 Closed | ❔ |
 | [Prosper Global](generated/companies/prosper-global.md) | [Geospatial Analytics & Mapping Intern](https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false) | Remote | Remote | 2026-12-18 | Rolling | 🔴 Closed | ❔ |
 | [Prosper Global](generated/companies/prosper-global.md) | [Geospatial Analytics & Mapping Intern](https://go.vansh.nyc/249) | USA | Onsite | 2026-12-18 | Rolling | 🔴 Closed | ❔ |
+| [Man Group](generated/companies/man-group.md) | [Systematic Quant Researcher Intern](https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101) | London | Onsite | 2026-12-17 | Rolling | 🔴 Closed | ❔ |
 | [Vertiv](generated/companies/vertiv.md) | [AI Intern](https://go.vansh.nyc/23z) | Huntsville, AL | Onsite | 2026-12-17 | Rolling | 🔴 Closed | ❔ |
 | [Vertiv](generated/companies/vertiv.md) | [AI Intern](https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061) | Westerville, OH +2 | Onsite | 2026-12-17 | Rolling | 🔴 Closed | ❔ |
 | [Acumatica](generated/companies/acumatica.md) | [Developer Intern](https://jobs.smartrecruiters.com/Acumatica/744000167242234) | Montreal | Onsite | 2026-12-15 | Rolling | 🔴 Closed | ❔ |
@@ -13862,6 +13864,7 @@ No dead links, no generic careers pages. Just current openings, newest first, wi
 | [1Password](generated/companies/1password.md) | [Developer Intern, Vault Team](https://go.vansh.nyc/f0) | USA +1 | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 | [1Password](generated/companies/1password.md) | [Security Intern, Threat Operations](https://go.vansh.nyc/eI) | Remote | Remote | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 | [Aon](generated/companies/aon.md) | [Actuarial Intern - Client Consulting](https://jobs.aon.com/jobs/106879?icims=1) | Toronto | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
+| [Booz Allen](generated/companies/booz-allen.md) | [Enterprise Cybersecurity Data and Business Intelligence Analyst Intern](https://go.vansh.nyc/fl) | McLean, VA | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 | [Ciena](generated/companies/ciena.md) | [Software Developer Intern](https://go.vansh.nyc/f1) | Ottawa | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 | [Ciena](generated/companies/ciena.md) | [Software Developer Intern](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Software-Developer-Intern---Winter-2027_R031953-1) | Ottawa | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
 | [Ciena](generated/companies/ciena.md) | [Software Developer Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Software-Developer-Intern---Winter-2027_R031953-1) | Ottawa | Onsite | 2026-10-22 | Rolling | 🔴 Closed | ❔ |
@@ -15154,7 +15157,7 @@ Pulled automatically every hour: company ATS boards (Greenhouse, Lever, Ashby) f
 |---|---:|---|
 | Company ATS boards (Greenhouse · Lever · Ashby) | 538 | Direct API |
 | [SimplifyJobs / Summer Internships](https://github.com/SimplifyJobs/Summer2026-Internships) | 9465 | Community feed |
-| [vanshb03 / Summer 2027 Internships](https://github.com/vanshb03/Summer2027-Internships) | 5023 | Community feed |
+| [vanshb03 / Summer 2027 Internships](https://github.com/vanshb03/Summer2027-Internships) | 5026 | Community feed |
 
 ## 🤝 Add a listing
 

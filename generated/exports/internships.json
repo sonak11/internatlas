@@ -1,6 +1,6 @@
 {
   "generated": "2027-01-01",
-  "count": 15026,
+  "count": 15029,
   "internships": [
     {
       "schema_version": "1.0",
@@ -57615,6 +57615,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "applied-technical-services-cyber-security-intern-2027",
+      "company": {
+        "name": "Applied Technical Services",
+        "slug": "applied-technical-services"
+      },
+      "role": "Cyber Security Intern",
+      "category": "security",
+      "apply_url": "https://go.vansh.nyc/2e9",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Colorado Springs",
+          "state": "CO",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-31",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "applied-visions-software-design-solutions-embedded-systems-engineering-intern-2027",
       "company": {
         "name": "Applied Visions & Software Design Solutions",
@@ -104686,7 +104738,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -131681,7 +131733,7 @@
         "discovered": "2026-11-14",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -168061,7 +168113,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -168118,7 +168170,7 @@
         "discovered": "2026-12-16",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -194724,7 +194776,7 @@
         "discovered": "2026-12-30",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -405127,7 +405179,7 @@
         "discovered": "2026-12-17",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -487850,6 +487902,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "nvidia-technical-program-management-intern-2027",
+      "company": {
+        "name": "NVIDIA",
+        "slug": "nvidia"
+      },
+      "role": "Technical Program Management Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2e5",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "nvidia-treasury-accounting-ai-solution-engineer-intern-2027-ebf3b7",
       "company": {
         "name": "NVIDIA",
@@ -524945,6 +525049,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "pollen-software-engineering-intern-2027",
+      "company": {
+        "name": "Pollen",
+        "slug": "pollen"
+      },
+      "role": "Software Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2e8",
+      "season": "winter",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -750693,7 +750849,7 @@
         "discovered": "2026-09-22",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"

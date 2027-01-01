@@ -14,7 +14,6 @@
 | DC Water | [GIS Intern - GIS](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2394) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Innovation Intern](https://go.vansh.nyc/2d3) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [IT-Data and Analytics Intern](https://go.vansh.nyc/2d1) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
-| DC Water | [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Project Management Information Systems Analyst Intern](https://go.vansh.nyc/2d4) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Summer Intern - Innovation](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2392) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Summer Intern - IT-Data and Analytics](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2390) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
@@ -27,6 +26,7 @@
 | DC Water | [Water Infrastructure Intern](https://go.vansh.nyc/2d2) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Water Infrastructure Intern](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
 | DC Water | [Water Infrastructure Intern - Water Infrastructure](https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🟢 Open | ❔ |
+| DC Water | [LFDC Inventory Data Intern](https://go.vansh.nyc/2d0) | Washington, DC | Onsite | 2026-12-30 | Rolling | 🔴 Closed | ❔ |
 
 ## Related
 

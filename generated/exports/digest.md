@@ -1,6 +1,6 @@
 # 📬 InternAtlas Weekly Digest — 2027-01-01
 
-## 🆕 New this week (691)
+## 🆕 New this week (694)
 
 - **ACS Technologies** — [Software Engineer Intern](https://go.vansh.nyc/2b1) · software-engineering · —
 - **ALTREN AI** — [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) · ai · —
@@ -31,6 +31,7 @@
 - **Americo Financial Life and Annuity** — [Software Development Intern](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply) · software-engineering · —
 - **Apex Tool Group** — [Product Management Intern](https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors) · product · —
 - **Applied Technical Services** — [Agentic AI Developer Intern](https://go.vansh.nyc/2bo) · ai · —
+- **Applied Technical Services** — [Cyber Security Intern](https://go.vansh.nyc/2e9) · security · —
 - **Archer Daniels Midland** — [Audit Data Analytics Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3390907) · software-engineering · —
 - **Archer Daniels Midland** — [Power BI & Database Management Intern](https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238) · software-engineering · —
 - **AriensCo** — [Data Scientist Intern](https://go.vansh.nyc/2bR) · data-science · —
@@ -477,6 +478,7 @@
 - **Murata Americas** — [RFIC Design Intern](https://jobs.murata.com/pSemi/job/San-Diego-Intern,-RFIC-Design-Fall-2026-CA-92101/1433722100/?ats=successfactors) · design · —
 - **Murata Americas** — [Test Engineering Software Development Intern](https://go.vansh.nyc/2cb) · software-engineering · —
 - **NVIDIA** — [Product Management MBA Intern - Gaming, Content Creation, And PC AI](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) · ai · —
+- **NVIDIA** — [Technical Program Management Intern](https://go.vansh.nyc/2e5) · software-engineering · —
 - **National Basketball Players Association** — [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200917714848_157&requisitionId=9200917714848_157) · software-engineering · —
 - **National Basketball Players Association** — [Player Operations, Research & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d6e4c144-c430-43ec-afea-c5b61d6b649d&jobId=9200918090081_12&requisitionId=9200918090081_12) · research · —
 - **New York Life Insurance Company** — [IBM i Developer Intern](https://newyorklife.eightfold.ai/careers/job/45406361) · software-engineering · —
@@ -510,6 +512,7 @@
 - **PennEngineering** — [AI & Data Intern](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406) · ai · —
 - **Plexus** — [Software Engineer Intern - Summer 2027](https://plexus.wd504.myworkdayjobs.com/Plexus_Careers/job/Neenah-WI/Intern---Software-Engineer--Fall-2026-_R035782) · software-engineering · —
 - **Plymouth Rock Assurance** — [Data Science Intern](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200) · data-science · —
+- **Pollen** — [Software Engineering Intern](https://go.vansh.nyc/2e8) · software-engineering · —
 - **Port Authority NY NJ** — [Customer Service & Data Analytics Intern, E-ZPass](https://go.vansh.nyc/2cg) · software-engineering · —
 - **Port Authority NY NJ** — [Revenue & Recovery Intern](https://jobs.jobvite.com/panynj/job/ohOeBfwE?nl=1&nl=1&fr=false) · software-engineering · —
 - **Port Authority NY NJ** — [Summer Intern - E-ZPass Customer Service & Data Analytics](https://jobs.jobvite.com/panynj/job/oYNeBfwk?nl=1&nl=1&fr=false) · software-engineering · —
