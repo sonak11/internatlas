@@ -33,17 +33,17 @@ _Generated 2027-01-01_
 
 | Category | Count | Share |
 |---|---|---|
-| software-engineering | 8702 | `██████████████` |
+| software-engineering | 8704 | `██████████████` |
 | ai | 1535 | `███` |
-| machine-learning | 645 | `█` |
-| data-science | 593 | `█` |
+| machine-learning | 646 | `█` |
+| data-science | 592 | `█` |
 | embedded | 453 | `█` |
 | quant | 447 | `█` |
 | hardware | 446 | `█` |
 | research | 436 | `█` |
 | security | 410 | `█` |
 | product | 408 | `█` |
-| design | 359 | `█` |
+| design | 360 | `█` |
 | data-engineering | 323 | `█` |
 | cloud | 257 | `█` |
 
@@ -172,6 +172,7 @@ _Generated 2027-01-01_
 - Callaway Golf — Business Data Reporting and Analytics Intern
 - Cambridge Associates — Data Science & AI Engineer Intern
 - Cambridge Consultants — Electronics Systems Engineering Intern
+- Camping World — BI & AI Analyst Intern
 - Camping World — Data Analyst Intern - AI & Machine Learning Focus
 - Camping World — Junior AI Engineer Intern
 - Canada Rocket Company — Avionics Intern - Avionics
@@ -202,11 +203,13 @@ _Generated 2027-01-01_
 - CesiumAstro — Embedded Software Engineer Intern
 - CIBC — Software Engineer Intern
 - Ciena — AI/ML Layout Engineering Intern
+- Ciena — Software Engineer Intern, Security
 - Cisco — Software Consulting Engineer I Intern
 - Cisco — Software Engineer Full Stack / Backend 1 Intern
 - Cisco — Software Engineer Full Stack / Backend 1 Intern
 - Cisco — Software Engineer Intern, Embedded Systems I
 - Citco — Software Engineer Intern
+- Citi — Technology Analyst Intern, Application Development
 - City of Philadelphia — Mixed Income Housing Intern
 - Clarios — IT Digital/AI Intern - Summer 2027
 - Clear Lakes Dental Franchise — Software Engineer Intern
@@ -327,6 +330,7 @@ _Generated 2027-01-01_
 - Generac — Micro-Grid Systems Engineering Intern
 - General Dynamics Information Technology — AI and Estimation Intern
 - General Dynamics Information Technology — Technical Writer / Data Analytics Analyst Intern
+- General Motors — Autonomous Driving Software Engineer Intern
 - General Motors — Product Management Intern - Digital Product
 - GlobalFoundries — AI-Enabled Device Modeling Intern
 - GlobalFoundries — Circuit Design Intern
@@ -374,6 +378,7 @@ _Generated 2027-01-01_
 - ICF International — AI Engineer Intern
 - ICONIQ Capital — Engineering Intern
 - ICONIQ Capital — Engineering Intern
+- Idaho National Laboratory — Automated Spectrum Test System Development (ASPECT 2.0) Intern
 - Idaho National Laboratory — Computational Science and AI/SI Intern
 - Idaho National Laboratory — Large Language Models (LLM) Testing and Analysis Intern
 - Illinois Tool Works — Product Management Intern
@@ -392,6 +397,7 @@ _Generated 2027-01-01_
 - Intuitive Surgical — Software Engineer Intern
 - Invenergy — Applied AI Intern - Enterprise Analytics & AI
 - Itron — Systems Engineer Intern
+- JEA — Information Security Intern
 - Jewelers Mutual Group — Business Intelligence Intern
 - Johnson Controls — Digital Engineering Intern
 - JP Morgan Chase — Consumer & Community Banking Internship - Risk Modeling Associate Program
@@ -403,6 +409,7 @@ _Generated 2027-01-01_
 - Kepler Communications — Embedded Software Engineer Intern
 - Kepler Communications Inc. — Embedded Software Engineering Intern
 - Keyrock — Innovation Quant Developer Intern - DeFi/Corporate Development
+- KLA — Software Engineering Intern, AI/ML for Diagnostics & Calibration
 - L3Harris Technologies — Image Processing Engineer Intern
 - Lam Research — Computational Software Engineering Intern
 - Landmark Credit Union — Data Analytics Intern
@@ -419,6 +426,7 @@ _Generated 2027-01-01_
 - Lightmatter — Photonics Layout Intern
 - Live Oak Bank — Architecture/Engineering Intern
 - Lockheed Martin — Software Engineer Intern - Simulation, RMS Core
+- Lockheed Martin — Software Engineer Intern - Space
 - Los Angeles Capital — Global Trading Intern
 - Lowe's — PRO Services Reporting Intern
 - Lozier — Enterprise Analytics Intern
@@ -457,14 +465,29 @@ _Generated 2027-01-01_
 - MSA Safety — Electrical Engineering Technology Intern Co-op
 - National Life — Data Science Intern - Summer 2027
 - Navy Federal — Associate Information Security Analyst Intern
+- Navy Federal — Associate Intern, Identity & Access Management
 - Navy Federal — Associate Intern, Security Automation
 - Navy Federal — Associate Product Security Engineer Intern
+- Navy Federal — Business Intelligence Analyst Associate Intern
+- Navy Federal — Business Intelligence Analyst Intern
+- Navy Federal — Business Intelligence Analyst Intern
+- Navy Federal — Business Intelligence Analyst Intern
+- Navy Federal — Business Intelligence Analyst Summer Associate Intern
+- Navy Federal — Data Scientist Intern
+- Navy Federal — Data Scientist Intern
+- Navy Federal — Product Strategist Intern - Student Loans
 - Navy Federal — Security Workflow Engineer Intern
 - Navy Federal — Security Workflow Engineer Intern
+- Navy Federal — Summer Associate Intern - Business Intelligence & Data Analytics
+- Navy Federal — Summer Associate Internship - Fraud Data Governance
 - NeoCognition — Research Intern
 - Netflix — AI/ML Scientist Intern - AIMS AI Foundations
 - Neuralink — Histopathology Intern
 - New Western Acquisitions — Software Development Intern
+- New York Power Authority — AI Engineer Intern
+- New York Power Authority — AI Engineer Intern
+- New York Power Authority — Data Management Intern
+- New York Power Authority — Product Development Intern
 - Nissan — Procurement Transformation Intern
 - Nissan Global — People Analytics Intern
 - nLIGHT — Electrical Engineering Intern
@@ -533,6 +556,7 @@ _Generated 2027-01-01_
 - Quest Analytics — Data Engineer Intern - Summer 2027
 - RAVE Aerospace — Engineering Analytics Intern
 - RAVE Aerospace — Software Engineering Intern
+- REGENT — Mission Software Engineering Intern
 - Renesas Electronics — Failure Analysis Engineering Intern
 - Renesas Electronics — Reliability Stress Lab Engineering Intern
 - Resultant — Data & Analytics Consultant Intern
@@ -563,6 +587,7 @@ _Generated 2027-01-01_
 - Royal Bank of Canada — Wealth Management Technology/Developer Intern
 - Rubrik — Product Growth Intern - MBA
 - Ryan — Software Engineer Intern
+- S&P Global — Summer Intern - Index Design
 - Saint-Gobain — Manufacturing Data & Business Intelligence Intern
 - Salesforce — AI Builder Intern
 - Salesforce — AI Builder Intern
@@ -611,6 +636,7 @@ _Generated 2027-01-01_
 - Southern First Bank — Information Technology Intern
 - Southwest Power Pool — IT Corporate Applications Internship - Programmer/Developer
 - Southwest Power Pool — Market Monitoring Intern
+- Sphere Entertainment Co. — Technology Operations Graduate Student Associate Intern
 - SPLC — Development Intern - Systems & Data Integrity
 - Squarepoint Capital — Intern Quant Researcher
 - SRC, Inc — Engineering Intern
@@ -688,6 +714,7 @@ _Generated 2027-01-01_
 - The American Housing Corporation — Software Engineering Intern
 - The Home Depot — AI Machine Learning Developer Intern
 - The Home Depot — Business Operations & Management Intern
+- The Home Depot — Full Stack Software Developer Intern
 - The Home Depot — Software Engineer Intern
 - The Nuclear Company — Data Science Intern
 - The Toro Company — Data Science Intern
@@ -717,13 +744,13 @@ _Generated 2027-01-01_
 - TikTok — Software Engineer Intern - TikTok Search
 - Trainline — Engineer Intern
 - Trane Technologies — AI Intern - AI Product Management - AI Controls Integration
+- Trench Group — AI & ML Intern
 - Trimble — Product Management Intern
 - Trimble — Product Management Intern
 - Trimble — Product Management Intern
 - TTM Technologies — Software Engineer Intern
 - TTP — Software Engineering Intern
 - Two Six Technologies — Systems Software Engineer Intern
-- Tyler Technologies — Software Development Intern - Summer 2027
 - Type One Energy — Computational Physicist Intern
 - Unanet — AI Builder Intern
 - Unanet — AI Data Strategy Intern

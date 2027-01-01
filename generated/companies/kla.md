@@ -22,13 +22,13 @@
 | KLA | [Research Intern - High-Voltage Conditioning & Testing](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1) | Milpitas, CA | Onsite | 2026-12-01 | Rolling | 🟢 Open | ❔ |
 | KLA | [Research Scientist Intern - Plasma Light Source Characterization](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
 | KLA | [Research Scientist Intern - Plasma Light Source Characterization](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Research-Scientist-Intern---Coating-Characterization_2642033-2) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🟢 Open | ❔ |
+| KLA | [Scanning Electron Microscopy Digital Twin Intern](https://go.vansh.nyc/2e0) | Ann Arbor, MI | Onsite | 2026-12-03 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Applications Engineering Intern](https://go.vansh.nyc/1EB) | Milpitas, CA | Onsite | 2026-11-18 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462) | Milpitas, CA | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Engineer Intern](https://go.vansh.nyc/YS) | Milpitas, CA | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Engineer Intern](https://go.vansh.nyc/1YT) | Ann Arbor, MI | Onsite | 2026-12-12 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Engineer Intern](https://go.vansh.nyc/1TH) | Milpitas, CA | Onsite | 2026-12-05 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Engineer Intern, Tooling Analytics & Automation](https://go.vansh.nyc/20Q) | Ann Arbor, MI +1 | Onsite | 2026-12-14 | Rolling | 🟢 Open | ❔ |
-| KLA | [Software Engineering Intern, AI/ML for Diagnostics & Calibration](https://go.vansh.nyc/gN) | Milpitas, CA | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Engineering Intern, C++ and Unix](https://go.vansh.nyc/13b) | Milpitas, CA | Onsite | 2026-10-31 | Rolling | 🟢 Open | ❔ |
 | KLA | [Software Intern](https://go.vansh.nyc/1mB) | Milpitas, CA | Onsite | 2026-11-06 | Rolling | 🟢 Open | ❔ |
 | KLA | [Systems Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Systems-Engineering-Intern_2643794) | Milpitas, CA | Onsite | 2026-12-09 | Rolling | 🟢 Open | ❔ |
@@ -41,6 +41,7 @@
 | KLA | [Software Engineer Intern, AI](https://go.vansh.nyc/8G) | Ann Arbor, MI | Onsite | 2026-10-13 | Rolling | 🔴 Closed | ❔ |
 | KLA | [Software Engineer Intern, C++, Linux](https://go.vansh.nyc/ho) | Milpitas, CA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | KLA | [Software Engineering Intern](https://go.vansh.nyc/h2) | Milpitas, CA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
+| KLA | [Software Engineering Intern, AI/ML for Diagnostics & Calibration](https://go.vansh.nyc/gN) | Milpitas, CA | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
 | KLA | [Software Intern](https://go.vansh.nyc/Zl) | Milpitas, CA | Onsite | 2026-10-29 | Rolling | 🔴 Closed | ❔ |
 
 ## Related

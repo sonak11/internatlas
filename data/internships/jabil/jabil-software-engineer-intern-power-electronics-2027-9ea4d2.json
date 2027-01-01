@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "id": "navy-federal-business-intelligence-analyst-intern-2027-b3d86b",
+  "id": "jabil-software-engineer-intern-power-electronics-2027-9ea4d2",
   "company": {
-    "name": "Navy Federal",
-    "slug": "navy-federal"
+    "name": "Jabil",
+    "slug": "jabil"
   },
-  "role": "Business Intelligence Analyst Intern",
+  "role": "Software Engineer Intern - Power Electronics",
   "category": "software-engineering",
-  "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32354",
+  "apply_url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
     {
-      "city": "Vienna",
-      "state": "VA",
+      "city": "St. Petersburg",
+      "state": "FL",
       "country": "USA"
     }
   ],
@@ -25,7 +25,9 @@
   },
   "eligibility": {
     "graduation_years": [],
-    "degree_levels": [],
+    "degree_levels": [
+      "masters"
+    ],
     "citizenship_required": false,
     "security_clearance_required": false,
     "visa_sponsorship": "unknown"
@@ -40,8 +42,8 @@
     "resume_keywords": []
   },
   "dates": {
-    "posted": "2026-09-09",
-    "discovered": "2026-09-09",
+    "posted": "2026-12-03",
+    "discovered": "2027-01-01",
     "last_verified": "2027-01-01"
   },
   "status": "open",

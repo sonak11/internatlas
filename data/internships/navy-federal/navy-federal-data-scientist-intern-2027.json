@@ -7,11 +7,16 @@
   },
   "role": "Data Scientist Intern",
   "category": "data-science",
-  "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32079",
+  "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32460",
   "season": "summer",
   "year": 2027,
   "work_mode": "onsite",
   "locations": [
+    {
+      "city": "Pensacola",
+      "state": "FL",
+      "country": "USA"
+    },
     {
       "city": "Vienna",
       "state": "VA",

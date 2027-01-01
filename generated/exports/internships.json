@@ -1,6 +1,6 @@
 {
   "generated": "2027-01-01",
-  "count": 15014,
+  "count": 15017,
   "internships": [
     {
       "schema_version": "1.0",
@@ -12348,6 +12348,58 @@
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "aerovironment-software-quality-assurance-engineering-intern-2027-39c0e1",
+      "company": {
+        "name": "AeroVironment",
+        "slug": "aerovironment"
+      },
+      "role": "Software Quality Assurance Engineering Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2e1",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Melbourne",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-10",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -131194,7 +131246,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -153418,7 +153470,7 @@
         "discovered": "2026-10-20",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -158744,7 +158796,7 @@
         "discovered": "2026-11-28",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -270859,7 +270911,7 @@
         "discovered": "2026-10-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -325233,7 +325285,7 @@
         "discovered": "2026-12-18",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -350860,7 +350912,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "jabil-software-engineer-intern-power-electronics-2027",
+      "id": "jabil-software-engineer-intern-power-electronics-2027-9ea4d2",
       "company": {
         "name": "Jabil",
         "slug": "jabil"
@@ -350903,13 +350955,67 @@
       },
       "dates": {
         "posted": "2026-12-03",
-        "discovered": "2026-12-04",
+        "discovered": "2027-01-01",
         "last_verified": "2027-01-01"
       },
       "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
+      ]
+    },
+    {
+      "schema_version": "1.0",
+      "id": "jabil-software-engineer-intern-power-electronics-2027",
+      "company": {
+        "name": "Jabil",
+        "slug": "jabil"
+      },
+      "role": "Software Engineer Intern, Power Electronics",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2dZ",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "St. Petersburg",
+          "state": "FL",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [
+          "masters"
+        ],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2026-12-04",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
       ]
     },
     {
@@ -352615,7 +352721,7 @@
         "discovered": "2026-12-17",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -373069,6 +373175,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "kla-scanning-electron-microscopy-digital-twin-intern-2027",
+      "company": {
+        "name": "KLA",
+        "slug": "kla"
+      },
+      "role": "Scanning Electron Microscopy Digital Twin Intern",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2e0",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Ann Arbor",
+          "state": "MI",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "kla-software-applications-engineering-intern-2027",
       "company": {
         "name": "KLA",
@@ -373642,7 +373800,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -388833,6 +388991,56 @@
     },
     {
       "schema_version": "1.0",
+      "id": "life-time-machine-learning-intern-2027",
+      "company": {
+        "name": "Life Time",
+        "slug": "life-time"
+      },
+      "role": "Machine Learning Intern",
+      "category": "machine-learning",
+      "apply_url": "https://go.vansh.nyc/2dY",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-03",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "lifeway-front-end-engineer-intern-2027",
       "company": {
         "name": "Lifeway",
@@ -394298,7 +394506,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -427991,6 +428199,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "micron-technology-design-engineer-intern-2027",
+      "company": {
+        "name": "Micron Technology",
+        "slug": "micron-technology"
+      },
+      "role": "Design Engineer Intern",
+      "category": "design",
+      "apply_url": "https://go.vansh.nyc/2e2",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2026-12-10",
+        "discovered": "2027-01-01",
+        "last_verified": "2027-01-01"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "micron-technology-design-engineer-intern-hbm-2027",
       "company": {
         "name": "Micron Technology",
@@ -454144,7 +454404,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -454461,7 +454721,7 @@
         "discovered": "2026-10-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -454569,7 +454829,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -454639,58 +454899,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "navy-federal-business-intelligence-analyst-intern-2027-b3d86b",
-      "company": {
-        "name": "Navy Federal",
-        "slug": "navy-federal"
-      },
-      "role": "Business Intelligence Analyst Intern",
-      "category": "software-engineering",
-      "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32354",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Vienna",
-          "state": "VA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-09-09",
-        "discovered": "2026-09-09",
-        "last_verified": "2027-01-01"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "navy-federal-business-intelligence-analyst-intern-2027-bd9e02",
       "company": {
         "name": "Navy Federal",
@@ -454735,7 +454943,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -454787,7 +454995,7 @@
         "discovered": "2026-12-19",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -454802,31 +455010,11 @@
       },
       "role": "Business Intelligence Analyst Intern",
       "category": "software-engineering",
-      "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32031",
+      "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32354",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
       "locations": [
-        {
-          "city": "Winchester",
-          "state": "VA",
-          "country": "USA"
-        },
-        {
-          "city": "Virginia Beach",
-          "state": "VA",
-          "country": "USA"
-        },
-        {
-          "city": "Pensacola",
-          "state": "FL",
-          "country": "USA"
-        },
-        {
-          "city": "Jacksonville",
-          "state": "FL",
-          "country": "USA"
-        },
         {
           "city": "Vienna",
           "state": "VA",
@@ -454972,7 +455160,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -455535,7 +455723,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -455589,7 +455777,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -455597,7 +455785,7 @@
     },
     {
       "schema_version": "1.0",
-      "id": "navy-federal-data-scientist-intern-2027-92b768",
+      "id": "navy-federal-data-scientist-intern-2027",
       "company": {
         "name": "Navy Federal",
         "slug": "navy-federal"
@@ -455614,60 +455802,6 @@
           "state": "FL",
           "country": "USA"
         },
-        {
-          "city": "Vienna",
-          "state": "VA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-09-09",
-        "discovered": "2026-09-09",
-        "last_verified": "2027-01-01"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "navy-federal-data-scientist-intern-2027",
-      "company": {
-        "name": "Navy Federal",
-        "slug": "navy-federal"
-      },
-      "role": "Data Scientist Intern",
-      "category": "data-science",
-      "apply_url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32079",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
         {
           "city": "Vienna",
           "state": "VA",
@@ -456043,7 +456177,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -456214,7 +456348,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -456327,7 +456461,7 @@
         "discovered": "2026-09-09",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -463401,7 +463535,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -463453,7 +463587,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -463505,7 +463639,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -463611,7 +463745,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -555227,7 +555361,7 @@
         "discovered": "2026-11-10",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -602142,7 +602276,7 @@
         "discovered": "2026-12-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -648953,7 +649087,7 @@
         "discovered": "2026-12-11",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -709553,7 +709687,7 @@
         "discovered": "2026-10-02",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -744610,7 +744744,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2027-01-01"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -750087,9 +750221,9 @@
       "dates": {
         "posted": "2026-09-21",
         "discovered": "2026-09-22",
-        "last_verified": "2026-12-31"
+        "last_verified": "2027-01-01"
       },
-      "status": "closed",
+      "status": "open",
       "tags": [
         "auto-ingested",
         "src:simplify"
