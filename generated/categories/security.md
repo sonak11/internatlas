@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🔐 Security Internships
 
-**410** tracked · **228** open now
+**410** tracked · **227** open now
 
 ## Current openings
 
@@ -61,7 +61,6 @@
 | [EHC](generated/companies/ehc.md) | [IT Security Intern](https://go.vansh.nyc/JW) | Birmingham, AL | Onsite | 2026-09-21 | Rolling | 🟢 Open | ❔ |
 | [EMC Insurance](generated/companies/emc-insurance.md) | [Cybersecurity Intern](https://go.vansh.nyc/1ei) | USA | Onsite | 2026-11-03 | Rolling | 🟢 Open | ❔ |
 | [Encore Global](generated/companies/encore-global.md) | [IT Security Intern](https://go.vansh.nyc/1xr) | Coppell, TX | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
-| [EP Wealth Advisors](generated/companies/ep-wealth-advisors.md) | [Cybersecurity Intern](https://go.vansh.nyc/1F5) | Torrance, CA | Onsite | 2026-11-11 | Rolling | 🟢 Open | ❔ |
 | [Ericsson](generated/companies/ericsson.md) | [Cybersecurity Analyst Intern](https://go.vansh.nyc/Vu) | Plano, TX | Onsite | 2026-10-27 | Rolling | 🟢 Open | ❌ |
 | [Ericsson](generated/companies/ericsson.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Rb) | USA | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
 | [Ericsson](generated/companies/ericsson.md) | [Cybersecurity Intern](https://go.vansh.nyc/1Pp) | Plano, TX | Onsite | 2026-12-02 | Rolling | 🟢 Open | ❌ |
@@ -284,6 +283,7 @@
 | [DuCharme, McMillen & Associates](generated/companies/ducharme-mcmillen-associates.md) | [Cybersecurity Intern](https://go.vansh.nyc/1f4) | Fort Wayne, IN | Onsite | 2026-11-03 | Rolling | 🔴 Closed | ❔ |
 | [Duke Energy Corporation](generated/companies/duke-energy-corporation.md) | [Nuclear Cybersecurity Intern](https://go.vansh.nyc/em) | Hartsville, SC | Onsite | 2026-10-21 | Rolling | 🔴 Closed | ❔ |
 | [Ensco](generated/companies/ensco.md) | [Information Security Intern](https://go.vansh.nyc/10M) | Melbourne, FL | Onsite | 2026-10-30 | Rolling | 🔴 Closed | ❌ |
+| [EP Wealth Advisors](generated/companies/ep-wealth-advisors.md) | [Cybersecurity Intern](https://go.vansh.nyc/1F5) | Torrance, CA | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
 | [Expedia Group](generated/companies/expedia-group.md) | [Security Engineering Intern](https://go.vansh.nyc/8C) | Seattle, WA | Onsite | 2026-10-13 | Rolling | 🔴 Closed | ❔ |
 | [Express](generated/companies/express.md) | [Information Security Intern](https://go.vansh.nyc/CT) | Columbus, OH | Onsite | 2024-10-24 | Rolling | 🔴 Closed | ❌ |
 | [Fabri](generated/companies/fabri.md) | [DevOps, IT & Cybersecurity Intern](https://go.vansh.nyc/1Gk) | Billerica, MA | Onsite | 2026-11-21 | Rolling | 🔴 Closed | ❔ |
@@ -519,7 +519,6 @@
 - EHC (1)
 - EMC Insurance (1)
 - Encore Global (1)
-- EP Wealth Advisors (1)
 - Extant Aerospace (1)
 - Fannie Mae (1)
 - FHLBank Chicago (1)
@@ -649,6 +648,7 @@
 - DuCharme, McMillen & Associates (1)
 - Duke Energy Corporation (1)
 - Ensco (1)
+- EP Wealth Advisors (1)
 - Expedia Group (1)
 - Express (1)
 - Fabri (1)

@@ -9,7 +9,6 @@
 | GlobalFoundries | [AI Software Intern](https://go.vansh.nyc/dN) | Santa Clara, CA +1 | Onsite | 2026-10-21 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [AI Software Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Intern--Summer-2027-_JR-2604029) | Santa Clara, CA +1 | Onsite | 2026-10-21 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [AI-Enabled Computational Materials & Device Engineering PhD Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Computational-Materials---Device-Engineering-PhD-Intern---Summer-2027-_JR-2604435) | Malta, NY | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
-| GlobalFoundries | [AI-Enabled Device Modeling Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) | Malta, NY | Onsite | 2026-11-20 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [Design Engineer Intern - CPU IP Engineering](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1) | Santa Clara, CA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [Design Engineer Intern, CPU IP Engineering](https://go.vansh.nyc/2cv) | Santa Clara, CA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [Design Verification Engineer Intern](https://go.vansh.nyc/1ba) | Richardson, TX | Onsite | 2026-11-02 | Rolling | 🟢 Open | ❔ |
@@ -26,6 +25,7 @@
 | GlobalFoundries | [Tapeout Engineering Business Products & Engineer Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926) | Austin, TX | Onsite | 2026-11-16 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [Tapeout Engineering Business Products & Engineering Intern](https://go.vansh.nyc/1Bc) | Austin, TX | Onsite | 2026-11-17 | Rolling | 🟢 Open | ❔ |
 | GlobalFoundries | [AI Processor Hardware/Software Integration Engineer Intern](https://go.vansh.nyc/1uH) | Richardson, TX | Onsite | 2026-11-11 | Rolling | 🔴 Closed | ❔ |
+| GlobalFoundries | [AI-Enabled Device Modeling Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-Device-Modeling-Intern--Summer-2027-_JR-2604437) | Malta, NY | Onsite | 2026-11-20 | Rolling | 🔴 Closed | ❔ |
 | GlobalFoundries | [AI-Enabled PDK Development Intern](https://go.vansh.nyc/1Lh) | Malta, NY | Onsite | 2026-11-21 | Rolling | 🔴 Closed | ❔ |
 | GlobalFoundries | [AI-Enabled PDK Development Intern](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-Enabled-PDK-Development-Intern--Summer-2027-_JR-2604440) | Malta, NY | Onsite | 2026-11-20 | Rolling | 🔴 Closed | ❔ |
 | GlobalFoundries | [AI/ML Analytics Intern - Digital Manufacturing](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/AI-ML-Analytics-Intern--Digital-Manufacturing--Summer-2027-_JR-2604570) | Malta, NY | Onsite | 2026-11-20 | Rolling | 🔴 Closed | ❔ |

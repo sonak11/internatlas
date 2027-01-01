@@ -16,9 +16,6 @@
 | Siemens | [Infrastructure & Security Software Engineer Intern, Electronic Board Systems](https://go.vansh.nyc/29m) | USA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Siemens | [Physical Design & Product Engineering Intern - EDA](https://siemens.avature.net/en_US/externaljobs/JobDetail/531573) | Santa Clara, CA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Siemens | [Physical Design & Product Engineering Intern, EDA](https://go.vansh.nyc/29p) | Santa Clara, CA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| Siemens | [Research Intern - Machine Learning for Electronics Design Automation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) | Remote | Remote | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| Siemens | [Research Intern - Machine Learning for Power Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) | Remote | Remote | 2026-12-25 | Rolling | 🟢 Open | ❔ |
-| Siemens | [Research Intern - Scientific Machine Learning for Physics and Simulation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519) | Remote | Remote | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Siemens | [Software & Quality Assurance Intern, EBS](https://go.vansh.nyc/1Z7) | Huntsville, AL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❌ |
 | Siemens | [Software Developer Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531925) | Burlington, MA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Siemens | [Software Developer Intern](https://siemens.avature.net/en_US/externaljobs/JobDetail/531804) | Burlington, MA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
@@ -37,6 +34,9 @@
 | Siemens | [Software Engineer Intern, Product Engineering Software](https://go.vansh.nyc/29k) | Costa Mesa, CA | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | Siemens | [Agentic Analytics & Data Intern](https://go.vansh.nyc/1Ll) | USA | Onsite | 2026-11-26 | Rolling | 🔴 Closed | ❔ |
 | Siemens | [Python Backend Developer Intern, Energy Flexibility Platform](https://go.vansh.nyc/hM) | Princeton, NJ | Onsite | 2026-10-23 | Rolling | 🔴 Closed | ❔ |
+| Siemens | [Research Intern - Machine Learning for Electronics Design Automation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530520) | Remote | Remote | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
+| Siemens | [Research Intern - Machine Learning for Power Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521) | Remote | Remote | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
+| Siemens | [Research Intern - Scientific Machine Learning for Physics and Simulation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519) | Remote | Remote | 2026-12-25 | Rolling | 🔴 Closed | ❔ |
 | Siemens | [Sales and Service Web Development Intern - Gscs](https://siemens.avature.net/en_US/externaljobs/JobDetail/525502) | Mason, OH | Onsite | 2026-10-12 | Rolling | 🔴 Closed | ❔ |
 | Siemens | [Software Engineer Intern](https://go.vansh.nyc/1Lk) | USA | Onsite | 2026-11-26 | Rolling | 🔴 Closed | ❔ |
 

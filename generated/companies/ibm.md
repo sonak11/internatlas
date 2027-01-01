@@ -9,6 +9,7 @@
 | IBM | [AI & Automation Data Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149509) | Toronto | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [AI Foundations Research Intern - Research Scientist](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [AI Foundations Research Intern - Software Engineer](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307) | Cambridge, MA +2 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
+| IBM | [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488) | San Jose, CA +1 | Onsite | 2026-12-31 | Rolling | 🟢 Open | ❔ |
 | IBM | [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214) | San Jose, CA +3 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [AI-Native Hardware-Software Co-design Research Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725) | San Jose, CA +1 | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
 | IBM | [Application Developer Intern - Contact Centre Solutions](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149354) | Bedford | Onsite | 2026-12-25 | Rolling | 🟢 Open | ❔ |
