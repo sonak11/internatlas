@@ -289,6 +289,7 @@
 | [CLEAR](generated/companies/clear.md) | [Conversational AI & Member Experience Intern](https://go.vansh.nyc/2b7) | New York, NY | Onsite | 2026-12-27 | Rolling | 🟢 Open | ❔ |
 | [CLEAR](generated/companies/clear.md) | [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848) | NYC | Onsite | 2026-12-27 | Rolling | 🟢 Open | ❔ |
 | [CLO Virtual Fashion](generated/companies/clo-virtual-fashion.md) | [R&D Intern](https://jobs.lever.co/clovirtualfashion/e36ab33d-d2d3-4a97-aaca-d7f7441a35d4/apply) | USA | Onsite | 2026-12-24 | Rolling | 🟢 Open | ❔ |
+| [CLO Virtual Fashion](generated/companies/clo-virtual-fashion.md) | [R&D Intern](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731/apply) | USA | Onsite | 2027-01-01 | Rolling | 🟢 Open | ❔ |
 | [Cloudflare](generated/companies/cloudflare.md) | [Product Manager Intern](https://boards.greenhouse.io/cloudflare/jobs/8328914) | London | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
 | [Cloudflare](generated/companies/cloudflare.md) | [Product Manager Intern](https://boards.greenhouse.io/cloudflare/jobs/8274790) | Austin, TX | Onsite | 2026-10-29 | Rolling | 🟢 Open | ❔ |
 | [CME Group](generated/companies/cme-group.md) | [Applied AI Research Intern](https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121) | Chicago, IL | Onsite | 2026-12-11 | Rolling | 🟢 Open | ❔ |

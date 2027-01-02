@@ -455,7 +455,7 @@
 | [CHS](../companies/chs.md) | 0/4 | data-engineering, software-engineering |
 | [CIBC](../companies/cibc.md) | 0/6 | software-engineering |
 | [CLEAR](../companies/clear.md) | 5/5 | ai, software-engineering |
-| [CLO Virtual Fashion](../companies/clo-virtual-fashion.md) | 1/1 | software-engineering |
+| [CLO Virtual Fashion](../companies/clo-virtual-fashion.md) | 2/2 | software-engineering |
 | [CME Group](../companies/cme-group.md) | 3/5 | ai, quant, software-engineering |
 | [CMI Media Group](../companies/cmi-media-group.md) | 0/1 | software-engineering |
 | [CNA Insurance](../companies/cna-insurance.md) | 0/4 | ai, data-engineering, security, software-engineering |
@@ -1131,7 +1131,7 @@
 | [Graviton](../companies/graviton.md) | 1/2 | quant |
 | [GrayMatter Robotics](../companies/graymatter-robotics.md) | 3/4 | ai, software-engineering |
 | [Great American Insurance Company](../companies/great-american-insurance-company.md) | 7/18 | cloud, data-engineering, product, software-engineering |
-| [Great American Insurance Group](../companies/great-american-insurance-group.md) | 2/2 | cloud, product |
+| [Great American Insurance Group](../companies/great-american-insurance-group.md) | 3/3 | cloud, product, software-engineering |
 | [Great Southern Wood Preserving](../companies/great-southern-wood-preserving.md) | 1/1 | software-engineering |
 | [GreatAmerica Financial Services](../companies/greatamerica-financial-services.md) | 0/3 | cloud, software-engineering |
 | [Greater New York Mutual Insurance Company](../companies/greater-new-york-mutual-insurance-company.md) | 1/1 | data-science |
@@ -2659,7 +2659,7 @@
 | [Twitch](../companies/twitch.md) | 3/3 | software-engineering |
 | [Two Sigma](../companies/two-sigma.md) | 6/6 | ai, hardware, quant, software-engineering |
 | [Two Six Technologies](../companies/two-six-technologies.md) | 3/6 | research, security, software-engineering |
-| [Tyler Technologies](../companies/tyler-technologies.md) | 8/12 | cloud, software-engineering |
+| [Tyler Technologies](../companies/tyler-technologies.md) | 9/12 | cloud, software-engineering |
 | [Type One Energy](../companies/type-one-energy.md) | 0/1 | software-engineering |
 | [U.S. Bank](../companies/u-s-bank.md) | 0/4 | product, quant, software-engineering |
 | [U.S. Venture](../companies/u-s-venture.md) | 2/3 | data-engineering, data-science |
@@ -2706,7 +2706,7 @@
 | [University of Nevada, Reno](../companies/university-of-nevada-reno.md) | 0/1 | software-engineering |
 | [University of New Mexico](../companies/university-of-new-mexico.md) | 1/1 | software-engineering |
 | [University of Ottawa](../companies/university-of-ottawa.md) | 0/2 | research, software-engineering |
-| [University of Phoenix](../companies/university-of-phoenix.md) | 3/4 | data-engineering, software-engineering |
+| [University of Phoenix](../companies/university-of-phoenix.md) | 2/4 | data-engineering, software-engineering |
 | [University of Pikeville](../companies/university-of-pikeville.md) | 0/1 | software-engineering |
 | [University of South Florida](../companies/university-of-south-florida.md) | 1/2 | security, software-engineering |
 | [University of St. Thomas](../companies/university-of-st-thomas.md) | 1/2 | ai, software-engineering |
@@ -2865,6 +2865,7 @@
 | [Willkie Farr & Gallagher](../companies/willkie-farr-gallagher.md) | 0/1 | software-engineering |
 | [WindBorne Systems](../companies/windborne-systems.md) | 0/1 | embedded |
 | [Wing](../companies/wing.md) | 0/6 | cloud, data-science, machine-learning, software-engineering |
+| [WingSwept](../companies/wingswept.md) | 2/2 | software-engineering |
 | [Winklevoss Capital](../companies/winklevoss-capital.md) | 4/4 | software-engineering |
 | [Winland Foods](../companies/winland-foods.md) | 0/1 | software-engineering |
 | [Winsupply](../companies/winsupply.md) | 0/1 | software-engineering |
