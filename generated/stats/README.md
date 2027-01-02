@@ -9,7 +9,7 @@ _Generated 2027-01-02_
 | Company | Listings |
 |---|---|
 | Tesla | 333 |
-| TikTok | 320 |
+| TikTok | 319 |
 | RTX | 254 |
 | Amazon | 142 |
 | ByteDance | 131 |
@@ -40,7 +40,7 @@ _Generated 2027-01-02_
 | embedded | 453 | `█` |
 | quant | 447 | `█` |
 | hardware | 446 | `█` |
-| research | 436 | `█` |
+| research | 435 | `█` |
 | security | 411 | `█` |
 | product | 410 | `█` |
 | design | 360 | `█` |
@@ -62,13 +62,13 @@ _Generated 2027-01-02_
 - 2027-01-01 — **Dollar Tree**: [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)
 - 2027-01-01 — **NVIDIA**: [Technical Program Management Intern](https://go.vansh.nyc/2e5)
 - 2027-01-01 — **Pollen**: [Software Engineering Intern](https://go.vansh.nyc/2e8)
+- 2027-01-01 — **Textron**: [Data Analyst Intern, Sales](https://go.vansh.nyc/2ed)
 - 2027-01-01 — **The Church of Jesus Christ of Latter-day Saints**: [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)
 - 2027-01-01 — **The Church of Jesus Christ of Latter-day Saints**: [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280)
 - 2026-12-31 — **Amazon**: [Cloud Hardware Development Engineer Intern](https://amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)
 - 2026-12-31 — **Applied Technical Services**: [Cyber Security Intern](https://go.vansh.nyc/2e9)
 - 2026-12-31 — **Brown & Brown Insurance**: [Technology Solutions Intern](https://go.vansh.nyc/2dE)
 - 2026-12-31 — **CNH Industrial**: [Firmware Software Intern](https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors)
-- 2026-12-31 — **CNH Industrial**: [Firmware Software Intern](https://go.vansh.nyc/2dQ)
 
 ## Recently closed
 
@@ -85,6 +85,8 @@ _Generated 2027-01-02_
 - AeroVironment — Software Engineer Intern
 - Allen Control Systems — Computer Vision Intern - Machine Learning
 - Allianz — AIM Investment Systems Analyst Intern
+- Allianz — Performance Analyst Intern
+- ALTREN AI — AI Data Science Intern
 - Amazon — Associate Delivery Consultant Intern - AWS Professional Services
 - Amazon — Junior Software Development Engineer Intern - Jr. Developer Program
 - Amazon — Junior Software Development Engineer Intern - Jr. Developer Program
@@ -376,6 +378,7 @@ _Generated 2027-01-02_
 - Lightmatter — Photonics Circuit Simulation Intern
 - Lightmatter — Photonics Layout Intern
 - Live Oak Bank — Architecture/Engineering Intern
+- Lockheed Martin — Engineering Intern - RMS Core
 - Lockheed Martin — Software Engineer Intern - Simulation, RMS Core
 - Lockheed Martin — Software Engineer Intern - Space
 - Lockheed Martin — Software Engineer Intern - Space
@@ -401,6 +404,9 @@ _Generated 2027-01-02_
 - Microsoft — Researcher Intern - Coreai
 - Midland States Bank — Associate Solutions Engineer Intern - Data Warehouse
 - Mistral AI — Applied Scientist / Research Engineer Intern
+- MIT Lincoln Laboratory — Research Program Graduate Intern - Integrated Missile Defense Technology Group
+- MIT Lincoln Laboratory — Research Program Intern, AI & Machine Learning Researcher
+- MIT Lincoln Laboratory — Summer Research Program Intern - AI & Machine Learning Researcher, Group
 - Monarch Quantum — Technology Track Intern
 - MongoDB — 2027 - AI and People Transformation Intern, NYC
 - Moog — Computer Science Intern - Data Analytics
@@ -409,6 +415,7 @@ _Generated 2027-01-02_
 - Motorola Solutions — Software Developer Intern
 - MSA Safety — Electrical Engineering Intern/Co-op
 - MSA Safety — Electrical Engineering Technology Intern Co-op
+- Multiply Labs — Software Intern
 - National Life — Data Science Intern - Summer 2027
 - Navy Federal — Associate Information Security Analyst Intern
 - Navy Federal — Associate Intern, Identity & Access Management
@@ -556,6 +563,7 @@ _Generated 2027-01-02_
 - Salesforce — Finance Intern - Finance Operations Associate
 - Salesforce — Product Management Intern - Product Management
 - Santander — Data & Analytics Intern
+- Santander — Digital Product Management Intern
 - Santander — Digital Product Management & Transformation Intern
 - Saviynt — Research Scientist Intern
 - Schweitzer Engineering Laboratories — Software Engineer Intern
@@ -660,6 +668,7 @@ _Generated 2027-01-02_
 - TikTok — Backend Software Engineer Intern - Digital Content Center
 - TikTok — Backend Software Engineer Intern - Innovative Growth
 - TikTok — Backend Software Engineer Intern - Product Infrastructure
+- TikTok — Client Solutions Manager Intern - GBS-LATAM
 - TikTok — Data Science Intern - TikTok Live
 - TikTok — Frontend Software Engineer Intern - Ads Measurement Signal and Privacy
 - TikTok — Machine Learning Scientist Intern
@@ -671,6 +680,7 @@ _Generated 2027-01-02_
 - TikTok — Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture
 - TikTok — Research Engineer Intern - Agentic Systems & AI Infrastructure - Tiktok-Generalized Arch
 - TikTok — Research Scientist Intern - Neural Graphics and World Models
+- TikTok — Software Engineer Intern
 - TikTok — Software Engineer Intern
 - TikTok — Software Engineer Intern
 - TikTok — Software Engineer Intern - Agentic Creation-Effect Platform
@@ -717,6 +727,8 @@ _Generated 2027-01-02_
 - Waymo — Summer Intern - Research - Post Training
 - Wellmark — Cyber Security Intern
 - Westinghouse Electric Company — Summer Intern - Reporting & Analytics
+- WoodmenLife — Product Owner Intern
+- WoodmenLife — Software Engineer Intern
 - Workday — Data Scientist Intern
 - Workday — Machine Learning Engineer Intern
 - Workday — Software Development Engineer Intern

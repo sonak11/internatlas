@@ -2,7 +2,7 @@
      Edit JSON in data/internships/ and run `python -m internatlas generate`. -->
 # 🤖 AI Internships
 
-**1537** tracked · **729** open now
+**1537** tracked · **728** open now
 
 ## Current openings
 
@@ -35,7 +35,6 @@
 | [Air Combat Effectiveness Consulting Group](generated/companies/air-combat-effectiveness-consulting-group.md) | [AI Application Developer Intern](https://go.vansh.nyc/1T5) | Manchester, NH | Onsite | 2026-12-04 | Rolling | 🟢 Open | ❔ |
 | [Alstom](generated/companies/alstom.md) | [Data Science & AI Intern - Quality](https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors) | St-Bruno-de-Montarville | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
 | [Alstom](generated/companies/alstom.md) | [Data Science & AI Intern, Quality](https://go.vansh.nyc/2at) | St-Bruno-de-Montarville | Onsite | 2026-12-26 | Rolling | 🟢 Open | ❔ |
-| [ALTREN AI](generated/companies/altren-ai.md) | [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) | Santa Monica, CA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [ALTREN AI](generated/companies/altren-ai.md) | [AI Data Science Intern - Simulation Optimization and Reinforcement Learning](https://apply.workable.com/altrenai/j/263B34D737/apply) | Santa Monica, CA | Onsite | 2026-12-29 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Applied Science Intern - Frontier AI & Robotics](https://amazon.jobs/en/jobs/10564600/2027-applied-science-internship-united-states-phd-student-science-recruiting-frontier-ai-robotics-frontier-ai-robotics) | Seattle, WA +1 | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
 | [Amazon](generated/companies/amazon.md) | [Applied Science Intern - Gen AI & Large Language Models](https://amazon.jobs/en/jobs/10564589/2027-applied-science-internship-gen-ai-large-language-models-united-states-phd-student-science-recruiting) | Cambridge, MA +7 | Onsite | 2026-10-23 | Rolling | 🟢 Open | ❔ |
@@ -755,6 +754,7 @@
 | [AltaGas](generated/companies/altagas.md) | [Digital Intern - NextGen AI & Data](https://wgl.wd5.myworkdayjobs.com/altagas/job/Calgary-AB/AltaGas---2027-Digital--NextGen-AI---Data--Intern_R7312) | Calgary | Onsite | 2026-10-05 | Rolling | 🔴 Closed | ❔ |
 | [Altera](generated/companies/altera.md) | [AI Software Development Engineer Intern](https://go.vansh.nyc/1Ih) | Toronto | Onsite | 2026-11-24 | Rolling | 🔴 Closed | ❔ |
 | [Altera Corporation](generated/companies/altera-corporation.md) | [AI Software Development Engineer Intern](https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/AI-Software-Development-Engineer---Intern_R02707) | San Jose, CA | Onsite | 2026-07-17 | Rolling | 🔴 Closed | ❔ |
+| [ALTREN AI](generated/companies/altren-ai.md) | [AI Data Science Intern](https://apply.workable.com/altrenai/j/AC536E5EE2/apply) | Santa Monica, CA | Onsite | 2026-12-29 | Rolling | 🔴 Closed | ❔ |
 | [AMD](generated/companies/amd.md) | [AI Agentic Flow for GPU ASIC Design Co-op Intern](https://careers.amd.com/jobs/91341?icims=1) | Orlando, FL | Onsite | 2026-10-09 | Rolling | 🔴 Closed | ❔ |
 | [AMD](generated/companies/amd.md) | [AI Engineering Intern](https://careers.amd.com/jobs/91005?icims=1) | Santa Clara, CA | Onsite | 2026-09-23 | Rolling | 🔴 Closed | ❔ |
 | [AMD](generated/companies/amd.md) | [AI Model Optimization & Software Engineer Intern/Co-op](https://careers.amd.com/jobs/92526?icims=1) | Austin, TX | Onsite | 2026-09-16 | Rolling | 🔴 Closed | ❔ |

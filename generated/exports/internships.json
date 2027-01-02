@@ -1,6 +1,6 @@
 {
   "generated": "2027-01-02",
-  "count": 15033,
+  "count": 15032,
   "internships": [
     {
       "schema_version": "1.0",
@@ -19092,7 +19092,7 @@
         "discovered": "2026-12-12",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -22416,7 +22416,7 @@
         "discovered": "2026-12-29",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -394195,7 +394195,7 @@
         "discovered": "2026-12-27",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -436897,7 +436897,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -437001,7 +437001,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -437578,7 +437578,7 @@
         "discovered": "2026-12-26",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -437906,61 +437906,6 @@
     },
     {
       "schema_version": "1.0",
-      "id": "mit-lincoln-laboratory-summer-research-program-intern-tactical-autonomy-group-2027-84714b",
-      "company": {
-        "name": "MIT Lincoln Laboratory",
-        "slug": "mit-lincoln-laboratory"
-      },
-      "role": "Summer Research Program Intern - Tactical Autonomy Group",
-      "category": "research",
-      "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "Lexington",
-          "state": "MA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters",
-          "phd"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-12-26",
-        "discovered": "2026-12-26",
-        "last_verified": "2027-01-02"
-      },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
       "id": "mit-lincoln-laboratory-summer-research-program-intern-tactical-autonomy-group-2027",
       "company": {
         "name": "MIT Lincoln Laboratory",
@@ -437968,7 +437913,7 @@
       },
       "role": "Summer Research Program Intern - Tactical Autonomy Group",
       "category": "research",
-      "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1439585400/?ats=successfactors",
+      "apply_url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -448410,7 +448355,7 @@
         "discovered": "2026-10-24",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:vanshb03"
@@ -610374,7 +610319,7 @@
         "discovered": "2026-12-21",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -704444,6 +704389,58 @@
     },
     {
       "schema_version": "1.0",
+      "id": "textron-data-analyst-intern-sales-2027",
+      "company": {
+        "name": "Textron",
+        "slug": "textron"
+      },
+      "role": "Data Analyst Intern, Sales",
+      "category": "software-engineering",
+      "apply_url": "https://go.vansh.nyc/2ed",
+      "season": "summer",
+      "year": 2027,
+      "work_mode": "onsite",
+      "locations": [
+        {
+          "city": "Wichita",
+          "state": "KS",
+          "country": "USA"
+        }
+      ],
+      "compensation": {
+        "currency": "USD",
+        "housing_stipend": false,
+        "relocation_assistance": false
+      },
+      "eligibility": {
+        "graduation_years": [],
+        "degree_levels": [],
+        "citizenship_required": false,
+        "security_clearance_required": false,
+        "visa_sponsorship": "unknown"
+      },
+      "interview": {},
+      "tech": {
+        "required_skills": [],
+        "preferred_skills": [],
+        "languages": [],
+        "frameworks": [],
+        "cloud_platforms": [],
+        "resume_keywords": []
+      },
+      "dates": {
+        "posted": "2027-01-01",
+        "discovered": "2027-01-02",
+        "last_verified": "2027-01-02"
+      },
+      "status": "open",
+      "tags": [
+        "auto-ingested",
+        "src:vanshb03"
+      ]
+    },
+    {
+      "schema_version": "1.0",
       "id": "textron-data-product-analytics-intern-2027",
       "company": {
         "name": "Textron",
@@ -720323,7 +720320,7 @@
         "discovered": "2026-10-23",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -730849,61 +730846,7 @@
         "discovered": "2026-08-03",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
-      "tags": [
-        "auto-ingested",
-        "src:simplify"
-      ]
-    },
-    {
-      "schema_version": "1.0",
-      "id": "tiktok-software-engineer-intern-2027-99ebe3",
-      "company": {
-        "name": "TikTok",
-        "slug": "tiktok"
-      },
-      "role": "Software Engineer Intern",
-      "category": "software-engineering",
-      "apply_url": "https://lifeattiktok.com/search/7668581636242016565",
-      "season": "summer",
-      "year": 2027,
-      "work_mode": "onsite",
-      "locations": [
-        {
-          "city": "San Jose",
-          "state": "CA",
-          "country": "USA"
-        }
-      ],
-      "compensation": {
-        "currency": "USD",
-        "housing_stipend": false,
-        "relocation_assistance": false
-      },
-      "eligibility": {
-        "graduation_years": [],
-        "degree_levels": [
-          "masters"
-        ],
-        "citizenship_required": false,
-        "security_clearance_required": false,
-        "visa_sponsorship": "unknown"
-      },
-      "interview": {},
-      "tech": {
-        "required_skills": [],
-        "preferred_skills": [],
-        "languages": [],
-        "frameworks": [],
-        "cloud_platforms": [],
-        "resume_keywords": []
-      },
-      "dates": {
-        "posted": "2026-08-03",
-        "discovered": "2026-08-03",
-        "last_verified": "2027-01-02"
-      },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -731134,7 +731077,7 @@
       },
       "role": "Software Engineer Intern",
       "category": "software-engineering",
-      "apply_url": "https://lifeattiktok.com/search/7662700594251958581",
+      "apply_url": "https://lifeattiktok.com/search/7668581636242016565",
       "season": "summer",
       "year": 2027,
       "work_mode": "onsite",
@@ -794540,7 +794483,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
@@ -794592,7 +794535,7 @@
         "discovered": "2026-12-25",
         "last_verified": "2027-01-02"
       },
-      "status": "open",
+      "status": "closed",
       "tags": [
         "auto-ingested",
         "src:simplify"
